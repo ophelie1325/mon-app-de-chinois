@@ -67,5 +67,34 @@
   "type": null
  },
  "卩": "personne agenouillée",
- "尸": "corps étendu"
+ "尸": "corps étendu",
+ "冒": {
+  "fr": "émaner ; braver (un risque)",
+  "type": null
+ },
+ "则": {
+  "fr": "règle ; alors (à l’écrit)"
+ },
+ "否": {
+  "fr": "non ; nier"
+ },
+ "困": {
+  "fr": "encerclé ; en difficulté ; avoir sommeil"
+ },
+ "弃": {
+  "fr": "jeter ; abandonner"
+ },
+ "无": {
+  "fr": "sans ; ne pas avoir"
+ },
+ "既": {
+  "fr": "déjà ; puisque"
+ },
+ "旡": "personne qui se détourne",
+ "论": {
+  "fr": "discuter ; théorie"
+ },
+ "遇": {
+  "fr": "rencontrer"
+ }
 }
