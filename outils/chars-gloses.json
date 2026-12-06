@@ -109,5 +109,35 @@
  "趣": {
   "fr": "intérêt ; plaisir"
  },
- "禾": "céréale sur pied"
+ "禾": "céréale sur pied",
+ "匙": {
+  "fr": "clé, dans 钥匙 ; seul (chí) : cuillère"
+ },
+ "周": {
+  "fr": "semaine ; tour, pourtour",
+  "type": "picto",
+  "explic": [
+   {
+    "type": "picto",
+    "fr": "Un objet de jade aux motifs gravés (forme ancienne de 彫, « graver ») ; 口 a été ajouté plus tard pour distinguer le nom du pays de Zhou.",
+    "src": "formes anciennes"
+   },
+   {
+    "type": "ideo",
+    "fr": "口 « bouche » et 用 « se servir » : bien choisir ses mots, d’où « minutieux ».",
+    "src": "étymologie populaire"
+   }
+  ]
+ },
+ "末": {
+  "fr": "bout ; fin"
+ },
+ "甚": {
+  "fr": "très, extrêmement"
+ },
+ "甘": "sucré, doux",
+ "钥": {
+  "fr": "clé (dans 钥匙)",
+  "type": null
+ }
 }
