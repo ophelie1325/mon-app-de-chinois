@@ -22,3 +22,7 @@ Toute nouvelle fiche de grammaire ou leçon verse, dans le même envoi, ses mots
 - `mots-regles.json` — règles de découpage (separer, forcer, ajouter, fragments, noms, pinyin_fixe) : les compléter quand une coupe fautive apparaît, ne pas les rouvrir.
 - **Garde-fou** : `mots.py verifier` sort en échec si un mot d’une fiche n’est pas versé, si une fiche manque dans le champ `g`, si un mot (de leçon compris) n’a pas de nature ou si un caractère de WORDS n’a pas de fiche dans CHARS. À lancer avec les autres diagnostics : zéro échec exigé avant tout envoi.
 - `diagmots.js` — sous jsdom : pinyinCheck de chaque mot, exemple et caractère, règle d’affichage (un mot ou un caractère n’apparaît qu’une fois sa leçon commencée ou sa fiche découverte), séances de vocabulaire, fiche de chaque mot.
+
+## Programme pédagogique du parcours
+
+Voir `outils/programme/LISEZMOI.md` : copie du tableau (`programme.json`), relecture d’un export .xlsx et diagnostic (`diag_programme.py`, zéro échec exigé).
