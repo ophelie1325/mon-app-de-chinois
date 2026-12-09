@@ -190,11 +190,21 @@ YI_ORDINAL = set()
 
 
 attribution = defaultdict(list)  # mot -> [(lieu, niveau, pinyin)]
+HORS = " (hors HSK)"
+hors = {}  # mot hors liste officielle -> (lieu, niveau, ligne sans la marque)
 for et in etapes:
     for nv, cell in et["niveaux"].items():
         for ligne in cell["Lexique"].split("\n"):
-            if ligne.strip():
-                attribution[ligne.split(" ", 1)[0]].append((et["id"], nv, ligne))
+            if not ligne.strip():
+                continue
+            if ligne.endswith(HORS):
+                ligne = ligne[:-len(HORS)]
+                hz = ligne.split(" ", 1)[0]
+                if hz in hors:
+                    E(f"lexique : {hz} (hors HSK) apparaît deux fois")
+                hors[hz] = (et["id"], nv, ligne)
+                continue
+            attribution[ligne.split(" ", 1)[0]].append((et["id"], nv, ligne))
 for nv, lignes in noyau.items():
     for ligne in lignes:
         attribution[ligne.split(" ", 1)[0]].append(("noyau", nv, ligne))
@@ -254,6 +264,60 @@ for hz, lieux in attribution.items():
             A(f"pinyin : {ligne} : exception admise ({EXCEPTIONS[hz]})")
         elif not ok:
             E(f"pinyin : {ligne} ({lieu} {nv}) diffère de la liste officielle ({' / '.join(officiel[hz][1])})")
+
+# ---------- mots hors liste officielle
+try:
+    from pypinyin import pinyin as _pinyin, Style as _Style
+except ImportError:
+    _pinyin = None
+    A("pinyin hors HSK : pypinyin absent (pip install pypinyin), pinyin non comparé à une référence")
+for hz, (lieu, nv, ligne) in hors.items():
+    if hz in officiel:
+        E(f"lexique : {hz} est marqué hors HSK mais la liste officielle le met en {officiel[hz][0]} ({lieu} {nv})")
+    if hz in attribution:
+        E(f"lexique : {hz} est à la fois hors HSK et dans la liste ({lieu} {nv})")
+    parts = ligne.split(" ", 1)
+    if len(parts) < 2:
+        E(f"pinyin : {hz} (hors HSK, {lieu} {nv}) n’a pas de pinyin")
+        continue
+    syl = parts[1].split()
+    if not all("\u4e00" <= c <= "\u9fff" for c in hz):
+        E(f"lexique : {hz} (hors HSK, {lieu} {nv}) contient autre chose que des caractères")
+    if nb_car_attendus(syl) != len(hz):
+        E(f"pinyin : {ligne} (hors HSK, {lieu} {nv}) : {len(syl)} syllabes pour {len(hz)} caractères")
+        continue
+    nos = tons_mot(hz, syl)
+    for i, admis in sandhi_attendu(hz, nos):
+        if nos[i] not in admis:
+            E(f"pinyin : {ligne} (hors HSK) : le changement de ton de {hz[i]} n’est pas noté")
+    if _pinyin:
+        ref = [x[0] for x in _pinyin(hz, style=_Style.TONE)]
+        rt = [ (tons_syllabe(r) or [0])[0] for r in ref ]
+        if [sans_ton(s) for s in syl] != [sans_ton(r) for r in ref] or \
+                not all(compatible(c, a, b) for c, a, b in zip(hz, nos, rt)):
+            E(f"pinyin : {ligne} (hors HSK, {lieu} {nv}) diffère de la référence pypinyin ({' '.join(ref)})")
+
+# ---------- réemplois (Documents sources : « Réemploi (situation) : a, b (HSK 4, en avance) »)
+for et in etapes:
+    for nv, cell in et["niveaux"].items():
+        for m in re.finditer(r"Réemploi \([^)]*\) : ([^\n]*)", cell["Documents sources"]):
+            for item in re.split(r", (?![^()]*\))", m.group(1)):
+                item = item.strip()
+                hz = item.split(" ", 1)[0]
+                avance = "en avance" in item
+                if hz in hors:
+                    nv_mot = hors[hz][1]
+                elif hz in attribution:
+                    nv_mot = attribution[hz][0][1]
+                else:
+                    E(f"réemploi : {hz} ({et['id']} {nv}) n’est nulle part dans le programme")
+                    continue
+                if nv_mot > nv and not avance:
+                    E(f"réemploi : {hz} ({et['id']} {nv}) est un mot de {nv_mot} : préciser « en avance »")
+                if avance and nv_mot <= nv:
+                    E(f"réemploi : {hz} ({et['id']} {nv}) noté en avance mais il est de {nv_mot}")
+                if avance and f"({nv_mot[:3]} {nv_mot[3:]}, en avance)" not in item:
+                    E(f"réemploi : {hz} ({et['id']} {nv}) : niveau annoncé faux (c’est {nv_mot})")
 
 # ---------- grammaire
 principales = Counter()
