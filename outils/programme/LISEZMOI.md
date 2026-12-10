@@ -25,6 +25,7 @@ le script ne les reprend pas.
 - les 5 181 mots officiels sont tous placés, une fois et une seule, au bon niveau ;
 - pinyin : une syllabe par caractère (le 儿 final compte avec sa syllabe), tons identiques à la
   liste officielle ; le changement de ton de 一 et de 不 doit être noté dans le mot ;
+- mots « Exigés ici par exception » (ligne Documents sources) : dans la liste officielle, niveau annoncé exact et supérieur à la case, pinyin conforme ;
 - chaque fiche du programme de grammaire a une séquence principale et une seule ;
 - pas d’apostrophe droite, accord de « caractère(s) nouveau(x) ».
 

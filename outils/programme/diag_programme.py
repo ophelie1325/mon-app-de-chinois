@@ -319,6 +319,36 @@ for et in etapes:
                 if avance and f"({nv_mot[:3]} {nv_mot[3:]}, en avance)" not in item:
                     E(f"réemploi : {hz} ({et['id']} {nv}) : niveau annoncé faux (c’est {nv_mot})")
 
+# ---------- mots exigés par exception (Documents sources : « Exigés ici par exception : 挣 zhèng (HSK 5), … »)
+# Mot d’un niveau supérieur rendu exigé dans une case, avec l’accord d’Ophélie (cahier des charges, section 6).
+for et in etapes:
+    for nv, cell in et["niveaux"].items():
+        for m in re.finditer(r"Exigés ici par exception : ([^\n]*)", cell["Documents sources"]):
+            for item in re.split(r", (?![^()]*\))", m.group(1)):
+                item = item.strip()
+                mm = re.fullmatch(r"(\S+) ([^()]+) \(HSK (\d)\)", item)
+                if not mm:
+                    E(f"exception : « {item} » ({et['id']} {nv}) : forme attendue « mot pinyin (HSK n) »")
+                    continue
+                hz, py, n = mm.group(1), mm.group(2).strip(), "HSK" + mm.group(3)
+                if hz not in officiel:
+                    E(f"exception : {hz} ({et['id']} {nv}) n’est pas dans la liste officielle")
+                    continue
+                if officiel[hz][0] != n:
+                    E(f"exception : {hz} ({et['id']} {nv}) : niveau annoncé {n}, la liste officielle dit {officiel[hz][0]}")
+                if n <= nv:
+                    E(f"exception : {hz} ({et['id']} {nv}) est de {n} : ce n’est pas une exception")
+                syl = py.split()
+                if nb_car_attendus(syl) != len(hz):
+                    E(f"exception : {hz} {py} ({et['id']} {nv}) : {len(syl)} syllabes pour {len(hz)} caractères")
+                    continue
+                nos = tons_mot(hz, syl)
+                if not any(nb_car_attendus(decouper(o)) == len(hz)
+                           and [sans_ton(s) for s in syl] == [sans_ton(s).lower() for s in decouper(o)]
+                           and all(compatible(c, a, b) for c, a, b in zip(hz, nos, tons_mot(hz, decouper(o))))
+                           for o in officiel[hz][1]):
+                    E(f"exception : {hz} {py} ({et['id']} {nv}) diffère de la liste officielle ({' / '.join(officiel[hz][1])})")
+
 # ---------- grammaire
 principales = Counter()
 citees = set()
