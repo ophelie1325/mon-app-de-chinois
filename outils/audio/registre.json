@@ -86,6 +86,298 @@
   "e72339385f3aed07": {
    "texte": "嗯，就是我的好朋友！他叫大卫，也是法国人。他今天没来。",
    "voix": "Puck"
+  },
+  "d67374d5697765c2": {
+   "texte": "名字",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "981c500276a45057": {
+   "texte": "没关系",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "4b3144b315011c6a": {
+   "texte": "对不起",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "ca05921244d25961": {
+   "texte": "不客气",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "5f803ca4f1c94a38": {
+   "texte": "认识",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "ece7aaf0732f1b70": {
+   "texte": "再见",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "1968f74357e01a82": {
+   "texte": "谢谢",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "a8bcddfea25efded": {
+   "texte": "请问",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "306fc82a60e03982": {
+   "texte": "女士",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "6d2f8a686519d3d7": {
+   "texte": "大家",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "6f3819c3e1426f5d": {
+   "texte": "岁",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "02fc62184c509141": {
+   "texte": "年",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "40f190cefcfd2fde": {
+   "texte": "个",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "9cfc5c95c9b7a4bc": {
+   "texte": "先生",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "495799e136e06d7a": {
+   "texte": "你什么时候来的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "2b95e85ac638184f": {
+   "texte": "上个星期来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "7fcb9a6e83bd9865": {
+   "texte": "我是从上海坐火车来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "4093ea160c41736e": {
+   "texte": "我是去年九月来的，在北京学了一年汉语。这个月我跟我哥们儿一起来成都了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "31be5361fc106d3c": {
+   "texte": "她是昨天来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "79c610bd644801fa": {
+   "texte": "她是昨天来了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "3bce6f9d68550138": {
+   "texte": "她昨天是来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "62b55b429ebbb896": {
+   "texte": "他坐飞机是来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "e4fc350728dc2eb0": {
+   "texte": "他是坐飞机来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "d5d65f0cd06d54ff": {
+   "texte": "他是坐飞机来了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "6dda2dfdd54272a7": {
+   "texte": "你从哪儿来了？",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "a63ab479d69befac": {
+   "texte": "你是从哪儿来的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "b8f4e1c43c8b43e4": {
+   "texte": "你是哪儿从来的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "aad30cdaeb55c3ef": {
+   "texte": "她没坐火车来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "d61e11eca6919d24": {
+   "texte": "她不坐火车来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "71a117719238b83f": {
+   "texte": "她不是坐火车来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "59b65aabcc457206": {
+   "texte": "我来成都了！",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "7adec75b6db76a8d": {
+   "texte": "我是来成都的！",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "74ee12bc80187488": {
+   "texte": "我是成都来的！",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "e56dbb7c06490a9b": {
+   "texte": "我是跟哥们儿一起来了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "082884dbd246ea6d": {
+   "texte": "我是跟哥们儿一起来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "e0fa6098a992566c": {
+   "texte": "我跟哥们儿是一起来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "90ff11446beac5a7": {
+   "texte": "上个月来了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "04fa801a48ca1ed8": {
+   "texte": "上个月是来。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "bc48971d0418f704": {
+   "texte": "上个月来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "a3b7baf7e1c9c06e": {
+   "texte": "她是一个人来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "228e017be718e6a6": {
+   "texte": "她一个人是来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "0a149c86ce620e80": {
+   "texte": "她是一个人来了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "a2b1cad19d1b8e58": {
+   "texte": "马克不是上个星期来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "58e29878d596e389": {
+   "texte": "马克没上个星期来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "02027600450185ac": {
+   "texte": "马克上个星期不是来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "dba95953bed556b4": {
+   "texte": "你们怎么来了？",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "85091fb41d591473": {
+   "texte": "你们是怎么来的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "604e0be31087c5ab": {
+   "texte": "你们怎么是来的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "151dab75601b596f": {
+   "texte": "我不是坐飞机来的，是坐火车来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "b120131d8cbd0a99": {
+   "texte": "你是怎么来的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "4944bda9eaccecdd": {
+   "texte": "我跟哥们儿一起来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "abeb145282e484e6": {
+   "texte": "他不是上个星期来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "0782f5bba159d119": {
+   "texte": "我不是坐飞机来的",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "07630304a4db2930": {
+   "texte": "你什么时候来的",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "ba28456c18d3e157": {
+   "texte": "我是从北京来的",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "98ec8ac65d57a611": {
+   "texte": "他是跟哥们儿一起来的",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "5128e3511a7cdf64": {
+   "texte": "她是上个月来成都的",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "e927b37f6e19f76a": {
+   "texte": "马克不是上个星期来的",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "a293996f4e9abd68": {
+   "texte": "你们是怎么来的",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "5a93b9b95fabeef0": {
+   "texte": "我是一个人来的",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "74097c9b11c9a753": {
+   "texte": "他是去年来中国的",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "88d8152015cfe4dc": {
+   "texte": "你是从上海坐火车来的吗",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "3b0205004070a597": {
+   "texte": "姓",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "813d4b8a600fc61a": {
+   "texte": "星",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "d148bde7291f9b24": {
+   "texte": "名",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "2d8d953ec4711a75": {
+   "texte": "明",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "d1cc7088fa5c260b": {
+   "texte": "姓名",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "a27fa71f1817491e": {
+   "texte": "哥们儿",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "21a01b289892f1d0": {
+   "texte": "火车",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "c1080ec2b3af5766": {
+   "texte": "飞机",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "b72c9ab1b7b869d0": {
+   "texte": "上个星期",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "d94ff13348a37028": {
+   "texte": "去年",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "61c0c9393339ae91": {
+   "texte": "汉语",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
   }
  }
 }
