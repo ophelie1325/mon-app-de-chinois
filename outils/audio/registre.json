@@ -1,5 +1,5 @@
 {
- "depense_usd": 0.04553,
+ "depense_usd": 0.05216,
  "prises": {
   "b610b0d17fffae40": {
    "texte": "大家好！我姓王，是你们的汉语老师。请问，你叫什么名字？",
@@ -1030,6 +1030,16 @@
    "texte": "新同学们，介绍一下自己吧：你叫什么？哪儿的？什么时候来的？怎么来的？",
    "voix": "cmn-CN-Chirp3-HD-Kore",
    "lu": "新同学们,介绍一下自己吧。你叫什么?哪儿的?什么时候来的?怎么来的?"
+  },
+  "ac710d5a6441a916": {
+   "texte": "好，四川大学到了。你中文说得很好！",
+   "voix": "Charon",
+   "lu": "好 四川大学到了哦 你中文说的很好哦"
+  },
+  "99eebb766c605a33": {
+   "texte": "闺蜜",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "闺蜜"
   }
  },
  "a_ecouter": {
@@ -1366,5 +1376,5 @@
    "voix": "cmn-CN-Chirp3-HD-Kore"
   }
  },
- "chirp_car_mois": 1340
+ "chirp_car_mois": 1376
 }
