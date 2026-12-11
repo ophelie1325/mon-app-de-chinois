@@ -415,6 +415,36 @@
    "texte": "去年",
    "voix": "cmn-CN-Chirp3-HD-Kore",
    "lu": "去年"
+  },
+  "6f3819c3e1426f5d": {
+   "texte": "岁",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "睡"
+  },
+  "40f190cefcfd2fde": {
+   "texte": "个",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "哥"
+  },
+  "3b0205004070a597": {
+   "texte": "姓",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "性"
+  },
+  "d148bde7291f9b24": {
+   "texte": "名",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "鸣"
+  },
+  "2d8d953ec4711a75": {
+   "texte": "明",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "鸣"
+  },
+  "61c0c9393339ae91": {
+   "texte": "汉语",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "汉语"
   }
  },
  "a_ecouter": {
@@ -715,5 +745,5 @@
    "voix": "cmn-CN-Chirp3-HD-Kore"
   }
  },
- "chirp_car_mois": 489
+ "chirp_car_mois": 496
 }
