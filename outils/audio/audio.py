@@ -66,7 +66,13 @@ def tts(texte, voix, style):
                     'generationConfig': {'responseModalities': ['AUDIO'],
                                          'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voix}}}}})
     if st == 429:
-        raise RuntimeError('quota')
+        err = raw.decode('utf-8', 'replace')
+        if 'PerDay' in err or 'per day' in err.lower() or 'prepayment' in err.lower():
+            raise RuntimeError('quota')
+        # Limite par minute : on attend le délai indiqué, puis on réessaie.
+        m = re.search(r'"retryDelay":\s*"(\d+)', err)
+        time.sleep(min(int(m.group(1)) + 2 if m else 30, 70))
+        return tts(texte, voix, style)
     if st != 200:
         raise RuntimeError('Gemini %s : %s' % (st, raw[:200]))
     part = json.loads(raw)['candidates'][0]['content']['parts'][0]['inlineData']
@@ -146,6 +152,10 @@ def verifier(texte, wav):
                           capture_output=True, check=True).stdout
     segs, _ = m.transcribe(np.frombuffer(brut, dtype=np.float32), language='zh', beam_size=5, initial_prompt='以下是普通话的句子。')
     t = ''.join(s.text for s in segs)
+    # Whisper répète parfois une phrase, ou invente sur une réplique très
+    # courte : la prise est bonne si le texte attendu s’y trouve en entier.
+    if norm(texte) and norm(texte) in norm(t):
+        return True, t
     e = ecart(texte, t)
     # Les interjections (啊, 嗯, 哦, 欸…) sont souvent omises par Whisper : tolérance d’un caractère.
     tol = CFG['verif']['ecart_max'] + 1.0 / max(4, len(norm(texte)))
