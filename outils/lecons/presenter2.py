@@ -1016,6 +1016,65 @@ P4 = {
     'ouvre': {'mots': ['语伴'], 'mots_aff': [], 'chars': [], 'gram': ['g301'], 'gram_aff': []},
     'acts': [ECRIT4, ORAL4, ORAL_LIBRE4, CONV4, TACHE4, BILAN4]}
 
+
+# --- Lexique : mots que la leçon fait entrer dans Vocabulaire ------------
+# Règle du 11 décembre 2026 : tout mot de la leçon absent de WORDS doit être
+# glosé ici (ou déclaré dans NOMS), sinon la leçon n’est pas écrite. Le
+# versement dans WORDS et CHARS est fait par lecon_lib à chaque émission.
+def X(hz, py, fr, nat, cl=(), ex=None, th=('presenter',)):
+    d = {'hz': hz, 'py': py, 'fr': fr, 'nat': [nat] if isinstance(nat, str) else list(nat), 'cl': list(cl), 'th': list(th)}
+    if ex:
+        d['ex'] = {'hz': ex[0], 'py': ex[1], 'fr': ex[2]}
+    return d
+
+NOMS = ['王', '苏菲', '马克', '大卫', '里昂', '林小雨', '林', '小雨', '张凯', '张', '凯']
+FORMES = {'拉拉家常': '拉家常', '不是不是': '不是'}
+LEXIQUE = [
+    X('姓名', 'xìng míng', 'nom et prénom', 'nom', ex=('请写一下你的姓名。', 'Qǐng xiě yí xià nǐ de xìng míng.', 'Écris ton nom et ton prénom, s’il te plaît.')),
+    X('名', 'míng', 'prénom (sur un formulaire)', 'nom', ex=('姓：林　名：小雨', 'xìng: Lín  míng: Xiǎo yǔ', 'Nom : Lin. Prénom : Xiaoyu.')),
+    X('女孩儿', 'nǚ háir', 'fille, jeune fille', 'nom', ['个']),
+    X('男孩儿', 'nán háir', 'garçon, jeune homme', 'nom', ['个']),
+    X('拉家常', 'lā jiā cháng', 'bavarder de tout et de rien', 'expr'),
+    X('挣', 'zhèng', 'gagner (de l’argent)', 'verbe', th=('presenter', 'travail')),
+    X('师傅', 'shī fu', 'maître ; pour interpeller poliment un chauffeur, un artisan', 'nom', ['位'], th=('presenter', 'travail')),
+    X('哥们儿', 'gē menr', 'pote, copain (oral)', 'nom', ['个']),
+    X('闺蜜', 'guī mì', 'meilleure amie (oral)', 'nom', ['个']),
+    X('语伴', 'yǔ bàn', 'partenaire d’échange linguistique', 'nom', ['个'], ex=('苏菲想找一个语伴。', 'Sū Fēi xiǎng zhǎo yí ge yǔ bàn.', 'Sophie cherche un partenaire d’échange.')),
+    X('出租车', 'chū zū chē', 'taxi', 'nom', ['辆'], th=('presenter', 'voyage')),
+    X('火车', 'huǒ chē', 'train', 'nom', ['列'], th=('presenter', 'voyage')),
+    X('同学', 'tóng xué', 'camarade de classe', 'nom', ['个', '位']),
+    X('女士', 'nǚ shì', 'madame', 'nom', ['位'], ex=('王女士，您好！', 'Wáng nǚ shì, nín hǎo!', 'Bonjour, madame Wang !')),
+    X('先生', 'xiān sheng', 'monsieur', 'nom', ['位'], ex=('王先生是我的老师。', 'Wáng xiān sheng shì wǒ de lǎo shī.', 'Monsieur Wang est mon professeur.')),
+    X('男朋友', 'nán péng you', 'petit ami', 'nom', ['个']),
+    X('上个月', 'shàng ge yuè', 'le mois dernier', 'nom', th=('presenter', 'temps'), ex=('我是上个月来的。', 'Wǒ shì shàng ge yuè lái de.', 'Je suis arrivée le mois dernier.')),
+    X('德国', 'Dé guó', 'l’Allemagne', 'nom'),
+    X('美国', 'Měi guó', 'les États-Unis', 'nom'),
+    X('四川', 'Sì chuān', 'le Sichuan (province)', 'nom'),
+    X('成都', 'Chéng dū', 'Chengdu', 'nom'),
+    X('国', 'guó', 'pays', 'nom'),
+    X('新', 'xīn', 'nouveau', 'adj'),
+    X('真', 'zhēn', 'vraiment', 'adv'),
+    X('千', 'qiān', 'mille', 'num'),
+    X('您', 'nín', 'vous (forme polie de 你)', 'pron'),
+    X('哪里', 'nǎ lǐ', 'où ; 哪里哪里 : « oh, pas tant que ça » (après un compliment)', 'pron'),
+    X('不是', 'bú shì', 'non ; ne pas être', 'expr'),
+    X('谢谢', 'xiè xie', 'merci', 'expr'),
+    X('再见', 'zài jiàn', 'au revoir', 'expr'),
+    X('没事儿', 'méi shìr', 'ce n’est rien, pas de souci (oral)', 'expr'),
+    X('哦', 'ò', 'ah ! oh ! (on comprend)', 'expr'),
+    X('嗯', 'èn', 'hm, oui (on acquiesce)', 'expr'),
+    X('欸', 'éi', 'tiens ! eh ! (surprise, appel)', 'expr'),
+    X('哎', 'āi', 'eh ! (pour interpeller)', 'expr'),
+    X('哎呀', 'āi yā', 'oh là là !', 'expr'),
+    X('哈哈', 'hā ha', 'ha ha ! (rire)', 'expr'),
+    X('嘛', 'ma', 'particule : « voyons, c’est évident »', 'part'),
+    X('呀', 'ya', 'particule : comme 啊, après une voyelle', 'part', ex=('你是新来的吧？哪儿的呀？', 'Nǐ shì xīn lái de ba? Nǎr de ya?', 'Tu es nouvelle, non ? Tu es d’où ?')),
+    X('星', 'xīng', 'étoile ; dans 星期, la semaine', 'nom', ex=('上个星期来的。', 'Shàng ge xīng qī lái de.', 'La semaine dernière.')),
+    X('明', 'míng', 'clair ; dans 明天, demain', 'adj', ex=('好啊，明天让他来吧！', 'Hǎo a, míng tiān ràng tā lái ba!', 'Très bien, qu’il vienne demain !')),
+    X('正', 'zhèng', 'droit, correct', 'adj', ex=('他说得很正。', 'Tā shuō de hěn zhèng.', 'Sa prononciation est très correcte.')),
+    X('争', 'zhēng', 'se disputer, rivaliser', 'verbe', ex=('他们在争什么？', 'Tā men zài zhēng shén me?', 'De quoi se disputent-ils ?')),
+]
+
 # =====================================================================
 # Leçon
 # =====================================================================
@@ -1039,6 +1098,7 @@ LECON = {
         'esquive': {'mots': ['不告诉你', '保密', '你猜', '秘密', '哈哈', '不说', '这个嘛', '不太方便', '算了吧']},
     },
     'parties': [P1, P2, P3, P4],
+    'lexique': LEXIQUE, 'noms': NOMS, 'formes': FORMES,
     # Interjections : lectures de l’oral, relues le 11 décembre 2026.
     'lectures_ok': [('哦', 'ò'), ('嗯', 'èn'), ('欸', 'éi'), ('挣', 'zhèng'), ('挣', 'Zhèng'), ('教', 'jiāo'), ('了', 'le')],
 }

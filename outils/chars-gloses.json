@@ -151,5 +151,70 @@
  },
  "相": {
   "fr": "l’un l’autre, mutuellement"
+ },
+ "伴": {
+  "py": "bàn",
+  "fr": "compagnon"
+ },
+ "傅": {
+  "py": "fù",
+  "fr": "maître, précepteur (dans 师傅)"
+ },
+ "哈": {
+  "py": "hā",
+  "fr": "ha ! (le rire)"
+ },
+ "川": {
+  "py": "chuān",
+  "fr": "rivière, cours d’eau"
+ },
+ "德": {
+  "py": "dé",
+  "fr": "vertu ; dans 德国, l’Allemagne",
+  "type": null
+ },
+ "拉": {
+  "py": "lā",
+  "fr": "tirer"
+ },
+ "美": {
+  "py": "měi",
+  "fr": "beau ; dans 美国, les États-Unis"
+ },
+ "蜜": {
+  "py": "mì",
+  "fr": "miel"
+ },
+ "谢": {
+  "py": "xiè",
+  "fr": "remercier"
+ },
+ "闺": {
+  "py": "guī",
+  "fr": "appartement des femmes ; dans 闺蜜"
+ },
+ "您": {
+  "explic": [
+   {
+    "type": "ideo",
+    "fr": "你 « toi » au-dessus de 心 « le cœur » : on s’adresse à l’autre avec égard.",
+    "src": "lecture de la forme"
+   },
+   {
+    "fr": "Le mot viendrait de 你们, « vous » au pluriel, devenu une marque de politesse, comme le « vous » français.",
+    "src": "Norman, 1988"
+   },
+   {
+    "fr": "Ou bien de 你老, « vous, l’aîné », contracté en nín.",
+    "src": "Wang, 1984 ; Lü, 1985"
+   },
+   {
+    "fr": "Ou encore de 仁, terme de respect des textes bouddhiques.",
+    "src": "Zhang, 2001"
+   }
+  ]
+ },
+ "新": {
+  "type": null
  }
 }

@@ -44,8 +44,16 @@ function load(page,store){
   const {w,errs}=await load('vocabulaire');
   const W=w.WORDS,G=w.GRAMMAR,gid=new Set(G.map(g=>g.id));
   const ids=new Set();
+  /* phrases des leçons (lecons/*.js), exemples des lexiques compris */
+  const PHR_LECONS={};
+  {const fs_=require('fs'),path_=require('path'),dir=path_.join(__dirname,'..','lecons');
+   const box={};box.window=box;
+   if(fs_.existsSync(dir))fs_.readdirSync(dir).filter(f=>f.endsWith('.js')).forEach(f=>{new Function('window','LECONS',fs_.readFileSync(path_.join(dir,f),'utf8').replace(/^window\.LECONS=window\.LECONS\|\|\{\};/m,''))(box,box.LECONS=box.LECONS||{});});
+   const marche=(o,acc)=>{if(Array.isArray(o))o.forEach(v=>marche(v,acc));else if(o&&typeof o==='object'){if(typeof o.hz==='string'&&typeof o.py==='string')acc.push({hz:o.hz,py:o.py,fr:o.fr||''});Object.values(o).forEach(v=>marche(v,acc));}};
+   for(const id in box.LECONS||{}){const acc=[];marche(box.LECONS[id],acc);PHR_LECONS[id]=acc;}}
   W.forEach(x=>{
     ok(!ids.has(x.id),'id en double '+x.id);ids.add(x.id);
+
     ok(Array.isArray(x.th),'th non tableau '+x.id);
     ok(Array.isArray(x.src)&&x.src.length,'src absent '+x.id);
     ok(!/'/.test(x.fr),'apostrophe droite '+x.id);
@@ -59,7 +67,9 @@ function load(page,store){
       /* l’exemple est mot pour mot une phrase de l’une des fiches du mot */
       const vu=G.some(g=>(g.banque||[]).some(b=>b.seg.map(t=>t.h).join('')===x.ex.hz&&b.fr===x.ex.fr&&b.seg.map(t=>t.p).filter(Boolean).join(' ')===x.ex.py));
       const vuT=w.TEXTS.some(t=>(t.lines||[]).some(l=>l.hz===x.ex.hz&&l.py===x.ex.py&&l.fr===x.ex.fr));
-      ok(vu||vuT,'exemple absent des fiches et des textes '+x.id);
+      /* mot de leçon : l’exemple est une phrase de la leçon, ou celui que donne son lexique */
+      const vuL=(x.l||[]).some(lid=>(PHR_LECONS[lid]||[]).some(p=>p.hz===x.ex.hz&&p.py===x.ex.py&&p.fr===x.ex.fr));
+      ok(vu||vuT||vuL,'exemple absent des fiches, des textes et des leçons '+x.id);
     }
     if(x.cl)x.cl.forEach(c=>ok(c.length===1,'classificateur '+x.id));
   });
@@ -91,7 +101,7 @@ function load(page,store){
   raz();
   [1,2,3,4,5,6].forEach(l=>{S.settings.level=l;ok(w.pool().length===0,`HSK ${l} : actifs sans rien rencontré (${w.pool().length})`);});
   ok(w.CHARS.filter(w.carActif).length===0,'caractères actifs sans rien rencontré');
-  ok(w.motsLecon().length===70,'motsLecon ≠ 70 : '+w.motsLecon().length);
+  {const nL=W.filter(x=>(x.src||[]).indexOf('lecon')>=0).length;ok(w.motsLecon().length===nL,'motsLecon ≠ '+nL+' : '+w.motsLecon().length);}
   /* leçon commencée : ses mots de leçon s’éveillent, eux seuls */
   S.lessons={'l-presenter-2':[0]};S.settings.level=2;
   let P=w.pool();

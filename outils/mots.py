@@ -200,6 +200,172 @@ def manque_g(lex):
     return out
 
 
+
+# ---------- leçons du parcours (règle du 11 décembre 2026) ----------
+# Chaque leçon déclare dans son script (outils/lecons/<id>.py) :
+#   'lexique' : les mots qu’elle fait entrer dans WORDS, glosés
+#               [{hz, py, fr, nat, cl, th}] (l’exemple est pris dans la leçon) ;
+#   'noms'    : les noms propres de personne, jamais versés.
+# Tout mot de la leçon absent de WORDS et du lexique bloque l’émission.
+LECONS_DIR = os.path.join(DEPOT, 'lecons')
+_PY = re.compile(r"^[A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜüÀ-ÿ’' ,.!?:;…—–\-]+$")
+_LAT = re.compile(r'[A-Za-zÀ-ÿ]')
+
+
+def lire_lecons():
+    if not os.path.isdir(LECONS_DIR): return {}
+    js = ("global.window=global;const fs=require('fs');for(const f of fs.readdirSync(%r))"
+          "if(f.endsWith('.js'))require(%r+'/'+f);console.log(JSON.stringify(window.LECONS||{}))" % (LECONS_DIR, LECONS_DIR))
+    return json.loads(subprocess.check_output(['node', '-e', js]))
+
+
+def _paires(o, acc):
+    """Toutes les paires caractères / pinyin d’une leçon : {hz, py} et étiquettes [h, p]."""
+    if isinstance(o, dict):
+        if isinstance(o.get('hz'), str) and isinstance(o.get('py'), str) and HZ.search(o['hz']):
+            acc.append({'hz': o['hz'], 'py': o['py'], 'fr': o.get('fr', '') if isinstance(o.get('fr'), str) else ''})
+        for k, v in o.items():
+            if k not in ('lexique', 'noms', 'cats'): _paires(v, acc)
+    elif isinstance(o, list):
+        if len(o) >= 2 and isinstance(o[0], str) and isinstance(o[1], str) and HZ.search(o[0]) \
+                and not _LAT.search(o[0]) and o[1] and _PY.match(o[1]):
+            acc.append({'hz': o[0], 'py': o[1], 'fr': ''})
+        for v in o: _paires(v, acc)
+
+
+def segmenter(run, extra=frozenset(), er=frozenset()):
+    """Découpage en vrais mots : le moins de mots possible, les mots connus d’abord.
+    er : positions des 儿 de l’oral (sans syllabe propre), toujours collés au mot d’avant."""
+    n = len(run); best = [None] * (n + 1); best[0] = (0, [])
+    for i in range(n):
+        if best[i] is None: continue
+        for L in range(1, min(6, n - i) + 1):
+            w = run[i:i + L]
+            if i + L < n and (i + L) in er and L < 5: continue          # le 儿 suivant reste attaché
+            if i in er: continue
+            base = w[:-1] if (i + L - 1) in er else w
+            if len(base) > 1 and base not in extra and w not in extra and not est_mot(base) and not est_mot(w): continue
+            if L == 2 and w[0] in NUM and w[1] in CLF and w not in CONNUS and w not in extra: continue
+            if L > 1 and w == '个人' and i > 0 and run[i - 1] in NUM: continue
+            cout = best[i][0] + 1 + (0 if (w in CONNUS or w in extra) else 0.4)
+            if best[i + L] is None or cout < best[i + L][0]: best[i + L] = (cout, best[i][1] + [w])
+    return best[n][1]
+
+
+def mots_de_lecon(lec):
+    """(hz, py) -> {'parties': {id}, 'ex': [phrases]} ; plus les cas à relire."""
+    extra = frozenset(x['hz'] for x in lec.get('lexique', []))
+    noms = set(lec.get('noms', []))
+    exclus = set(REGLES['noms']) | set(REGLES['fragments'])
+    lex = OrderedDict(); relire = []
+    for P in lec['parties']:
+        acc = []; _paires(P, acc)
+        for ph in acc:
+            syl = [s for s in re.split(r"[\s,.!?;:…—–'\"“”‘’()·]+", ph['py']) if s]
+            h = ''.join(HZ.findall(ph['hz']))
+            sy = aligner(h, ' '.join(syl))
+            if sy is None: relire.append(('pinyin non aligné', lec['id'], ph['hz'], ph['py'])); continue
+            k = 0
+            formes = lec.get('formes', {})
+            coupe = sorted(list(noms) + list(formes), key=len, reverse=True)
+            for run in re.findall(r'[一-鿿]+', ph['hz']):
+                s = sy[k:k + len(run)]; k += len(run)
+                # noms propres retirés, formes ramenées à leur mot (拉拉家常 → 拉家常), puis découpage
+                parts, j = [], 0
+                for m in re.split('(' + '|'.join(map(re.escape, coupe)) + ')', run) if coupe else [run]:
+                    if not m: continue
+                    if m in noms: j += len(m); continue
+                    if m in formes: parts.append((formes[m], None)); j += len(m); continue
+                    er = frozenset(q for q, ch in enumerate(m) if ch == '儿' and q > 0 and s[j + q] == '')
+                    for w in (FORCE.get(m) or segmenter(m, extra, er)):
+                        parts.append((w, s[j:j + len(w)])); j += len(w)
+                for w, sw in parts:
+                    if w in exclus and w not in extra: continue
+                    if w in extra:
+                        py = next(x['py'] for x in lec['lexique'] if x['hz'] == w)
+                    elif sw is None:
+                        py = next((x['py'] for x in W if x['hz'] == w), None) or (dpys(w) or [w])[0]
+                    else:
+                        ctx = ' '.join(x for x in sw if x)
+                        if ctx[:1].isupper() and not any(d[:1].isupper() for d in dpys(w)):
+                            ctx = ctx[0].lower() + ctx[1:]
+                        py = forme_dico(w, ctx)
+                        if py is None: py = ctx
+                    o = lex.setdefault((w, py), {'parties': set(), 'ex': []})
+                    o['parties'].add(P['id'])
+                    if ph['fr'] and len(ph['hz']) > len(w) and ph not in o['ex']: o['ex'].append(ph)
+    return lex, relire
+
+
+def lecon_manque(lec):
+    """Mots de la leçon ni dans WORDS ni dans son lexique."""
+    lex, relire = mots_de_lecon(lec)
+    gl = {x['hz'] for x in lec.get('lexique', [])}
+    return [(k, o) for k, o in lex.items() if not present(*k) and k[0] not in gl], relire, lex
+
+
+def poser_lecon(lec):
+    """Verse le lexique de la leçon dans WORDS (src « lecon », champ l)."""
+    lex, relire = mots_de_lecon(lec)
+    src = open(DW, encoding='utf8').read()
+    ids = {w['id'] for w in W}; lignes = []
+    for x in lec.get('lexique', []):
+        hz, py = x['hz'], x['py']
+        w = present(hz, py)
+        if w:
+            if lec['id'] not in (w.get('l') or []):
+                pat = "{id:%s," % js(w['id']); assert src.count(pat) == 1, pat
+                i = src.index(pat); j = src.index('\n', i); ligne = src[i:j]
+                if ',l:[' in ligne:
+                    a = ligne.index(',l:[') + 4; b = ligne.index(']', a)
+                    nouv = ligne[:a] + ','.join(js(y) for y in sorted(set(w['l']) | {lec['id']})) + ligne[b:]
+                else:
+                    fin = ligne.rindex('}'); nouv = ligne[:fin] + ',l:' + arr([lec['id']]) + ligne[fin:]
+                src = src[:i] + nouv + src[j:]
+            continue
+        n = len(HZ.findall(hz)) - (1 if hz.endswith('儿') and len(hz) > 1 and py.split()[-1].endswith('r')
+                                   and bare(py.split()[-1]) != 'er' else 0)
+        assert n == len(py.split()), ('syllabes', hz, py)
+        assert x['nat'] and set(x['nat']) <= NATS, ('nature', hz)
+        assert set(x.get('th', [])) <= THEMES, ('thème', hz)
+        assert x['fr'] and "'" not in x['fr'] and '"' not in x['fr'], ('sens ou apostrophe droite', hz)
+        assert all(len(c) == 1 for c in x.get('cl', [])), ('classificateur', hz)
+        k = next((k for k in lex if k[0] == hz), None)
+        exs = sorted(lex[k]['ex'], key=lambda e: len(e['hz'])) if k else []
+        ex = x.get('ex') or next((e for e in exs if len(e['hz']) >= 4), None)
+        assert ex, ('aucune phrase de la leçon pour l’exemple : donner « ex »', hz)
+        suf = bare(py).replace(' ', '')
+        lect = {bare(w['py']) for w in W if w['hz'] == hz}
+        wid = 'w_' + hz + ('_' + suf if lect else '')
+        assert wid not in ids, ('identifiant déjà pris', wid); ids.add(wid)
+        hsk = niveau(hz)
+        lignes.append("  {id:%s,hz:%s,py:%s,fr:%s,hsk:%s,th:%s,nat:%s,cl:%s,ex:{hz:%s,py:%s,fr:%s},src:['lecon'],l:%s}" % (
+            js(wid), js(hz), js(py), js(x['fr']), 'null' if hsk is None else hsk, arr(x.get('th', [])),
+            arr(x['nat']), arr(x.get('cl', [])), js(ex['hz']), js(ex['py']), js(ex['fr']), arr([lec['id']])))
+        print('  +', wid, py, '—', x['fr'], '(HSK %s)' % hsk)
+    if lignes:
+        a = src.index('const WORDS=['); fin = src.index('\n];', a)
+        assert src.count('const WORDS=[') == 1 and src.index('const CHARS=[') > fin
+        src = src[:fin] + ',\n' + ',\n'.join(lignes) + src[fin:]
+    open(DW, 'w', encoding='utf8').write(src)
+    D2 = donnees()
+    have = {c['hz'] for c in D2['C']}
+    return sorted({c for w in D2['W'] for c in HZ.findall(w['hz'])} - have)
+
+
+def candidats_lecon(lid):
+    lec = lire_lecons()[lid]
+    manque, relire, _ = lecon_manque(lec)
+    print('%d mots de %s à gloser dans « lexique » (ou à mettre dans « noms »)' % (len(manque), lid))
+    for (hz, py), o in manque:
+        es = DIC.get(hz, [])
+        pos = ''.join(sorted({x for e in es for x in e['pos']}))
+        cl = ''.join(sorted({c for e in es for f in e['forms'] for c in f.get('classifiers', [])}))
+        sens = '; '.join(m for e in es[:1] for f in e['forms'][:1] for m in f.get('meanings', [])[:3])
+        ex = (sorted(o['ex'], key=lambda e: len(e['hz'])) or [{'hz': ''}])[0]['hz']
+        print('%s  %s  HSK %s  %s%s  · %s  · %s' % (hz, py, niveau(hz), pos, '  cl ' + cl if cl else '', sens, ex))
+    for r in relire: print('À RELIRE :', *r)
+
 # ---------- commandes ----------
 def candidats(ids):
     lex, relire = mots_des_fiches(ids)
@@ -303,14 +469,26 @@ def verifier():
     have = {c['hz'] for c in CHARS}
     for c in sorted({c for w in W for c in HZ.findall(w['hz'])} - have): err.append('caractère sans fiche : ' + c)
     for r in relire: err.append('à relire : ' + ' '.join(r))
+    nl = 0
+    for lid, lec in lire_lecons().items():
+        manque, rl, lx = lecon_manque(lec); nl += len(lx)
+        for (hz, py), o in manque: err.append('mot de leçon non versé : %s %s (%s)' % (hz, py, lid))
+        for x in lec.get('lexique', []):
+            if not present(x['hz'], x['py']): err.append('mot du lexique non versé : %s (%s)' % (x['hz'], lid))
+        for P in lec['parties']:
+            ouv = set((P.get('ouvre') or {}).get('mots', []))
+            for (hz, py), o in lx.items():
+                if P['id'] in o['parties'] and hz not in ouv: err.append('mot non débloqué par sa partie : %s (%s, %s)' % (hz, lid, P['id']))
+        for r in rl: err.append('à relire : ' + ' '.join(r))
     for e in err: print('ÉCHEC', e)
-    print('mots.py verifier : %d mots des fiches, %d échec(s)' % (len(lex), len(err)))
+    print('mots.py verifier : %d mots des fiches, %d des leçons, %d échec(s)' % (len(lex), nl, len(err)))
     sys.exit(1 if err else 0)
 
 
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'verifier'
     if cmd == 'candidats': candidats(sys.argv[2:])
+    elif cmd == 'lecon': candidats_lecon(sys.argv[2])
     elif cmd == 'poser': poser()
     elif cmd == 'verifier': verifier()
     else: print(__doc__)

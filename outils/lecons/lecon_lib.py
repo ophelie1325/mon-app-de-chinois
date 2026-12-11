@@ -42,7 +42,7 @@ def L(w, hz, py, fr):
 # --- Typographie française --------------------------------------------
 def _fr_textes(o, ch=''):
     CLES_ZH = {'hz', 'py', 'h', 'p', 'w', 'id', 'type', 'k', 'coul', 'fond', 'fonce', 'bord', 'av', 'voix',
-               'cache', 're', 'cat', 'gid', 'fil', 'cn', 'cache_av', 'nature', 'etape', 'theme'}
+               'cache', 're', 'cat', 'gid', 'fil', 'cn', 'cache_av', 'nature', 'etape', 'theme', 'prompt', 'qen'}
     if isinstance(o, dict):
         for k, v in o.items():
             if k in CLES_ZH and isinstance(v, str):
@@ -203,6 +203,22 @@ def verifier(lec):
                     for a in it.get('attend', []):
                         if a['cat'] not in lec['cats']:
                             echec(ou + ' : catégorie inconnue ' + a['cat'])
+    # Images générées (outils/images/images.py) : description française, prompt anglais, traits vérifiables
+    ids_img = set()
+    for im in lec.get('images', []):
+        for k in ('id', 'desc', 'prompt'):
+            if not im.get(k):
+                echec('image sans ' + k + ' : ' + str(im.get('id')))
+        if im.get('id') in ids_img:
+            echec('image en double : ' + im['id'])
+        ids_img.add(im.get('id'))
+        if not re.match(r'^[a-z0-9-]+$', im.get('id', '')):
+            echec('identifiant d’image : lettres minuscules, chiffres et tirets seulement : ' + str(im.get('id')))
+        if re.search('[一-鿿]', im.get('prompt', '')):
+            echec('prompt d’image en anglais, sans caractères chinois : ' + im['id'])
+        for v in im.get('verif', []):
+            if not v.get('qen', '').endswith('?') or 'oui' not in v:
+                echec('vérification d’image mal formée : ' + im['id'])
     # Révélation : aucun mot-clé de la réponse de la question 1 dans le titre,
     # l’écran d’introduction ou les noms affichés avant elle.
     for P in lec['parties']:
@@ -259,8 +275,36 @@ def _qcm(ou, items, A, rang=True):
                 echec(ou + ' : quatre fois de suite la même place pour la bonne réponse')
 
 # --- Émission ------------------------------------------------------------
+def versement(lec):
+    """Mots de la leçon (règle du 11 décembre 2026) : tout mot absent de WORDS
+    doit être glosé dans le lexique ; chaque partie débloque tous ses mots."""
+    sys.argv = sys.argv[:1]
+    import mots as M
+    for x in lec.get('lexique', []):
+        zh(x['hz'], x['py'], 'lexique')
+        if x.get('ex'):
+            zh(x['ex']['hz'], x['ex']['py'], 'lexique, exemple de ' + x['hz'])
+            if x['hz'] not in x['ex']['hz']:
+                echec('lexique : l’exemple de %s ne contient pas le mot' % x['hz'])
+    manque, relire, lx = M.lecon_manque(lec)
+    for (hz, py), o in manque:
+        echec('mot absent de Vocabulaire et du lexique : %s %s (%s) — le gloser dans LEXIQUE ou le mettre dans NOMS' % (hz, py, ', '.join(sorted(o['parties']))))
+    for r in relire:
+        echec('à relire : ' + ' '.join(r))
+    for x in lec.get('lexique', []):
+        k = next((k for k in lx if k[0] == x['hz']), None)
+        if not k:
+            echec('lexique : %s n’apparaît pas dans la leçon' % x['hz'])
+        elif not x.get('ex') and not any(len(e['hz']) >= 4 for e in lx[k]['ex']):
+            echec('lexique : %s n’a pas de phrase d’exemple dans la leçon, donner « ex »' % x['hz'])
+    for P in lec['parties']:
+        o = P.setdefault('ouvre', {})
+        o['mots'] = list(dict.fromkeys(o.get('mots', []) + [hz for (hz, py), v in lx.items() if P['id'] in v['parties']]))
+    return M
+
 def emettre(lec, resume):
     verifier(lec)
+    M = versement(lec)
     ecarts = G.rapport_lectures(exceptions=lec.get('lectures_ok', ()))
     for e in ecarts:
         avis('lecture à relire : ' + e)
@@ -283,6 +327,15 @@ def emettre(lec, resume):
     open(out, 'w', encoding='utf-8').write(js)
     json.dump(resume, open(rs, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('Écrit : lecons/%s.js (%d octets) et le résumé.' % (lec['id'], len(js.encode())))
+    # Versement automatique dans Vocabulaire (WORDS) et Caractères (CHARS)
+    neufs = M.poser_lecon(lec)
+    if neufs:
+        import subprocess
+        r = subprocess.run([sys.executable, os.path.join(RACINE, 'outils', 'chars.py'), '--poser'] + neufs)
+        if r.returncode:
+            print('✗ Caractères nouveaux non versés : compléter outils/chars-gloses.json, puis relancer.')
+            sys.exit(1)
+    print('Vocabulaire et Caractères à jour.')
 
 def resume_de(lec, extra):
     """Ce que le Parcours et « Voir le plan » affichent sans charger la leçon."""

@@ -12,6 +12,7 @@
    ===================================================================== */
 window.LECONS=window.LECONS||{};
 window.AUDIOS=window.AUDIOS||{};
+window.IMAGES=window.IMAGES||{};
 
 /* --- Icônes des maquettes ------------------------------------------- */
 const LXI={
@@ -52,8 +53,16 @@ function lxScript(src){
 function lxCharger(id){
   if(LECONS[id])return Promise.resolve(LECONS[id]);
   if(!LX_CHARGE[id])LX_CHARGE[id]=Promise.all([lxScript('lecons/'+id+'.js'),lxScript('audio/'+id+'/audio.js')])
+    .then(()=>LECONS[id]&&(LECONS[id].images||[]).length?lxScript('img/lecons/'+id+'/images.js'):null)
     .then(()=>{lxPrepare(id);if(document.getElementById('app'))render();return LECONS[id];});
   return LX_CHARGE[id];
+}
+/* Images générées (tâche GitHub « Images des leçons », Cloudflare) : tant
+   qu’une image n’est pas prête, sa description s’affiche à la place. */
+function lxImage(lid,iid,cls){
+  const L=LECONS[lid],d=((L&&L.images)||[]).find(x=>x.id===iid)||{},m=(IMAGES[lid]||{})[iid];
+  if(m&&m.src)return `<img class="${cls||'lx-img'}" src="${m.src}?v=${m.h}" alt="${esc(d.desc||'')}" width="${m.w}" height="${m.ht}" loading="lazy">`;
+  return `<div class="${cls||'lx-img'} lx-img-attente" role="img" aria-label="${esc(d.desc||'')}"><span>Image en préparation</span><p>${esc(d.desc||'')}</p></div>`;
 }
 /* Index des activités, minutage estimé des documents. */
 function lxPrepare(id){

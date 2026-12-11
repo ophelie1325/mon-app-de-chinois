@@ -456,3 +456,9 @@ body.lx .tabs{display:none}
 .pc-tl{flex:1;min-width:0;height:54px;text-align:left;border-radius:12px;padding:6px 12px;position:relative;color:#2C2723}
 @media (min-width:900px){.pc-basfixe{max-width:1180px}}
 @media (prefers-reduced-motion:reduce){.lt.cur,.pc-sheet{animation:none}}
+
+/* Images générées des leçons (portraits, scènes) */
+.lx-img{display:block;width:100%;height:auto;border-radius:12px;background:#F1ECE4}
+.lx-img-attente{aspect-ratio:1/1;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:14px;border:1px dashed #D6C7B2;color:#5B534C;font-size:13.5px;line-height:1.4}
+.lx-img-attente span{font-size:12px;font-weight:700;color:#8E651A}
+.lx-img-attente p{margin:0}

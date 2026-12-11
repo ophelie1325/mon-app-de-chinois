@@ -1,0 +1,63 @@
+name: Images des leçons
+
+# Se lance seule quand une leçon (lecons/*.js) ou l’outil d’images est poussé,
+# et chaque matin pour reprendre après la remise à zéro du quota gratuit de
+# Cloudflare Workers AI (10 000 neurones par jour). Elle ne génère que les
+# images nouvelles ou dont la description a changé.
+# « Run workflow » avec essai coché : une image de test, rien n’est enregistré
+# dans le dépôt (l’image est jointe au lancement, à télécharger).
+on:
+  workflow_dispatch:
+    inputs:
+      essai:
+        description: "Image de test seulement (rien n’est enregistré)"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "41 7 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "lecons/**.js"
+      - "outils/images/images.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: images-lecons
+  cancel-in-progress: false
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Installer Pillow
+        run: pip install --quiet pillow
+
+      - name: Générer et vérifier
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: python3 outils/images/images.py ${{ inputs.essai && '--essai' || '' }}
+
+      - name: Joindre l’image de test
+        if: ${{ inputs.essai }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: essai-images
+          path: /tmp/essai-images
+
+      - name: Enregistrer les images dans le dépôt
+        if: ${{ always() && !inputs.essai }}
+        run: |
+          git config user.name "images-bot"
+          git config user.email "images-bot@users.noreply.github.com"
+          git add img/lecons outils/images/rapport.json || true
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git commit -m "Images des leçons : générées et vérifiées"
+          git pull --rebase origin main
+          git push origin HEAD:main
