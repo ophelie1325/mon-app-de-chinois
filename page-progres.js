@@ -7,9 +7,7 @@ function vProgres(){
   /* Les quatre états, comme dans Vocabulaire : les boîtes restent invisibles. */
   const etats=['su','cours','frag','neuf'].map(k=>[k,all.filter(w=>etatMot(w.id)===k).length]);
   const maxe=Math.max(1,...etats.map(e=>e[1]));
-  const stepsAll=LESSONS.reduce((n,l)=>n+l.steps.length,0);
-  const stepsDone=LESSONS.reduce((n,l)=>n+lessonProgress(l),0);
-  const pcent=stepsAll?Math.round(stepsDone/stepsAll*100):0;
+  const LC=S.lecons||{},lids=Object.keys(LC).filter(k=>LC[k]&&LC[k].titre);
   return `<div class="top"><div class="htitle">Mes progrès<small>Tous niveaux confondus</small></div></div>
   <div class="grid2">
     <div class="kpi"><b class="u-c-red">${todo}</b><span>à réviser au filtre</span></div>
@@ -26,12 +24,9 @@ function vProgres(){
     <p class="u-mh3 mut sm">Mots et caractères rencontrés. Un mot réussi s’installe et revient de moins en moins souvent ; un mot raté devient fragile et revient vite, jusqu’à ce qu’il tienne.</p>
   </div>
   <h2 class="sec">Parcours</h2>
-  <div class="box">
-    <div class="bar"><i class="no" style="width:${pcent}%"></i></div>
-    <p class="u-mh3 mut sm">${stepsDone} étape${stepsDone>1?'s':''} validée${stepsDone>1?'s':''} sur ${stepsAll}, tous parcours et tous niveaux confondus — ${pcent} %.</p>
-  </div>
-  ${LESSONS.map(l=>{const p=(S.lessons[l.id]||[]).length;
-    return `<div class="wrow"><span class="u-ff-ui u-tx2 u-c-red g">${p>=l.steps.length?'成':'路'}</span>
-    <span class="m"><b>${esc(l.title)}</b><span class="mut">${p} / ${l.steps.length} étapes</span>
-    <span class="u-mt2 bar"><i class="no" style="width:${p/l.steps.length*100}%"></i></span></span></div>`;}).join('')}`;
+  ${lids.length?lids.map(id=>{const e=LC[id],p=(e.cur&&e.cur.p)||0;
+    return `<div class="wrow"><span class="u-ff-ui u-tx2 u-c-red g">${e.appris?'成':'路'}</span>
+    <span class="m"><b>${esc(e.titre)}</b><span class="mut">${e.appris?'Leçon apprise':'En cours · partie '+(p+1)+(e.ptitres&&e.ptitres[p]?' · '+esc(e.ptitres[p]):'')}</span>
+    <span class="u-mt2 bar"><i class="no" style="width:${e.appris?100:Math.round(p/(e.np||1)*100)}%"></i></span></span></div>`;}).join('')
+    :'<div class="box"><p class="u-m0 mut sm">Aucune leçon commencée pour l’instant.</p></div>'}`;
 }

@@ -312,72 +312,9 @@ const HSKX=[
   }
 ];
 
-const LESSONS=[
-  {
-    id:'l-presenter-2',theme:'presenter',hsk:2,
-    title:'Se présenter — HSK 2',
-    intro:'Dire son nom, son âge, sa nationalité, son travail, et poser les mêmes questions.',
-    steps:[
-      {k:'text', label:'Découverte — je lis',            ref:'t201'},
-      {k:'qcm',  label:'Ai-je compris ?',                ref:'t201'},
-      {k:'mots', label:'Les mots du texte',              ref:null},
-      {k:'gram', label:'Point de langue — les questions',ref:'g201'},
-      {k:'prod', label:'Je remets en ordre',             ref:'p204'},
-      {k:'prod', label:'Je traduis',                     ref:'p205'},
-      {k:'prod', label:'J\u2019écris mon texte',           ref:'p206'},
-      {k:'chat', label:'Je converse',                 ref:null},
-      {k:'bilan',label:'Bilan noté',                     ref:null}
-    ]
-  },
-  {
-    id:'l-presenter-3',theme:'presenter',hsk:3,
-    title:'Se présenter — HSK 3',
-    intro:'Présenter quelqu\u2019un d\u2019autre, préciser d\u2019où l\u2019on vient et quand, parler de son parcours.',
-    steps:[
-      {k:'text', label:'Découverte — j\u2019écoute',        ref:'t301'},
-      {k:'qcm',  label:'Ai-je compris ?',                ref:'t301'},
-      {k:'mots', label:'Les mots du dialogue',           ref:null},
-      {k:'gram', label:'Point de langue — 是…的',         ref:'g301'},
-      {k:'prod', label:'Je remets en ordre',             ref:'p304'},
-      {k:'prod', label:'Je traduis',                     ref:'p306'},
-      {k:'prod', label:'J\u2019écris mon texte',           ref:'p303'},
-      {k:'chat', label:'Je converse',                 ref:null},
-      {k:'bilan',label:'Bilan noté',                     ref:null}
-    ]
-  },
-  {
-    id:'l-decrire-2',theme:'decrire',hsk:2,
-    title:'Présenter et décrire quelqu’un — HSK 2',
-    intro:'Décrire l’apparence et le caractère de quelqu’un, et dire ce qu’on pense de lui.',
-    steps:[
-      {k:'text', label:'Découverte — je lis',            ref:'t202'},
-      {k:'qcm',  label:'Ai-je compris ?',                ref:'t202'},
-      {k:'mots', label:'Les mots du texte',              ref:null},
-      {k:'gram', label:'Point de langue — l’adjectif',   ref:'g202'},
-      {k:'prod', label:'Je remets en ordre',             ref:'p222'},
-      {k:'prod', label:'Je traduis',                     ref:'p223'},
-      {k:'prod', label:'J’écris mon texte',              ref:'p226'},
-      {k:'chat', label:'Je converse',                 ref:null},
-      {k:'bilan',label:'Bilan noté',                     ref:null}
-    ]
-  },
-  {
-    id:'l-decrire-3',theme:'decrire',hsk:3,
-    title:'Présenter et décrire quelqu’un — HSK 3',
-    intro:'Faire le portrait de quelqu’un : allure, caractère, et ce qu’il fait bien.',
-    steps:[
-      {k:'text', label:'Découverte — j’écoute',          ref:'t302'},
-      {k:'qcm',  label:'Ai-je compris ?',                ref:'t302'},
-      {k:'mots', label:'Les mots du dialogue',           ref:null},
-      {k:'gram', label:'Point de langue — le degré 得',   ref:'g302'},
-      {k:'prod', label:'Je remets en ordre',             ref:'p322'},
-      {k:'prod', label:'Je traduis',                     ref:'p323'},
-      {k:'prod', label:'J’écris mon texte',              ref:'p326'},
-      {k:'chat', label:'Je converse',                 ref:null},
-      {k:'bilan',label:'Bilan noté',                     ref:null}
-    ]
-  }
-];
+/* Les 4 leçons d’essai (Se présenter et Décrire, HSK 2 et 3) ont été
+   retirées le 11 décembre 2026 : les leçons du parcours vivent dans
+   lecons/<id>.js (page-lecon.js), leur index dans data-lecons.js. */
 
 /* ---------------------------------------------------------------------
    Index des phrases : toute phrase du corpus (textes, exemples de
@@ -555,6 +492,5 @@ const EXOS=[
 window.TEXTS=TEXTS;
 window.PROD=PROD;
 window.HSKX=HSKX;
-window.LESSONS=LESSONS;
 window.SENT=SENT;
 window.EXOS=EXOS;

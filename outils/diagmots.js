@@ -87,21 +87,20 @@ function load(page,store){
 
   /* 3. Mise en sommeil : rien n’est actif tant que rien n’est rencontré */
   const S=w.eval('S');S.settings.theme='all';
-  const raz=()=>{S.gram={};S.lessons={};S.items={};};
+  const raz=()=>{S.gram={};S.lessons={};S.lecons={};S.items={};};
   raz();
   [1,2,3,4,5,6].forEach(l=>{S.settings.level=l;ok(w.pool().length===0,`HSK ${l} : actifs sans rien rencontré (${w.pool().length})`);});
   ok(w.CHARS.filter(w.carActif).length===0,'caractères actifs sans rien rencontré');
   ok(w.motsLecon().length===70,'motsLecon ≠ 70 : '+w.motsLecon().length);
-  ok(W.filter(x=>x.src.indexOf('lecon')>=0).every(x=>w.LESSONS.some(l=>l.hsk===x.hsk&&x.th.indexOf(l.theme)>=0)),'mot de leçon sans leçon');
   /* leçon commencée : ses mots de leçon s’éveillent, eux seuls */
   S.lessons={'l-presenter-2':[0]};S.settings.level=2;
   let P=w.pool();
   ok(P.length>0&&P.every(x=>x.src.indexOf('lecon')>=0&&x.hsk===2&&x.th.indexOf('presenter')>=0),'éveil par la leçon ('+P.length+')');
   console.log('  leçon l-presenter-2 commencée :',P.length,'mots');
-  /* étape « Point de langue » de la leçon (g201) : éveille les mots de g201 */
-  const L0=w.LESSONS.find(l=>l.id==='l-presenter-2'),ig=L0.steps.findIndex(st=>st.k==='gram');
-  S.lessons={'l-presenter-2':[ig]};S.settings.level=1;
-  P=w.pool();ok(P.length>0&&P.every(x=>x.g.indexOf('g201')>=0),'éveil par l’étape grammaire ('+P.length+')');
+  /* leçon du parcours : un mot s’ouvre au début de la partie où il apparaît */
+  raz();S.lecons={'presenter-2':{vus:{'姓':1}}};S.settings.level=2;
+  P=w.pool();ok(P.length===1&&P[0].hz==='姓','éveil par la partie de leçon ('+P.length+')');
+  S.lecons={};
   /* fiche ouverte seule */
   raz();S.gram={g201:{vu:1,essais:0,best:0}};
   P=w.pool();ok(P.length>0&&P.every(x=>x.g.indexOf('g201')>=0),'éveil par la fiche ('+P.length+')');

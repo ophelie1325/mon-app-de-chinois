@@ -111,7 +111,7 @@ const casse=h=>/n’a pas pu s’afficher/.test(h);
   ev(`S.items={};S.gram={}`);
   /* Étudiée dans… */
   const hg=rend('fiche',{g:'g201'});
-  ok(hg.includes('Étudiée dans')&&hg.includes("versLecon('l-presenter-2')"),'g201 : lien vers sa leçon');
+  ok(hg.includes('Étudiée dans')&&hg.includes("versLecon('presenter-2')"),'g201 : lien vers sa leçon');
   const hp3=rend('fiche',{g:'g331'});
   ok(hp3.includes('Étudiée dans')&&hp3.includes('pas encore écrite'),'g331 : leçon pas encore écrite');
   for(const g of G){const h=rend('fiche',{g:g.id});ok(!casse(h)&&h.includes('Étudiée dans'),g.id+' : « Étudiée dans… » absent');}
@@ -293,20 +293,13 @@ const casse=h=>/n’a pas pu s’afficher/.test(h);
   ok(app(w).includes('0<small> sur 0'),'fin : exercice passé non compté');
   ev(`S.settings.provider='none';S.settings.apikey='';S.items={};S.gram={}`);
   console.log(`lot 4 : ${ORD.length} phrases en ordre, ${nDuo} phrases à choisir`);
-  /* Ouverture depuis un parcours, et retour à la leçon. */
-  const last=G[G.length-1].id;
-  const r2=await monter('grammaire','?g='+last+'&l=l-presenter-2&i=3&n=9');
-  ok(r2.w.eval('view')==='fiche'&&r2.w.eval('ctx.g')===last&&r2.w.eval('ctx.from.l')==='l-presenter-2'&&r2.w.eval('ctx.from.i')===3,'ouverture par paramètre ?g=&l=&i=');
-  ok(r2.w.eval('window.RETOUR_HIST')===true,'retour vers la leçon (historique)');
-  ok(app(r2.w).includes('finishStep()'),'ruban de leçon absent');
-  r2.w.eval('finishStep()');
-  ok(JSON.stringify(r2.w.eval('S.lessons["l-presenter-2"]'))==='[3]','finishStep : étape non notée');
-  ok(r2.erreurs.every(e=>/navigation/i.test(e)),'grammaire depuis une leçon : erreurs JS — '+r2.erreurs.slice(0,3).join(' | '));
-  const src=fs.readFileSync(path.join(RACINE,'page-parcours.js'),'utf8');
-  ok(/location\.href='grammaire\.html\?g='/.test(src)&&!/go\('gram'/.test(src),'openStep : lien vers grammaire.html');
-  ok(/location\.replace\('parcours\.html\?l='/.test(fs.readFileSync(path.join(RACINE,'core.js'),'utf8')),'finishStep : retour vers parcours.html');
-  const r3=await monter('parcours','?l=l-presenter-2&fait=3');
-  ok(r3.w.eval('view')==='lecon'&&r3.w.eval('ctx.l')==='l-presenter-2'&&app(r3.w).includes('Se présenter — HSK 2'),'parcours.html?l= : leçon non ouverte');
+  /* Ouverture d’une fiche par lien (depuis une leçon ou « Étudiée dans… »). */
+  const r2=await monter('grammaire','?g=g301');
+  ok(r2.w.eval('view')==='fiche'&&r2.w.eval('ctx.g')==='g301','ouverture par paramètre ?g=');
+  ok(app(r2.w).includes('Se présenter'),'fiche g301 : lien vers la leçon 1 du parcours');
+  ok(!r2.erreurs.length,'grammaire ?g= : erreurs JS — '+r2.erreurs.slice(0,3).join(' | '));
+  const r3=await monter('parcours','?l=presenter-2');
+  ok(r3.w.eval('view')==='plan'&&r3.w.eval('ctx.l')==='presenter-2'&&app(r3.w).includes('Plan de la leçon'),'parcours.html?l= : plan non ouvert');
   ok(r3.w.eval('stack.length')===1&&r3.w.eval('stack[0][0]')==='parcours','parcours.html?l= : retour vers le chemin');
   ok(!r3.erreurs.length,'parcours.html?l= : erreurs JS — '+r3.erreurs.slice(0,3).join(' | '));
   const r4=await monter('parcours','?l=inconnue');

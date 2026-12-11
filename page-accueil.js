@@ -26,13 +26,12 @@ function vHome(){
   /* Une seule tuile porte la cornière or : celle qui prolonge le
      travail en cours. Le parcours prime, sinon les mots à réviser. */
   const enCours=(function(){
-    const l=currentLesson();
-    if(l&&lessonProgress(l)<l.steps.length)return 'parcours';
+    if(currentLesson())return 'parcours';
     return P.filter(w=>due(w.id)).length?'vocab':'parcours';
   })();
   const todo=P.filter(w=>due(w.id)).length;
   const ma=P.filter(w=>mastered(w.id)).length;
-  const lc=currentLesson(),lp=lc?lessonProgress(lc):0;
+  const lc=currentLesson();
   /* Bànbàn salue, ou dort s’il ne s’est rien passé aujourd’hui. */
   const dort=!actifAujourdhui();
   return `<div class="hero">
@@ -43,8 +42,8 @@ function vHome(){
     <div class="col">
       <h1>Bonjour Ophélie</h1>
       <div class="sub">HSK ${S.settings.level}${S.settings.theme!=='all'?' · '+esc(themeName(S.settings.theme)):''}</div>
-      ${lc?`<div class="prog"><div class="lb">${esc(themeName(lc.theme))} · étape ${Math.min(lp+1,lc.steps.length)} sur ${lc.steps.length}</div>
-        <div class="tr"><i style="width:${Math.round(lp/lc.steps.length*100)}%"></i></div></div>`:''}
+      ${lc?`<div class="prog"><div class="lb">${esc(lc.titre)} · partie ${lc.p+1}${lc.ptitre?' · '+esc(lc.ptitre):''}</div>
+        <div class="tr"><i style="width:${Math.round(lc.frac*100)}%"></i></div></div>`:''}
       <div class="figs">
         <div class="fig"><b>${todo}</b><span>à réviser</span></div>
         <div class="fig"><b>${ma}</b><span>acquis</span></div>
@@ -60,9 +59,9 @@ function vHome(){
   ${MODULES.map((m,k)=>{
     let sub=m.d,frac=null;
     if(m.id==='vocab'){sub=todo?todo+' à réviser':'À jour';frac=P.length?ma/P.length:0;}
-    if(m.id==='parcours'){const l=currentLesson();const p=l?lessonProgress(l):0;
-      sub=l?`${themeName(l.theme)} · ${p} / ${l.steps.length} étapes`:'Aucun parcours à ce niveau';
-      frac=l?p/l.steps.length:0;}
+    if(m.id==='parcours'){const l=currentLesson();
+      sub=l?`${l.titre} · partie ${l.p+1}${l.ptitre?' · '+l.ptitre:''}`:'Leçons du HSK 2 au HSK 6';
+      frac=l?l.frac:null;}
     const cur=m.id===enCours?' cur':'';
     if(m.wide)return `<button class="mod wide c-${m.c}${cur}" style="--i:${k}" data-em="${m.em}" onclick="nav('${m.id}')">
       <span class="emb">${m.em}</span>

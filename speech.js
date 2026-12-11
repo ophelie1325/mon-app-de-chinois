@@ -252,7 +252,7 @@ function speakSeq(items,opts){
     let u;
     try{u=new SpeechSynthesisUtterance(f.t);}catch(e){SPEECH.speaking=false;return;}
     if(v){u.voice=v;u.lang=v.lang;}else u.lang='zh-CN';
-    u.rate=Math.min(2,Math.max(.5,Number(S.settings.rate)||.85));
+    u.rate=Math.min(2,Math.max(.5,(Number(S.settings.rate)||.85)*(Number(o.vitesse)||1)));
     u.pitch=Math.min(2,Math.max(0,pitch));
     let done=false;
     const advance=()=>{

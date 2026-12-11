@@ -7,7 +7,7 @@
    tons, le son, les boîtes de Leitner, la coque de navigation et le
    dessin d’écran. Une correction faite ici vaut pour toutes les pages.
    ===================================================================== */
-const BUILD='20261210a';
+const BUILD='20261211a';
 
 /* --- Modèle d’IA -------------------------------------------------------
    Retenu après le banc d’essai du 7 novembre 2026 (page test-ia.html) :
@@ -129,6 +129,7 @@ function normState(S){
                 : (v&&typeof v==='object')?Object.keys(v).map(Number).filter(n=>!isNaN(n))
                 : [];
   }
+  S.lecons=obj(S.lecons);
   S.written=Array.isArray(S.written)?S.written:[];
   S.streak=obj(S.streak);
   S.streak.n=Number(S.streak.n)||0;
@@ -690,19 +691,23 @@ function fits(o){
    mot déjà travaillé ne se rendort jamais. Les leçons, textes et 聊
    continuent de puiser dans tous les mots des leçons (motsLecon). */
 function deLecon(w){return !w.src||w.src.indexOf('lecon')>=0;}
-function lecVue(l){return ((S.lessons||{})[l.id]||[]).length>0;}
 function ficheVue(id){
   const g=S.gram||{};
-  if(g[id]&&g[id].vu)return true;
-  return DATA('LESSONS').some(l=>l.steps.some((st,i)=>st.k==='gram'&&st.ref===id&&((S.lessons||{})[l.id]||[]).indexOf(i)>=0));
+  return !!(g[id]&&g[id].vu);
+}
+/* Règle du 11 décembre 2026 : un mot de leçon s’ouvre au début de la
+   partie où il apparaît (S.lecons[id].vus, posé par page-lecon.js).
+   Les leçons d’essai retirées avaient des ids « l-<thème>-<niveau> » :
+   un mot déjà ouvert par l’une d’elles le reste. */
+function motVuEnLecon(w){
+  const L=S.lecons||{};
+  for(const k in L){if(L[k]&&L[k].vus&&L[k].vus[w.hz])return true;}
+  const A=S.lessons||{};
+  return (w.th||[]).some(th=>(A['l-'+th+'-'+w.hsk]||[]).length>0);
 }
 function motActif(w){
   if(S.items[w.id])return true;
-  if(deLecon(w)){
-    const L=DATA('LESSONS');
-    if(!L.length)return true;   /* page sans les leçons : lecture tolérante */
-    if(L.some(l=>l.hsk===w.hsk&&(w.th||[]).indexOf(l.theme)>=0&&lecVue(l)))return true;
-  }
+  if(deLecon(w)&&motVuEnLecon(w))return true;
   return (w.g||[]).some(ficheVue);
 }
 /* Un caractère se montre dès qu’un mot actif le contient. */
@@ -851,19 +856,15 @@ function favDue(){return favPool().filter(f=>due(f.id)).length;}
 
 function themeName(id){const t=THEMES.find(x=>x.id===id);return t?t.n:'';}
 
-function lessonProgress(l){return (S.lessons[l.id]||[]).length;}
-
-/* Parcours mis en avant sur l’accueil : le dernier ouvert s’il est en cours,
-   sinon le premier commencé mais non terminé, sinon le premier non entamé. */
+/* Leçon mise en avant sur l’accueil : la dernière ouverte si elle est en
+   cours, sinon une autre en cours. page-lecon.js range dans S.lecons[id]
+   le titre, le nombre de parties et la partie en cours (titre, np, cur). */
 function currentLesson(){
-  const lp=DATA('LESSONS').filter(l=>l.hsk===S.settings.level);
-  if(!lp.length)return null;
-  const running=lp.filter(l=>{const p=lessonProgress(l);return p>0&&p<l.steps.length;});
-  if(running.length){
-    const last=running.find(l=>l.id===S.lastLesson);
-    return last||running[0];
-  }
-  return lp.find(l=>lessonProgress(l)===0)||lp[lp.length-1];
+  const L=S.lecons||{},ids=Object.keys(L).filter(k=>L[k]&&L[k].titre&&!L[k].appris);
+  if(!ids.length)return null;
+  const id=ids.indexOf(S.lastLesson)>=0?S.lastLesson:ids[0],e=L[id];
+  const p=(e.cur&&e.cur.p)||0;
+  return {id:id,titre:e.titre,np:e.np||1,p:p,ptitre:(e.ptitres||[])[p]||'',frac:Math.min(1,p/(e.np||1))};
 }
 
 

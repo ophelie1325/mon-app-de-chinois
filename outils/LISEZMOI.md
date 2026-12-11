@@ -26,3 +26,10 @@ Toute nouvelle fiche de grammaire ou leçon verse, dans le même envoi, ses mots
 ## Programme pédagogique du parcours
 
 Voir `outils/programme/LISEZMOI.md` : copie du tableau (`programme.json`), relecture d’un export .xlsx et diagnostic (`diag_programme.py`, zéro échec exigé).
+
+## Leçons du parcours (11 décembre 2026)
+- `lecons/lecon_lib.py` — fabrication et vérification d’une leçon (section 10 du cahier des charges : pinyin et tons, sandhi, typographie, items, explications, rang de la bonne réponse, longueur des distracteurs, non-révélation de la question 1, voix, temps). Émet `lecons/<id>.js` (chargé à la demande) et `lecons/resumes/<id>.json`. Zéro échec exigé : sinon rien n’est écrit.
+- `lecons/<id>.py` — une leçon par script (`presenter2.py` : leçon 1, HSK 2). `python3 outils/lecons/presenter2.py`.
+- `lecons/index.py` — produit `data-lecons.js` (window.PARCOURS : les 90 leçons HSK 2 à 6 et le résumé des leçons écrites). À relancer après chaque leçon.
+- `diaglecon.js` — sous jsdom, téléphone et tablette : Parcours, aperçu, plan, puis chaque leçon parcourue entière (une erreur puis la bonne réponse à chaque item, reprise au milieu, déblocage des mots par partie, fin de partie, bilan). `NODE_PATH=<jsdom> node outils/diaglecon.js`.
+- Moteur : `page-lecon.js` + `lecon.css` (reprise exacte des maquettes validées), Parcours : `page-parcours.js`.

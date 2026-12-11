@@ -1,0 +1,214 @@
+{
+ "id": "presenter-2",
+ "titre": "Se présenter",
+ "hsk": 2,
+ "etape": "presenter",
+ "duree": 34.5,
+ "parties": [
+  {
+   "id": "p1",
+   "titre": "La soirée d’accueil",
+   "meta": "Audio · trois voix · ≈ 35 min",
+   "desc": "Trois personnes font connaissance un soir, à Chengdu.",
+   "acts": [
+    {
+     "id": "p1-route",
+     "nom": "Mise en route : les mots du HSK 1",
+     "court": "mise en route",
+     "sous": "Révision",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p1-intro",
+     "nom": "Avant d’écouter : le document",
+     "court": "",
+     "sous": "Introduction",
+     "min": 0.5,
+     "num": 0
+    },
+    {
+     "id": "p1-glob",
+     "nom": "Comprendre la situation",
+     "court": "comprendre la situation",
+     "sous": "Compréhension globale",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p1-fiche",
+     "nom": "Fiche à compléter : quand, comment, d’où, avec qui",
+     "court": "la fiche à compléter",
+     "sous": "Compréhension détaillée",
+     "min": 5,
+     "num": 1
+    },
+    {
+     "id": "p1-vf",
+     "nom": "Vrai ou faux : ce que la professeure a compris",
+     "court": "vrai ou faux",
+     "sous": "Compréhension fine",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p1-rep",
+     "nom": "Surligner les 是…的",
+     "court": "surligner les 是…的",
+     "sous": "Repérer",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p1-atelier",
+     "nom": "Atelier : 是…的",
+     "court": "l’atelier 是…的",
+     "sous": "Atelier de grammaire",
+     "min": 6,
+     "num": 1
+    },
+    {
+     "id": "p1-ordre",
+     "nom": "Remettre les mots dans l’ordre",
+     "court": "l’ordre des mots",
+     "sous": "Retenir",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p1-relier",
+     "nom": "Caractère, pinyin, sens : 姓 / 星, 名 / 明",
+     "court": "caractère, pinyin, sens",
+     "sous": "Caractère, pinyin, sens",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p1-dictee",
+     "nom": "Dictée de mots",
+     "court": "la dictée",
+     "sous": "Retenir",
+     "min": 3,
+     "num": 1
+    }
+   ]
+  }
+ ],
+ "n": 1,
+ "situations": "La soirée d’accueil · Profils sur une appli d’échange · En route",
+ "gram_court": "是…的",
+ "gram_txt": "Préciser quand, comment, d’où l’on est venu : <span class=\"zh\">是…的</span>",
+ "gram_long": "Préciser quand, comment, d’où l’on est venu : <span class=\"zh\">是…的</span> · <span class=\"zh\">你什么时候来的？</span>",
+ "mots_txt": "<span class=\"zh\">姓, 名, 姓名, 男孩儿, 女孩儿, 拉家常, 挣, 师傅</span>, et une révision du HSK 1",
+ "objectifs": [
+  "Dire d’où vous venez, quand et comment vous êtes arrivé·e",
+  "Présenter un ami ou une amie à quelqu’un",
+  "Répondre aux questions d’un inconnu, ou les esquiver avec le sourire"
+ ],
+ "gram": [
+  {
+   "id": "g301",
+   "nom": "是…的",
+   "titre": "Préciser quand, comment, d’où l’on est venu",
+   "ex": [
+    {
+     "hz": "你什么时候来的？",
+     "py": "Nǐ shén me shí hou lái de?",
+     "fr": "Tu es arrivé quand ?"
+    },
+    {
+     "hz": "我是坐火车来的。",
+     "py": "Wǒ shì zuò huǒ chē lái de.",
+     "fr": "Je suis venue en train."
+    }
+   ]
+  }
+ ],
+ "mots": [
+  {
+   "hz": "姓",
+   "py": "xìng",
+   "fr": "avoir pour nom de famille"
+  },
+  {
+   "hz": "名",
+   "py": "míng",
+   "fr": "prénom (dans un formulaire)"
+  },
+  {
+   "hz": "姓名",
+   "py": "xìng míng",
+   "fr": "nom et prénom"
+  },
+  {
+   "hz": "男孩儿",
+   "py": "nán háir",
+   "fr": "garçon"
+  },
+  {
+   "hz": "女孩儿",
+   "py": "nǚ háir",
+   "fr": "fille"
+  },
+  {
+   "hz": "拉家常",
+   "py": "lā jiā cháng",
+   "fr": "bavarder de tout et de rien"
+  },
+  {
+   "hz": "挣",
+   "py": "zhèng",
+   "fr": "gagner (de l’argent)"
+  },
+  {
+   "hz": "师傅",
+   "py": "shī fu",
+   "fr": "maître ; pour interpeller poliment un artisan, un conducteur…"
+  }
+ ],
+ "oral": [
+  {
+   "hz": "哥们儿",
+   "py": "gē menr",
+   "fr": "mon pote",
+   "neutre": "好朋友"
+  },
+  {
+   "hz": "闺蜜",
+   "py": "guī mì",
+   "fr": "ma meilleure amie",
+   "neutre": "好朋友"
+  },
+  {
+   "hz": "你哪儿的？",
+   "py": "Nǐ nǎr de?",
+   "fr": "T’es d’où ?",
+   "neutre": "你是哪里人？"
+  }
+ ],
+ "revision": [
+  "名字",
+  "认识",
+  "请问",
+  "先生",
+  "女士",
+  "对不起",
+  "没关系",
+  "不客气",
+  "大家",
+  "国",
+  "汉语",
+  "见",
+  "叫",
+  "男",
+  "您",
+  "女",
+  "是",
+  "岁",
+  "喂",
+  "谢谢",
+  "再见",
+  "中国",
+  "中文"
+ ]
+}

@@ -578,9 +578,7 @@ function repCarte(i,k,ok){ctx.reps=ctx.reps||{};ctx.reps[i]=k;beep(k===ok?'ok':'
 function bandeau(g,C){
   const lv=ordreProg().filter(x=>x.hsk===g.hsk);
   const rang=lv.findIndex(x=>x.id===g.id)+1;
-  const L=DATA('LESSONS').find(l=>(g.th||[]).indexOf(l.theme)>=0&&l.hsk===g.hsk)
-       ||DATA('LESSONS').find(l=>l.steps.some(s=>s.k==='gram'&&s.ref===g.id));
-  const T=DATA('THEMES');
+  const L=leconsDeFiche(g).find(l=>l.id);
   return `<div class="gr-band">
     <svg class="gr-bvag" viewBox="0 0 200 130" aria-hidden="true" focusable="false"><defs><pattern id="gr-vagb" width="24" height="12" patternUnits="userSpaceOnUse"><path d="M0 12A12 12 0 0 1 24 12M4 12A8 8 0 0 1 20 12M8 12A4 4 0 0 1 16 12" fill="none" stroke="rgba(31,78,158,.16)" stroke-width="1.2"/></pattern><linearGradient id="gr-fdb" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="gr-mkb"><rect width="200" height="130" fill="url(#gr-fdb)"/></mask></defs><rect width="200" height="130" fill="url(#gr-vagb)" mask="url(#gr-mkb)"/></svg>
     <svg class="gr-hui" viewBox="0 0 390 12" preserveAspectRatio="xMinYMid slice" aria-hidden="true" focusable="false"><defs><pattern id="gr-huip" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M1 11V1H11V9H3V3H9V7H5" fill="none" stroke="#1F4E9E" stroke-width="1.4"/></pattern></defs><rect width="390" height="12" fill="url(#gr-huip)"/></svg>
@@ -591,7 +589,7 @@ function bandeau(g,C){
     </div>
     <h1>${esc(g.title)}</h1>
     <div class="meta">${gEtiquette(g)}
-      ${L?`<button class="lk" onclick="versLecon('${jq(L.id)}')">Leçon du thème ${esc((T.find(t=>t.id===L.theme)||{}).n||L.theme)} ›</button>`:''}</div>
+      ${L?`<button class="lk" onclick="versLecon('${jq(L.id)}')">第${LXZH_G[L.n-1]}课 · ${esc(L.titre)} ›</button>`:''}</div>
   </div>`;
 }
 
@@ -737,22 +735,24 @@ function vDecouv(){
    niveau. Tant que l’écran de leçon n’est pas refait, on la nomme
    « Leçon du thème X » ; si elle n’existe pas encore, on le dit. Une
    leçon qui appelle la fiche hors de ses thèmes s’ajoute à la liste. */
+/* Les leçons du parcours (data-lecons.js) qui étudient la fiche : celles
+   dont la case du programme la nomme, écrites ou non. */
+const LXZH_G=['一','二','三','四','五','六','七','八','九','十','十一','十二','十三','十四','十五','十六','十七','十八','十九','二十'];
+function leconsDeFiche(g){
+  const N=(window.PARCOURS&&PARCOURS.niveaux)||{},out=[];
+  for(const k in N)N[k].forEach(l=>{if((l.gids||[]).indexOf(g.id)>=0||(l.gram||[]).some(x=>x.id===g.id))out.push(l);});
+  /* Fiche que le programme ne nomme pas : la leçon de ses thèmes, à son niveau. */
+  if(!out.length)(N[g.hsk]||[]).forEach(l=>{if((g.th||[]).indexOf(l.etape)>=0)out.push(l);});
+  return out;
+}
 function etudieeDans(g){
-  const L=DATA('LESSONS'),T=DATA('THEMES');
-  const nomTh=id=>(T.find(t=>t.id===id)||{}).n||id;
-  const vus={},items=[];
-  (g.th||[]).forEach(th=>{
-    const l=L.find(x=>x.theme===th&&x.hsk===g.hsk);
-    if(l)vus[l.id]=1;
-    items.push({l:l,th:th});
-  });
-  L.filter(l=>!vus[l.id]&&l.steps.some(s=>s.k==='gram'&&s.ref===g.id)).forEach(l=>items.push({l:l,th:l.theme}));
+  const items=leconsDeFiche(g);
   if(!items.length)return '';
-  return `<div class="gsec gr-etudiee"><h3>Étudiée dans…</h3>${items.map(o=>o.l
-    ?`<button class="gr-lesson" onclick="versLecon('${jq(o.l.id)}')"><span class="sl" aria-hidden="true">课</span>
-       <span><b>Leçon du thème ${esc(nomTh(o.th))}</b><small>HSK ${o.l.hsk}</small></span></button>`
+  return `<div class="gsec gr-etudiee"><h3>Étudiée dans…</h3>${items.map(l=>l.id
+    ?`<button class="gr-lesson" onclick="versLecon('${jq(l.id)}')"><span class="sl" aria-hidden="true">课</span>
+       <span><b>第${LXZH_G[l.n-1]}课 · ${esc(l.titre)}</b><small>HSK ${l.hsk}</small></span></button>`
     :`<div class="gr-lesson off"><span class="sl" aria-hidden="true">课</span>
-       <span><b>Leçon du thème ${esc(nomTh(o.th))}</b><small>HSK ${g.hsk} · pas encore écrite</small></span></div>`).join('')}</div>`;
+       <span><b>第${LXZH_G[l.n-1]}课 · ${esc(l.titre)}</b><small>HSK ${l.hsk} · pas encore écrite</small></span></div>`).join('')}</div>`;
 }
 function versLecon(id){stopSpeech();location.href='parcours.html?l='+encodeURIComponent(id);}
 
