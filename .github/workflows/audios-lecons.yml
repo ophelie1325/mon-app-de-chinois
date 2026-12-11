@@ -68,7 +68,7 @@ jobs:
           key: whisper-small-v1
 
       - name: Installer la vérification (Whisper, gratuit)
-        run: pip install --quiet faster-whisper opencc-python-reimplemented
+        run: pip install --quiet faster-whisper opencc-python-reimplemented pypinyin
 
       - name: Générer, vérifier, assembler
         env:

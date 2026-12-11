@@ -129,6 +129,21 @@ def norm(s):
     s = ''.join(CHIFFRES.get(c, c) for c in s)
     return re.sub(r'[^一-鿿]', '', s).replace('两', '二')
 
+def _py_lache(s):
+    from pypinyin import lazy_pinyin
+    out = []
+    for x in lazy_pinyin(s):
+        x = re.sub(r'ng$', 'n', x)
+        x = re.sub(r'^([zcs])h', r'\1', x)
+        out.append(x)
+    return out
+
+def _py_proche(a, b):
+    try:
+        return bool(b) and _py_lache(a) == _py_lache(b)[:len(a)]
+    except Exception:
+        return False
+
 def ecart(a, b):
     """Distance d’édition rapportée à la longueur attendue."""
     a, b = norm(a), norm(b)
@@ -155,6 +170,11 @@ def verifier(texte, wav):
     # Whisper répète parfois une phrase, ou invente sur une réplique très
     # courte : la prise est bonne si le texte attendu s’y trouve en entier.
     if norm(texte) and norm(texte) in norm(t):
+        return True, t
+    # Un mot isolé d’un ou deux caractères n’a aucun contexte : Whisper écrit
+    # un homophone (姓 → 信, 名 → 鸣). On compare alors la prononciation, sans
+    # les tons et sans les paires que Whisper confond seul (n/ng, s/sh…).
+    if len(norm(texte)) <= 2 and _py_proche(norm(texte), norm(t)):
         return True, t
     e = ecart(texte, t)
     # Les interjections (啊, 嗯, 哦, 欸…) sont souvent omises par Whisper : tolérance d’un caractère.
