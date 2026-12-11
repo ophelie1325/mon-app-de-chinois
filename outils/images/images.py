@@ -10,7 +10,7 @@ Chaque leçon déclare dans son script (outils/lecons/<id>.py) une liste
   {'id': 'marie', 'desc': 'Marie : grande, mince, cheveux longs blonds…',
    'prompt': 'Portrait photo of …' (anglais),
    'verif': [{'qen': 'Is the person wearing glasses?', 'oui': True}, …],
-   'seed': 7 (facultatif ; même graine = même composition)}
+   'seed': 1 (facultatif : le changer force une nouvelle génération)}
 
 Ce script (lancé par .github/workflows/images-lecons.yml) :
   1. lit toutes les leçons (lecons/*.js) ;
@@ -65,7 +65,7 @@ def appel(modele, corps):
 
 
 def generer(prompt, seed):
-    r = appel(FLUX, {'prompt': prompt, 'steps': PAS, 'seed': seed})
+    r = appel(FLUX, {'prompt': prompt, 'steps': PAS})  # Flux n’accepte pas de graine : chaque essai diffère
     return base64.b64decode(r['image'])
 
 
