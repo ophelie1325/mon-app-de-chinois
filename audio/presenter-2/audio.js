@@ -1,3 +1,3 @@
 /* audio.js — produit par outils/audio/audio.py (tâche « Audios des leçons »). */
 window.AUDIOS=window.AUDIOS||{};
-AUDIOS["presenter-2"]={"docs":{},"phr":{}};
+AUDIOS["presenter-2"]={"docs":{"p1":{"src":"p1.mp3","duree":68.86,"lignes":[[0.0,6.01],[6.41,10.22],[10.62,13.79],[14.19,15.37],[15.77,16.96],[17.36,22.82],[23.22,28.89],[29.29,32.31],[32.71,35.13],[35.53,42.77],[43.17,44.37],[44.77,55.76],[56.16,59.17],[59.57,60.6],[61.0,64.51],[64.91,68.86]],"empreinte":"446c18e896fcc938"}},"phr":{}};

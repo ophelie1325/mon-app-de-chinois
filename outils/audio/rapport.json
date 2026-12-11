@@ -1,7 +1,5 @@
 {
- "nouvelles": 12,
- "refusees": [
-  "嗯，就是我的好朋友！他叫大卫，也是法国人。他今天没来。"
- ],
- "arret": "quota de Gemini atteint : la tâche reprendra demain"
+ "nouvelles": 4,
+ "refusees": [],
+ "arret": ""
 }
