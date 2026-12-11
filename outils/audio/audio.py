@@ -139,7 +139,12 @@ def verifier(texte, wav):
     m = whisper()
     if m is None:
         return True, '(non vérifiée)'
-    segs, _ = m.transcribe(str(wav), language='zh', beam_size=5, initial_prompt='以下是普通话的句子。')
+    # Le son est décodé par ffmpeg (16 kHz, mono) et passé en tableau : on ne
+    # dépend pas de la version de PyAV installée avec faster-whisper.
+    import numpy as np
+    brut = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', str(wav), '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'],
+                          capture_output=True, check=True).stdout
+    segs, _ = m.transcribe(np.frombuffer(brut, dtype=np.float32), language='zh', beam_size=5, initial_prompt='以下是普通话的句子。')
     t = ''.join(s.text for s in segs)
     e = ecart(texte, t)
     # Les interjections (啊, 嗯, 哦, 欸…) sont souvent omises par Whisper : tolérance d’un caractère.
