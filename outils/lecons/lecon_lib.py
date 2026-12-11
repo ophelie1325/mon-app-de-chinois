@@ -72,7 +72,7 @@ def typo(o):
             echec('trois points au lieu de … %s : %s' % (ch, t))
 
 # --- Vérification de la leçon (section 10) -----------------------------
-NB_MIN = {'qcm': 10, 'vf': 10, 'choisir': 10, 'ordre': 10, 'dictee': 10, 'ecrit': 4, 'oral': 5}
+NB_MIN = {'qcm': 10, 'vf': 10, 'choisir': 10, 'ordre': 10, 'dictee': 10, 'ecrit': 10, 'oral': 5}
 
 def _longueurs(opts):
     n = [len(re.sub('<[^>]+>', '', o)) for o in opts]
@@ -106,7 +106,7 @@ def verifier(lec):
             for k in ('nom', 'sous', 'comp', 'min'):
                 if not A.get(k) and A.get(k) != 0:
                     echec(ou + ' : champ manquant ' + k)
-            if A['type'] != 'intro':
+            if A['type'] not in ('intro', 'bilan'):
                 for k in ('obj', 'consigne'):
                     if not A.get(k):
                         echec(ou + ' : champ manquant ' + k)
@@ -185,11 +185,24 @@ def verifier(lec):
                         if a['cat'] not in lec['cats']:
                             echec(ou + ' : catégorie inconnue ' + a['cat'])
             if T == 'ecrit':
+                if len(items) < NB_MIN['ecrit']:
+                    echec('%s : %d phrases (au moins %d)' % (ou, len(items), NB_MIN['ecrit']))
                 for it in items:
                     if it['cat'] not in lec['cats']:
                         echec(ou + ' : catégorie inconnue ' + it['cat'])
             if T == 'tache':
                 zh(A['message']['hz'], A['message']['py'], ou)
+            if T == 'conv':
+                zh(A['ouverture']['hz'], A['ouverture']['py'], ou)
+            if T in ('qcm', 'vf', 'choisir'):
+                for it in items:
+                    if it.get('hz') and not it.get('py'):
+                        echec(ou + ' : phrase sans pinyin ' + it['hz'])
+            if T in ('oral', 'oral_libre'):
+                for it in items:
+                    for a in it.get('attend', []):
+                        if a['cat'] not in lec['cats']:
+                            echec(ou + ' : catégorie inconnue ' + a['cat'])
     # Révélation : aucun mot-clé de la réponse de la question 1 dans le titre,
     # l’écran d’introduction ou les noms affichés avant elle.
     for P in lec['parties']:

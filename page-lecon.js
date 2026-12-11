@@ -491,7 +491,7 @@ LX_TYPES.qcm=function(L,P,A,st){
   const fin=i===N-1;
   const q=`<section aria-label="Question" style="display:flex;flex-direction:column;gap:10px">
     ${it.hz?`<div class="lx-carte lx-qo"><button class="lx-ecou" aria-label="Écouter" onclick="lxDire('${jq(it.hz)}')">${LXI.hp}</button>
-      <div style="min-width:0">${it.sur?`<div class="lx-pet">${esc(it.sur)}</div>`:''}${it.cache?'':`<div class="lx-hz18">${esc(it.hz)}</div>${it.py?`<div class="lx-py">${esc(it.py)}</div>`:''}`}${it.fr?`<div class="lx-fr">${esc(it.fr)}</div>`:''}</div></div>`:''}
+      <div style="min-width:0">${it.sur?`<div class="lx-pet">${esc(it.sur)}</div>`:''}${it.cache&&!done?'':`<div class="lx-hz18">${esc(it.hz)}</div>${it.py?`<div class="lx-py">${esc(it.py)}</div>`:''}`}${it.fr?`<div class="lx-fr">${esc(it.fr)}</div>`:''}</div></div>`:''}
     <h3 class="lx-q">${it.q}</h3>
     <div class="lx-opts${LX_SECOUE?' lx-shake':''}">${opts}</div>
     ${fb}
@@ -911,6 +911,7 @@ function lxAnimStop(){if(LX_ANIM.iv){clearInterval(LX_ANIM.iv);LX_ANIM.iv=null;}
 function lxAnim(){
   lxAnimStop();LX_ANIM.ph=0;
   const maj=()=>{
+    const t0=document.getElementById('lx-toks');if(!t0||view!=='act'||!LECONS[ctx.l]||ctx.p==null){lxAnimStop();return;}
     const [A,st]=lxCtxSt();const C=A.fiche&&A.fiche.cartes[st.carte||0];if(!C||!C.anim){lxAnimStop();return;}
     const t=document.getElementById('lx-toks'),s=document.getElementById('lx-say');
     if(!t){lxAnimStop();return;}
@@ -1129,6 +1130,13 @@ async function lxTache(){
     save();render();
   }
 }
+
+/* --- Bilan : dernière activité du plan, ouvre l’écran de bilan -------- */
+LX_TYPES.bilan=function(L,P,A,st){
+  if(!st.fini){st.fini=1;st.res=['ok'];st.score='ok';lxEtat(L.id).fin[P.id]=1;save();}
+  setTimeout(()=>go('bilanl',{l:L.id}),0);
+  return '';
+};
 
 /* --- Fin de partie (maquette B-FinPartie) ------------------------------- */
 function vFinPartie(){

@@ -3,7 +3,7 @@
  "titre": "Se présenter",
  "hsk": 2,
  "etape": "presenter",
- "duree": 34.5,
+ "duree": 114.5,
  "parties": [
   {
    "id": "p1",
@@ -89,6 +89,222 @@
      "court": "la dictée",
      "sous": "Retenir",
      "min": 3,
+     "num": 1
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "titre": "Profils sur une appli d’échange",
+   "meta": "Écrit · ≈ 27 min",
+   "desc": "Sophie cherche un partenaire d’échange et hésite entre deux profils.",
+   "acts": [
+    {
+     "id": "p2-intro",
+     "nom": "Avant de lire : le document",
+     "court": "",
+     "sous": "Introduction",
+     "min": 0.5,
+     "num": 0
+    },
+    {
+     "id": "p2-glob",
+     "nom": "Comprendre la situation",
+     "court": "comprendre la situation",
+     "sous": "Compréhension globale",
+     "min": 2,
+     "num": 1
+    },
+    {
+     "id": "p2-fiche",
+     "nom": "Fiche à compléter : les deux profils",
+     "court": "la fiche à compléter",
+     "sous": "Compréhension détaillée",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p2-vf",
+     "nom": "Vrai ou faux : quel profil pour Sophie ?",
+     "court": "vrai ou faux",
+     "sous": "Compréhension fine",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p2-rep",
+     "nom": "Surligner : 是…的, 先…然后…",
+     "court": "surligner",
+     "sous": "Repérer",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p2-chasse",
+     "nom": "Chasse aux erreurs",
+     "court": "la chasse aux erreurs",
+     "sous": "Retenir",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p2-relier",
+     "nom": "Caractère, pinyin, sens : 教 / 叫",
+     "court": "caractère, pinyin, sens",
+     "sous": "Caractère, pinyin, sens",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p2-ecoute",
+     "nom": "Écouter, puis choisir le profil",
+     "court": "écouter, puis choisir",
+     "sous": "Écouter et choisir",
+     "min": 3,
+     "num": 1
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "titre": "En route",
+   "meta": "Audio · deux voix · ≈ 31 min",
+   "desc": "Sophie fait un trajet dans Chengdu.",
+   "acts": [
+    {
+     "id": "p3-intro",
+     "nom": "Avant d’écouter : le document",
+     "court": "",
+     "sous": "Introduction",
+     "min": 0.5,
+     "num": 0
+    },
+    {
+     "id": "p3-glob",
+     "nom": "Comprendre la situation",
+     "court": "comprendre la situation",
+     "sous": "Compréhension globale",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p3-fiche",
+     "nom": "Fiche à compléter : ce que chacun apprend sur l’autre",
+     "court": "la fiche à compléter",
+     "sous": "Compréhension détaillée",
+     "min": 5,
+     "num": 1
+    },
+    {
+     "id": "p3-vf",
+     "nom": "Vrai ou faux",
+     "court": "vrai ou faux",
+     "sous": "Compréhension fine",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p3-rep",
+     "nom": "Répondre, esquiver, renvoyer la question",
+     "court": "répondre, esquiver, renvoyer",
+     "sous": "Repérer",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p3-atelier",
+     "nom": "Atelier : la bonne réplique selon la situation",
+     "court": "la bonne réplique",
+     "sous": "Atelier",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p3-relier",
+     "nom": "Caractère, pinyin, sens : 挣 / 正 / 争",
+     "court": "caractère, pinyin, sens",
+     "sous": "Caractère, pinyin, sens",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p3-dictee",
+     "nom": "Dictée de mots",
+     "court": "la dictée",
+     "sous": "Retenir",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p3-trad",
+     "nom": "Traduire en chinois, avec des étiquettes",
+     "court": "traduire en chinois",
+     "sous": "Retenir",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p3-tradfr",
+     "nom": "Traduire en français",
+     "court": "traduire en français",
+     "sous": "Comprendre",
+     "min": 2,
+     "num": 1
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "titre": "À vous",
+   "meta": "Écrit, oral et conversation · ≈ 27 min",
+   "desc": "Vous parlez de vous, puis vous écrivez un vrai message.",
+   "acts": [
+    {
+     "id": "p4-ecrit",
+     "nom": "Votre profil, puis des phrases à compléter",
+     "court": "votre profil",
+     "sous": "Produire",
+     "min": 6,
+     "num": 1
+    },
+    {
+     "id": "p4-oral",
+     "nom": "Répondre à des questions au micro",
+     "court": "répondre au micro",
+     "sous": "Produire",
+     "min": 5,
+     "num": 1
+    },
+    {
+     "id": "p4-libre",
+     "nom": "Présenter votre 哥们儿 ou votre 闺蜜",
+     "court": "présenter un ami",
+     "sous": "Produire",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p4-conv",
+     "nom": "Conversation avec une voisine",
+     "court": "la conversation",
+     "sous": "Interagir",
+     "min": 6,
+     "num": 1
+    },
+    {
+     "id": "p4-tache",
+     "nom": "Tâche finale : un message au groupe WeChat",
+     "court": "la tâche finale",
+     "sous": "Tâche finale",
+     "min": 5,
+     "num": 1
+    },
+    {
+     "id": "p4-bilan",
+     "nom": "Bilan de la leçon",
+     "court": "",
+     "sous": "Bilan",
+     "min": 1,
      "num": 1
     }
    ]

@@ -17,11 +17,11 @@ function monter(tab){
   html=html.replace(/<link[^>]*fonts\.(googleapis|gstatic)[^>]*>/g,'').replace(/<link rel="stylesheet"[^>]*>/g,'')
     .replace(/<script src="([^":]+?)(\?v=[^"]*)?"><\/script>/g,(m,src)=>'<script>'+fs.readFileSync(path.join(RACINE,src),'utf8').replace(/<\/script/gi,'<\\/script')+'\n</script>');
   const erreurs=[];const vc=new VirtualConsole();
-  vc.on('jsdomError',e=>{const m=String(e&&e.message||e);if(!/Not implemented|Could not parse CSS/.test(m))erreurs.push(m);});
+  vc.on('jsdomError',e=>{const m=String(e&&e.message||e)+' @ '+String((e&&e.detail&&e.detail.stack)||'').split('\n').slice(0,5).join(' ');if(!/Not implemented|Could not parse CSS/.test(m))erreurs.push(m);});
   const dom=new JSDOM(html,{url:'http://localhost/parcours.html',runScripts:'dangerously',pretendToBeVisual:true,virtualConsole:vc,
     beforeParse(w){w.scrollTo=()=>{};w.speechSynthesis={getVoices:()=>[],speak(){},cancel(){},pause(){},resume(){},addEventListener(){}};
       w.SpeechSynthesisUtterance=function(){};w.matchMedia=q=>({matches:!!tab&&/min-width:900px/.test(q),addEventListener(){},addListener(){}});
-      w.HTMLElement.prototype.scrollIntoView=function(){};w.AudioContext=undefined;w.innerWidth=tab?1180:390;
+      w.HTMLElement.prototype.scrollIntoView=function(){};w.addEventListener('error',ev=>{if(ev.error&&ev.error.stack)erreurs.push('pile : '+ev.error.stack.split('\n').slice(0,4).join(' ← '));});w.AudioContext=undefined;w.innerWidth=tab?1180:390;
       w.Audio=function(){return {play(){return Promise.resolve();},pause(){},addEventListener(){}};};}});
   return new Promise(r=>dom.window.addEventListener('load',()=>setTimeout(()=>r({w:dom.window,erreurs}),20)));
 }
@@ -117,10 +117,36 @@ function resoudre(w,A,ou){
   }
   if(T==='ecrit'){
     if((A.profil||[]).length){propre(w,ou+' profil');ev('lxProfil()');}
-    A.items.forEach((it,i)=>{propre(w,ou+' item '+(i+1));ev(`document.getElementById('lx-ec').value=${JSON.stringify(it.exemple)};`);
-      return w.eval('lxEVerif()').then?null:null;});
+    A.items.forEach((it,i)=>{
+      propre(w,ou+' item '+(i+1));
+      ev(`document.getElementById('lx-ec').value='我我我我';lxEVerif()`);propre(w,ou+' item '+(i+1)+' faux');
+      ok(st().r[i].st==='wrong1',ou+' item '+(i+1)+' : réponse fausse acceptée');
+      ev(`document.getElementById('lx-ec').value=${JSON.stringify(it.exemple)};lxEVerif()`);
+      ok(st().r[i].st==='correct',ou+' item '+(i+1)+' : exemple refusé ('+it.exemple+')');
+      propre(w,ou+' item '+(i+1)+' juste');ev('lxQSuite()');
+    });
     return;
   }
+  if(T==='oral'||T==='oral_libre'){
+    A.items.forEach((it,i)=>{
+      propre(w,ou+' item '+(i+1));
+      ok(!!it.ex,ou+' item '+(i+1)+' : pas de réponse modèle');
+      ev(`lxOralJuge([${JSON.stringify(it.ex)}])`);propre(w,ou+' item '+(i+1)+' jugé');
+      const r=st().r[i];
+      ok(r.ok,ou+' item '+(i+1)+' : réponse modèle refusée '+JSON.stringify(r.ctrl));
+      ev('lxOralSuite()');
+    });
+    return;
+  }
+  if(T==='conv'){propre(w,ou+' sans IA');ev('lxConvPasser()');return;}
+  if(T==='tache'){
+    propre(w,ou);
+    ev(`document.getElementById('lx-ta').value=${JSON.stringify(A.ex)};lxTache()`);propre(w,ou+' vérifiée');
+    ok(st().r.ctl.every(c=>c.ok),ou+' : message modèle refusé '+JSON.stringify(st().r.ctl));
+    ok(ev('hanChars('+JSON.stringify(A.ex)+').length')<=A.max_car,ou+' : message modèle trop long');
+    ev('lxSuivante()');return;
+  }
+  if(T==='bilan'){return 'bilan';}
   ok(false,ou+' : type sans résolution dans le diagnostic : '+T);
 }
 
@@ -152,9 +178,11 @@ function resoudre(w,A,ou){
           ok(ev('ctx.a')===ai&&ev('ctx.p')===pi,ou+' : mauvaise activité ouverte ('+ev('ctx.p')+','+ev('ctx.a')+')');
           /* reprise : on quitte au milieu, on revient au même endroit */
           if(ai===2){ev('lxQuitter()');ok(ev('view')!=='act',ou+' : quitter');await ev(`lxReprendre('${id}')`);ok(ev('ctx.a')===ai&&ev('ctx.p')===pi,ou+' : reprise au mauvais endroit');}
-          resoudre(w,A,ou);
+          const rb=resoudre(w,A,ou);
+          if(rb==='bilan'){await new Promise(r=>setTimeout(r,30));ok(ev('view')==='bilanl',ou+' : le bilan ne s’ouvre pas');}
           ok(ev(`lxFaite('${id}','${A.id}')`)||ai===P.acts.length-1&&ev('view')==='finp',ou+' : activité non terminée');
         }
+        if(P.acts[P.acts.length-1].type==='bilan'){propre(w,ou0+' bilan depuis le plan');continue;}
         ok(ev('view')==='finp',ou0+' : pas d’écran de fin de partie '+(pi+1));
         propre(w,ou0+' fin de partie '+(pi+1));
       }
