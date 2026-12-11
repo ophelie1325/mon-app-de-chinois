@@ -192,6 +192,7 @@ YI_ORDINAL = set()
 attribution = defaultdict(list)  # mot -> [(lieu, niveau, pinyin)]
 HORS = " (hors HSK)"
 hors = {}  # mot hors liste officielle -> (lieu, niveau, ligne sans la marque)
+avances = {}  # mot avancé à un niveau inférieur (décision d’Ophélie) -> (lieu, niveau, niveau officiel annoncé)
 for et in etapes:
     for nv, cell in et["niveaux"].items():
         for ligne in cell["Lexique"].split("\n"):
@@ -204,6 +205,10 @@ for et in etapes:
                     E(f"lexique : {hz} (hors HSK) apparaît deux fois")
                 hors[hz] = (et["id"], nv, ligne)
                 continue
+            m_av = re.search(r" \((HSK) (\d), avancé\)$", ligne)
+            if m_av:
+                ligne = ligne[:m_av.start()]
+                avances[ligne.split(" ", 1)[0]] = (et["id"], nv, "HSK" + m_av.group(2))
             attribution[ligne.split(" ", 1)[0]].append((et["id"], nv, ligne))
 for nv, lignes in noyau.items():
     for ligne in lignes:
@@ -223,7 +228,12 @@ for hz, lieux in attribution.items():
         continue
     nv_off, pys = officiel[hz]
     for lieu, nv, ligne in lieux:
-        if nv != nv_off:
+        if hz in avances and avances[hz][:2] == (lieu, nv):
+            if avances[hz][2] != nv_off:
+                E(f"lexique : {hz} ({lieu} {nv}) annoncé avancé depuis {avances[hz][2]}, la liste officielle dit {nv_off}")
+            elif nv >= nv_off:
+                E(f"lexique : {hz} ({lieu} {nv}) marqué avancé mais il n’est pas d’un niveau supérieur")
+        elif nv != nv_off:
             E(f"lexique : {hz} est placé en {nv} ({lieu}) mais la liste officielle le met en {nv_off}")
 manquants = [hz for hz in officiel if hz not in attribution]
 for hz in manquants:
