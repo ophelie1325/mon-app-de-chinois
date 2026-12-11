@@ -1,5 +1,5 @@
 {
- "depense_usd": 0.02454,
+ "depense_usd": 0.04553,
  "prises": {
   "b610b0d17fffae40": {
    "texte": "大家好！我姓王，是你们的汉语老师。请问，你叫什么名字？",
@@ -445,6 +445,591 @@
    "texte": "汉语",
    "voix": "cmn-CN-Chirp3-HD-Kore",
    "lu": "汉语"
+  },
+  "15b040fcb32952a1": {
+   "texte": "去哪儿？",
+   "voix": "Charon",
+   "lu": "困哪儿?"
+  },
+  "b5030701a09e4b77": {
+   "texte": "四川大学，谢谢。",
+   "voix": "Leda",
+   "lu": "四川大学,谢谢。"
+  },
+  "c66a38d1278bcd39": {
+   "texte": "不是，我是法国人。",
+   "voix": "Leda",
+   "lu": "不是,我是法国人。"
+  },
+  "ed9561fac2678a97": {
+   "texte": "法国啊！我女儿就在法国。你什么时候来的？",
+   "voix": "Charon",
+   "lu": "法国啊! 我女儿在法国! 你什么时候来的?"
+  },
+  "9d31af24cc65d020": {
+   "texte": "上个星期来的。您女儿在法国做什么？",
+   "voix": "Leda",
+   "lu": "上个星期来的, 您女儿在法国做什么?"
+  },
+  "a1dfadf98b3524ab": {
+   "texte": "在大学学习呢，学法语。哎，你一个人来的？",
+   "voix": "Charon",
+   "lu": "在大学学习呢?学法语?诶?逆国人来的?"
+  },
+  "0234276082602e4d": {
+   "texte": "对，一个人来的。",
+   "voix": "Leda",
+   "lu": "对 一个人来的。"
+  },
+  "5ec490c5520c7af9": {
+   "texte": "你多大了？结婚了吗？",
+   "voix": "Charon",
+   "lu": "你多大了 结婚了吗?"
+  },
+  "04d857ae8ffd6388": {
+   "texte": "二十六。还没结婚呢。",
+   "voix": "Leda",
+   "lu": "26 还没结婚呢。"
+  },
+  "255fc93c0c838e5d": {
+   "texte": "有男朋友吗？",
+   "voix": "Charon",
+   "lu": "有懒人朋友吗?"
+  },
+  "cd5ea9b32febc0ef": {
+   "texte": "哈哈，师傅，您问得真多！",
+   "voix": "Leda",
+   "lu": "哈哈哈,师傅,您问的真多。"
+  },
+  "79ee33a136a7aa24": {
+   "texte": "没事儿，拉拉家常嘛！你在法国做什么工作？一个月挣多少？",
+   "voix": "Charon",
+   "lu": "没事儿啦啦家常嘛。你在法国做什么工作?一个月挣多少?"
+  },
+  "f32a109d953cc37e": {
+   "texte": "我是老师。挣得不多。您呢？",
+   "voix": "Leda",
+   "lu": "我是老师,挣得不多,您呢?"
+  },
+  "9ec416e518894911": {
+   "texte": "哪里哪里！谢谢师傅，再见！",
+   "voix": "Leda",
+   "lu": "呵呵,哪里哪里。谢谢师傅。再见。"
+  },
+  "959d4e5a54f08839": {
+   "texte": "我是成都女孩儿，在一家公司工作。我会说一点儿法语，是在大学学的。我的闺蜜在法国，我明年想去看她，所以想找一个法国朋友，一起学习。我可以教你中文，也可以跟你一起去吃好吃的！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我是成都女孩,在一家公司工作,我会说一点法语,是在大学学的。我的闺蜜在法国,我明年想去看它,所以想找一个法国朋友一起学习。我可以教你中文,也可以跟你一起去吃好吃的。"
+  },
+  "bad26b31a6fb554e": {
+   "texte": "北京男孩儿，现在在成都工作。我先在北京上大学，然后在上海工作了两年，是去年来成都的。我很喜欢法国，想认识法国朋友。我不会说法语，我们可以说中文和英语。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "北京男孩儿,现在在成都工作。我现在北京上大学,然后在上海工作了两年,是去年来成都的。我很喜欢法国,想认识法国朋友。我不会说法语,我们可以说中文和英语。"
+  },
+  "6d356968ff37aa6c": {
+   "texte": "我姓林，叫林小雨。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我姓林,叫林小语。"
+  },
+  "deea61a1d0ae3151": {
+   "texte": "我姓林小雨。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我姓林小宇。"
+  },
+  "4bf7838db3d9b545": {
+   "texte": "我是去年来成都的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我是去年来成都的。"
+  },
+  "3581c5915910eb2b": {
+   "texte": "我二十五岁。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我25岁"
+  },
+  "4f1c4af4b1beb068": {
+   "texte": "我是去年来成都了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我是去年来成都了。"
+  },
+  "e59a4e9f2de2b489": {
+   "texte": "我会说一点儿法语。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我会说一点法语。"
+  },
+  "b51f83d8b8629c47": {
+   "texte": "我是在大学学的法语。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我是在大学学的法语。"
+  },
+  "b3b95e266c0d03c6": {
+   "texte": "我是二十五岁。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我是25岁。"
+  },
+  "bba3f9f3e5ba7d6a": {
+   "texte": "她是成都女孩儿。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他是成都女孩。"
+  },
+  "1765d30587168fbd": {
+   "texte": "我先在北京上大学，然后去了上海。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我现在北京上大学,然后去了上海。"
+  },
+  "2bd2901804583c77": {
+   "texte": "我一点儿会说法语。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我一点会说法语。"
+  },
+  "85fe0452908385d4": {
+   "texte": "我们可以说中文和英语。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我们可以说中文和英语。"
+  },
+  "cee8cf396bd1e6cf": {
+   "texte": "教",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "叫。"
+  },
+  "4c5ecf869bf8a388": {
+   "texte": "叫",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "焦!"
+  },
+  "0dcff07ded19716b": {
+   "texte": "语伴",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "与伴"
+  },
+  "7f8b116e13e82390": {
+   "texte": "公司",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "公司"
+  },
+  "546b8fbd23dd543b": {
+   "texte": "男孩儿",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "男孩儿"
+  },
+  "5e21a4d20615ea2e": {
+   "texte": "女孩儿",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "女孩儿"
+  },
+  "e7193ba90578682a": {
+   "texte": "明年",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "明年"
+  },
+  "caddf824c559e308": {
+   "texte": "英语",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "英语"
+  },
+  "23b94eb3ac821c27": {
+   "texte": "大学",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "大雪"
+  },
+  "280aca73134faee8": {
+   "texte": "林小雨",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "林小宇"
+  },
+  "3269fba65bfd1dbb": {
+   "texte": "张凯",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "张凯"
+  },
+  "fc16b39b67fd9f35": {
+   "texte": "我是北京人。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我是北京人。"
+  },
+  "689f796919c11ab9": {
+   "texte": "我想认识法国朋友。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我想认识法国朋友。"
+  },
+  "ab2480431b03128c": {
+   "texte": "我明年想去法国。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我明年想去法国。"
+  },
+  "45664243a390dabe": {
+   "texte": "我在成都工作。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我在成都工作。"
+  },
+  "172c2b03d4c4386d": {
+   "texte": "我是成都人。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我是成都人。"
+  },
+  "8ed13e6f82b46e1b": {
+   "texte": "我在上海工作过。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我在上海工作过。"
+  },
+  "446c141899714c2d": {
+   "texte": "我不会说法语。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我不会说法语。"
+  },
+  "37361899873177cc": {
+   "texte": "我可以教你中文。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我可以教你中文。"
+  },
+  "7b029c4b676f8e2d": {
+   "texte": "我们可以说英语。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我们可以说英语。"
+  },
+  "bcb9a59f78da5570": {
+   "texte": "我在北京上的大学。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我在北京上的大学。"
+  },
+  "f42753302b5b82dd": {
+   "texte": "我的闺蜜在法国。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我的闺蜜在法国。"
+  },
+  "49178592d0957226": {
+   "texte": "我们可以一起去吃好吃的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我们可以一起去吃好吃的。"
+  },
+  "7ba8b8231e531733": {
+   "texte": "我不告诉你！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我不告诉你。"
+  },
+  "8d1f2010a593fb32": {
+   "texte": "关你什么事？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "关你什么事?"
+  },
+  "dae285f0212e768d": {
+   "texte": "你去哪儿？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你去哪儿?"
+  },
+  "83d01aa3660a1ff0": {
+   "texte": "你在哪儿？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你在哪儿?"
+  },
+  "7aa04274c20fc700": {
+   "texte": "你是哪里人？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你是哪里人?"
+  },
+  "a44f94bda3c3ca3c": {
+   "texte": "哪里哪里！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "哪里哪里?"
+  },
+  "0c8da4f0137cc097": {
+   "texte": "对，很好！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "对,很好。"
+  },
+  "81d447c6b9f6ad47": {
+   "texte": "没关系！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "没关系。"
+  },
+  "f28f385285519772": {
+   "texte": "不结婚。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "不结婚"
+  },
+  "4efbe9e613ed00c2": {
+   "texte": "还没呢。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "还没呢?"
+  },
+  "a93f5b4298dc9062": {
+   "texte": "没有结婚了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "没有结婚了。"
+  },
+  "8059a67358d1837b": {
+   "texte": "老师！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "老师"
+  },
+  "d5f3a1fe62799738": {
+   "texte": "先生！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "先生"
+  },
+  "4a58daeb9e8d552d": {
+   "texte": "师傅！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "师父"
+  },
+  "6a0ff1f526dde696": {
+   "texte": "您呢？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "您呢?"
+  },
+  "aa5212bfb8288357": {
+   "texte": "您好吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "您好吗?"
+  },
+  "ab88defb59334dae": {
+   "texte": "您是谁？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "您是谁?"
+  },
+  "b67d42f02ce5eea2": {
+   "texte": "我不知道。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我不知道。"
+  },
+  "39737a928a0cafe3": {
+   "texte": "没关系。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "没关系。"
+  },
+  "fb8bf674c5fd0e4f": {
+   "texte": "你猜！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你猜。"
+  },
+  "b0a04a8cc8e5e4f5": {
+   "texte": "四川大学，谢谢。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "四川大学。 谢谢。"
+  },
+  "b9d70ecdfef8b5e7": {
+   "texte": "我去了四川大学。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我去了四川大学。"
+  },
+  "b9b748dad9f45353": {
+   "texte": "我是四川大学的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我是四川大学的。"
+  },
+  "d38439efdb427143": {
+   "texte": "没有朋友。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "没有朋友。"
+  },
+  "ed7882351f7edcba": {
+   "texte": "我有朋友。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我有朋友。"
+  },
+  "b6890b9eedfbb0ed": {
+   "texte": "挣",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "正"
+  },
+  "5d150e0701b11f80": {
+   "texte": "正",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "正"
+  },
+  "7dfd78bf756660e8": {
+   "texte": "女儿",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "女儿"
+  },
+  "892a14b3d6b39c26": {
+   "texte": "结婚",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "结婚"
+  },
+  "569d48c4e0510dec": {
+   "texte": "出租车",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "出租车"
+  },
+  "5328b25452c2172d": {
+   "texte": "男朋友",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "男朋友"
+  },
+  "675d24212b3ac627": {
+   "texte": "工作",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "工作"
+  },
+  "5739974b83e94187": {
+   "texte": "一个人",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "一个人"
+  },
+  "74236981bd9aba55": {
+   "texte": "老师",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "老师"
+  },
+  "59de166534c783a7": {
+   "texte": "多少",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "多少"
+  },
+  "213b2635dd2af5c1": {
+   "texte": "我还没结婚呢",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我还没结婚呢。"
+  },
+  "73e66d849f82f05e": {
+   "texte": "我挣得不多",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我正的不多。"
+  },
+  "04ced85718fb2aba": {
+   "texte": "您问得真多",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "您问的真多。"
+  },
+  "6fe110c1795042fe": {
+   "texte": "您女儿在法国做什么",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你女儿在法国做什么?"
+  },
+  "c56b910ad10d5379": {
+   "texte": "你哪儿的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你哪儿的?"
+  },
+  "eff3a295bc9f19ae": {
+   "texte": "你中文说得很好",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你中文说的很好。"
+  },
+  "1a702d1c7010fe6e": {
+   "texte": "你多大了",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你多大了。"
+  },
+  "0306ac1dac6cba51": {
+   "texte": "我女儿就在法国",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我女儿就在法国。"
+  },
+  "3443a3abfcd241e7": {
+   "texte": "我是上个星期来的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我是上个星期来的。"
+  },
+  "7b65bba22d9bbd29": {
+   "texte": "我开出租车",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我开驻租车。"
+  },
+  "156d9b4332797315": {
+   "texte": "你一个月挣多少",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你一个月挣多少?"
+  },
+  "de490cc779bdadc9": {
+   "texte": "你一个人来的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你一个人来的。"
+  },
+  "2410466398a4d054": {
+   "texte": "我还没结婚呢。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我还没结婚呢。"
+  },
+  "209a4f9fb3940502": {
+   "texte": "您问得真多！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "明问的真多。"
+  },
+  "06749a7d27827d80": {
+   "texte": "一个月挣七八千吧。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "一个月挣七八千吧。"
+  },
+  "0c4e42b983bad35a": {
+   "texte": "我女儿就在法国。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我女儿就在法国。"
+  },
+  "506a616930e39d4e": {
+   "texte": "拉拉家常嘛！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "啦啦家常嘛!"
+  },
+  "4dd7894bd7c34529": {
+   "texte": "你一个人来的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你一个人来的。"
+  },
+  "644dd08648b959ba": {
+   "texte": "在大学学习呢，学法语。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "在大学学习呢? 学法语。"
+  },
+  "d06e2990cffc9aa8": {
+   "texte": "四川大学到了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "四川大学到了。"
+  },
+  "46d56387a11fa6af": {
+   "texte": "你哪儿的？美国的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你哪儿的? 美国的?"
+  },
+  "6f571ffbee0fbeeb": {
+   "texte": "没事儿。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "没事儿。"
+  },
+  "7809ac7947aa6c45": {
+   "texte": "你叫什么名字？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你叫什么名字?"
+  },
+  "94170ea5af835bb9": {
+   "texte": "你是哪国人？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你是哪国人?"
+  },
+  "b40272cc63c7a7a0": {
+   "texte": "你是什么时候来中国的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你是什么时候来中国的?"
+  },
+  "18b3bf9cfca78d60": {
+   "texte": "你是一个人来的吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你是一个人来的吗?"
+  },
+  "78a2e25ed6d61824": {
+   "texte": "你多大了？结婚了吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你多大了,结婚了吗?"
+  },
+  "cb7bce4f81335ae6": {
+   "texte": "去哪儿？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "去哪儿?"
+  },
+  "232c4f6879594f9f": {
+   "texte": "介绍一下你的哥们儿或者闺蜜吧！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "介绍一下你的哥们儿或者闺蜜吧。"
+  },
+  "ccc688e619b4ab30": {
+   "texte": "你好你好！你是新来的吧？哪儿的呀？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你好你好,你是新来的吧,哪儿的呀?"
+  },
+  "9b68f20e7638ac99": {
+   "texte": "新同学们，介绍一下自己吧：你叫什么？哪儿的？什么时候来的？怎么来的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "新同学们,介绍一下自己吧。你叫什么?哪儿的?什么时候来的?怎么来的?"
   }
  },
  "a_ecouter": {
@@ -743,7 +1328,43 @@
   "61c0c9393339ae91": {
    "texte": "汉语",
    "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "fce653e88348e533": {
+   "texte": "好。欸，你哪儿的？美国的？",
+   "voix": "Charon"
+  },
+  "9e9b1a772a1a3e91": {
+   "texte": "我啊，开出租车，一个月挣七八千吧。不多，不多。",
+   "voix": "Charon"
+  },
+  "ac710d5a6441a916": {
+   "texte": "好，四川大学到了。你中文说得很好！",
+   "voix": "Charon"
+  },
+  "99eebb766c605a33": {
+   "texte": "闺蜜",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "e1e3b126a752c486": {
+   "texte": "挣得不多。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "c8269e3eda1ae7ec": {
+   "texte": "哈哈，保密！",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "296db325114b5323": {
+   "texte": "争",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "7a30471327d07395": {
+   "texte": "师傅",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "78c5d5b080ba86b0": {
+   "texte": "拉家常",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
   }
  },
- "chirp_car_mois": 496
+ "chirp_car_mois": 1340
 }
