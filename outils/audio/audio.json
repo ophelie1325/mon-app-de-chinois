@@ -1,0 +1,13 @@
+{
+  "_note": "Réglages de la tâche GitHub « Audios des leçons ». Le script lit ce fichier, les leçons (lecons/*.js) et voix.json.",
+  "lecons": "all",
+  "budget_usd": 2.0,
+  "prix_par_million_tokens_audio": 9.0,
+  "tokens_audio_par_seconde": 32,
+  "essais_par_replique": 2,
+  "silence_entre_repliques_s": 0.4,
+  "debit_dialogue": "64k",
+  "debit_phrase": "48k",
+  "verif": {"modele": "small", "ecart_max": 0.2},
+  "acceptees": {}
+}
