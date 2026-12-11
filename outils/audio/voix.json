@@ -1,7 +1,7 @@
 {
   "_note": "Voix gravées des personnages des leçons (Gemini TTS). Choisies par Claude le 11 décembre 2026, à réécouter par Ophélie : une voix changée régénère les audios de ce personnage. Trois voix au plus par document HSK 1–2, très contrastées (homme / femme, âge).",
   "model": "gemini-3.8-flash-tts",
-  "neutre": {"voice": "Kore", "profil": "a clear, friendly Mandarin teacher reading a sentence for a learner"},
+  "neutre": {"voice": "cmn-CN-Chirp3-HD-Kore", "moteur": "Google Cloud TTS, Chirp 3 HD (gratuit jusqu’à 1 million de caractères par mois)"},
   "personnages": {
     "presenter-2/w": {"voice": "Sulafat", "profil": "王老师, a warm Chinese woman teacher in her fifties, welcoming new students at an evening event"},
     "presenter-2/s": {"voice": "Leda", "profil": "苏菲, a young French woman in her twenties who speaks good Mandarin with a light foreign touch"},

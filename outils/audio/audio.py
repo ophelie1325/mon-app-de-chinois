@@ -7,8 +7,10 @@ Sur le modèle de l’outil de rendez-vous-language (media-tools/audio.py) :
   (gratuit) et comparée au texte, caractère par caractère ; un nouvel essai
   pour une prise fautive. Un dialogue n’est assemblé que si toutes ses
   répliques sont bonnes ; le minutage de chaque réplique est noté.
-- Phrases des exercices (questions, dictée, étiquettes, fiche…) : une voix
-  neutre, un fichier par phrase.
+- Phrases des exercices (questions, dictée, étiquettes, fiche…) : Google
+  Cloud TTS, voix Chirp 3 HD (gratuite jusqu’à 1 million de caractères par
+  mois), un fichier par phrase. Choix d’Ophélie du 11 décembre 2026 : Gemini
+  pour les dialogues, Chirp 3 HD pour le reste.
 - Ce qui existe n’est jamais refait (empreinte : modèle, voix, texte,
   consigne). Plafond de dépense dans audio.json ; si le quota gratuit de
   Gemini est atteint, la tâche reprend le lendemain.
@@ -23,6 +25,8 @@ RACINE = ICI.parent.parent
 CFG = json.loads((ICI / 'audio.json').read_text(encoding='utf-8'))
 VOIX = json.loads((ICI / 'voix.json').read_text(encoding='utf-8'))
 CLE = os.environ.get('GEMINI_API_KEY', '').strip()
+G_JETON = os.environ.get('GOOGLE_TTS_TOKEN', '').strip()      # compte de service (GOOGLE_TTS_CREDENTIALS)
+G_CLE = os.environ.get('GOOGLE_TTS_API_KEY', '').strip()
 PRISES = ICI / 'prises'                     # prises vérifiées, par empreinte (gardées dans le dépôt)
 REG_F = ICI / 'registre.json'
 REG = json.loads(REG_F.read_text(encoding='utf-8')) if REG_F.exists() else {'depense_usd': 0, 'prises': {}, 'a_ecouter': {}}
@@ -40,9 +44,9 @@ def duree(f):
                        capture_output=True, text=True)
     return float(r.stdout.strip() or 0)
 
-def http(url, body):
+def http(url, body, entetes=None):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), method='POST',
-                                 headers={'Content-Type': 'application/json', 'x-goog-api-key': CLE})
+                                 headers=dict({'Content-Type': 'application/json'}, **(entetes if entetes is not None else {'x-goog-api-key': CLE})))
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
             return r.status, r.read()
@@ -67,6 +71,20 @@ def tts(texte, voix, style):
         raise RuntimeError('Gemini %s : %s' % (st, raw[:200]))
     part = json.loads(raw)['candidates'][0]['content']['parts'][0]['inlineData']
     return base64.b64decode(part['data']), part.get('mimeType', '')
+
+def chirp(texte, voix):
+    """Une prise Google Cloud TTS (Chirp 3 HD) : renvoie (octets WAV, mime)."""
+    if G_JETON:
+        url, ent = 'https://texttospeech.googleapis.com/v1/text:synthesize', {'Authorization': 'Bearer ' + G_JETON}
+    else:
+        url, ent = 'https://texttospeech.googleapis.com/v1/text:synthesize?key=' + G_CLE, {}
+    st, raw = http(url, {'input': {'text': texte}, 'voice': {'languageCode': 'cmn-CN', 'name': voix},
+                         'audioConfig': {'audioEncoding': 'LINEAR16', 'sampleRateHertz': 24000}}, ent)
+    if st == 429:
+        raise RuntimeError('quota')
+    if st != 200:
+        raise RuntimeError('Cloud TTS %s : %s' % (st, raw[:200]))
+    return base64.b64decode(json.loads(raw)['audioContent']), 'audio/wav'
 
 def vers_wav(audio, mime, dest):
     tmp = dest.with_suffix('.raw')
@@ -129,32 +147,41 @@ def verifier(texte, wav):
     return e <= tol, t
 
 # --- Une prise, gardée par empreinte --------------------------------------
-def prise(texte, voix, style):
+def prise(texte, voix, style, moteur='gemini'):
     global ARRET
-    cle = h(VOIX['model'], voix, texte, style)
+    cle = h(VOIX['model'] if moteur == 'gemini' else 'chirp3hd', voix, texte, style)
     f = PRISES / (cle + '.wav')
     if f.exists():
         return f
-    if ARRET or not CLE:
-        return None
-    est = cout(len(norm(texte)) * 0.35 + 1) * 1.3
-    if REG['depense_usd'] + est > CFG['budget_usd']:
-        ARRET = 'plafond de dépense atteint (%s $)' % CFG['budget_usd']
+    if moteur == 'gemini':
+        if ARRET or not CLE:
+            return None
+        est = cout(len(norm(texte)) * 0.35 + 1) * 1.3
+        if REG['depense_usd'] + est > CFG['budget_usd']:
+            ARRET = 'plafond de dépense atteint (%s $)' % CFG['budget_usd']
+            return None
+    elif not (G_JETON or G_CLE) or REG.get('chirp_arret'):
         return None
     PRISES.mkdir(parents=True, exist_ok=True)
     for essai in range(CFG['essais_par_replique']):
         try:
-            audio, mime = tts(texte, voix, style)
+            audio, mime = tts(texte, voix, style) if moteur == 'gemini' else chirp(texte, voix)
         except RuntimeError as e:
             if str(e) == 'quota':
-                ARRET = 'quota gratuit de Gemini atteint : la tâche reprendra demain'
+                if moteur == 'gemini':
+                    ARRET = 'quota de Gemini atteint : la tâche reprendra demain'
+                else:
+                    REG['chirp_arret'] = 1
                 return None
             print('  erreur :', e)
             time.sleep(3)
             continue
         tmp = PRISES / (cle + '.essai.wav')
         vers_wav(audio, mime, tmp)
-        REG['depense_usd'] = round(REG['depense_usd'] + cout(duree(tmp)), 5)
+        if moteur == 'gemini':
+            REG['depense_usd'] = round(REG['depense_usd'] + cout(duree(tmp)), 5)
+        else:
+            REG['chirp_car_mois'] = REG.get('chirp_car_mois', 0) + len(texte)
         bon, lu = verifier(texte, tmp)
         if bon or cle in CFG.get('acceptees', {}):
             tmp.replace(f)
@@ -262,11 +289,11 @@ def traiter(f):
         mp3(wav, sortie / (P['id'] + '.mp3'), CFG['debit_dialogue'])
         AU['docs'][P['id']] = {'src': P['id'] + '.mp3', 'duree': round(t, 2), 'lignes': lignes, 'empreinte': empreinte}
     for x in phrases(lec):
-        cle = h(VOIX['model'], neutre['voice'], x)
+        cle = h('chirp3hd', neutre['voice'], x)
         nom = 'p/' + cle + '.mp3'
         if AU['phr'].get(x) == nom and (sortie / nom).exists():
             continue
-        w = prise(x, neutre['voice'], neutre['profil'] + '. Calm, clear and natural, not slow.')
+        w = prise(x, neutre['voice'], '', 'chirp')
         if w:
             mp3(w, sortie / nom, CFG['debit_phrase'])
             AU['phr'][x] = nom
@@ -277,7 +304,10 @@ def traiter(f):
 
 def main():
     if not CLE:
-        print('GEMINI_API_KEY absente : ajoutez le secret dans GitHub (Settings → Secrets and variables → Actions).')
+        print('GEMINI_API_KEY absente : les dialogues ne sont pas générés.')
+    if not (G_JETON or G_CLE):
+        print('GOOGLE_TTS_CREDENTIALS absent : les phrases des exercices ne sont pas générées.')
+    REG.pop('chirp_arret', None)
     lecons = sorted((RACINE / 'lecons').glob('*.js'))
     if CFG['lecons'] != 'all':
         lecons = [f for f in lecons if f.stem in CFG['lecons']]
