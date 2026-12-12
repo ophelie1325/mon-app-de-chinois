@@ -1,5 +1,5 @@
 {
- "depense_usd": 0.05216,
+ "depense_usd": 0.05621,
  "prises": {
   "b610b0d17fffae40": {
    "texte": "大家好！我姓王，是你们的汉语老师。请问，你叫什么名字？",
@@ -1040,6 +1040,21 @@
    "texte": "闺蜜",
    "voix": "cmn-CN-Chirp3-HD-Kore",
    "lu": "闺蜜"
+  },
+  "fce653e88348e533": {
+   "texte": "好。欸，你哪儿的？美国的？",
+   "voix": "Charon",
+   "lu": "好,哎,你哪儿的?美国的?"
+  },
+  "9e9b1a772a1a3e91": {
+   "texte": "我啊，开出租车，一个月挣七八千吧。不多，不多。",
+   "voix": "Charon",
+   "lu": "我啊开出租车一个月整七八千吧,不多不多。"
+  },
+  "296db325114b5323": {
+   "texte": "争",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "征!"
   }
  },
  "a_ecouter": {
@@ -1376,5 +1391,5 @@
    "voix": "cmn-CN-Chirp3-HD-Kore"
   }
  },
- "chirp_car_mois": 1376
+ "chirp_car_mois": 1409
 }
