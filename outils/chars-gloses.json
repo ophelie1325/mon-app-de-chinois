@@ -216,5 +216,42 @@
  },
  "新": {
   "type": null
+ },
+ "互": {
+  "fr": "l’un l’autre, mutuellement"
+ },
+ "偶": {
+  "fr": "par hasard ; pair ; statuette"
+ },
+ "助": {
+  "fr": "aider"
+ },
+ "尔": {
+  "fr": "toi (langue ancienne) ; dans 偶尔"
+ },
+ "忽": {
+  "fr": "soudain ; négliger",
+  "explic": [
+   {
+    "type": "phono",
+    "fr": "心 « le cœur » donne le sens, 勿 (wù) donne le son.",
+    "src": "formes anciennes"
+   },
+   {
+    "type": "ideo",
+    "fr": "勿 « ne pas » sur 心 « le cœur » : ne pas faire attention, être pris au dépourvu.",
+    "src": "étymologie populaire"
+   }
+  ]
+ },
+ "故": {
+  "fr": "cause ; ancien ; exprès (故意)"
+ },
+ "突": {
+  "fr": "soudain ; percer, foncer"
+ },
+ "重": {
+  "fr": "de nouveau (chóng) ; lourd, important (zhòng)",
+  "type": null
  }
 }
