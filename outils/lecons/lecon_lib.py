@@ -119,6 +119,8 @@ def verifier(lec):
                 if A.get('globale') and len(items) > 5:
                     echec(ou + ' : compréhension globale de plus de 5 questions')
                 _qcm(ou, items, A)
+                if T == 'vf' or A.get('vf'):
+                    _corrections(ou, items, A)
             if T == 'atelier':
                 _qcm(ou + '.appl', A['appl'], A)
                 if len(A['appl']) < 10:
@@ -273,6 +275,54 @@ def _qcm(ou, items, A, rang=True):
         for i in range(len(rangs) - 3):
             if len(set(rangs[i:i + 4])) == 1:
                 echec(ou + ' : quatre fois de suite la même place pour la bonne réponse')
+
+def _corrections(ou, items, A):
+    """Vrai / faux avec correction (11 décembre 2026) : toute affirmation fausse
+    (ou phrase fautive) a trois corrections plausibles, de longueur comparable,
+    la bonne à des rangs variés ; une affirmation vraie n’en a pas."""
+    rangs = []
+    for k, it in enumerate(items):
+        lieu = '%s item %d' % (ou, k + 1)
+        C = it.get('corr')
+        if it['a'] == 0:
+            if C:
+                echec(lieu + ' : affirmation vraie avec des corrections')
+            continue
+        if not C:
+            echec(lieu + ' : affirmation fausse sans les trois corrections')
+            continue
+        o = C.get('o') or []
+        if len(o) != 3:
+            echec(lieu + ' : il faut exactement trois corrections')
+            continue
+        if not (0 <= C.get('a', -1) < 3):
+            echec(lieu + ' : bonne correction hors liste')
+            continue
+        if len(set(o)) < 3:
+            echec(lieu + ' : deux corrections identiques')
+        nu = lambda s: re.sub(r'[\s。，、！？.,!?«»  ]', '', s)
+        for x in o:
+            if nu(x) == nu(it.get('hz') or it['q']):
+                echec(lieu + ' : une correction reprend la phrase telle quelle : ' + x)
+        a, b = _longueurs(o)
+        if b > a * 1.34 + 3:
+            echec('%s : corrections de longueur inégale (%d à %d signes) : %s' % (lieu, a, b, ' / '.join(o)))
+        if C.get('py'):
+            if len(C['py']) != 3:
+                echec(lieu + ' : pinyin des corrections incomplet')
+            else:
+                for x, y in zip(o, C['py']):
+                    zh(x, y, lieu + ' correction')
+        elif any(re.search('[一-鿿]', x) for x in o) and A.get('vf'):
+            echec(lieu + ' : correction en chinois sans pinyin')
+        rangs.append(C['a'])
+    if len(rangs) >= 3 and len(set(rangs)) < 2:
+        echec(ou + ' : la bonne correction est toujours au même rang')
+    if len(rangs) >= 4 and len(set(rangs)) < 3:
+        avis(ou + ' : la bonne correction n’occupe pas les trois rangs')
+    for i in range(len(rangs) - 2):
+        if len(set(rangs[i:i + 3])) == 1:
+            echec(ou + ' : trois fois de suite le même rang pour la bonne correction')
 
 # --- Émission ------------------------------------------------------------
 def versement(lec):

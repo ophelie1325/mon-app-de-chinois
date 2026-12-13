@@ -400,6 +400,7 @@ function lxSuivante(){
   const st=lxA(L.id,A.id);
   if(st.appl&&!st.applFusion){st.res=(st.res||[]).concat(st.appl.res);st.applFusion=1;}
   st.fini=true;st.score=lxScore(st);
+  if(st.best){if(LX_RANG[st.best.score]>LX_RANG[st.score]){st.score=st.best.score;st.res=st.best.res;}delete st.best;}
   touchStreak();save();
   if(ctx.a+1<P.acts.length){
     /* Même document : le lecteur reste armé. */
@@ -482,29 +483,57 @@ function lxEcrit(L,P,o){
 LX_TYPES.qcm=function(L,P,A,st){
   const N=A.items.length,i=Math.min(st.i,N-1),it=A.items[i];
   const r=st.r[i]||{sel:-1,st:'idle'};
+  /* Vrai / faux avec correction (11 décembre 2026) : une affirmation fausse,
+     ou une phrase fautive, se corrige ensuite en choisissant parmi trois. */
+  const ph2=!!(it.corr&&r.ph===2);
   const done=r.st==='correct'||r.st==='revealed';
   const audio=A.ecoute&&P.doc&&P.doc.nature!=='ecrit';
   if(audio)ctx.cacheTexte=!A.texte;else ctx.cacheTexte=false;
+  const bouton=(lab,k,cl,ico,dis,fn,py)=>`<button class="lx-opt ${cl}" ${dis?'disabled':''} onclick="${fn}(${k})"><span aria-hidden="true" class="lx-dot">${ico}</span><span${it.zh||py!=null?' class="zh"':''}>${esc(lab)}${py?`<span class="lx-py" style="display:block">${esc(py)}</span>`:''}</span></button>`;
   const opts=it.o.map((lab,k)=>{
     const isSel=k===r.sel,isAns=k===it.a;let cl='',ico='';
-    if(!done&&isSel){cl='sel';if(r.st==='wrong1')ico=LXI.croix;}
-    if(done&&isAns){cl='ok';ico=LXI.coche(18);}
-    if(done&&isSel&&!isAns){cl='ko';ico=LXI.croix;}
-    if(done&&!isAns&&!isSel)cl='gris';
-    return `<button class="lx-opt ${cl}" ${done?'disabled':''} onclick="lxQPick(${k})"><span aria-hidden="true" class="lx-dot">${ico}</span><span${it.zh?' class="zh"':''}>${esc(lab)}</span></button>`;
+    if(ph2){
+      if(isAns){cl='ok';ico=LXI.coche(18);}else if(isSel){cl='ko';ico=LXI.croix;}else cl='gris';
+    }else{
+      if(!done&&isSel){cl='sel';if(r.st==='wrong1')ico=LXI.croix;}
+      if(done&&isAns){cl='ok';ico=LXI.coche(18);}
+      if(done&&isSel&&!isAns){cl='ko';ico=LXI.croix;}
+      if(done&&!isAns&&!isSel)cl='gris';
+    }
+    return bouton(lab,k,cl,ico,done||ph2,'lxQPick');
   }).join('');
-  let fb='';
-  if(r.st==='wrong1')fb=lxFb('mi','Pas tout à fait.',lxTemps(it.hint||'Relisez la question.',P)+' Puis choisissez une autre réponse.');
-  else if(r.st==='correct')fb=lxFb('ok','C’est juste.',lxTemps(it.why,P));
-  else if(r.st==='revealed')fb=lxFb('ko','La bonne réponse : '+esc(it.o[it.a])+'.',lxTemps(it.why,P));
+  let fb='',corr='';
+  if(ph2){
+    const C=it.corr,cdone=done;
+    const copts=C.o.map((lab,k)=>{
+      const isSel=k===r.csel,isAns=k===C.a;let cl='',ico='';
+      if(!cdone&&isSel){cl='sel';if(r.st==='wrong1')ico=LXI.croix;}
+      if(cdone&&isAns){cl='ok';ico=LXI.coche(18);}
+      if(cdone&&isSel&&!isAns){cl='ko';ico=LXI.croix;}
+      if(cdone&&!isAns&&!isSel)cl='gris';
+      return bouton(lab,k,cl,ico,cdone,'lxCPick',C.py?C.py[k]:null);
+    }).join('');
+    const avant=r.faux?lxFb('mi','Non : '+(A.vf?'cette phrase est fautive.':'cette affirmation est fausse.'),'Choisissez maintenant ce qu’il faut dire à la place.')
+                      :lxFb('ok',A.vf?'Oui, elle est fautive.':'Oui, c’est faux.','Choisissez maintenant ce qu’il faut dire à la place.');
+    if(r.st==='wrong1')fb=lxFb('mi','Pas tout à fait.',lxTemps(it.hint||'Relisez la question.',P)+' Puis choisissez une autre correction.');
+    else if(r.st==='correct')fb=lxFb('ok','C’est juste.',lxTemps(it.why,P));
+    else if(r.st==='revealed')fb=lxFb('ko','La bonne correction : '+esc(C.o[C.a])+'.',lxTemps(it.why,P));
+    corr=`${avant}<h3 class="lx-q">${A.vf?'Quelle est la phrase corrigée ?':'Que faut-il dire à la place ?'}</h3>
+    <div class="lx-opts${LX_SECOUE?' lx-shake':''}">${copts}</div>`;
+  }else{
+    if(r.st==='wrong1')fb=lxFb('mi','Pas tout à fait.',lxTemps(it.hint||'Relisez la question.',P)+' Puis choisissez une autre réponse.');
+    else if(r.st==='correct')fb=lxFb('ok','C’est juste.',lxTemps(it.why,P));
+    else if(r.st==='revealed')fb=lxFb('ko','La bonne réponse : '+esc(it.o[it.a])+'.',lxTemps(it.why,P));
+  }
   const fin=i===N-1;
+  const pret=ph2?(r.csel!=null&&r.csel>=0):r.sel>=0;
   const q=`<section aria-label="Question" style="display:flex;flex-direction:column;gap:10px">
     ${it.hz?`<div class="lx-carte lx-qo"><button class="lx-ecou" aria-label="Écouter" onclick="lxDire('${jq(it.hz)}')">${LXI.hp}</button>
       <div style="min-width:0">${it.sur?`<div class="lx-pet">${esc(it.sur)}</div>`:''}${it.cache&&!done?'':`<div class="lx-hz18">${esc(it.hz)}</div>${it.py?`<div class="lx-py">${esc(it.py)}</div>`:''}`}${it.fr?`<div class="lx-fr">${esc(it.fr)}</div>`:''}</div></div>`:''}
     <h3 class="lx-q">${it.q}</h3>
-    <div class="lx-opts${LX_SECOUE?' lx-shake':''}">${opts}</div>
-    ${fb}
-    ${done?lxB1(fin?'Terminer':'Question suivante','lxQSuite()'):lxB1('Vérifier','lxQVerif()',r.sel<0)}
+    <div class="lx-opts${LX_SECOUE&&!ph2?' lx-shake':''}">${opts}</div>
+    ${corr}${fb}
+    ${done?lxB1(fin?'Terminer':'Question suivante','lxQSuite()'):lxB1('Vérifier','lxQVerif()',!pret)}
   </section>`;
   LX_SECOUE=false;
   const lecteur=audio?lxLecteur(L.id,P._i):'';
@@ -525,9 +554,27 @@ function lxQPick(k){
   const [A,st]=lxCtxSt(),i=st.i,r=st.r[i]=st.r[i]||{sel:-1,st:'idle'};
   r.sel=k;if(r.st!=='wrong1')r.st='idle';save();render();
 }
+function lxCPick(k){
+  const [A,st]=lxCtxSt(),r=st.r[st.i];if(!r||r.ph!==2)return;
+  r.csel=k;if(r.st!=='wrong1')r.st='idle';save();render();
+}
 function lxQVerif(){
   const [A,st]=lxCtxSt(),i=st.i,it=A.items[i],r=st.r[i];
   if(!r||r.sel<0)return;
+  if(it.corr&&r.ph===2){
+    if(r.csel==null||r.csel<0)return;
+    if(r.csel===it.corr.a){r.st='correct';st.res[i]=r.deja?'mi':'ok';beep('ok');}
+    else if(r.st==='wrong1'){r.st='revealed';st.res[i]='ko';beep('no');}
+    else{r.st='wrong1';r.deja=1;LX_SECOUE=true;beep('no');}
+    save();render();return;
+  }
+  if(it.corr){
+    /* Affirmation fausse : la bonne réponse ouvre le choix de la correction ;
+       « Vrai » est signalé comme une erreur, puis on corrige aussi. */
+    r.ph=2;r.csel=-1;r.st='idle';
+    if(r.sel===it.a)beep('ok');else{r.faux=1;r.deja=1;beep('no');}
+    save();render();return;
+  }
   if(r.sel===it.a){r.st='correct';st.res[i]=r.deja?'mi':'ok';beep('ok');}
   else if(r.st==='wrong1'){r.st='revealed';st.res[i]='ko';beep('no');}
   else{r.st='wrong1';r.deja=1;LX_SECOUE=true;beep('no');}
@@ -1182,9 +1229,26 @@ function vFinPartie(){
         ${suiv?`<button class="lx-b1" onclick="lxOuvrir('${L.id}',${P._i+1},0)">Partie ${P._i+2} : ${esc(suiv.titre)}</button>`:`<button class="lx-b1" onclick="go('bilanl',{l:'${L.id}'})">Voir le bilan</button>`}</div>
     </div></div>`;
 }
+/* Refaire n’efface jamais rien (décision du 11 décembre 2026) : on rejoue,
+   et le nouveau résultat ne remplace l’ancien que s’il est meilleur. */
+const LX_RANG={ko:0,mi:1,ok:2};
+function lxRejouer(st){
+  st=st||{};
+  const n={i:0,r:{},res:[],t:st.t||0};
+  if(st.fini){n.fini=true;n.score=st.score||lxScore(st);n.best={score:n.score,res:(st.res||[]).slice()};}
+  return n;
+}
+function lxRefaireLecon(lid){
+  return lxCharger(lid).then(L=>{
+    if(!L)return;
+    const e=lxEtat(lid);
+    L.parties.forEach(P=>P.acts.forEach(A=>{if(e.acts[A.id])e.acts[A.id]=lxRejouer(e.acts[A.id]);}));
+    save();lxOuvrir(lid,0,0);
+  });
+}
 function lxRefaire(aid,tout){
   const L=LECONS[ctx.l],A=L._acts[aid],e=lxEtat(L.id);
-  if(tout){e.acts[aid]={i:0,r:{},res:[],t:(e.acts[aid]||{}).t||0};save();}
+  if(tout){e.acts[aid]=lxRejouer(e.acts[aid]);save();}
   else{const st=e.acts[aid];if(st){st.i=0;st.revue=1;}}
   lxOuvrir(L.id,A._p,A._i);
 }

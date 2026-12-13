@@ -31,8 +31,12 @@ def Q(q, o, a, why, hint='', **k):
     d.update(k)
     return d
 
-def VF(phrase, vrai, why, hint=''):
-    return {'q': phrase, 'o': ['Vrai', 'Faux'], 'a': 0 if vrai else 1, 'why': why, 'hint': hint}
+def VF(phrase, vrai, why, hint='', corr=None):
+    """corr = (trois corrections, rang de la bonne) pour une affirmation fausse."""
+    d = {'q': phrase, 'o': ['Vrai', 'Faux'], 'a': 0 if vrai else 1, 'why': why, 'hint': hint}
+    if corr:
+        d['corr'] = {'o': corr[0], 'a': corr[1]}
+    return d
 
 def T(h, p):
     return [h, p]
@@ -173,17 +177,18 @@ VF1 = {
     'obj': 'saisir les malentendus et ce que corrige 不是.',
     'consigne': ['Écoutez de nouveau la conversation, en entier ou par passages.',
                  'Lisez chaque phrase : est-elle <b>vraie</b> ou <b>fausse</b> d’après ce que vous entendez ?',
+                 'Si elle est <b>fausse</b>, choisissez ensuite parmi trois propositions ce qu’il faut dire à la place.',
                  'Touchez votre réponse, puis <b>Vérifier</b>. L’explication cite la réplique qui donne la réponse.'],
     'items': [
         VF('La professeure pense d’abord que Sophie est venue en avion.', True, 'Elle propose 坐飞机来的吧？ (« en avion, je suppose ? ») : c’est ce qu’elle imagine ({5}).', 'Réécoutez {5}.'),
-        VF('Sophie est venue de Shanghai en avion.', False, 'Elle corrige : 不是，我是从上海坐火车来的 : en train, pas en avion ({6}).', 'Réécoutez {6} : qu’est-ce que Sophie corrige ?'),
+        VF('Sophie est venue de Shanghai en avion.', False, 'Elle corrige : 不是，我是从上海坐火车来的 : en train, pas en avion ({6}).', 'Réécoutez {6} : qu’est-ce que Sophie corrige ?', corr=(['Elle est venue de Shanghai en train.', 'Elle est venue de Pékin en avion.', 'Elle est venue de Shanghai en bus.'], 0)),
         VF('Le trajet de Sophie a duré plus de dix heures.', True, '坐了十多个小时 : « plus de dix heures de trajet ». La professeure le répète, étonnée : 哎呀，十多个小时啊！ ({6-7})', 'Réécoutez {6-7}.'),
         VF('La professeure croit que Marc est arrivé en même temps que Sophie.', True, 'Elle lui demande 你也是上个星期来中国的吗？ (« toi aussi, tu es arrivé la semaine dernière ? ») ({9}).', 'Réécoutez {9} : quel mot montre qu’elle le compare à Sophie ?'),
-        VF('Marc est arrivé en Chine en septembre de cette année.', False, '去年九月 : septembre de l’an dernier. 去年 = l’an dernier ({10}).', 'Réécoutez {10} : quelle année ?'),
+        VF('Marc est arrivé en Chine en septembre de cette année.', False, '去年九月 : septembre de l’an dernier. 去年 = l’an dernier ({10}).', 'Réécoutez {10} : quelle année ?', corr=(['Il est arrivé en octobre de cette année.', 'Il est arrivé il y a deux ans, en septembre.', 'Il est arrivé en septembre de l’an dernier.'], 2)),
         VF('Marc a appris le chinois à Pékin pendant un an.', True, '在北京学了一年汉语 : « j’ai étudié le chinois un an à Pékin » ({10}).', 'Réécoutez {10}.'),
-        VF('Marc est venu seul à Chengdu.', False, '我跟我哥们儿一起来成都了 : il est venu avec son pote ({10}).', 'Réécoutez la fin de {10}.'),
-        VF('L’ami de Marc est allemand, comme lui.', False, '他叫大卫，也是法国人 : David est français ({12}).', 'Réécoutez {12}.'),
-        VF('L’ami de Marc est présent ce soir.', False, '他今天没来 : « il n’est pas venu aujourd’hui » ({12}).', 'Réécoutez la fin de {12}.'),
+        VF('Marc est venu seul à Chengdu.', False, '我跟我哥们儿一起来成都了 : il est venu avec son pote ({10}).', 'Réécoutez la fin de {10}.', corr=(['Il est venu avec sa sœur.', 'Il est venu avec un pote.', 'Il est venu avec sa copine.'], 1)),
+        VF('L’ami de Marc est allemand, comme lui.', False, '他叫大卫，也是法国人 : David est français ({12}).', 'Réécoutez {12}.', corr=(['Il est français, comme Marc.', 'Il est suisse, comme Marc.', 'Il est belge, comme Sophie.'], 0)),
+        VF('L’ami de Marc est présent ce soir.', False, '他今天没来 : « il n’est pas venu aujourd’hui » ({12}).', 'Réécoutez la fin de {12}.', corr=(['Il arrive plus tard ce soir.', 'Il n’est pas venu ce soir.', 'Il est parti avant la fin.'], 1)),
         VF('Sophie et l’ami de Marc viennent de la même ville.', True, 'Marc : 里昂的 (« de Lyon »). Sophie : 我也是里昂的 (« moi aussi ») ({14-15}).', 'Réécoutez {13} à {15}.'),
     ]}
 
@@ -481,18 +486,19 @@ VF2 = {
     'obj': 'lire les détails qui comptent pour choisir.',
     'consigne': ['Relisez les deux profils.',
                  'Lisez chaque phrase : est-elle <b>vraie</b> ou <b>fausse</b> d’après les profils ?',
+                 'Si elle est <b>fausse</b>, choisissez ensuite parmi trois propositions ce qu’il faut dire à la place.',
                  'Touchez votre réponse, puis <b>Vérifier</b>. L’explication cite le passage qui donne la réponse.'],
     'items': [
         VF('Lin Xiaoyu a appris le français à l’université.', True, '是在大学学的 : « je l’ai appris à l’université ».', 'Cherchez 大学 dans son profil.'),
-        VF('Lin Xiaoyu est née à Pékin.', False, '我是成都女孩儿 : c’est une fille de Chengdu. C’est Zhang Kai qui vient de Pékin.', 'Relisez la première phrase de son profil.'),
+        VF('Lin Xiaoyu est née à Pékin.', False, '我是成都女孩儿 : c’est une fille de Chengdu. C’est Zhang Kai qui vient de Pékin.', 'Relisez la première phrase de son profil.', corr=(['Elle est née à Shanghai.', 'Elle est née à Chongqing.', 'Elle est née à Chengdu.'], 2)),
         VF('La meilleure amie de Xiaoyu habite en France.', True, '我的闺蜜在法国 : 闺蜜, c’est la meilleure amie, à l’oral.', 'Cherchez 闺蜜.'),
-        VF('Xiaoyu va en France cette année.', False, '我明年想去看她 : 明年, c’est l’an prochain.', 'Quand veut-elle partir ? Cherchez 年.'),
+        VF('Xiaoyu va en France cette année.', False, '我明年想去看她 : 明年, c’est l’an prochain.', 'Quand veut-elle partir ? Cherchez 年.', corr=(['Elle veut y aller l’an prochain.', 'Elle y est allée l’an dernier.', 'Elle veut y aller dans deux ans.'], 0)),
         VF('Zhang Kai est arrivé à Chengdu l’an dernier.', True, '是去年来成都的 : « je suis arrivé à Chengdu l’an dernier ».', 'Cherchez 去年.'),
-        VF('Zhang Kai a fait ses études à Shanghai.', False, '我先在北京上大学 : ses études, c’était à Pékin. À Shanghai, il a travaillé.', 'Relisez la phrase avec 先 et 然后.'),
+        VF('Zhang Kai a fait ses études à Shanghai.', False, '我先在北京上大学 : ses études, c’était à Pékin. À Shanghai, il a travaillé.', 'Relisez la phrase avec 先 et 然后.', corr=(['Il a fait ses études à Chengdu.', 'Il a fait ses études à Pékin.', 'Il a fait ses études en France.'], 1)),
         VF('Zhang Kai a d’abord étudié, puis il a travaillé.', True, '先在北京上大学，然后在上海工作了两年 : 先… 然后… veut dire « d’abord…, puis… ».', 'Que vient après 先, et après 然后 ?'),
-        VF('Zhang Kai parle un peu français.', False, '我不会说法语 : il ne parle pas français.', 'Cherchez 法语 dans son profil.'),
+        VF('Zhang Kai parle un peu français.', False, '我不会说法语 : il ne parle pas français.', 'Cherchez 法语 dans son profil.', corr=(['Il parle très bien français.', 'Il parle un peu allemand.', 'Il ne parle pas français.'], 2)),
         VF('Avec Zhang Kai, l’échange se ferait en chinois et en anglais.', True, '我们可以说中文和英语 : « nous pouvons parler chinois et anglais ».', 'Relisez la dernière phrase de son profil.'),
-        VF('Les deux profils ont été écrits par des gens nés à Chengdu.', False, 'Xiaoyu est de Chengdu, mais Zhang Kai est un 北京男孩儿, un garçon de Pékin.', 'Relisez le début de chaque profil.'),
+        VF('Les deux profils ont été écrits par des gens nés à Chengdu.', False, 'Xiaoyu est de Chengdu, mais Zhang Kai est un 北京男孩儿, un garçon de Pékin.', 'Relisez le début de chaque profil.', corr=(['Seule Xiaoyu est de Chengdu.', 'Seul Zhang Kai est de Chengdu.', 'Aucun des deux n’est de Chengdu.'], 0)),
         VF('Xiaoyu propose aussi de sortir manger ensemble.', True, '也可以跟你一起去吃好吃的 : « je peux aussi t’emmener manger de bonnes choses ».', 'Cherchez 吃.'),
         VF('Sophie parle mal anglais : le profil de Xiaoyu lui convient mieux.', True, 'Xiaoyu parle un peu français ; avec Zhang Kai, il faudrait parler chinois et anglais.', 'Comparez ce que chacun dit des langues.'),
     ]}
@@ -530,19 +536,20 @@ CHASSE2 = {
     'revoir': '是…的 et l’âge',
     'consigne': ['Sophie prépare son propre profil. Elle a écrit douze phrases : <b>quatre sont fautives</b>.',
                  'Lisez chaque phrase (touchez le haut-parleur pour l’entendre) : est-elle <b>correcte</b> ou <b>fautive</b> ?',
+                 'Si elle est <b>fautive</b>, choisissez ensuite parmi trois propositions la phrase corrigée.',
                  'Touchez votre réponse, puis <b>Vérifier</b>. L’explication dit ce qui ne va pas et comment corriger.'],
     'items': [
         Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 0, '姓 + le nom de famille seul, puis 叫 + le nom complet : c’est juste.', 'Que suit 姓, et que suit 叫 ?', hz='我姓林，叫林小雨。', py='Wǒ xìng Lín, jiào Lín Xiǎo yǔ.'),
-        Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 1, '姓 ne se suit que du nom de famille : 我姓林. Pour le nom complet, on dit 我叫林小雨.', '姓 donne seulement une partie du nom.', hz='我姓林小雨。', py='Wǒ xìng Lín Xiǎo yǔ.'),
+        Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 1, '姓 ne se suit que du nom de famille : 我姓林. Pour le nom complet, on dit 我叫林小雨.', '姓 donne seulement une partie du nom.', hz='我姓林小雨。', corr={'o': ['我叫林，姓林小雨。', '我姓林小雨，叫林。', '我姓林，叫林小雨。'], 'py': ['Wǒ jiào Lín, xìng Lín Xiǎo yǔ.', 'Wǒ xìng Lín Xiǎo yǔ, jiào Lín.', 'Wǒ xìng Lín, jiào Lín Xiǎo yǔ.'], 'a': 2}, py='Wǒ xìng Lín Xiǎo yǔ.'),
         Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 0, '是 + 去年 (quand) + 来成都 + 的 : on précise quand on est arrivé.', 'Regardez la fin de la phrase.', hz='我是去年来成都的。', py='Wǒ shì qù nián lái Chéng dū de.'),
         Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 0, 'L’âge se dit sans 是 : 我二十五岁.', 'Pour l’âge, faut-il un verbe ?', hz='我二十五岁。', py='Wǒ èr shí wǔ suì.'),
-        Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 1, 'Avec 是…的, pas de 了. Il faut 我是去年来成都的. Pour annoncer une nouvelle, on dirait 我去年来成都了, sans 是.', '是… et 了 vont-ils ensemble ?', hz='我是去年来成都了。', py='Wǒ shì qù nián lái Chéng dū le.'),
+        Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 1, 'Avec 是…的, pas de 了. Il faut 我是去年来成都的. Pour annoncer une nouvelle, on dirait 我去年来成都了, sans 是.', '是… et 了 vont-ils ensemble ?', hz='我是去年来成都了。', corr={'o': ['我是去年来成都的。', '我是去年来了成都。', '我是来成都去年的。'], 'py': ['Wǒ shì qù nián lái Chéng dū de.', 'Wǒ shì qù nián lái le Chéng dū.', 'Wǒ shì lái Chéng dū qù nián de.'], 'a': 0}, py='Wǒ shì qù nián lái Chéng dū le.'),
         Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 0, '一点儿 se place après le verbe, devant ce qu’on parle : 说一点儿法语. 一 se dit yì devant 点.', 'Où est 一点儿 ?', hz='我会说一点儿法语。', py='Wǒ huì shuō yì diǎnr Fǎ yǔ.'),
         Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 0, '是 + 在大学 (où) + 学 + 的 + 法语 : l’objet peut venir après 的.', 'Quelle circonstance est précisée ?', hz='我是在大学学的法语。', py='Wǒ shì zài dà xué xué de Fǎ yǔ.'),
-        Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 1, 'Pour l’âge, pas de 是 : on dit 我二十五岁. C’est une erreur très courante chez les francophones (« je suis… »).', 'Comment dit-on son âge en chinois ?', hz='我是二十五岁。', py='Wǒ shì èr shí wǔ suì.'),
+        Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 1, 'Pour l’âge, pas de 是 : on dit 我二十五岁. C’est une erreur très courante chez les francophones (« je suis… »).', 'Comment dit-on son âge en chinois ?', hz='我是二十五岁。', corr={'o': ['我二十五个岁。', '我二十五岁。', '我二十五年。'], 'py': ['Wǒ èr shí wǔ gè suì.', 'Wǒ èr shí wǔ suì.', 'Wǒ èr shí wǔ nián.'], 'a': 1}, py='Wǒ shì èr shí wǔ suì.'),
         Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 0, 'La ville devant le nom, sans 的 : 成都女孩儿, « une fille de Chengdu ».', 'Où se place la ville ?', hz='她是成都女孩儿。', py='Tā shì Chéng dū nǚ háir.'),
         Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 0, '先… 然后… : « d’abord…, puis… ». Les deux actions sont dans l’ordre.', 'Que veulent dire 先 et 然后 ?', hz='我先在北京上大学，然后去了上海。', py='Wǒ xiān zài Běi jīng shàng dà xué, rán hòu qù le Shàng hǎi.'),
-        Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 1, '一点儿 se place après le verbe : 我会说一点儿法语. En français, « un peu » vient avant ; en chinois, 一点儿 va devant l’objet.', 'Où se place 一点儿 ?', hz='我一点儿会说法语。', py='Wǒ yì diǎnr huì shuō Fǎ yǔ.'),
+        Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 1, '一点儿 se place après le verbe : 我会说一点儿法语. En français, « un peu » vient avant ; en chinois, 一点儿 va devant l’objet.', 'Où se place 一点儿 ?', hz='我一点儿会说法语。', corr={'o': ['我会一点儿说法语。', '我会说法语一点儿。', '我会说一点儿法语。'], 'py': ['Wǒ huì yì diǎnr shuō Fǎ yǔ.', 'Wǒ huì shuō Fǎ yǔ yì diǎnr.', 'Wǒ huì shuō yì diǎnr Fǎ yǔ.'], 'a': 2}, py='Wǒ yì diǎnr huì shuō Fǎ yǔ.'),
         Q('Cette phrase est-elle correcte ?', ['Correcte', 'Fautive'], 0, '可以 + verbe : « nous pouvons parler chinois et anglais ». 和 relie les deux langues.', 'Regardez 可以 et 和.', hz='我们可以说中文和英语。', py='Wǒ men kě yǐ shuō Zhōng wén hé Yīng yǔ.'),
     ]}
 
@@ -708,16 +715,16 @@ VF3 = {
     'consigne': VF1['consigne'],
     'items': [
         VF('Le chauffeur croit d’abord que Sophie est américaine.', True, '你哪儿的？美国的？ : « tu es d’où ? D’Amérique ? » ({3}).', 'Réécoutez {3}.'),
-        VF('Sophie est arrivée en Chine il y a un mois.', False, '上个星期来的 : la semaine dernière ({6}).', 'Réécoutez le début de {6}.'),
+        VF('Sophie est arrivée en Chine il y a un mois.', False, '上个星期来的 : la semaine dernière ({6}).', 'Réécoutez le début de {6}.', corr=(['Elle est arrivée la semaine dernière.', 'Elle est arrivée il y a deux semaines.', 'Elle est arrivée le mois dernier.'], 0)),
         VF('La fille du chauffeur étudie le français en France.', True, '在大学学习呢，学法语 ({7}).', 'Réécoutez {7}.'),
-        VF('Sophie est venue en Chine avec une amie.', False, '一个人来的 : elle est venue seule ({8}).', 'Réécoutez {8}.'),
+        VF('Sophie est venue en Chine avec une amie.', False, '一个人来的 : elle est venue seule ({8}).', 'Réécoutez {8}.', corr=(['Elle est venue avec sa mère.', 'Elle est venue avec Marc.', 'Elle est venue seule.'], 2)),
         VF('Sophie a vingt-six ans.', True, '二十六 ({10}).', 'Réécoutez {10}.'),
-        VF('Sophie est déjà mariée.', False, '还没结婚呢 : pas encore. 还没…呢 veut dire « pas encore » ({10}).', 'Réécoutez la fin de {10}.'),
+        VF('Sophie est déjà mariée.', False, '还没结婚呢 : pas encore. 还没…呢 veut dire « pas encore » ({10}).', 'Réécoutez la fin de {10}.', corr=(['Elle s’est mariée l’an dernier.', 'Elle n’est pas encore mariée.', 'Elle est divorcée depuis un an.'], 1)),
         VF('Sophie trouve que le chauffeur pose beaucoup de questions.', True, '您问得真多！ : « vous posez vraiment beaucoup de questions ! » ({12}).', 'Réécoutez {12}.'),
-        VF('Sophie dit au chauffeur combien elle gagne.', False, '挣得不多 : « je ne gagne pas beaucoup ». Elle ne donne pas de chiffre : elle esquive ({14}).', 'Réécoutez {14} : donne-t-elle un chiffre ?'),
+        VF('Sophie dit au chauffeur combien elle gagne.', False, '挣得不多 : « je ne gagne pas beaucoup ». Elle ne donne pas de chiffre : elle esquive ({14}).', 'Réécoutez {14} : donne-t-elle un chiffre ?', corr=(['Elle dit seulement qu’elle gagne peu.', 'Elle dit qu’elle gagne cinq mille yuans.', 'Elle refuse de parler de son travail.'], 0)),
         VF('Sophie est professeure.', True, '我是老师 ({14}).', 'Réécoutez le début de {14}.'),
-        VF('Le chauffeur gagne exactement huit mille yuans par mois.', False, '七八千吧 : « sept ou huit mille, à peu près ». 吧 montre qu’il donne un ordre de grandeur ({15}).', 'Réécoutez {15} : combien de chiffres entendez-vous ?'),
-        VF('Le chauffeur trouve qu’il gagne beaucoup.', False, '不多，不多 : « pas beaucoup, pas beaucoup » ({15}).', 'Réécoutez la fin de {15}.'),
+        VF('Le chauffeur gagne exactement huit mille yuans par mois.', False, '七八千吧 : « sept ou huit mille, à peu près ». 吧 montre qu’il donne un ordre de grandeur ({15}).', 'Réécoutez {15} : combien de chiffres entendez-vous ?', corr=(['Il gagne huit mille yuans par an.', 'Il gagne plus de dix mille yuans.', 'Il gagne sept ou huit mille yuans.'], 2)),
+        VF('Le chauffeur trouve qu’il gagne beaucoup.', False, '不多，不多 : « pas beaucoup, pas beaucoup » ({15}).', 'Réécoutez la fin de {15}.', corr=(['Il dit qu’il gagne trop pour un chauffeur.', 'Il trouve qu’il ne gagne pas beaucoup.', 'Il ne veut pas parler de son salaire.'], 1)),
         VF('Le chauffeur trouve que Sophie parle bien chinois.', True, '你中文说得很好！ ({16}).', 'Réécoutez {16}.'),
     ]}
 

@@ -25,11 +25,15 @@ function pcEcrites(){let n=0;for(const k in pcNiv())n+=pcNiv()[k].filter(l=>l.id
 function pcEtat(l){
   if(!l.id)return 'none';
   const e=(S.lecons||{})[l.id];
+  const n=pcActsFaites(l),tot=pcActsTotal(l);
+  /* « Terminée » seulement si toutes les activités actuelles sont faites :
+     une partie ajoutée après coup remet la leçon « En cours », sans rien perdre. */
+  if(e&&e.appris&&n<tot){delete e.appris;save();}
   if(e&&e.appris)return 'done';
-  const n=pcActsFaites(l);
   return n?'cur':'todo';
 }
 function pcFaite(lid,aid){const e=(S.lecons||{})[lid];return !!(e&&e.acts&&e.acts[aid]&&e.acts[aid].fini);}
+function pcActsTotal(l){let n=0;(l.parties||[]).forEach(p=>{n+=p.acts.length;});return n;}
 function pcActsFaites(l){let n=0;(l.parties||[]).forEach(p=>p.acts.forEach(a=>{if(pcFaite(l.id,a.id))n++;}));return n;}
 function pcReste(l){let m=0;(l.parties||[]).forEach(p=>p.acts.forEach(a=>{if(!pcFaite(l.id,a.id))m+=a.min;}));return m;}
 function pcDureeTxt(m){m=Math.round(m);if(m<60)return '≈ '+m+' min';const h=Math.floor(m/60),r=m%60;return '≈ '+h+' h'+(r>=5?' '+String(Math.round(r/5)*5).padStart(2,'0'):'');}
@@ -159,8 +163,10 @@ function pcApercu(l){
     </div>`;
 }
 function pcLancer(lid,s){
-  if(s==='done'){const e=(S.lecons||{})[lid];if(e){const ap=e.appris;S.lecons[lid]={appris:ap};save();}}
-  ctx.sel=null;lxReprendre(lid);
+  /* Refaire n’efface rien : on rejoue chaque activité, le meilleur résultat reste. */
+  ctx.sel=null;
+  if(s==='done')return lxRefaireLecon(lid);
+  lxReprendre(lid);
 }
 /* ---------- Tablette : le chemin à gauche, la leçon à droite ---------- */
 function pcTablette(){

@@ -40,8 +40,22 @@ function resoudre(w,A,ou){
   const T=A.type;let garde=0;
   if(T==='intro'){propre(w,ou);ev('lxSuivante()');return;}
   if(['qcm','vf','choisir'].includes(T)){
+    let nc=0;
     A.items.forEach((it,i)=>{
       propre(w,ou+' item '+(i+1));
+      if(it.corr){
+        /* Affirmation fausse : un item sur deux répond « Vrai » puis se trompe
+           de correction (à revoir), l’autre répond juste du premier coup. */
+        const C=it.corr,mal=nc++%2===0;
+        ev(`lxQPick(${mal?0:it.a});lxQVerif()`);let h=propre(w,ou+' item '+(i+1)+' correction ouverte');
+        ok(st().r[i].ph===2&&!!st().r[i].faux===mal,ou+' item '+(i+1)+' : choix de la correction non ouvert');
+        ok(C.o.every(x=>h.indexOf(x)>=0||h.indexOf(x.replace(/’/g,'&rsquo;'))>=0),ou+' item '+(i+1)+' : corrections absentes de l’écran');
+        if(mal){ev(`lxCPick(${(C.a+1)%3});lxQVerif()`);ok(st().r[i].st==='wrong1',ou+' item '+(i+1)+' : mauvaise correction non signalée');propre(w,ou+' item '+(i+1)+' après mauvaise correction');}
+        ev(`lxCPick(${C.a});lxQVerif()`);
+        ok(st().r[i].st==='correct',ou+' item '+(i+1)+' : bonne correction refusée');
+        ok(st().res[i]===(mal?'mi':'ok'),ou+' item '+(i+1)+' : score de la correction faux ('+st().res[i]+')');
+        propre(w,ou+' item '+(i+1)+' corrigé');ev('lxQSuite()');return;
+      }
       const faux=(it.a+1)%it.o.length;
       ev(`lxQPick(${faux});lxQVerif()`);propre(w,ou+' item '+(i+1)+' après erreur');
       ok(st().r[i].st==='wrong1',ou+' item '+(i+1)+' : première erreur non signalée');
@@ -189,6 +203,39 @@ function resoudre(w,A,ou){
       ev(`go('bilanl',{l:'${id}'})`);const hb=propre(w,ou0+' bilan');
       ok(/Vos activités/.test(hb)&&/Ce que vous avez travaillé/.test(hb),ou0+' : bilan incomplet');
       ev('lxAuParcours()');const hp=propre(w,ou0+' Parcours après la leçon');
+      /* Refaire n’efface rien : un passage moins bon ne remplace pas l’ancien. */
+      const vf=L.parties.flatMap(P=>P.acts).find(A=>A.type==='vf'&&A.items.some(x=>x.corr));
+      if(vf){
+        ev(`S.lecons['${id}'].acts['${vf.id}'].score='ok';S.lecons['${id}'].acts['${vf.id}'].res=${JSON.stringify(vf.items.map(()=>'ok'))};ctx.l='${id}'`);
+        await ev(`lxRefaire('${vf.id}',1)`);
+        ok(ev(`lxFaite('${id}','${vf.id}')`),ou0+' : Refaire a effacé l’activité');
+        const sa=()=>ev(`lxA('${id}','${vf.id}')`);
+        vf.items.forEach((it,i)=>{
+          ev(`lxQPick(${(it.a+1)%2});lxQVerif()`);
+          if(it.corr){ev(`lxCPick(${(it.corr.a+1)%3});lxQVerif();lxCPick(${(it.corr.a+2)%3});lxQVerif()`);}
+          else ev(`lxQPick(${(it.a+1)%2});lxQVerif()`);
+          ok(sa().r[i].st==='revealed',ou0+' refaire item '+(i+1)+' : réponse non donnée après deux erreurs');
+          ev('lxQSuite()');
+        });
+        ok(sa().score==='ok'&&sa().res.every(x=>x==='ok'),ou0+' : un passage moins bon a remplacé le meilleur ('+sa().score+')');
+      }
+      /* Leçon terminée, puis une partie ajoutée : elle repasse « En cours ». */
+      const resume=ev(`pcLecons(2).find(x=>x.id==='${id}')`);
+      if(resume){
+        const nAct=Object.keys(ev(`S.lecons['${id}'].acts`)).length;
+        ev(`S.lecons['${id}'].appris=1`);
+        ok(ev(`pcEtat(pcLecons(2).find(x=>x.id==='${id}'))`)==='done',ou0+' : leçon finie non « Terminée »');
+        const der=resume.parties[resume.parties.length-1].acts.map(a=>a.id);
+        const sauve=ev(`JSON.stringify(S.lecons['${id}'].acts)`);
+        ev(`${JSON.stringify(der)}.forEach(a=>{delete S.lecons['${id}'].acts[a];})`);
+        ok(ev(`pcEtat(pcLecons(2).find(x=>x.id==='${id}'))`)==='cur',ou0+' : partie ajoutée, leçon encore « Terminée »');
+        ok(Object.keys(ev(`S.lecons['${id}'].acts`)).length===nAct-der.length,ou0+' : progression perdue après ajout d’une partie');
+        ev(`S.lecons['${id}'].acts=JSON.parse(${JSON.stringify(sauve)});S.lecons['${id}'].appris=1`);
+        await ev(`pcLancer('${id}','done')`);
+        ok(Object.keys(ev(`S.lecons['${id}'].acts`)).length===nAct&&ev(`Object.values(S.lecons['${id}'].acts).every(a=>a.fini)`),ou0+' : « Refaire » la leçon a effacé la progression');
+        ok(ev('view')==='act'&&ev('ctx.p')===0&&ev('ctx.a')===0,ou0+' : « Refaire » n’ouvre pas la première activité');
+        propre(w,ou0+' refaire la leçon');
+      }
     }
     ok(!erreurs.length,ou0+' : erreurs JS — '+erreurs.slice(0,4).join(' | '));
     w.close();
