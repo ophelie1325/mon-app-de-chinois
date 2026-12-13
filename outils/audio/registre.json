@@ -1055,6 +1055,11 @@
    "texte": "争",
    "voix": "cmn-CN-Chirp3-HD-Kore",
    "lu": "征!"
+  },
+  "7a30471327d07395": {
+   "texte": "师傅",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "师父"
   }
  },
  "a_ecouter": {
@@ -1391,5 +1396,5 @@
    "voix": "cmn-CN-Chirp3-HD-Kore"
   }
  },
- "chirp_car_mois": 1441
+ "chirp_car_mois": 1471
 }
