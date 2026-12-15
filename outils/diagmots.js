@@ -125,7 +125,7 @@ function load(page,store){
 
   /* 4. Séances de vocabulaire sur les mots versés, toutes boîtes */
   S.settings.level=1;raz();G.forEach(g=>S.gram[g.id]={vu:1,essais:0,best:0});
-  P=w.pool();ok(P.length===W.filter(x=>x.hsk===1&&x.src.indexOf('fiche')>=0&&x.src.indexOf('lecon')<0).length,'HSK 1 tout activé : '+P.length);
+  P=w.pool();ok(P.length===W.filter(x=>x.hsk===1&&x.src.indexOf('fiche')>=0).length,'HSK 1 tout activé : '+P.length);
   let items=0;
   for(let b=0;b<=5;b++){
     P.forEach(x=>{S.items[x.id]={box:b,due:0,seen:3,ok:2,ko:1,kos:0,last:''};});

@@ -253,5 +253,29 @@
  "重": {
   "fr": "de nouveau (chóng) ; lourd, important (zhòng)",
   "type": null
+ },
+ "倒": {
+  "fr": "tomber, renverser (dǎo) ; verser, à l’envers (dào)"
+ },
+ "夜": {
+  "type": null
+ },
+ "惜": {
+  "fr": "regretter ; tenir à, épargner (可惜 : dommage)"
+ },
+ "担": {
+  "fr": "porter sur l’épaule ; prendre en charge (担心 : s’inquiéter)"
+ },
+ "摔": {
+  "fr": "tomber ; jeter à terre, casser"
+ },
+ "竟": {
+  "fr": "finalement, jusqu’au bout ; contre toute attente (竟然)"
+ },
+ "许": {
+  "fr": "permettre ; peut-être (也许) ; beaucoup (许多)"
+ },
+ "率": {
+  "py": "shuài"
  }
 }
