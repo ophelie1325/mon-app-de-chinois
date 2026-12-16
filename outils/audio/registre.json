@@ -1060,6 +1060,11 @@
    "texte": "师傅",
    "voix": "cmn-CN-Chirp3-HD-Kore",
    "lu": "师父"
+  },
+  "e1e3b126a752c486": {
+   "texte": "挣得不多。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "正得不多。"
   }
  },
  "a_ecouter": {
@@ -1396,5 +1401,5 @@
    "voix": "cmn-CN-Chirp3-HD-Kore"
   }
  },
- "chirp_car_mois": 1499
+ "chirp_car_mois": 1522
 }
