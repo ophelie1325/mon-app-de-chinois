@@ -158,6 +158,14 @@ def ecart(a, b):
             p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (x != y))
     return d[-1] / len(a)
 
+def sans_ajout(texte, lu):
+    """Faux si la voix a dit autre chose en plus (Gemini lit parfois la consigne de style à voix haute)."""
+    return len(norm(lu).replace(norm(texte), '')) <= 3
+
+def trop_long(texte, wav):
+    """Vrai si la voix a dit la phrase deux fois (Whisper, lui, peut répéter à tort : on mesure la durée)."""
+    return duree(wav) > 0.33 * len(norm(texte)) + 2
+
 def verifier(texte, wav):
     m = whisper()
     if m is None:
@@ -172,16 +180,31 @@ def verifier(texte, wav):
     # Whisper répète parfois une phrase, ou invente sur une réplique très
     # courte : la prise est bonne si le texte attendu s’y trouve en entier.
     if norm(texte) and norm(texte) in norm(t):
-        return True, t
+        return sans_ajout(texte, t), t
     # Un mot isolé d’un ou deux caractères n’a aucun contexte : Whisper écrit
     # un homophone (姓 → 信, 名 → 鸣). On compare alors la prononciation, sans
     # les tons et sans les paires que Whisper confond seul (n/ng, s/sh…).
     if len(norm(texte)) <= 2 and _py_proche(norm(texte), norm(t)):
         return True, t
+    # Mot isolé écrit en lettres latines (口 → « call », 姑姑 → « Google ») : rien à comparer, on garde.
+    if len(norm(texte)) <= 2 and not norm(t) and re.search('[A-Za-z]', t) and duree(wav) < 2:
+        return True, t
     e = ecart(texte, t)
     # Les interjections (啊, 嗯, 哦, 欸…) sont souvent omises par Whisper : tolérance d’un caractère.
     tol = CFG['verif']['ecart_max'] + 1.0 / max(4, len(norm(texte)))
-    return e <= tol, t
+    if e <= tol:
+        return True, t
+    # Phrase entière écrite avec des homophones (姥姥 → 牢牢, 磨蹭 → 摩撑) : on
+    # compare les syllabes sans les tons, sans tolérance de plus.
+    x, y = _py_lache(norm(texte)), _py_lache(norm(t))
+    if len(x) >= 3 and abs(len(x) - len(y)) <= 1:
+        d = list(range(len(y) + 1))
+        for i, m1 in enumerate(x, 1):
+            q, d[0] = d[0], i
+            for j, m2 in enumerate(y, 1):
+                q, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, q + (m1 != m2))
+        return d[-1] / len(x) <= CFG['verif']['ecart_max'], t
+    return False, t
 
 # --- Une prise, gardée par empreinte --------------------------------------
 def prise(texte, voix, style, moteur='gemini'):
@@ -189,7 +212,10 @@ def prise(texte, voix, style, moteur='gemini'):
     cle = h(VOIX['model'] if moteur == 'gemini' else 'chirp3hd', voix, texte, style)
     f = PRISES / (cle + '.wav')
     if f.exists():
-        return f
+        lu = REG['prises'].get(cle, {}).get('lu') or ''
+        if (norm(texte) not in norm(lu) or sans_ajout(texte, lu)) and not (norm(lu).count(norm(texte)) > 1 and trop_long(texte, f)):
+            return f
+        f.unlink()  # prise acceptée à tort avant le 16 décembre : on la refait
     if time.time() - DEBUT > CFG.get('duree_max_min', 45) * 60:  # on garde ce qui est fait, la suite au prochain lancement
         RAPPORT['reste'] = 'temps dépassé : reprise au prochain lancement'
         return None
@@ -223,6 +249,8 @@ def prise(texte, voix, style, moteur='gemini'):
         else:
             REG['chirp_car_mois'] = REG.get('chirp_car_mois', 0) + len(texte)
         bon, lu = verifier(texte, tmp)
+        if bon and norm(texte) and norm(lu).count(norm(texte)) > 1 and trop_long(texte, tmp):
+            bon = False
         if bon or cle in CFG.get('acceptees', {}):
             tmp.replace(f)
             REG['prises'][cle] = {'texte': texte, 'voix': voix, 'lu': lu}
