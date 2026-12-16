@@ -1,5 +1,5 @@
 {
- "depense_usd": 0.11864,
+ "depense_usd": 0.12434,
  "prises": {
   "b610b0d17fffae40": {
    "texte": "大家好！我姓王，是你们的汉语老师。请问，你叫什么名字？",
@@ -64,7 +64,7 @@
   "e72339385f3aed07": {
    "texte": "嗯，就是我的好朋友！他叫大卫，也是法国人。他今天没来。",
    "voix": "Puck",
-   "lu": "嗯 就是我的好朋友 他叫大卫也是法国人 他今天没来 嗯 就是我的好朋友 他叫大卫也是法国人 他今天没来"
+   "lu": "嗯,这是我的好朋友,他叫大卫也是法国人,他今天没来。"
   },
   "746efffe45a155b5": {
    "texte": "里昂的。",
@@ -2654,7 +2654,7 @@
   "57b463c959e4c9da": {
    "texte": "那这个女的呢？也是你阿姨？",
    "voix": "Charon",
-   "lu": "普通话是普通话的语言。就像这种语言。老王?一位优秀的中国人,45岁。一位优秀的工作人员。很软和、很自然。一位普通人说话,并没有动静。没有笑话、声音、声音都没有语言。很自然,很清楚地学习。那这个女的呢?也是你阿姨。"
+   "lu": "哎,那这个女的呢,也是你阿姨啊。"
   },
   "fe65fc4cadb41a00": {
    "texte": "不是，她是我姑姑，我爸爸的妹妹。这个小孩儿是她女儿，八岁了。",
@@ -4345,6 +4345,76 @@
    "texte": "看到你的朋友圈了！那天都有谁啊？",
    "voix": "cmn-CN-Chirp3-HD-Kore",
    "lu": "看到你的朋友圈了?那天都有谁啊?"
+  },
+  "9bafd1c8783f2aed": {
+   "texte": "欸，她怎么还没出来？太磨蹭了吧！",
+   "voix": "Orus",
+   "lu": "他怎么还没出来?太摩蹭了吧?"
+  },
+  "8e4b4e89aca4441e": {
+   "texte": "不",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "po"
+  },
+  "32b46cd6e9154c7b": {
+   "texte": "矮",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "i"
+  },
+  "4c52028097828330": {
+   "texte": "瘦",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "Shall"
+  },
+  "b5072221cc7778a2": {
+   "texte": "黑色",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "face up"
+  },
+  "ba6264b5255c9796": {
+   "texte": "他是我大学同学！我们二十多年没见了。",
+   "voix": "Charon",
+   "lu": "他是我大学同学,我们二十多年没见了。"
+  },
+  "164c5f6be83fc295": {
+   "texte": "妈妈",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "妈妈"
+  },
+  "f5db457eb93a8114": {
+   "texte": "口",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "Call."
+  },
+  "8993602f041c2aa9": {
+   "texte": "姑姑",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "Google"
+  },
+  "bbb626124a822bac": {
+   "texte": "你姥姥姥爷也去了吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你牢牢老爷也去了吗?"
+  },
+  "1ef4132b5da3f17d": {
+   "texte": "最的好看",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "罪得好看。"
+  },
+  "cbeba11076de3258": {
+   "texte": "我姥姥",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我牢牢。"
+  },
+  "10bd29a4f218df26": {
+   "texte": "我阿姨",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我阿姨"
+  },
+  "78c5d5b080ba86b0": {
+   "texte": "拉家常",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "辣加肠"
   }
  },
  "a_ecouter": {
@@ -4745,5 +4815,5 @@
    "voix": "cmn-CN-Chirp3-HD-Kore"
   }
  },
- "chirp_car_mois": 7088
+ "chirp_car_mois": 7154
 }
