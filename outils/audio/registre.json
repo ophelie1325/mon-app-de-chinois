@@ -1,5 +1,5 @@
 {
- "depense_usd": 0.05621,
+ "depense_usd": 0.11864,
  "prises": {
   "b610b0d17fffae40": {
    "texte": "大家好！我姓王，是你们的汉语老师。请问，你叫什么名字？",
@@ -1065,6 +1065,3286 @@
    "texte": "挣得不多。",
    "voix": "cmn-CN-Chirp3-HD-Kore",
    "lu": "正得不多。"
+  },
+  "751363c6fcefcd9d": {
+   "texte": "喂，大伟，你到车站了吗？",
+   "voix": "Aoede",
+   "lu": "喂,大伟,你到车站了吗?"
+  },
+  "c146f3f1e2d6772f": {
+   "texte": "到了到了。这儿人太多了！你朋友长什么样？",
+   "voix": "Orus",
+   "lu": "到了到了 这儿人太多了 你朋友长什么样儿"
+  },
+  "126dc3479908cee5": {
+   "texte": "她是法国人，个子很高，很瘦，长头发。",
+   "voix": "Aoede",
+   "lu": "他是法国人,个子很高,很瘦,长头发。"
+  },
+  "687e94035eaa4172": {
+   "texte": "什么颜色的头发？",
+   "voix": "Orus",
+   "lu": "什么颜色的头发?"
+  },
+  "aaf770c5d0985286": {
+   "texte": "金色的，眼睛是蓝色的，还戴眼镜。",
+   "voix": "Aoede",
+   "lu": "金色的,眼睛是蓝色的,还带眼镜。"
+  },
+  "ddce104a6f53fd49": {
+   "texte": "喂？你说得太快了，再说一次！",
+   "voix": "Orus",
+   "lu": "喂,你说的太快了,再说一次。"
+  },
+  "e3951ab4e32550c3": {
+   "texte": "金——色——的——头发！蓝——眼睛！",
+   "voix": "Aoede",
+   "lu": "金色的头发 蓝眼睛"
+  },
+  "8272c4c21b6d62b1": {
+   "texte": "好好好。那边有一个金头发的，但是她很矮，也不年轻了……",
+   "voix": "Orus",
+   "lu": "好好好,那边有一个金头发的,但是它很矮,也不年轻了。"
+  },
+  "60be8ba42bd98149": {
+   "texte": "哈哈，不是她！我朋友很年轻，二十多岁。",
+   "voix": "Aoede",
+   "lu": "不是他,我朋友很年轻,二十多岁。"
+  },
+  "de8fdaa357335d9d": {
+   "texte": "她走得很慢，她的包很大！",
+   "voix": "Aoede",
+   "lu": "走得很慢,他的包很大。"
+  },
+  "ae15d7e1fbaa2a5f": {
+   "texte": "哦，我看见她了！大高个儿，金头发，蓝眼睛，戴眼镜……",
+   "voix": "Orus",
+   "lu": "哦,我看见他了,大高个,金头发,蓝眼睛戴眼镜。"
+  },
+  "5bf0d996ec9f590f": {
+   "texte": "对对对，就是她！她叫玛丽。",
+   "voix": "Aoede",
+   "lu": "对对对 就是它 它叫玛丽"
+  },
+  "c42adb5bf2c9bd21": {
+   "texte": "欸，美女！你是玛丽吗？",
+   "voix": "Orus",
+   "lu": "哎,美女,你是玛丽吗?"
+  },
+  "e78f4836d10c53be": {
+   "texte": "是啊！你是……？",
+   "voix": "Leda",
+   "lu": "是啊,你是……"
+  },
+  "b9797c0dd5925771": {
+   "texte": "我是大伟，小周的朋友。你中文说得真好！",
+   "voix": "Orus",
+   "lu": "我是大伟 小舟的朋友 你中文说的真好。"
+  },
+  "460b2fa5cd651e08": {
+   "texte": "哪里哪里！",
+   "voix": "Leda",
+   "lu": "哪里哪里"
+  },
+  "ab2eda00fd14b165": {
+   "texte": "她的包很大。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的包很大。"
+  },
+  "21ae7d0cf73ad2e6": {
+   "texte": "小",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "小"
+  },
+  "2f22348b710c8252": {
+   "texte": "少",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "少"
+  },
+  "78e7a196e11b1f84": {
+   "texte": "多",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "多"
+  },
+  "16531496f62b1deb": {
+   "texte": "你的手机是新的吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你的手机是新的吗?"
+  },
+  "7904c153319c828f": {
+   "texte": "她是漂亮。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它是漂亮。"
+  },
+  "2110c6047c883a1b": {
+   "texte": "她很漂亮。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很漂亮。"
+  },
+  "c104368708fbe226": {
+   "texte": "她有漂亮。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他有漂亮。"
+  },
+  "0cce3060a548af6d": {
+   "texte": "很好听！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "很好听。"
+  },
+  "e8a1288149c686a5": {
+   "texte": "很好看！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "很好看。"
+  },
+  "5fceab9e25315282": {
+   "texte": "很好吃！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "很好吃!"
+  },
+  "ee0667b1e549e73d": {
+   "texte": "这个电影很好看。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这个电影很好看。"
+  },
+  "06e2f5776e933dcf": {
+   "texte": "他今天非常高兴。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他今天非常高兴。"
+  },
+  "95f25adc41c72716": {
+   "texte": "的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "的"
+  },
+  "691976c09ef6b6c5": {
+   "texte": "吗",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "嘛!"
+  },
+  "b64487615c9aa75b": {
+   "texte": "不很大",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "不很大。"
+  },
+  "fd0a4c1ef5a96b6c": {
+   "texte": "没大",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "没答!"
+  },
+  "c25b28e95a981ea1": {
+   "texte": "你的家真漂亮！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你的家真漂亮。"
+  },
+  "2bef07f311fc7e39": {
+   "texte": "漂亮的照片",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "漂亮的照片。"
+  },
+  "2cf5a7b25f16bd3a": {
+   "texte": "照片漂亮",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "照片漂亮。"
+  },
+  "260189b93e2c4bd4": {
+   "texte": "漂亮是照片",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "漂亮是照片。"
+  },
+  "1353ee1811c5b613": {
+   "texte": "没",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "妹"
+  },
+  "9720305531711d43": {
+   "texte": "很",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "很"
+  },
+  "2501ab7370ae6df3": {
+   "texte": "她不戴眼镜。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他不戴眼镜。"
+  },
+  "3c65f216654b215b": {
+   "texte": "她头发不长。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他头发不长。"
+  },
+  "5200515888ba5f5a": {
+   "texte": "她不年轻。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他不年轻。"
+  },
+  "f36216b036018cd3": {
+   "texte": "她的头发是黑色的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它的头发是黑色的。"
+  },
+  "1b8bffb6b220f745": {
+   "texte": "她的头发很短。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的头发很短。"
+  },
+  "fe6733f72700ed66": {
+   "texte": "她的眼睛是绿色的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的眼睛是绿色的。"
+  },
+  "2e10d92ba101d41f": {
+   "texte": "她的眼睛是咖啡色的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它的眼睛是咖啡色的。"
+  },
+  "55415d246527d052": {
+   "texte": "她是长头发，不戴眼镜。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他是长头发,不戴眼镜。"
+  },
+  "bbd480de7ce73952": {
+   "texte": "她个子很高，很瘦，长头发。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他个子很高,很瘦长头发。"
+  },
+  "1206e78f3eb58c6b": {
+   "texte": "什么颜色的头发？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "什么颜色的头发?"
+  },
+  "814dd7b9606fa4a0": {
+   "texte": "眼睛是蓝色的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "眼睛是蓝色的。"
+  },
+  "69abbc54140a6b4d": {
+   "texte": "那边有一个金头发的，但是她很矮。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "那边有一个金头发的,但是,他很矮。"
+  },
+  "cb2cc0cbd4cbf283": {
+   "texte": "他个子不高，有点儿胖。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他个子不高,有点胖。"
+  },
+  "72ed9e29f0ddab15": {
+   "texte": "她的头发是什么颜色的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它的头发是什么颜色的?"
+  },
+  "4800d3c9699ab751": {
+   "texte": "我妈妈是短头发。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈妈是短头发。"
+  },
+  "5d0532fe209e290f": {
+   "texte": "他头发很短",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他头发很短。"
+  },
+  "fc8896109942802f": {
+   "texte": "她个子很矮",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他个子很爱。"
+  },
+  "2043179e5adb87c9": {
+   "texte": "她的眼睛是绿色的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的眼睛是绿色的。"
+  },
+  "be294eb506565a75": {
+   "texte": "我爸爸有点儿胖",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我爸爸有点胖。"
+  },
+  "8f97100ee0dffc3a": {
+   "texte": "他的头发是什么颜色的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它的头发是什么颜色的。"
+  },
+  "94149d82ee13f9ad": {
+   "texte": "她戴眼镜",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他戴眼镜。"
+  },
+  "eb1765d7c09e9c94": {
+   "texte": "他不高也不矮",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他不高也不矮。"
+  },
+  "1408a13a76465434": {
+   "texte": "他的头发是黑色的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它的头发是黑色的。"
+  },
+  "34369f1ccce32db3": {
+   "texte": "我的老师很年轻",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我的老师很年轻。"
+  },
+  "cc56d0bda1b09919": {
+   "texte": "那个金头发的人是谁",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "那个金头发的人是谁?"
+  },
+  "cb6e43b1acbf9aba": {
+   "texte": "他个子很高。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他个子很高。"
+  },
+  "92e414563306dfbf": {
+   "texte": "他个子是高。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他个子是高。"
+  },
+  "eb7b0ff8c9840ecc": {
+   "texte": "他是个子高的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它是个子高的。"
+  },
+  "f7d5e9f27121be1d": {
+   "texte": "她有头发短。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他有头发短。"
+  },
+  "f98c0ae6bbda6b43": {
+   "texte": "她头发很短。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他头发很短。"
+  },
+  "f33be50b04cbb412": {
+   "texte": "她的头发是短。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它的头发是短。"
+  },
+  "dabd1696e3805f15": {
+   "texte": "他的眼睛很蓝色。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的眼睛很蓝色。"
+  },
+  "5951d1a828366e60": {
+   "texte": "他的眼睛有蓝色。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它的眼睛有蓝色。"
+  },
+  "cf3c1fefa19dc3c8": {
+   "texte": "他的眼睛是蓝色的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它的眼睛是蓝色的。"
+  },
+  "a4f740b4164c7f70": {
+   "texte": "她不是老。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他不是老。"
+  },
+  "37d1e1e4f4dfa7ca": {
+   "texte": "她不老。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "趴,不老。"
+  },
+  "50b5bf5315732f77": {
+   "texte": "他个子很矮。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他个子很爱。"
+  },
+  "1775212fa050b2b4": {
+   "texte": "他个子很短。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它个子很短。"
+  },
+  "62c298956b1d3a9e": {
+   "texte": "他个子很少。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他个子很少。"
+  },
+  "c94f0714d089e0bd": {
+   "texte": "她穿眼镜。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他穿眼镜。"
+  },
+  "21677ea48fe7f373": {
+   "texte": "她有戴眼镜。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他有戴眼镜。"
+  },
+  "e465adbdccdb5923": {
+   "texte": "她戴眼镜。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他戴眼镜。"
+  },
+  "8e0057dcc76c371f": {
+   "texte": "我找一个黑头发的人。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我找一个黑头发的人。"
+  },
+  "6df548f41d706313": {
+   "texte": "我找一个人黑头发。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我找一个人,黑头发。"
+  },
+  "4b53cff2f3886612": {
+   "texte": "我找一个人有黑头发的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我找一个人有黑头发的。"
+  },
+  "4a833184333b9e23": {
+   "texte": "她的头发不是长的很。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的头发不是长得很。"
+  },
+  "84bcfb262bc1f06b": {
+   "texte": "她的头发不长。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的头发不长。"
+  },
+  "e6ce9d2962ff7d06": {
+   "texte": "她没有头发长。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他没有头发长。"
+  },
+  "ca4246aa50edde76": {
+   "texte": "我朋友很胖。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我朋友很胖。"
+  },
+  "e986e3d93fcb903c": {
+   "texte": "那个老师很老。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "那个老师很老。"
+  },
+  "5f4227a76b077fdd": {
+   "texte": "我的眼睛是绿色的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我的眼睛是绿色的。"
+  },
+  "f90337f3c2582b85": {
+   "texte": "她很高，是黑头发。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很高,是黑头发。"
+  },
+  "3b86460cfecf69f8": {
+   "texte": "他的头发是什么颜色的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的头发是什么颜色的。"
+  },
+  "f468101e51cbe08a": {
+   "texte": "她头发长不长？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他头发长不长。"
+  },
+  "8b4443ab66e22ff1": {
+   "texte": "他戴不戴眼镜？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他戴不戴眼镜?"
+  },
+  "e67115184ef23e68": {
+   "texte": "她的眼睛是什么颜色的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它的眼睛是什么颜色的?"
+  },
+  "30fa9ec9bef01410": {
+   "texte": "他长什么样？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "太长什么样?"
+  },
+  "f011aafc6e5d23dd": {
+   "texte": "他的头发是金色的，眼睛是蓝色的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的头发是金色的,眼睛是蓝色的。"
+  },
+  "06be7c7f14010972": {
+   "texte": "她是长头发，黑色的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它是长头发、黑色的。"
+  },
+  "6a2879783370d6f5": {
+   "texte": "他老了，头发很短，还戴眼镜。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "拍老了,头发很短,还戴眼镜。"
+  },
+  "b837e48698c28063": {
+   "texte": "她戴眼镜，眼睛是绿色的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它戴眼睛,眼睛是绿色的。"
+  },
+  "ce50dd569be8e892": {
+   "texte": "他有点儿胖，六十多岁。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他有点胖,60多岁。"
+  },
+  "a72bc71edf0f5317": {
+   "texte": "她很瘦，头发很长。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很瘦,头发很长。"
+  },
+  "52576d53db6dc7d7": {
+   "texte": "她的头发很短，是咖啡色的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它的头发很短,是咖啡色的。"
+  },
+  "486d5a16441ad960": {
+   "texte": "他很年轻，是短头发，不戴眼镜。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很年轻,是短头发,不戴眼镜。"
+  },
+  "ef075273b095b549": {
+   "texte": "她四十多岁，是短头发。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他40多岁,是短头发。"
+  },
+  "fd540bfe35d82693": {
+   "texte": "她不戴眼镜，头发是黑色的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他不戴眼镜,头发是黑色的。"
+  },
+  "d2bd343514b2a1dc": {
+   "texte": "他不年轻了，也不瘦。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他不年轻了,也不瘦。"
+  },
+  "ccd975744277989f": {
+   "texte": "他的眼睛不是黑色的，也不是绿色的，是蓝色的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的眼睛不是黑色的,也不是绿色的,是蓝色的。"
+  },
+  "be2bef3a3fda9c09": {
+   "texte": "个子",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "各自。"
+  },
+  "4aca606c12dba937": {
+   "texte": "头发",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "头发"
+  },
+  "00be71084349160d": {
+   "texte": "眼睛",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "眼睛"
+  },
+  "00ae6a3c456bcdd1": {
+   "texte": "眼镜",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "眼镜"
+  },
+  "6e128effa9917cb0": {
+   "texte": "戴",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "带"
+  },
+  "7db81d7db3989ccc": {
+   "texte": "长",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "长"
+  },
+  "01e7a7b6c9343ad8": {
+   "texte": "年轻",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "年轻"
+  },
+  "05faaa0be6b7e4d2": {
+   "texte": "磨蹭",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "摩蹭"
+  },
+  "f69e688f43dabfb8": {
+   "texte": "颜色",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "颜色"
+  },
+  "a77c4879586b0f4d": {
+   "texte": "金色",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "金色"
+  },
+  "4ce04266ce53764b": {
+   "texte": "蓝色",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "蓝色"
+  },
+  "6633aedb7acf9b5f": {
+   "texte": "车站",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "车站"
+  },
+  "55f89185fd4aa934": {
+   "texte": "美女",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "美女"
+  },
+  "83b33ac81dbcec60": {
+   "texte": "大高个儿",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "大高个儿"
+  },
+  "b1330ce495bdf084": {
+   "texte": "看见",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "看见!"
+  },
+  "a0e08654e3e64f69": {
+   "texte": "出来",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "出来!"
+  },
+  "24053d5cf23fffd5": {
+   "texte": "包",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "包"
+  },
+  "8b2833928e1828ea": {
+   "texte": "那边",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "那边"
+  },
+  "2333cac2212638fe": {
+   "texte": "短",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "断。"
+  },
+  "6b1760ed89ba05ff": {
+   "texte": "胖",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "胖!"
+  },
+  "f5459cf924e59f84": {
+   "texte": "老",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "老"
+  },
+  "11e381f4ad0f7cde": {
+   "texte": "棕色",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "棕色"
+  },
+  "41f6df1581dbd70c": {
+   "texte": "帅哥",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "帅哥"
+  },
+  "b7974628470c5262": {
+   "texte": "很瘦",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "很瘦。"
+  },
+  "edae559eb9688126": {
+   "texte": "很矮",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "很矮"
+  },
+  "f91e0b60b028e36c": {
+   "texte": "长头发",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "长头发"
+  },
+  "b2eec3de2893f7ef": {
+   "texte": "绿色",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "绿色"
+  },
+  "93db9ccb042cedd9": {
+   "texte": "咖啡色",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "咖啡色"
+  },
+  "76fc4a713e1edfdb": {
+   "texte": "有点儿胖",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "有点儿胖。"
+  },
+  "27a904bfb45db7b8": {
+   "texte": "坏了",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "坏了。"
+  },
+  "9990992edbcaa0fa": {
+   "texte": "刘老师很年轻，教得非常好！她说得很慢，我都能听懂。她汉字也写得很漂亮。现在我汉语说得好多了。刘老师，牛！刘老师人很好，课也很有意思。但是她经常来得很晚，一次课两个小时，时间也太长了。我不想再上她的课了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "刘老师很年轻,叫得非常好。他说得很慢,我都能听懂。他汉字也写得很漂亮。现在我汉语说得好多了。刘老师,牛,刘老师人很好,课也很有意思。但是,他经常来得很晚,一次课两个小时,时间也太长了。我不想再上他的课了。"
+  },
+  "5fe60e91101a682b": {
+   "texte": "张老师教得很好。他说话说得不快，也不说英语，只说中文，但是我都懂！厉害了！张老师人不坏，课也很便宜。但是他教得不太好：他说得太快了，还不写汉字，所以我学得很慢。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "张老师教得很好。他说话说得不快,也不说英语,只说中文,但是我都懂。厉害了,张老师人不坏。课也很便宜,但是他教得不太好。他说得太快了,还不写汉字,所以我学得很慢。"
+  },
+  "268f753ea2199278": {
+   "texte": "她说得很慢。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的很慢。"
+  },
+  "0c81d3d75be7eab9": {
+   "texte": "她汉字也写得很漂亮。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他汉字也写得很漂亮。"
+  },
+  "88666b89abf7cb32": {
+   "texte": "他说话说得不快，也不说英语。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说话说得不快,也不说英语。"
+  },
+  "31f2e9db7729c764": {
+   "texte": "他说得太快了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的太快了。"
+  },
+  "7809da80e5b45a4c": {
+   "texte": "她唱歌唱得很好听。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他唱歌唱得很好听。"
+  },
+  "3e148fce94606ce2": {
+   "texte": "他跑得不快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他跑得不快。"
+  },
+  "581537b6fb2966e2": {
+   "texte": "你的家教教得怎么样？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你的家教 教得怎么样?"
+  },
+  "ecf47c54a36a1aad": {
+   "texte": "他说得快不快？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的快不快。"
+  },
+  "e822a5065acb7ec8": {
+   "texte": "他很慢。（走）",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很慢,走。"
+  },
+  "2c936bfb6421f060": {
+   "texte": "他走得很慢",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他走得很慢。"
+  },
+  "a32f82b22100d74a": {
+   "texte": "她很快。（跑）",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很快,跑。"
+  },
+  "6b23d436cc72f6b6": {
+   "texte": "她跑得很快",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他跑得很快。"
+  },
+  "7c79247ac0ac6a44": {
+   "texte": "他很晚。（来）",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很晚。来!"
+  },
+  "abf75692de1a1f39": {
+   "texte": "他来得很晚",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他来得很晚。"
+  },
+  "f5515357cbaa5597": {
+   "texte": "我的家教很好。（教）",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我的家教很好, 教。"
+  },
+  "83226bb96e9d0f0d": {
+   "texte": "我的家教教得很好",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我的家教教得很好。"
+  },
+  "f065b60ba3675517": {
+   "texte": "你太快了！（说）",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你太快了!说。"
+  },
+  "998c7e8fc0a39e50": {
+   "texte": "你说得太快了",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你说的太快了。"
+  },
+  "3e43e39c0b55a365": {
+   "texte": "她很好。（说汉语）",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很好,说汉语。"
+  },
+  "390018513ab02049": {
+   "texte": "她汉语说得很好",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他汉语说的很好。"
+  },
+  "f18984e0adbb5bad": {
+   "texte": "他很漂亮。（写汉字）",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它很漂亮, 写汉字。"
+  },
+  "489514626b069c74": {
+   "texte": "他汉字写得很漂亮",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他汉字写得很漂亮。"
+  },
+  "b2919e2e90e2354f": {
+   "texte": "我妈妈很好。（做饭）",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈妈很好,做饭。"
+  },
+  "39ac661ba12613ec": {
+   "texte": "我妈妈做饭做得很好",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈妈做饭做得很好。"
+  },
+  "34653be0146f52c5": {
+   "texte": "他太快了。（开车）",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他太快了。开车。"
+  },
+  "b57c43bfecc1009d": {
+   "texte": "他开车开得太快了",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他开车开得太快了。"
+  },
+  "23afa36974f00258": {
+   "texte": "她很好听。（唱歌）",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很好听,唱歌。"
+  },
+  "cfde4dd7d15785f4": {
+   "texte": "她唱歌唱得很好听",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他唱歌唱得很好听。"
+  },
+  "bd7dabb609044c25": {
+   "texte": "他说得很快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的很快。"
+  },
+  "943b81c7cd1743a1": {
+   "texte": "她写得很好。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他写的很好。"
+  },
+  "34052d857c959169": {
+   "texte": "我走得很慢。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我走得很慢。"
+  },
+  "5fd1647207f7dae1": {
+   "texte": "你来得很晚。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你来得很晚。"
+  },
+  "6f04e1f261c00bdb": {
+   "texte": "他汉字写得很漂亮。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他汉字写得很漂亮。"
+  },
+  "93bd3514b3dc26ab": {
+   "texte": "他教得非常好！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他叫的非常好。"
+  },
+  "05d5b6474b1416be": {
+   "texte": "他教什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他叫什么?"
+  },
+  "0cd6769c0d3c820c": {
+   "texte": "他教得怎么样？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他教的怎么样?"
+  },
+  "3e46e2be98c10180": {
+   "texte": "他怎么教？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他怎么教?"
+  },
+  "13683b2c9bff1cb4": {
+   "texte": "她说得不快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的不快。"
+  },
+  "c46f8315e0a96d9f": {
+   "texte": "她说得快不快？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的快不快。"
+  },
+  "7a05a99ea248ecd1": {
+   "texte": "她说不说汉语？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说不说汉语。"
+  },
+  "f207f28a548ae05f": {
+   "texte": "她快说什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他快说什么?"
+  },
+  "0c384f2f02c233c1": {
+   "texte": "他做饭做得很好吃。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他做饭做得很好吃。"
+  },
+  "e852bf2d9ad82240": {
+   "texte": "你朋友会做饭吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你朋友会做饭吗?"
+  },
+  "67064dad7406db23": {
+   "texte": "你朋友做什么饭？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你朋友做什么饭?"
+  },
+  "68e672b49c3bc7d1": {
+   "texte": "你朋友做饭做得怎么样？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你朋友做饭做的怎么样?"
+  },
+  "a325c3c850249f6b": {
+   "texte": "他经常来得很晚。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他经常来得很晚。"
+  },
+  "0696d0f421e08e00": {
+   "texte": "他来得晚不晚？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他来得晚不晚。"
+  },
+  "d16f7c66708dd215": {
+   "texte": "他什么时候来？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他什么时候来?"
+  },
+  "0294f21dc701b55c": {
+   "texte": "他今天来不来？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "怕今天来不来。"
+  },
+  "1367f9363036feb3": {
+   "texte": "我写得不太好。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我写的不太好。"
+  },
+  "b6889e36c92cff39": {
+   "texte": "你写什么汉字？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你写什么汉字?"
+  },
+  "5dbb14f91668f27f": {
+   "texte": "你汉字写得怎么样？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你汉字写的怎么样?"
+  },
+  "07c23df13ee7dde6": {
+   "texte": "你会写汉字吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你会写汉字吗?"
+  },
+  "b0e80589f3315990": {
+   "texte": "他说得汉语很好。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的汉语很好。"
+  },
+  "5a2dcf7c379e2850": {
+   "texte": "他说汉语很好得。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说,汉语很好的。"
+  },
+  "831127b55009d184": {
+   "texte": "他汉语说得很好。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他汉语说的很好。"
+  },
+  "55c893f572b2f54d": {
+   "texte": "她不走得快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它不走得快。"
+  },
+  "39b5201283f2990c": {
+   "texte": "她走得不快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他走得不快。"
+  },
+  "2ed5ccd47efa7db5": {
+   "texte": "她走不得快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他走不得快。"
+  },
+  "24c984b987ad197b": {
+   "texte": "他开车开得很慢。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他开车开得很慢。"
+  },
+  "cda2d11045aafbb0": {
+   "texte": "他开得车很慢。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它开的车很慢。"
+  },
+  "e27f96f8341dec8e": {
+   "texte": "他开车很慢得。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他开车很曼德。"
+  },
+  "8f13948b55fe9cda": {
+   "texte": "你写得很小了！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你写的很小了。"
+  },
+  "c238eb6d859d8ed5": {
+   "texte": "你太写得小了！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你太写的小了。"
+  },
+  "4ca458232ecb4fed": {
+   "texte": "你写得太小了！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你写的太小了。"
+  },
+  "7c91f806b8aabe88": {
+   "texte": "她做饭得好吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他做饭的好吗?"
+  },
+  "c518c1ed4375da09": {
+   "texte": "她做饭做得好吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他做饭做得好吗?"
+  },
+  "418788dcaa1e207d": {
+   "texte": "她好做饭吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他好做饭吗?"
+  },
+  "05a9d6d392eec6ad": {
+   "texte": "他学得很快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他学的很快。"
+  },
+  "4dfdc80beb51c7b6": {
+   "texte": "他很快学得。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很快学得。"
+  },
+  "20ee96d1c05abbcc": {
+   "texte": "他学很快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他学很快。"
+  },
+  "1105231003ae3f45": {
+   "texte": "她一个小时走了两公里。她走得怎么样？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他一个小时走了两公里, 他走得怎么样?"
+  },
+  "39980533c160b1c4": {
+   "texte": "他说中文，中国人都能听懂。他中文说得怎么样？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说中文、中国人都能听懂,他中文说的怎么样。"
+  },
+  "a7f4ca3e01562dcc": {
+   "texte": "八点上课，他九点来了。他来得怎么样？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "8点上课,他9点来了。他来得怎么样?"
+  },
+  "486e146df0be832a": {
+   "texte": "她做的菜，大家都说好吃。她做饭做得怎么样？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他做的菜,大家都说好吃,他做饭做得怎么样。"
+  },
+  "d48b6261f39ba0fa": {
+   "texte": "老师说了三次，我都没听懂。他说得怎么样？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "老师说了三次,我都没听懂。他说的怎么样?"
+  },
+  "6d5a105ff544a6b4": {
+   "texte": "她说得很慢。她汉字也写得很漂亮。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的很慢,他汉字也写得很漂亮。"
+  },
+  "253a428193565769": {
+   "texte": "刘老师人很好，但是她经常来得很晚。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "刘老师人很好,但是他经常来的很晚。"
+  },
+  "7118a5b2120d98d6": {
+   "texte": "他说得太快了，还不写汉字，所以我学得很慢。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的太快了,还不写汉字, 所以,我学的很慢。"
+  },
+  "20ebcce75f935069": {
+   "texte": "他人很好，但是走得太慢了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他人很好, 但是走得太慢了。"
+  },
+  "674cda24b46626f3": {
+   "texte": "她很年轻，也很热情，但是经常来得很晚。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很年轻,也很热情, 但是经常来得很晚。"
+  },
+  "c922d84b8304b780": {
+   "texte": "但是",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "但是"
+  },
+  "2409d22822db721e": {
+   "texte": "也",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "耶?"
+  },
+  "f8280fb024e25493": {
+   "texte": "所以",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "所以"
+  },
+  "86fab7d063585633": {
+   "texte": "还",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "嗨!"
+  },
+  "78ab2a9d30c22040": {
+   "texte": "他很高还戴眼镜",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很高还戴眼镜。"
+  },
+  "731d1e30c29a33d6": {
+   "texte": "我妹妹也说得很快",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妹妹也说得很快。"
+  },
+  "784c750171ebe0c4": {
+   "texte": "她人很好但是她太忙了",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "泰人很好 但是他太忙了。"
+  },
+  "aa03736ee64461ff": {
+   "texte": "他来得很晚所以我们等他",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他来得很晚, 所以我们等他。"
+  },
+  "eb452a7c9eb04eb7": {
+   "texte": "她不老也不年轻",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他不老也不年轻。"
+  },
+  "f2d3ae4762ed6a0e": {
+   "texte": "他不写汉字还说得太快了",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他不写汉字还说得太快了。"
+  },
+  "39a7a6d14a70f222": {
+   "texte": "她很年轻。她很热情。她来得很晚。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很年轻,他很热情,他来得很晚。"
+  },
+  "bc2b434d2dddb48b": {
+   "texte": "她很年轻也很热情但是来得很晚",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他很年轻也很热情, 拜世来得很晚。"
+  },
+  "c6324b5a1c27a821": {
+   "texte": "他说得太快了。他不写汉字。我不懂。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的太快了。他不写汉字。我不懂。"
+  },
+  "c8573a6069d547b4": {
+   "texte": "他说得太快了还不写汉字所以我不懂",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的太快了还不写汉字, 所以我不懂。"
+  },
+  "3de4a76699c40e24": {
+   "texte": "她的包很大。她走得很慢。她很高兴。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "拍的包很大, 拍走得很慢,拍很高兴。"
+  },
+  "af1c01a341d2f408": {
+   "texte": "她的包很大所以走得很慢但是她很高兴",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的包很大,所以走得很慢,但是他很高兴。"
+  },
+  "dcf9ff69d6f8bb62": {
+   "texte": "课很有意思。课不贵。我很喜欢。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "科很有意思。科不贵。我很喜欢。"
+  },
+  "d365177baaa52b93": {
+   "texte": "课很有意思也不贵所以我很喜欢",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "课很有意思也不贵, 所以我很喜欢。"
+  },
+  "428f6f24c776e634": {
+   "texte": "我朋友是金头发。他戴眼镜。他不是法国人。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我朋友是金头发,他戴眼镜,他不是法国人。"
+  },
+  "febd6fa30a554dbf": {
+   "texte": "我朋友是金头发还戴眼镜但是他不是法国人",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我朋友是金头发还戴眼镜, 但是他不是法国人。"
+  },
+  "81ed09cc8ae29402": {
+   "texte": "刘老师教得很好。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "刘老师教得很好。"
+  },
+  "2bb66ba0d250cc07": {
+   "texte": "她说得太快了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的太快了。"
+  },
+  "319f4dc3cbe5c715": {
+   "texte": "我朋友会说英语。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我朋友会说英语。"
+  },
+  "4c7a9ec73bc4bea5": {
+   "texte": "他人挺好的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他人挺好的。"
+  },
+  "80eebdfd3f0e4af7": {
+   "texte": "他跑步跑得很快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他跑步跑得很快。"
+  },
+  "61796842ab0f8ad4": {
+   "texte": "我走得不快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我走得不快。"
+  },
+  "2300479071771c6a": {
+   "texte": "她不说得快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他不说得快。"
+  },
+  "257a6aa88fc4cbe3": {
+   "texte": "他跑很快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他跑很快。"
+  },
+  "0467892a81d01968": {
+   "texte": "你说得太快了！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你说的太快了。"
+  },
+  "59e626d0d54147e3": {
+   "texte": "她不说英语。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他不说英语。"
+  },
+  "6d22070e387af75a": {
+   "texte": "我写汉字得很漂亮。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我写汉字的很漂亮。"
+  },
+  "f2cc289bb38b1252": {
+   "texte": "我的家教教得很好，但是来得很晚。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我的家教教得很好, 但是来得很晚。"
+  },
+  "f5f6cd46abae14d2": {
+   "texte": "家教",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "加较"
+  },
+  "c31b6873a147d7b0": {
+   "texte": "慢",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "慢"
+  },
+  "038073d924073e63": {
+   "texte": "坏",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "坏"
+  },
+  "8cbf25565bf13cea": {
+   "texte": "时间",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "时间"
+  },
+  "3f23b44dade2968c": {
+   "texte": "快",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "快!"
+  },
+  "62137cf502b7747b": {
+   "texte": "便宜",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "便宜"
+  },
+  "271bc99c652f994c": {
+   "texte": "经常",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "经常"
+  },
+  "17e15b9abc600f4a": {
+   "texte": "牛",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "牛"
+  },
+  "45a13914ec6a6fd5": {
+   "texte": "块",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "快!"
+  },
+  "fc89d5d77015e107": {
+   "texte": "有意思",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "有意思"
+  },
+  "7cc9d9890aa88b49": {
+   "texte": "厉害",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "厉害!"
+  },
+  "019c44c1c5339f19": {
+   "texte": "汉字",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "汉字"
+  },
+  "64381b5d1fce3dc3": {
+   "texte": "我想找一个汉语家教",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我想找一个汉语家教。"
+  },
+  "49191035aa15e575": {
+   "texte": "你的家教年轻吗",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你的家教年轻吗?"
+  },
+  "dee9a65cbe45401e": {
+   "texte": "他人不坏但是说得太快了",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他人不坏,但是说得太快了。"
+  },
+  "3eb12ebf612ad15b": {
+   "texte": "她不胖也不瘦",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他不胖也不瘦。"
+  },
+  "27b67eb46a65d240": {
+   "texte": "他的家教戴眼镜",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的家教带眼镜。"
+  },
+  "ad333ea789427b1a": {
+   "texte": "我喜欢绿色也喜欢咖啡色",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我喜欢绿色,也喜欢咖啡色。"
+  },
+  "209fa9531c1d1136": {
+   "texte": "我的手机坏了",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我的手机坏了。"
+  },
+  "d47b07e3d8515c4a": {
+   "texte": "他的眼睛是咖啡色的不是黑色的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的眼睛是咖啡色的不是黑色的。"
+  },
+  "08b92b084e0ef659": {
+   "texte": "我弟弟很胖但是跑得很快",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我弟弟很胖, 但是跑得很快。"
+  },
+  "1670975d66b4fc63": {
+   "texte": "她的头发是金色的眼睛是绿色的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的头发是金色的眼睛,是绿色的。"
+  },
+  "8d097ed7057d26bc": {
+   "texte": "他人不坏就是有点儿磨蹭",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他人不坏就是有点磨蹭。"
+  },
+  "fcdc66af8f771766": {
+   "texte": "这儿的家教不贵",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这儿的家教不贵。"
+  },
+  "9ff680d5171fd61e": {
+   "texte": "她的头发是咖啡色的不是金色的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它的头发是咖啡色的不是金色的。"
+  },
+  "6d44c94fdfd59105": {
+   "texte": "我爸爸有点儿胖但是人不坏",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我爸爸有点胖,但是人不坏。"
+  },
+  "387c75e1aa8ce2d9": {
+   "texte": "你喜欢咖啡色还是黑色",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你喜欢咖啡色还是黑色?"
+  },
+  "3d538f5c70bff17a": {
+   "texte": "我的包是咖啡色的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我的包是咖啡色的。"
+  },
+  "b4a32032cf0b175a": {
+   "texte": "他不胖头发也不是金色的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "它不胖头发,也不是金色的。"
+  },
+  "badb4029aa076bbe": {
+   "texte": "他说得不快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的不快。"
+  },
+  "33b620062e57c2d9": {
+   "texte": "他的家教教得不太好。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的家教教得不太好。"
+  },
+  "00d507c5bbadf378": {
+   "texte": "他来得很晚。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他来得很晚。"
+  },
+  "4da8af740c496ea8": {
+   "texte": "我学得很慢，但是我很喜欢中文。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我学的很慢, 但是我很喜欢中文。"
+  },
+  "6bac6e1a2e39c28e": {
+   "texte": "她汉字写得真漂亮！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他汉字写得真漂亮。"
+  },
+  "0f279ba390436649": {
+   "texte": "这个家教人很好，课也很便宜。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这个家教人很好,课也很便宜。"
+  },
+  "683018f6fcfb5696": {
+   "texte": "他说得太快了，所以我没听懂。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他说的太快了,所以我没听懂。"
+  },
+  "b81ac71618087db3": {
+   "texte": "你跑得快不快？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你跑得快不快?"
+  },
+  "51ff2813410ce9f0": {
+   "texte": "她做饭做得很好吃，还做得很快。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他做饭做得很好吃,还做得很快。"
+  },
+  "89c7006cdfbf8bb0": {
+   "texte": "张老师人不坏，就是有点儿磨蹭。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "张老师人不坏,就是有点磨蹭。"
+  },
+  "24fe090908f06d45": {
+   "texte": "他中文说得牛！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他中文说的牛。"
+  },
+  "72eb2ece81573b66": {
+   "texte": "她走得不快，也不慢。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他走得不快,也不慢。"
+  },
+  "df440481ce8b4193": {
+   "texte": "他头发长不长？什么颜色的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他头发长不长,什么颜色的。"
+  },
+  "c2513005fa938575": {
+   "texte": "他多大了？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他多大了。"
+  },
+  "9e2125cf075016c5": {
+   "texte": "他在跑步。他跑得怎么样？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他在跑步, 他跑得怎么样?"
+  },
+  "820962aea835911c": {
+   "texte": "你呢？你做什么做得很好？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你呢?你做什么做得很好。"
+  },
+  "7c0ea766808ef7c5": {
+   "texte": "你的朋友长什么样？他做什么做得好，做什么做得不好？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你的朋友长什么样,他做什么做的好,做什么做的不好。"
+  },
+  "ad330c14a39dc382": {
+   "texte": "你好！你在找人吗？他长什么样？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你好! 你在找人吗? 他长什么样?"
+  },
+  "6d68579dd3db3217": {
+   "texte": "你的课上完了！老师教得怎么样？写一写吧！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你的课上完了?老师教得怎么样?写一写吧。"
+  },
+  "ac3a3111b8f7d4f4": {
+   "texte": "美玲，看什么呢？这么高兴！",
+   "voix": "Charon",
+   "lu": "美临 看什么呢?这么高兴。"
+  },
+  "6be348a4673748b5": {
+   "texte": "王哥，你看，我手机里的照片。这是去年八月的，我们全家都去我外婆家了。",
+   "voix": "Aoede",
+   "lu": "王哥,你看,我手机里的照片,这是去年8月的,我们全家都去我外婆家了。"
+  },
+  "d9d8673922476071": {
+   "texte": "你们全家？你家有几口人？",
+   "voix": "Charon",
+   "lu": "你们全家,你家有几口人。"
+  },
+  "8ca9f8a52214996b": {
+   "texte": "三口：我爸爸、我妈妈和我。",
+   "voix": "Aoede",
+   "lu": "三口人 我爸爸 我妈妈和我"
+  },
+  "e97abdb618d5a534": {
+   "texte": "哟，这儿人真多啊！这个戴眼镜的是你爷爷吧？",
+   "voix": "Charon",
+   "lu": "呦,这人真多啊,这个戴眼镜呢,是你爷爷吧。"
+  },
+  "d79c32399bf3dd90": {
+   "texte": "不是爷爷，是外公，我妈妈的爸爸。这个是外婆。",
+   "voix": "Aoede",
+   "lu": "不是爷爷,是外公,我妈妈的爸爸,这个是外婆。"
+  },
+  "e74757d2a8f029c3": {
+   "texte": "哦，你妈妈的爸爸妈妈。那这个高个子的男的呢？他是你什么人？",
+   "voix": "Charon",
+   "lu": "哦 你妈妈的爸爸妈妈 那这个高个子的男的呢 他是你什么人"
+  },
+  "70e75cf988962f1d": {
+   "texte": "他是我舅舅，我妈妈的弟弟。我妈妈在这儿，你看，短头发的这个。",
+   "voix": "Aoede",
+   "lu": "他是我舅舅,我妈妈的弟弟。我妈妈在这儿,你看,短头发的这个。"
+  },
+  "58fc0015bffeac22": {
+   "texte": "这个长头发的女的是你舅舅的妻子吧？",
+   "voix": "Charon",
+   "lu": "这个长头发的女的,是你舅舅的妻子吧。"
+  },
+  "669d4bf222a44257": {
+   "texte": "不是不是，她是我阿姨。",
+   "voix": "Aoede",
+   "lu": "不是不是,他是我阿姨。"
+  },
+  "e024a0585b6a3ca7": {
+   "texte": "哦，你妈妈的妹妹？",
+   "voix": "Charon",
+   "lu": "哦! 你妈妈的妹妹!"
+  },
+  "a7e24d37da3a4f22": {
+   "texte": "对。这个是她老公，宝宝的爸爸。",
+   "voix": "Aoede",
+   "lu": "对,这个是他老公宝宝的爸爸。"
+  },
+  "cc6c04f3c3aad97a": {
+   "texte": "宝宝这么小啊！是儿子还是女儿？",
+   "voix": "Charon",
+   "lu": "宝宝这么小啊,生儿子还是女儿。"
+  },
+  "8f2ebb4d7ccb562b": {
+   "texte": "儿子，今年两岁。你看，这是今年一月的照片，在我爷爷奶奶家。",
+   "voix": "Aoede",
+   "lu": "儿子今年两岁,你看这是今年1月的照片,在我爷爷奶奶家。"
+  },
+  "c182df29602927e4": {
+   "texte": "这次我知道了：这是你爸爸的爸爸妈妈，你爷爷奶奶，对吧？",
+   "voix": "Charon",
+   "lu": "这次我知道了,这是你爸爸的爸妈妈,你爷爷奶奶,对吧?"
+  },
+  "57d79badf484c14f": {
+   "texte": "对！这两个男的是我伯伯和我叔叔。伯伯是我爸爸的哥哥，叔叔是我爸爸的弟弟。",
+   "voix": "Aoede",
+   "lu": "对,这两个男的是我伯伯和我叔叔,伯伯是我爸爸的哥哥,叔叔是我爸爸的弟弟。"
+  },
+  "57b463c959e4c9da": {
+   "texte": "那这个女的呢？也是你阿姨？",
+   "voix": "Charon",
+   "lu": "普通话是普通话的语言。就像这种语言。老王?一位优秀的中国人,45岁。一位优秀的工作人员。很软和、很自然。一位普通人说话,并没有动静。没有笑话、声音、声音都没有语言。很自然,很清楚地学习。那这个女的呢?也是你阿姨。"
+  },
+  "fe65fc4cadb41a00": {
+   "texte": "不是，她是我姑姑，我爸爸的妹妹。这个小孩儿是她女儿，八岁了。",
+   "voix": "Aoede",
+   "lu": "不是,她是我姑姑,我爸爸的妹妹,这个小孩是她女儿,八岁了。"
+  },
+  "b2ebdbee0d460c0c": {
+   "texte": "欸，你叔叔……是不是叫李明？",
+   "voix": "Charon",
+   "lu": "哎,你叔叔,是不是叫李明?"
+  },
+  "ed8304b22420d2f4": {
+   "texte": "对啊！你认识他？",
+   "voix": "Aoede",
+   "lu": "对啊,你认识他。"
+  },
+  "2caefc0b79782c30": {
+   "texte": "真的吗？那下次我们一起吃饭吧！你也叫你老婆来！",
+   "voix": "Aoede",
+   "lu": "真的吗?那下次我们一起吃饭吧,你也叫你老婆来。"
+  },
+  "39bca67bdcf154eb": {
+   "texte": "好啊！我家那位也认识他。",
+   "voix": "Charon",
+   "lu": "好啊,我家那位也认识他。"
+  },
+  "2a710b5809b774a7": {
+   "texte": "我妈妈的儿子，八岁。我十岁。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈妈的儿子 8 岁。我 10 岁。"
+  },
+  "89f8c709106782a4": {
+   "texte": "哥哥",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "哥哥"
+  },
+  "02ea8adbce543126": {
+   "texte": "弟弟",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "滴滴"
+  },
+  "19640f387fddfe99": {
+   "texte": "妹妹",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "妹妹"
+  },
+  "5fab25435e26e7b9": {
+   "texte": "我爸爸的女儿，十五岁。我十岁。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我爸爸的女儿 15 岁。我 10 岁。"
+  },
+  "fb50dfddd99f98e6": {
+   "texte": "姐姐",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "姐姐"
+  },
+  "d8a96630ed352514": {
+   "texte": "我妈妈的儿子，二十岁。我十岁。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈妈的儿子 二十岁。我十岁。"
+  },
+  "c2af9d76a0cfb09f": {
+   "texte": "爸爸",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "爸爸"
+  },
+  "9c319b309ad93924": {
+   "texte": "我爸爸的女儿，五岁。我十岁。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我爸爸的女儿, 五岁,我十岁。"
+  },
+  "69d18709d3af63b4": {
+   "texte": "我妹妹的爸爸。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妹妹的爸爸"
+  },
+  "88a4b4ee55d08c19": {
+   "texte": "儿子",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "儿子"
+  },
+  "e6a3c6a56b55ee3d": {
+   "texte": "我哥哥的妈妈。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我哥哥的妈妈。"
+  },
+  "f1b7be95adca8925": {
+   "texte": "我的孩子，是女的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我的孩子是女的。"
+  },
+  "91f5807ded9e4a78": {
+   "texte": "我的孩子，是男的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我的孩子是男的。"
+  },
+  "4267da2d2591eeda": {
+   "texte": "你家有几口人？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你加油几口人。"
+  },
+  "12e55a418cdeb385": {
+   "texte": "别",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "别"
+  },
+  "dd38f1b9f9c1a2dd": {
+   "texte": "有，我有二个弟弟。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "有我有二个弟弟。"
+  },
+  "8b88bf7923064d6c": {
+   "texte": "是，我两个弟弟。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "是 我两个弟弟。"
+  },
+  "27dd89b331b2e167": {
+   "texte": "有，我有两个弟弟。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "有,我有两个弟弟。"
+  },
+  "084b571f368ad3f0": {
+   "texte": "我家有四口人：爸爸、妈妈、姐姐和我。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我家有四口人,爸爸、妈妈、姐姐和我。"
+  },
+  "0806b26824095863": {
+   "texte": "我很想我的家人。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我很想我的家人。"
+  },
+  "89510e15fa8559af": {
+   "texte": "她的男朋友是法国人。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的男朋友是法国人。"
+  },
+  "b697a630b9b2528d": {
+   "texte": "小朋友，你几岁了？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "小朋友,你几岁了?"
+  },
+  "67baa4d05daec1a3": {
+   "texte": "我家有一只猫和一只狗。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我家有一只猫和一只狗。"
+  },
+  "cc6d1994d65f6e06": {
+   "texte": "是外公，我妈妈的爸爸。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "是外公, 我妈妈的爸爸。"
+  },
+  "e21b95a855468b5a": {
+   "texte": "伯伯是我爸爸的哥哥。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "伯伯是我爸爸的哥哥。"
+  },
+  "9c65e9f555bf12c2": {
+   "texte": "这个长头发的女的是你舅舅的妻子吧？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这个长头发的女的 是你舅舅的妻子吧。"
+  },
+  "c157d103faac9c01": {
+   "texte": "这个戴眼镜的是你爷爷吧？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这个戴眼镜的是你爷爷吧。"
+  },
+  "086573ecd0f095e5": {
+   "texte": "短头发的是我妈妈。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "短头发的是我妈妈。"
+  },
+  "ea6d5fb4e27b8686": {
+   "texte": "他是你什么人？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他是你什么人?"
+  },
+  "7a0584df2f5e7f61": {
+   "texte": "她是我爸爸的妹妹。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他是我爸爸的妹妹。"
+  },
+  "9e1fa7a2a932c6ad": {
+   "texte": "我爸爸的哥哥",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我爸爸的哥哥。"
+  },
+  "321d8bc497a0de32": {
+   "texte": "我妈妈的妹妹",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈妈的妹妹"
+  },
+  "750b457daf135c01": {
+   "texte": "我姐姐的丈夫",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我姐姐的丈夫。"
+  },
+  "5829e216884ae40c": {
+   "texte": "我舅舅的妻子",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我舅舅的妻子。"
+  },
+  "8903543daec79a7b": {
+   "texte": "我姑姑的女儿",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我姑姑的女儿。"
+  },
+  "084c88d1028bc1ee": {
+   "texte": "我外婆的照片",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我外婆的照片。"
+  },
+  "4bf1bb3c158def0f": {
+   "texte": "他是我姐姐的儿子",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他是我姐姐的儿子。"
+  },
+  "00977aefcdf8b6f9": {
+   "texte": "戴眼镜的是我姑姑",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "戴眼镜的是我姑姑。"
+  },
+  "c0ebe6dde80af0f4": {
+   "texte": "高个子的男的是谁",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "高格子的男的是谁。"
+  },
+  "fc09c67d5292fbab": {
+   "texte": "他爸爸的弟弟是我老师",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他爸爸的弟弟是我老师。"
+  },
+  "c3119302d5fc8d03": {
+   "texte": "我外婆的女儿，不是我妈妈。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我外婆的女儿不是我妈妈。"
+  },
+  "96de954d321fdaad": {
+   "texte": "阿姨",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "阿姨"
+  },
+  "f7c19eba62e82174": {
+   "texte": "我爷爷的女儿。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我爷爷的女儿。"
+  },
+  "35850250e713a485": {
+   "texte": "我妈妈的爸爸的儿子。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈妈的爸爸的儿子。"
+  },
+  "ca90c505b9ce19a3": {
+   "texte": "叔叔",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "叔叔"
+  },
+  "c4d76d18b36f5f2b": {
+   "texte": "舅舅",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "救救。"
+  },
+  "ae7dbc55032f69bf": {
+   "texte": "我爸爸的妈妈。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我爸爸的妈妈。"
+  },
+  "2d0bbbaebe71a9cd": {
+   "texte": "外婆",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "外婆"
+  },
+  "43082ff9868728e0": {
+   "texte": "奶奶",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "奶奶"
+  },
+  "fcd027f2af317126": {
+   "texte": "我奶奶的儿子，比我爸爸小。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我奶奶的儿子,比我爸爸小。"
+  },
+  "9174543a3cebf30f": {
+   "texte": "伯伯",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "伯伯"
+  },
+  "4af5e12ceb1d3b03": {
+   "texte": "我爷爷的儿子，比我爸爸大。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我爷爷的儿子比我爸爸大。"
+  },
+  "ff983fe7d420af62": {
+   "texte": "我妈妈的妈妈。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈妈的妈妈。"
+  },
+  "0c0b91bad626a73e": {
+   "texte": "我外公的妻子。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我外公的妻子。"
+  },
+  "62e765086a1825a1": {
+   "texte": "妻子",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "妻子"
+  },
+  "56e64beaa2be7e7d": {
+   "texte": "丈夫",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "丈夫"
+  },
+  "9a4276ac34d77304": {
+   "texte": "老婆",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "老婆"
+  },
+  "de8466d53caf69b2": {
+   "texte": "我舅舅的姐姐，我的妈妈是她的妹妹。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我舅舅的姐姐,我的妈妈是她的妹妹。"
+  },
+  "3c63c30441df1a45": {
+   "texte": "宝宝的妈妈的老公。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "宝宝的妈妈的老公。"
+  },
+  "de3abb130a6f13f2": {
+   "texte": "宝宝的舅舅",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "宝宝的舅舅"
+  },
+  "3b9b2c62595de401": {
+   "texte": "宝宝的爸爸",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "宝宝的爸爸"
+  },
+  "fa2b90232ac8ee10": {
+   "texte": "宝宝的爷爷",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "宝宝的爷爷。"
+  },
+  "67fa41d4986df059": {
+   "texte": "这个戴眼镜的是你什么人？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这个戴眼镜的是你什么人?"
+  },
+  "0ac69159326f5acd": {
+   "texte": "这个高个子的是你什么人？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这个高个子的是你什么人?"
+  },
+  "b729872ff988b5d4": {
+   "texte": "这个长头发的是你什么人？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这个长头发的是你什么人。"
+  },
+  "428a6641725f4f37": {
+   "texte": "你伯伯是谁？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你伯伯是谁?"
+  },
+  "c88c42dc5cc5829e": {
+   "texte": "这个八岁的小孩儿是谁？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这个八岁的小孩儿是谁?"
+  },
+  "7bcb06754e588493": {
+   "texte": "这个两岁的宝宝是谁？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这个两岁的宝宝是谁?"
+  },
+  "02c7ba7ff6e891eb": {
+   "texte": "李明是你爸爸的弟弟吧？他是你什么人？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "李明是你爸爸的弟弟吧,他是你什么人?"
+  },
+  "3a2c2a7f6ab0bdf4": {
+   "texte": "哪个是你舅舅？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "哪个是你舅舅?"
+  },
+  "d3bf36cea45e1cef": {
+   "texte": "哪个是你外公？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "哪个是你外公。"
+  },
+  "2991cad5d637fda7": {
+   "texte": "哪个是你妈妈？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "哪个是你妈妈?"
+  },
+  "0651a53604576bf2": {
+   "texte": "哪个是你阿姨？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "哪个是你阿姨?"
+  },
+  "5663804ec46deceb": {
+   "texte": "哪个是你姑姑的女儿？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "哪个是你姑姑的女儿?"
+  },
+  "af6e523918fc2658": {
+   "texte": "我妈妈的弟弟，我叫他什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈妈的弟弟,我叫他什么?"
+  },
+  "01af781885ebfd2b": {
+   "texte": "我爸爸的妹妹，我叫她什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我爸爸的妹妹,我叫她什么?"
+  },
+  "d832e478c346186a": {
+   "texte": "我爸爸的爸爸，我叫他什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我爸爸的爸爸,我叫他什么?"
+  },
+  "cb7c5734283dc948": {
+   "texte": "我妈妈的妈妈，我叫她什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈妈的妈妈,我叫她什么?"
+  },
+  "77b911a9e81eb277": {
+   "texte": "我爸爸的哥哥，我叫他什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我爸爸的哥哥, 我叫他什么?"
+  },
+  "768cd4b1a94afe7d": {
+   "texte": "我妈妈的妹妹，我叫她什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈妈的妹妹,我叫她什么?"
+  },
+  "e4bc175b910b65ee": {
+   "texte": "外公",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "外公"
+  },
+  "01ce0d07425df66e": {
+   "texte": "爷爷",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "爷爷"
+  },
+  "c816ceb46e2b367e": {
+   "texte": "全家",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "全家"
+  },
+  "da0aa4a180ef3b7e": {
+   "texte": "小孩儿",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "小孩儿"
+  },
+  "106bffc77621792b": {
+   "texte": "照片",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "照片"
+  },
+  "ba9e443e9bbd99f5": {
+   "texte": "高个子",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "高格子"
+  },
+  "c01988a98d846a01": {
+   "texte": "老公",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "老公"
+  },
+  "6ccacf69c1a30754": {
+   "texte": "宝宝",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "宝宝"
+  },
+  "0e6188aa2f9e7112": {
+   "texte": "我家那位",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我加那位。"
+  },
+  "95da6c3f33bb7b14": {
+   "texte": "什么人",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "什么人?"
+  },
+  "716a11587e197b99": {
+   "texte": "黄小宝叫张国强什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "黄小宝叫张国强什么?"
+  },
+  "820ee4fef830f0c0": {
+   "texte": "刘欢叫刘燕什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "刘欢叫刘烨什么?"
+  },
+  "b9baa501ad83ae4d": {
+   "texte": "小月叫刘燕什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "小岳叫刘晏什么?"
+  },
+  "0d683f03daf0be3e": {
+   "texte": "黄小宝叫张明什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "黄小宝 叫张明审吗?"
+  },
+  "84bb11a73cbd230d": {
+   "texte": "张乐叫张明什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "张乐叫张鸣什么?"
+  },
+  "1ea855c72966af07": {
+   "texte": "刘欢叫陈玉兰什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "刘欢叫陈玉兰什么?"
+  },
+  "3ba9cd5cc7583664": {
+   "texte": "小月叫张乐什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "小月叫张乐什么?"
+  },
+  "2afa3b9b5cb6185a": {
+   "texte": "上个星期天是我奶奶八十岁生日。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "上个星期天是我奶奶八十岁生日。"
+  },
+  "2d6ad35694afece5": {
+   "texte": "我爸爸、我妈妈和我都去爷爷奶奶家了，伯伯、叔叔、姑姑也都来了，人非常多！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我爸爸、我妈妈和我都去爷爷奶奶家了。伯伯、叔叔、姑姑也都来了。人非常多。"
+  },
+  "6fa17eebb6c80ace": {
+   "texte": "中午我们吃了奶奶做的菜，最好吃的是她做的饺子。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "中午我们吃了奶奶做的菜, 最好吃的是她做的饺子。"
+  },
+  "2a5f1cdc0dd70935": {
+   "texte": "下午，姑姑的女儿给奶奶唱了生日歌，还给她画了爷爷和奶奶。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "下午,姑姑的女儿给奶奶唱了生日歌,还给她画了爷爷和奶奶。"
+  },
+  "659312484a280f5e": {
+   "texte": "奶奶非常高兴！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "奶奶非常高兴。"
+  },
+  "5a9bdcc62138d594": {
+   "texte": "你叔叔也去了？他是怎么来的？上海很远啊！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你叔叔也去了。他是怎么来的?上海很远啊。"
+  },
+  "d986b508cb7e1913": {
+   "texte": "他是坐火车来的。他说他也很想见你！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他是坐火车来的。他说,他也很想见你。"
+  },
+  "08892f3e63b9ab4e": {
+   "texte": "你说我外公外婆？没有，他们在南京，太远了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你说我外公外婆,没有,他们在南京,太远了。"
+  },
+  "ce4de7574854693b": {
+   "texte": "饺子是你奶奶一个人做的吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "饺子是你奶奶一个人做的吗?"
+  },
+  "5baa51d89d0fad32": {
+   "texte": "不是，是奶奶和姑姑一起做的。我也做了几个，哈哈，不太好看！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "不是,是奶奶和姑姑一起做的,我也做了几个,哈哈,不太好看。"
+  },
+  "61a961300a62173d": {
+   "texte": "上次我去你家，阿姨做的鱼也非常好吃！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "上次我去你家,阿姨做的鱼也非常好吃。"
+  },
+  "42071d1979c1247e": {
+   "texte": "我妈说，你下次再来！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈说,你下次再来。"
+  },
+  "bff35aae66834189": {
+   "texte": "画上的人是谁？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "画上的人是谁?"
+  },
+  "836e6cf0946e8a95": {
+   "texte": "是爷爷和奶奶！姑姑的女儿画得很好吧？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "是爷爷和奶奶, 姑姑的女儿画得很好吧。"
+  },
+  "0c07ddf6770db869": {
+   "texte": "我丈夫那天上班，没去。他看了照片，也很高兴！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我丈夫那天上班,没去,他看了照片,也很高兴。"
+  },
+  "b989bda417ab7841": {
+   "texte": "中午我们吃了奶奶做的菜。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "中午我们吃了奶奶做的菜。"
+  },
+  "7bb5130caaac4011": {
+   "texte": "最好吃的是她做的饺子。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "最好吃的是他做的饺子。"
+  },
+  "70b756718db55c2f": {
+   "texte": "阿姨做的鱼也非常好吃！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "阿姨做的鱼也非常好吃。"
+  },
+  "e3af45685a7293ae": {
+   "texte": "饺子是奶奶和姑姑一起做的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "饺子是奶奶和姑姑一起做的。"
+  },
+  "5749b09eac648ae1": {
+   "texte": "哪个最好吃？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "哪个最好吃?"
+  },
+  "03c5f8b2bf2b0efa": {
+   "texte": "奶奶做的最好吃。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "奶奶做的最好吃。"
+  },
+  "9cf7c302883a8552": {
+   "texte": "这是我爸爸拍的照片。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这是我爸爸拍的照片。"
+  },
+  "8959e2134b533837": {
+   "texte": "照片是我爸爸拍的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "照片是我爸爸拍的。"
+  },
+  "a1b2e43421c37021": {
+   "texte": "爸爸做了鱼。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "爸爸做了鱼。"
+  },
+  "9d36a135d8adb189": {
+   "texte": "爸爸做的鱼",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "爸爸做的鱼。"
+  },
+  "79046c5187b6ff89": {
+   "texte": "姑姑买了水果。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "姑姑买了水果。"
+  },
+  "a29514f641e54033": {
+   "texte": "姑姑买的水果",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "Google 买的水果。"
+  },
+  "fad85241a1db6b71": {
+   "texte": "妹妹画了爷爷。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "妹妹画了爷爷。"
+  },
+  "e6c3e129440d6c36": {
+   "texte": "妹妹画的爷爷",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "妹妹话的爷爷。"
+  },
+  "42d9b3cce414ee1f": {
+   "texte": "叔叔写了一本书。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "叔叔写了一本书。"
+  },
+  "71d0f0e594be81f4": {
+   "texte": "叔叔写的书",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "叔叔写的书。"
+  },
+  "4e29e02220dd3bca": {
+   "texte": "外婆唱了歌。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "外婆唱了歌。"
+  },
+  "bdef06757b6a6d92": {
+   "texte": "外婆唱的歌",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "外婆唱的歌。"
+  },
+  "61c1c1ca2bad2850": {
+   "texte": "妈妈给我买了手机。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "妈妈给我买了手机。"
+  },
+  "cd4e42e24188fe48": {
+   "texte": "妈妈给我买的手机",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "妈妈给我买的手机。"
+  },
+  "4003763203e0d25f": {
+   "texte": "我昨天看了电影。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我昨天看了电影。"
+  },
+  "ea25c3a8cdddcf68": {
+   "texte": "我昨天看的电影",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我昨天看的电影。"
+  },
+  "f3efdbfef1be15af": {
+   "texte": "我们认识一个老师。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我们认识一个老师。"
+  },
+  "a84516cb54bcd419": {
+   "texte": "我们认识的老师",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我们认识的老师。"
+  },
+  "d327a2c294236d88": {
+   "texte": "舅舅拍了照片。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "舅舅拍了照片。"
+  },
+  "692f8ae10e8131cc": {
+   "texte": "舅舅拍的照片",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "就久拍的照片。"
+  },
+  "40bce9d2135d9007": {
+   "texte": "奶奶和姑姑一起做了饺子。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "奶奶和姑姑一起做了饺子。"
+  },
+  "6d2cab1b39a28343": {
+   "texte": "奶奶和姑姑一起做的饺子",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "奶奶和姑姑一起做的饺子。"
+  },
+  "3e3412b1253bb608": {
+   "texte": "我喜欢奶奶做的菜",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我喜欢奶奶做的菜。"
+  },
+  "9a22958291ecdc07": {
+   "texte": "妈妈做的饺子最好吃",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "妈妈做的饺子最好吃。"
+  },
+  "69b5a756bf3fb6dd": {
+   "texte": "这是叔叔拍的照片",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这是叔叔拍的照片。"
+  },
+  "292197c4179dda46": {
+   "texte": "你买的书很有意思",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你买的书很有意思。"
+  },
+  "72c51d658a9e38af": {
+   "texte": "画上的人是谁",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "画上的人是谁?"
+  },
+  "c2a937e3bbafe766": {
+   "texte": "你爸爸做的鱼非常好吃",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你爸爸做的鱼非常好吃。"
+  },
+  "3f25fd0dd6e80b5c": {
+   "texte": "最好吃的是奶奶做的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "最好吃的是奶奶做的。"
+  },
+  "ff4022fc20e47684": {
+   "texte": "这个菜是爷爷做的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这个菜是爷爷做的。"
+  },
+  "1438405ab0a80b52": {
+   "texte": "小孩儿都喜欢我奶奶做的饺子",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "小孩儿都喜欢我奶奶做的饺子。"
+  },
+  "151cbc7bcfe22f76": {
+   "texte": "做奶奶的菜",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "做奶奶的菜。"
+  },
+  "3d1c7966117aa34c": {
+   "texte": "奶奶做的菜",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "奶奶做的菜。"
+  },
+  "1e5b653a27072c79": {
+   "texte": "奶奶的做菜",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "奶奶的做菜。"
+  },
+  "8787cac22aec9202": {
+   "texte": "最好看的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "最好看的。"
+  },
+  "a38c43f0af846714": {
+   "texte": "好看最的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "好看最的。"
+  },
+  "35e5ec588146b482": {
+   "texte": "你唱了歌",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你唱了歌。"
+  },
+  "1c2189eef3fc4e16": {
+   "texte": "歌你唱的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "歌你唱的。"
+  },
+  "ffdb49c5d1c8269f": {
+   "texte": "你唱的歌",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你唱的歌。"
+  },
+  "d0add62c383d8161": {
+   "texte": "是爸爸做的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "是爸爸做的。"
+  },
+  "a22a62664a303448": {
+   "texte": "爸爸做的是",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "爸爸做的是。"
+  },
+  "24ee3842239308ca": {
+   "texte": "是做爸爸的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "是做爸爸的。"
+  },
+  "17ae64b171894e6b": {
+   "texte": "昨天照片我拍的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "昨天照片我拍的。"
+  },
+  "d642ff4debddd205": {
+   "texte": "我昨天拍的照片",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我昨天拍的照片。"
+  },
+  "14dd0295a8ccf3c9": {
+   "texte": "我拍昨天的照片",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我拍昨天的照片。"
+  },
+  "96c84abc5dba1fe0": {
+   "texte": "找你的人",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "找你的人。"
+  },
+  "5b3fdc6570ff4bd4": {
+   "texte": "人你找的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "人你找的"
+  },
+  "16856db2557dd7d3": {
+   "texte": "你找的人",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你找的人。"
+  },
+  "e9178349cd19d89e": {
+   "texte": "哪个菜最好吃？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "哪个菜最好吃?"
+  },
+  "1ce8c6140c85a40c": {
+   "texte": "饺子是谁做的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "小子是谁做的。"
+  },
+  "25ed1aa521ca178a": {
+   "texte": "画是谁画的？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "话是谁画的。"
+  },
+  "2ff8019a7d66f455": {
+   "texte": "小林喜欢谁做的鱼？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "小林喜欢谁做的鱼。"
+  },
+  "d36204771cbefe85": {
+   "texte": "你最喜欢吃谁做的菜？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你最喜欢吃谁做的菜。"
+  },
+  "560df87f9cfcd333": {
+   "texte": "我先生",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我先生"
+  },
+  "ca7d8b38501af2e7": {
+   "texte": "我丈夫",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我丈夫"
+  },
+  "7424953277bd28c2": {
+   "texte": "我老公",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我老公。"
+  },
+  "4e30ec252947f768": {
+   "texte": "我爱的人",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我爱的人"
+  },
+  "936997a99ee4a1a6": {
+   "texte": "妈妈好！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "妈妈好。"
+  },
+  "5a44e4b3be243cb6": {
+   "texte": "女士好！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "女士好!"
+  },
+  "f3820cece2c42f04": {
+   "texte": "阿姨好！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "阿姨好。"
+  },
+  "0c66442137954484": {
+   "texte": "叔叔，请问……",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "叔叔,请问。"
+  },
+  "1e1f4902626844ce": {
+   "texte": "先生，请问……",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "先生 请问。"
+  },
+  "2b25e390ddb22977": {
+   "texte": "哥哥，请问……",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "哥哥请问。"
+  },
+  "3e03fa9ba19f87b3": {
+   "texte": "王先生",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "王先生"
+  },
+  "a37ce539a1f06545": {
+   "texte": "王哥",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "王哥"
+  },
+  "375528af878c2add": {
+   "texte": "小王",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "小王"
+  },
+  "a87539fb8ad25ac8": {
+   "texte": "小孩儿好吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "小孩儿好吗?"
+  },
+  "e5cbc9b7932246bf": {
+   "texte": "儿子好吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "儿子好吗?"
+  },
+  "6b8c9f5037824413": {
+   "texte": "宝宝好吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "宝宝好吗?"
+  },
+  "ec4bff2ce1152904": {
+   "texte": "姥姥",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "老老"
+  },
+  "f7f75db4d99e09ab": {
+   "texte": "我的母亲说……",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我的母亲说。"
+  },
+  "3fd48af626619429": {
+   "texte": "我妈说……",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈说。"
+  },
+  "d82d256c5188d1a2": {
+   "texte": "妈妈女士说……",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "妈妈女士说。"
+  },
+  "d5ddef27bbbb16a2": {
+   "texte": "这是我老婆。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这是我老婆。"
+  },
+  "8d2c9b1399554108": {
+   "texte": "这是我家那位。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这是我家那位。"
+  },
+  "9aae119bf3613aaf": {
+   "texte": "这是我妻子。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这是我妻子。"
+  },
+  "1d0718363405985d": {
+   "texte": "小朋友们",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "小朋友们"
+  },
+  "ab664281f1ce859b": {
+   "texte": "孩子，你几岁？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "孩子,你几岁?"
+  },
+  "1763bb298bc5e05d": {
+   "texte": "儿子，你几岁了？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "儿子,你几岁了?"
+  },
+  "928b37cda8f99038": {
+   "texte": "我外婆",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我外婆"
+  },
+  "611c73e76ba0b884": {
+   "texte": "我老婆在吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我老婆在吗?"
+  },
+  "85f5bbe2d170fd14": {
+   "texte": "我妻子在吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妻子在吗?"
+  },
+  "3e2de85582e2fc93": {
+   "texte": "她是我妻子吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他是我妻子吗?"
+  },
+  "5a6f4e003125d7d6": {
+   "texte": "一 · 星期天 · 全家 · 外婆家",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "一星期天全家外婆家。"
+  },
+  "87d32fcccee5b784": {
+   "texte": "星期天我们全家都去外婆家了",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "星期天我们全家都去外婆家了。"
+  },
+  "6a453c13f0844b4f": {
+   "texte": "一 · 中午 · 饺子 · 姑姑",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "一中五角子,姑姑。"
+  },
+  "2b3d1f3084414dd9": {
+   "texte": "中午我们吃了姑姑做的饺子",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "中午我们吃了姑姑做的饺子。"
+  },
+  "8d62f61d01a618cb": {
+   "texte": "一 · 下午 · 唱歌 · 小孩儿",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "一下午唱歌小孩儿。"
+  },
+  "abd696bd301ed7a6": {
+   "texte": "下午小孩儿唱了歌",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "下午小孩儿唱了歌。"
+  },
+  "6a64eebf0cbf5ad2": {
+   "texte": "二 · 叔叔 · 火车 · 上海",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "2. 叔叔 火车 上海"
+  },
+  "027e094b5ddd3aab": {
+   "texte": "叔叔是从上海坐火车来的",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "叔叔是从上海坐火车来的。"
+  },
+  "5f5ede14467dd713": {
+   "texte": "二 · 伯伯 · 也",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "二伯伯,也。"
+  },
+  "bf2a4d11ea0a9164": {
+   "texte": "伯伯也来了",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "伯伯也来了。"
+  },
+  "6bc683aaa895594c": {
+   "texte": "二 · 他们 · 照片 · 很多",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "2.他们照片很多。"
+  },
+  "65786b1230d31006": {
+   "texte": "他们一起拍了很多照片",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他们一起拍了很多照片。"
+  },
+  "40b8e58fd37befd0": {
+   "texte": "二 · 爷爷 · 高兴",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "2. 爷爷高兴"
+  },
+  "a4b253441e78682f": {
+   "texte": "爷爷非常高兴",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "爷爷非常高兴。"
+  },
+  "699edc5327c2c18a": {
+   "texte": "三 · 妹妹 · 生日 · 十岁",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "三妹妹,生日十岁。"
+  },
+  "87822d0c6e56d250": {
+   "texte": "昨天是我妹妹十岁生日",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "昨天是我妹妹10岁生日。"
+  },
+  "3714b748e36693d5": {
+   "texte": "三 · 妈妈 · 菜 · 妹妹喜欢",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "3 妈妈 蔡妹妹喜欢"
+  },
+  "ee59ededfb3b7ba9": {
+   "texte": "妈妈做了妹妹喜欢的菜",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "妈妈,做了妹妹喜欢的菜。"
+  },
+  "0254611c9d8a0edf": {
+   "texte": "三 · 爸爸 · 手机 · 还",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "三爸爸 手机环"
+  },
+  "f800af51f8a51051": {
+   "texte": "爸爸还给她买了一个手机",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "爸爸还给他买了一个手机。"
+  },
+  "5ec0ad8470833fe4": {
+   "texte": "三 · 我们 · 都 · 生日歌",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "3.我们都生日歌。"
+  },
+  "9fe4d4482ab10c88": {
+   "texte": "我们都给她唱了生日歌",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我们都给他唱了生日歌。"
+  },
+  "98891eda55c751c8": {
+   "texte": "四 · 上个星期天 · 外公外婆 · 我家",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "四上个星期天,外公外婆我家。"
+  },
+  "a8fa2608f87aef02": {
+   "texte": "上个星期天外公外婆来我家了",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "上个星期天,外公外婆来我家了。"
+  },
+  "18de47d0dd955098": {
+   "texte": "四 · 外公 · 鱼 · 最好吃",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "四外公鱼最好吃。"
+  },
+  "3fb7891e5e86b597": {
+   "texte": "最好吃的是外公做的鱼",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "最好吃的是外工作的鱼。"
+  },
+  "2b36b66a2145d925": {
+   "texte": "四 · 下次 · 他们 · 再来",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "四下次。他们。再来。"
+  },
+  "9447bee000d3fbd8": {
+   "texte": "他们说下次再来",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他们说下次再来。"
+  },
+  "2f9713c2b3ebda90": {
+   "texte": "我吃了奶奶做的菜。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我吃了奶奶做的菜。"
+  },
+  "c46510150ebe2fff": {
+   "texte": "我吃了做奶奶的菜。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我吃了做奶奶的菜。"
+  },
+  "0ebc589d9b3fcdd4": {
+   "texte": "爸爸的哥哥是我伯伯。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "爸爸的哥哥是我伯伯。"
+  },
+  "90695a716dcfc4d0": {
+   "texte": "爸爸的妹妹是我阿姨。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "爸爸的妹妹是我阿姨。"
+  },
+  "d69fc5aa108cbc17": {
+   "texte": "我家有四口人。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我家有四口人。"
+  },
+  "142c50b408f63ace": {
+   "texte": "戴眼镜的是我舅舅。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "戴眼镜的是我舅舅。"
+  },
+  "29ce92c826e7f11b": {
+   "texte": "饺子是外婆做的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "饺子是外婆做的。"
+  },
+  "964a0a42999e5720": {
+   "texte": "这是照片我爸爸拍的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这是照片我爸爸拍的。"
+  },
+  "4b1f79d7990cda7b": {
+   "texte": "最好吃的是鱼。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "最好吃的是鱼。"
+  },
+  "1bf2b830cbffd7b0": {
+   "texte": "他是我妈妈的弟弟。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他是 我妈妈的弟弟。"
+  },
+  "eb56ebc80a4a57ff": {
+   "texte": "我有二个姑姑。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我有二个姑姑。"
+  },
+  "56de33b156ae03ec": {
+   "texte": "我叔叔是从上海来的。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我叔叔是从上海来的。"
+  },
+  "2aaa6a7bfc9bd0fe": {
+   "texte": "美玲，你舅舅下午坐火车来，你去车站接他吧。",
+   "voix": "cmn-CN-Chirp3-HD-Vindemiatrix",
+   "lu": "美玲,你舅舅下午坐火车来,你去车站接他吧。"
+  },
+  "d7363e05f5b92d88": {
+   "texte": "我到了！我戴眼镜，穿黑色的衣服，你看见我了吗？",
+   "voix": "cmn-CN-Chirp3-HD-Charon",
+   "lu": "我到了,我戴眼镜,穿黑色的衣服, 你看见我了吗?"
+  },
+  "198aa5dcae383f57": {
+   "texte": "姐姐，我画了一只猫，你要看吗？",
+   "voix": "cmn-CN-Chirp3-HD-Leda",
+   "lu": "姐姐,我画了一只猫,你要看吗?"
+  },
+  "7fbc920e9db7af46": {
+   "texte": "外婆说，她做的饺子还有很多，你晚上来吃吧。",
+   "voix": "cmn-CN-Chirp3-HD-Vindemiatrix",
+   "lu": "外婆说,她做的饺子还有很多,你晚上来吃吧。"
+  },
+  "6066bdd259628a85": {
+   "texte": "你阿姨的宝宝两岁了，会说很多话了！",
+   "voix": "cmn-CN-Chirp3-HD-Charon",
+   "lu": "你阿姨的宝宝两岁了,会说很多话了。"
+  },
+  "61b4f88b2c2ffcce": {
+   "texte": "妈妈说，你的朋友来的时候，我要叫她“阿姨”。",
+   "voix": "cmn-CN-Chirp3-HD-Leda",
+   "lu": "妈妈说,你的朋友来的时候,我要叫他阿姨。"
+  },
+  "4e4c56f8f49cbc36": {
+   "texte": "你爸爸今天上班，不来吃饭了，我们三个人吃。",
+   "voix": "cmn-CN-Chirp3-HD-Vindemiatrix",
+   "lu": "你爸爸今天上班,不来吃饭了,我们三个人吃。"
+  },
+  "2bd8ae5302f1f02b": {
+   "texte": "这张照片是谁拍的？拍得真好！",
+   "voix": "cmn-CN-Chirp3-HD-Charon",
+   "lu": "这张照片是谁拍的? 拍得真好。"
+  },
+  "e3af3986dcaed65f": {
+   "texte": "全家的照片你有吗？发给我吧，我想给外公看看。",
+   "voix": "cmn-CN-Chirp3-HD-Vindemiatrix",
+   "lu": "全家的照片你有吗?发给我吧。我想给外公看看。"
+  },
+  "229bb101065fb79d": {
+   "texte": "姐姐，我八岁了，我的生日是昨天，你忘了！",
+   "voix": "cmn-CN-Chirp3-HD-Leda",
+   "lu": "姐姐,我八岁了。我的生日是昨天,你忘了。"
+  },
+  "fe6005d66556e248": {
+   "texte": "美玲，你晚上回家吃饭吗？",
+   "voix": "cmn-CN-Chirp3-HD-Vindemiatrix",
+   "lu": "美玲,你晚上回家吃饭吗?"
+  },
+  "ad1f3cec86b67485": {
+   "texte": "回，我八点到家。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "回,我八点到家。"
+  },
+  "a391a8bbca59a064": {
+   "texte": "好吃，谢谢妈妈！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "好吃,谢谢妈妈。"
+  },
+  "fdeacfabfa1fe49d": {
+   "texte": "我昨天回家了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我昨天回家了。"
+  },
+  "30e0c6886700362a": {
+   "texte": "你妈妈呢？她的电话没人接。",
+   "voix": "cmn-CN-Chirp3-HD-Charon",
+   "lu": "你妈妈呢? 她的电话没人接。"
+  },
+  "2ecaec22ec3b157f": {
+   "texte": "她是你的姐姐。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他是你的姐姐。"
+  },
+  "4ae19c2041fb4080": {
+   "texte": "我妈妈很好看。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈妈很好看。"
+  },
+  "9e7b29f779b42340": {
+   "texte": "她在做饭，没听见。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他在做饭,没听见。"
+  },
+  "b92081c239bba62a": {
+   "texte": "姐姐，你看我画的爷爷！好看吗？",
+   "voix": "cmn-CN-Chirp3-HD-Leda",
+   "lu": "姐姐,你看我画的爷爷。好看吗?"
+  },
+  "915afa8861ab690d": {
+   "texte": "爷爷八十岁了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "爷爷八十岁了。"
+  },
+  "11931ec5f9b1090d": {
+   "texte": "真好看！你画得真好！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "真好看,你画的真好。"
+  },
+  "d1ef913fdcd83a63": {
+   "texte": "我不认识他。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我不认识他。"
+  },
+  "8fcf844693fdd5e2": {
+   "texte": "外公问，你男朋友喜欢吃什么？",
+   "voix": "cmn-CN-Chirp3-HD-Vindemiatrix",
+   "lu": "外公问,你男朋友喜欢吃什么?"
+  },
+  "03a7b2e3daa040af": {
+   "texte": "他最喜欢吃鱼。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他最喜欢吃鱼。"
+  },
+  "ea41cac8a77777b3": {
+   "texte": "他是我男朋友。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他是我男朋友。"
+  },
+  "539e48e735f5a1b8": {
+   "texte": "外公做的菜。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "外公做的菜。"
+  },
+  "76b17d85d976ed5f": {
+   "texte": "我买了很多水果，今天几个人吃饭？",
+   "voix": "cmn-CN-Chirp3-HD-Charon",
+   "lu": "我买了很多水果,今天几个人吃饭。"
+  },
+  "9a05a11f70dc9e83": {
+   "texte": "我有三个水果。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我有三个水果。"
+  },
+  "e094607240bb7746": {
+   "texte": "五个人，够了，谢谢舅舅！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "5个人,够了,谢谢舅舅。"
+  },
+  "9f41e4d6305739e5": {
+   "texte": "今天的饭很好吃。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "今天的饭很好吃。"
+  },
+  "51c10c1896e43f63": {
+   "texte": "姐姐，你爸爸，我叫他什么？",
+   "voix": "cmn-CN-Chirp3-HD-Leda",
+   "lu": "姐姐,你爸爸,我叫他什么?"
+  },
+  "10eb7ee5fdbb3d4c": {
+   "texte": "你叫他叔叔。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你叫他叔叔。"
+  },
+  "a00af23302d6b5fb": {
+   "texte": "你叫他伯伯。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你叫他薄薄。"
+  },
+  "a7bb528f62975733": {
+   "texte": "你叫他舅舅。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你叫他舅舅。"
+  },
+  "9c014b8f555dc807": {
+   "texte": "我们明天去看奶奶，你也去吧？",
+   "voix": "cmn-CN-Chirp3-HD-Vindemiatrix",
+   "lu": "我们明天去看奶奶,你也去吧。"
+  },
+  "09f1282c1f2a2978": {
+   "texte": "好啊，我也很想她！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "好啊,我也很想他。"
+  },
+  "c1658f7abc6fa067": {
+   "texte": "奶奶去看你们了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "奶奶去看你们了。"
+  },
+  "a56d7079846764f2": {
+   "texte": "我也是奶奶。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我也是奶奶。"
+  },
+  "4f68bfa90af14ff4": {
+   "texte": "你奶奶家的照片上，那个短头发的男的是谁？",
+   "voix": "cmn-CN-Chirp3-HD-Charon",
+   "lu": "你奶奶家的照片上,那个短头发的男的是谁?"
+  },
+  "57fe0eccb7995fe2": {
+   "texte": "他头发很短。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他头发很短。"
+  },
+  "6bd3bd9e6d326494": {
+   "texte": "是我叔叔，我爸爸的弟弟。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "是我叔叔, 我爸爸的弟弟。"
+  },
+  "a14d9d999df3bce6": {
+   "texte": "照片很好看。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "照片很好看。"
+  },
+  "2a3cf410f4640a58": {
+   "texte": "你姑姑的丈夫今天来不来？",
+   "voix": "cmn-CN-Chirp3-HD-Vindemiatrix",
+   "lu": "你姑姑的丈夫今天来不来?"
+  },
+  "17be6fd9145bb9b7": {
+   "texte": "他是我姑姑的丈夫。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他是我姑姑的丈夫。"
+  },
+  "60bdadbff721aad9": {
+   "texte": "她今天很高兴。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他今天很高兴。"
+  },
+  "1a7a930ce0d35211": {
+   "texte": "不来，他今天上班。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "不来,他今天上班。"
+  },
+  "dacbd961965c5573": {
+   "texte": "你几点到家？",
+   "voix": "cmn-CN-Chirp3-HD-Vindemiatrix",
+   "lu": "你几点到家。"
+  },
+  "add490f8a3b92255": {
+   "texte": "你想吃什么？我去买。",
+   "voix": "cmn-CN-Chirp3-HD-Charon",
+   "lu": "你想吃什么?我去卖。"
+  },
+  "63e555ca6e3c27de": {
+   "texte": "姐姐，奶奶做的菜好吃还是你妈妈做的菜好吃？",
+   "voix": "cmn-CN-Chirp3-HD-Leda",
+   "lu": "姐姐,奶奶做的菜好吃,还是你妈妈做的菜好吃?"
+  },
+  "3e9e36c339be9af4": {
+   "texte": "照片上那个高个子的男的是谁？",
+   "voix": "cmn-CN-Chirp3-HD-Vindemiatrix",
+   "lu": "照片上那个高格子的男的是谁。"
+  },
+  "5b2cda15d1bc36bf": {
+   "texte": "星期天你们做什么了？",
+   "voix": "cmn-CN-Chirp3-HD-Charon",
+   "lu": "星期天你们做什么了?"
+  },
+  "e801861a345d80bb": {
+   "texte": "姐姐，你会画画儿吗？你画得好不好？",
+   "voix": "cmn-CN-Chirp3-HD-Leda",
+   "lu": "姐姐,你会画画吗?你画得好不好?"
+  },
+  "61e971617ac88645": {
+   "texte": "你叔叔来了，他是怎么来的？",
+   "voix": "cmn-CN-Chirp3-HD-Vindemiatrix",
+   "lu": "你叔叔来了,他是怎么来的?"
+  },
+  "c96e140bd005868b": {
+   "texte": "姐姐，你的生日是几月几号？",
+   "voix": "cmn-CN-Chirp3-HD-Leda",
+   "lu": "姐姐,你的生日是几月几号。"
+  },
+  "1c73f0cef08a7577": {
+   "texte": "生日",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "生日"
+  },
+  "e6ab1d294de52681": {
+   "texte": "姥爷",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "老爷"
+  },
+  "3ba8c9c3b4f43d13": {
+   "texte": "饺子",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "角姿。"
+  },
+  "dcd9bde787fe15ae": {
+   "texte": "画",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "话"
+  },
+  "b1e581bbcc1610b9": {
+   "texte": "鱼",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "与"
+  },
+  "238aab7266cf2dcd": {
+   "texte": "中午",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "中午"
+  },
+  "30e5a4436a617035": {
+   "texte": "下午",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "下午"
+  },
+  "7cb0bce4e87e4546": {
+   "texte": "最",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "醉"
+  },
+  "8ebf2af39210c612": {
+   "texte": "都有谁？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "都有谁?"
+  },
+  "08f804151d6aa497": {
+   "texte": "你有没有姑姑？有几个？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你有没有姑姑?有几个?"
+  },
+  "b94d2b879aa99ec5": {
+   "texte": "你妈妈有哥哥弟弟吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你妈妈有哥哥弟弟吗?"
+  },
+  "1fed6b4626221d5e": {
+   "texte": "你外公外婆在哪儿？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你外公外婆在哪儿?"
+  },
+  "2d5acfd0d948c899": {
+   "texte": "你们全家经常一起吃饭吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你们全家经常一起吃饭吗?"
+  },
+  "196d91bbe43ed8c2": {
+   "texte": "你家谁做的菜最好吃？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你家谁做的菜最好吃。"
+  },
+  "fdecb4a5d81c1f16": {
+   "texte": "她做的什么最好吃？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他做的什么最好吃?"
+  },
+  "091f74010e7b293c": {
+   "texte": "你家里谁最高？他是你什么人？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你家里谁最高?他是你什么人?"
+  },
+  "b9b1c98bd6d4c049": {
+   "texte": "你妈妈的生日是几月几号？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你妈妈的生日是几月几号。"
+  },
+  "3f053b9b2caf7e63": {
+   "texte": "那天你们做什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "那天你们做什么?"
+  },
+  "74a7c4de09cce770": {
+   "texte": "你有没有全家的照片？给我看看吧！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你有没有全家的照片,给我看看吧。"
+  },
+  "e6f8487f4b42cafe": {
+   "texte": "这个戴眼镜的是谁？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这个戴眼镜的是谁?"
+  },
+  "dce3fbf9b8f0591f": {
+   "texte": "这个短头发的女的是谁？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这个短头发的女的是谁?"
+  },
+  "a21c65a1d6f89960": {
+   "texte": "长头发的这个呢？她是小林什么人？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "长头发的这个呢?他是小林什么人?"
+  },
+  "44d552a00d13b1a7": {
+   "texte": "这个小孩儿是谁？几岁了？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "这个小孩儿是谁?起岁了。"
+  },
+  "241e0e7ad12fbcce": {
+   "texte": "他们在做什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他们在做什么?"
+  },
+  "1f69e80200166104": {
+   "texte": "你家有几口人？都有谁？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你家有几口人,都有谁?"
+  },
+  "dc0d86f7d46beaec": {
+   "texte": "你家里谁戴眼镜？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你家里谁戴眼睛?"
+  },
+  "e8ad3a872b78a595": {
+   "texte": "你最喜欢谁做的菜？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你最喜欢谁做的菜。"
+  },
+  "82e79693eb29d86d": {
+   "texte": "你妈妈的弟弟，你叫他什么？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "你妈妈的弟弟,你叫她什么?"
+  },
+  "a4f739bbb6fa9376": {
+   "texte": "我丈夫今天上班。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我丈夫今天上班。"
+  },
+  "93d7b21396c34517": {
+   "texte": "我妻子很喜欢吃鱼。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妻子很喜欢吃鱼。"
+  },
+  "47ca2a23bac90a25": {
+   "texte": "我外婆八十岁了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我外婆80岁了。"
+  },
+  "73034acdce4413de": {
+   "texte": "她的孩子两岁了。",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "他的孩子两岁了。"
+  },
+  "cb5359646d2c126b": {
+   "texte": "我妈妈说，你下次再来！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "我妈妈说,你下次再来。"
+  },
+  "c7e8f453b22dbf4f": {
+   "texte": "上次你们全家一起吃饭，是什么时候？你们做什么了？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "上次你们全家一起吃饭,是什么时候?你们做什么了?"
+  },
+  "20536a7b21102783": {
+   "texte": "哇，这是你们全家的照片啊！这个戴眼镜的是你爷爷吧？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "哇,这是你们全家的照片呐,这个戴眼镜的是你爷爷吧。"
+  },
+  "1d373e5040238f35": {
+   "texte": "星期天你和家人做什么了？发个朋友圈吧！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "星期天你和家人做什么了?发个朋友圈吧。"
+  },
+  "afb0002cba83bfe2": {
+   "texte": "看到你的朋友圈了！那天都有谁啊？",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "看到你的朋友圈了?那天都有谁啊?"
   }
  },
  "a_ecouter": {
@@ -1399,7 +4679,71 @@
   "78c5d5b080ba86b0": {
    "texte": "拉家常",
    "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "9bafd1c8783f2aed": {
+   "texte": "欸，她怎么还没出来？太磨蹭了吧！",
+   "voix": "Orus"
+  },
+  "e30bd76c2076e9b1": {
+   "texte": "了",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "f6670d87df4b0600": {
+   "texte": "不大",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "8e4b4e89aca4441e": {
+   "texte": "不",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "5a5a4c00cad891a2": {
+   "texte": "她没老。",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "32b46cd6e9154c7b": {
+   "texte": "矮",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "4c52028097828330": {
+   "texte": "瘦",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "b5072221cc7778a2": {
+   "texte": "黑色",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "ba6264b5255c9796": {
+   "texte": "他是我大学同学！我们二十多年没见了。",
+   "voix": "Charon"
+  },
+  "164c5f6be83fc295": {
+   "texte": "妈妈",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "f5db457eb93a8114": {
+   "texte": "口",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "8993602f041c2aa9": {
+   "texte": "姑姑",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "bbb626124a822bac": {
+   "texte": "你姥姥姥爷也去了吗？",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "1ef4132b5da3f17d": {
+   "texte": "最的好看",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "cbeba11076de3258": {
+   "texte": "我姥姥",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
+  },
+  "10bd29a4f218df26": {
+   "texte": "我阿姨",
+   "voix": "cmn-CN-Chirp3-HD-Kore"
   }
  },
- "chirp_car_mois": 1522
+ "chirp_car_mois": 7088
 }
