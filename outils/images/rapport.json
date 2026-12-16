@@ -21,7 +21,7 @@
   "marie-yeux-marron": {
    "statut": "bon",
    "traits_rates": [],
-   "graine": 1,
+   "graine": 1001,
    "date": "2026-12-16"
   },
   "portrait-homme-age": {
@@ -63,10 +63,8 @@
    "date": "2026-12-16"
   },
   "photo-hiver": {
-   "statut": "à revoir",
-   "traits_rates": [
-    "Is there any written text in the image? → yes."
-   ],
+   "statut": "bon",
+   "traits_rates": [],
    "graine": 1,
    "date": "2026-12-16"
   },
@@ -97,7 +95,7 @@
   "photo-xiaolin": {
    "statut": "à revoir",
    "traits_rates": [
-    "Is there any written text in the image? → yes."
+    "Is there an old woman with short hair? → no."
    ],
    "graine": 1,
    "date": "2026-12-16"
