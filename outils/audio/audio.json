@@ -4,6 +4,7 @@
   "budget_usd": 2.0,
   "prix_par_million_tokens_audio": 9.0,
   "tokens_audio_par_seconde": 32,
+  "duree_max_min": 45,
   "essais_par_replique": 2,
   "silence_entre_repliques_s": 0.4,
   "debit_dialogue": "64k",

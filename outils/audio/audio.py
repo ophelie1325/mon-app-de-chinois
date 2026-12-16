@@ -58,6 +58,8 @@ def http(url, body, entetes=None):
 def cout(sec):
     return sec * CFG['tokens_audio_par_seconde'] * CFG['prix_par_million_tokens_audio'] / 1e6
 
+DEBUT = time.time()
+
 def tts(texte, voix, style):
     """Une prise Gemini : renvoie (octets PCM ou WAV, mime) ou lève une erreur."""
     prompt = 'Read aloud in natural Mandarin Chinese (Putonghua), exactly as written, in this style: %s\n\n%s' % (style, texte)
@@ -188,6 +190,9 @@ def prise(texte, voix, style, moteur='gemini'):
     f = PRISES / (cle + '.wav')
     if f.exists():
         return f
+    if time.time() - DEBUT > CFG.get('duree_max_min', 45) * 60:  # on garde ce qui est fait, la suite au prochain lancement
+        RAPPORT['reste'] = 'temps dépassé : reprise au prochain lancement'
+        return None
     if moteur == 'gemini':
         if ARRET or not CLE:
             return None
