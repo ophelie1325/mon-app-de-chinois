@@ -164,7 +164,12 @@ def main():
                 h = empreinte(im)
                 f = os.path.join(RACINE, 'img', 'lecons', lid, im['id'] + '.webp')
                 if man.get(im['id'], {}).get('h') == h and os.path.exists(f): continue
-                img = faire(im, lid, rapport)
+                try:
+                    img = faire(im, lid, rapport)
+                except RuntimeError as e:  # prompt refusé à tort : on garde l’image d’avant, on continue
+                    print('  %s/%s refusé : %s' % (lid, im['id'], e))
+                    rapport.setdefault(lid, {})[im['id']] = {'statut': 'refusé', 'traits_rates': [str(e)[:200]], 'date': time.strftime('%Y-%m-%d')}
+                    continue
                 w, (lx, ly) = webp(img)
                 os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'wb').write(w)
                 man[im['id']] = {'src': 'img/lecons/%s/%s.webp' % (lid, im['id']), 'h': h, 'w': lx, 'ht': ly,
