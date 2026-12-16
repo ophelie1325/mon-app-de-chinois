@@ -4415,6 +4415,11 @@
    "texte": "拉家常",
    "voix": "cmn-CN-Chirp3-HD-Kore",
    "lu": "辣加肠"
+  },
+  "c8269e3eda1ae7ec": {
+   "texte": "哈哈，保密！",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "哈哈! 宝蜜!"
   }
  },
  "a_ecouter": {
@@ -4815,5 +4820,5 @@
    "voix": "cmn-CN-Chirp3-HD-Kore"
   }
  },
- "chirp_car_mois": 7154
+ "chirp_car_mois": 7180
 }
