@@ -1,0 +1,106 @@
+{
+ "decrire-2": {
+  "marie": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1,
+   "date": "2026-12-16"
+  },
+  "marie-sans-lunettes": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1,
+   "date": "2026-12-16"
+  },
+  "marie-cheveux-courts": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1,
+   "date": "2026-12-16"
+  },
+  "marie-yeux-marron": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1,
+   "date": "2026-12-16"
+  },
+  "portrait-homme-age": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1,
+   "date": "2026-12-16"
+  },
+  "portrait-jeune-femme": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1,
+   "date": "2026-12-16"
+  },
+  "portrait-jeune-homme": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1,
+   "date": "2026-12-16"
+  },
+  "portrait-femme": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1,
+   "date": "2026-12-16"
+  },
+  "inconnu-parc": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1,
+   "date": "2026-12-16"
+  }
+ },
+ "famille-2": {
+  "photo-ete": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1001,
+   "date": "2026-12-16"
+  },
+  "photo-hiver": {
+   "statut": "à revoir",
+   "traits_rates": [
+    "Is there any written text in the image? → yes."
+   ],
+   "graine": 1,
+   "date": "2026-12-16"
+  },
+  "couverture": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1,
+   "date": "2026-12-16"
+  },
+  "pyq-repas": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1,
+   "date": "2026-12-16"
+  },
+  "pyq-raviolis": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1,
+   "date": "2026-12-16"
+  },
+  "pyq-dessin": {
+   "statut": "bon",
+   "traits_rates": [],
+   "graine": 1,
+   "date": "2026-12-16"
+  },
+  "photo-xiaolin": {
+   "statut": "à revoir",
+   "traits_rates": [
+    "Is there any written text in the image? → yes."
+   ],
+   "graine": 1,
+   "date": "2026-12-16"
+  }
+ }
+}
