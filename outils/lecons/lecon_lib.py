@@ -45,7 +45,7 @@ def _fr_textes(o, ch=''):
                'cache', 're', 'cat', 'gid', 'fil', 'cn', 'cache_av', 'nature', 'etape', 'theme', 'prompt', 'qen'}
     if isinstance(o, dict):
         for k, v in o.items():
-            if k in CLES_ZH and isinstance(v, str):
+            if (k in CLES_ZH and isinstance(v, str)) or k in ('base', 'etiq'):
                 continue
             yield from _fr_textes(v, ch + '.' + str(k))
     elif isinstance(o, list):
@@ -72,7 +72,18 @@ def typo(o):
             echec('trois points au lieu de … %s : %s' % (ch, t))
 
 # --- Vérification de la leçon (section 10) -----------------------------
-NB_MIN = {'qcm': 10, 'vf': 10, 'choisir': 10, 'ordre': 10, 'dictee': 10, 'ecrit': 10, 'oral': 5}
+import cassetete as K
+
+def deplier(acts):
+    """Chaque activité, puis chacune de ses étapes (série, « Appliquer », suite
+    d’une fiche) comme une activité à part, avec un plancher de 5 items."""
+    for A in acts:
+        yield A
+        for k, e in enumerate(A.get('etapes') or []):
+            yield dict({'nom': A['nom'], 'sous': A['sous'], 'comp': A['comp'], 'min': A['min'], 'obj': A.get('obj')},
+                       **dict(e, id='%s.%d' % (A['id'], k + 1), _sub=1))
+
+NB_MIN = {'repondre': 8,'qcm': 10, 'vf': 10, 'choisir': 10, 'ordre': 10, 'dictee': 10, 'ecrit': 10, 'oral': 5}
 
 def _longueurs(opts):
     n = [len(re.sub('<[^>]+>', '', o)) for o in opts]
@@ -98,8 +109,44 @@ def verifier(lec):
             echec(P['id'] + ' : aucune activité')
         if len([a for a in P['acts'] if a['type'] not in ('intro',)]) < 4:
             echec(P['id'] + ' : moins de 4 activités')
-        for A in P['acts']:
+        for A in deplier(P['acts']):
             ou = A['id']
+            plancher = lambda n: 5 if A.get('_sub') else n
+            if A.get('arbre'):
+                K.arbre_ok(A['arbre'], ou, echec)
+                for nd in A['arbre']['noeuds']:
+                    if nd.get('hz'):
+                        zh(nd['hz'], nd['py'], ou + ' arbre')
+            for im in [A.get('img')] + [x.get('img') for x in A.get('items') or []] + [y for x in A.get('items') or [] for y in x.get('oi', [])]:
+                if im and im not in {i['id'] for i in lec.get('images', [])}:
+                    echec('%s : image non déclarée %s' % (ou, im))
+            if A['type'] == 'atelier':
+                import os as _os
+                gid = A['fiche']['gid']
+                if ("id:'%s'" % gid) not in open(_os.path.join(RACINE, 'data-gram.js'), encoding='utf-8').read():
+                    echec('%s : la fiche %s n’existe pas dans data-gram.js' % (ou, gid))
+                if len([q for q in A['ded']]) < 3:
+                    echec(ou + ' : moins de 3 questions à déduire')
+            if A['type'] == 'serie' and not A.get('etapes'):
+                echec(ou + ' : série sans étapes')
+            if A['type'] == 'arbre':
+                ids = {nd['id'] for nd in A['arbre']['noeuds']}
+                if sum(len(q['poser']) for q in A['pas']) < 10:
+                    echec(ou + ' : moins de 10 étiquettes à placer')
+                for q in A['pas']:
+                    if not q.get('why') or not (1 <= q['de'] <= q['a'] <= len(P['doc']['lignes'])):
+                        echec(ou + ' : passage sans explication ou hors du dialogue')
+                    for x in q['poser']:
+                        if x[0] not in ids:
+                            echec('%s : case inconnue %s' % (ou, x[0]))
+                        if not A['etiq'].get(x[1]):
+                            echec('%s : étiquette sans pinyin %s' % (ou, x[1]))
+                for h, p in A['etiq'].items():
+                    zh(h, p, ou + ' étiquette')
+            if A['type'] == 'casse':
+                for x in A['indices']:
+                    zh(x['hz'], x['py'], ou + ' indice')
+                K.controle(A, ou, echec)
             if A['id'] in acts_ids:
                 echec('identifiant en double : ' + ou)
             acts_ids.add(A['id'])
@@ -113,7 +160,7 @@ def verifier(lec):
             T = A['type']
             items = A.get('items') or []
             if T in ('qcm', 'vf', 'choisir'):
-                mini = 4 if A.get('globale') else NB_MIN[T]
+                mini = 4 if A.get('globale') else plancher(NB_MIN[T])
                 if len(items) < mini:
                     echec('%s : %d items (au moins %d)' % (ou, len(items), mini))
                 if A.get('globale') and len(items) > 5:
@@ -122,8 +169,12 @@ def verifier(lec):
                 if T == 'vf' or A.get('vf'):
                     _corrections(ou, items, A)
             if T == 'atelier':
-                _qcm(ou + '.appl', A['appl'], A)
-                if len(A['appl']) < 10:
+                if A.get('etapes'):
+                    if len(A['etapes']) < 2 or not any(e['type'] in ('oral', 'repondre') for e in A['etapes']):
+                        echec(ou + ' : « Appliquer » demande plusieurs étapes, dont une à l’oral')
+                else:
+                    _qcm(ou + '.appl', A['appl'], A)
+                if sum(len(e['items']) for e in A['etapes']) < 20 if A.get('etapes') else len(A['appl']) < 10:
                     echec(ou + ' : moins de 10 items à appliquer')
                 for q in A['ded']:
                     if q.get('type') != 'ranger':
@@ -159,9 +210,11 @@ def verifier(lec):
                     for m in g:
                         zh(m['hz'], m['py'], ou)
             if T == 'ordre':
-                if len(items) < 10:
-                    echec('%s : %d items (au moins 10)' % (ou, len(items)))
+                if len(items) < plancher(10):
+                    echec('%s : %d items (au moins %d)' % (ou, len(items), plancher(10)))
                 for it in items:
+                    if it.get('base') and it['base'][1]:
+                        zh(it['base'][0], it['base'][1], ou + ' départ')
                     phr = ''.join(t[0] for t in it['toks'])
                     for h, p in it['toks'] + it.get('extra', []):
                         zh(h, p, ou + ' étiquette')
@@ -180,16 +233,28 @@ def verifier(lec):
                         l = P['doc']['lignes'][x['n'] - 1]
                         if ''.join(s['t'] for s in x['segs']).replace(' ', '') != l['hz'].replace(' ', ''):
                             echec('%s : les morceaux de la ligne %d ne refont pas la réplique' % (ou, x['n']))
-            if T == 'oral':
+            if T in ('oral', 'repondre'):
+                if len(items) < (5 if T == 'oral' or A.get('_sub') else NB_MIN['repondre']):
+                    echec('%s : %d items, trop peu' % (ou, len(items)))
                 for it in items:
                     zh(it['hz'], it['py'], ou)
                     for a in it.get('attend', []):
                         if a['cat'] not in lec['cats']:
                             echec(ou + ' : catégorie inconnue ' + a['cat'])
             if T == 'ecrit':
-                if len(items) < NB_MIN['ecrit']:
-                    echec('%s : %d phrases (au moins %d)' % (ou, len(items), NB_MIN['ecrit']))
+                if len(items) < plancher(NB_MIN['ecrit']):
+                    echec('%s : %d phrases (au moins %d)' % (ou, len(items), plancher(NB_MIN['ecrit'])))
                 for it in items:
+                    if it.get('base'):
+                        zh(it['base'][0], it['base'][1], ou + ' départ')
+                    if it.get('ok'):
+                        if it['exemple'] not in it['ok']:
+                            echec(ou + ' : exemple absent des réponses acceptées ' + it['exemple'])
+                        if not it.get('why'):
+                            echec(ou + ' : sans explication ' + it['avant'])
+                        if it.get('py'):
+                            zh(it['avant'] + it['exemple'] + it['apres'], it['py'], ou)
+                        continue
                     if it['cat'] not in lec['cats']:
                         echec(ou + ' : catégorie inconnue ' + it['cat'])
             if T == 'tache':
@@ -200,7 +265,7 @@ def verifier(lec):
                 for it in items:
                     if it.get('hz') and not it.get('py'):
                         echec(ou + ' : phrase sans pinyin ' + it['hz'])
-            if T in ('oral', 'oral_libre'):
+            if T in ('oral', 'oral_libre', 'repondre'):
                 for it in items:
                     for a in it.get('attend', []):
                         if a['cat'] not in lec['cats']:

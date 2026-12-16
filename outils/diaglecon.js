@@ -27,7 +27,7 @@ function monter(tab){
 }
 const texte=h=>h.replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');
 function propre(w,ou){
-  const h=w.document.getElementById('app').innerHTML;
+  const h=w.document.getElementById('app').innerHTML.replace(/&nbsp;|\u00a0/g,' ');
   ok(h.length>200,ou+' : écran vide');
   ok(!/n’a pas pu s’afficher/.test(h),ou+' : écran d’erreur — '+texte(h).slice(0,200));
   ok(!/\bundefined\b|\bNaN\b|\[object Object\]/.test(texte(h)),ou+' : texte suspect — '+(texte(h).match(/.{0,60}(undefined|NaN|\[object Object\]).{0,40}/)||[''])[0]);
@@ -36,7 +36,12 @@ function propre(w,ou){
 
 /* Résout l’activité en cours : une erreur d’abord quand c’est possible, puis la bonne réponse. */
 function resoudre(w,A,ou){
-  const ev=s=>w.eval(s),st=()=>ev(`lxA(ctx.l,'${A.id}')`);
+  const ev=s=>w.eval(s),st=()=>ev('lxCtxSt()[1]');
+  /* Étapes d’une série, de « Appliquer » ou de la suite d’une fiche : chacune comme une activité. */
+  const etapes=()=>A.etapes.forEach((e,k)=>{
+    ok(ev('lxCtxSt()[0]._k')===k,ou+' étape '+(k+1)+' : mauvaise étape ouverte');
+    resoudre(w,Object.assign({},e,{id:A.id,etapes:null}),ou+' étape '+(k+1));});
+  if(A.type==='serie'){etapes();return;}
   const T=A.type;let garde=0;
   if(T==='intro'){propre(w,ou);ev('lxSuivante()');return;}
   if(['qcm','vf','choisir'].includes(T)){
@@ -70,7 +75,7 @@ function resoudre(w,A,ou){
     A.cartes.forEach((c,ci)=>c.lignes.forEach((l,li)=>{ev(`ctx.ouverte='${ci}.${li}';render()`);propre(w,ou+' ligne ouverte');ev(`lxFPick('${ci}.${li}',${li===0?(l.a+1)%3:l.a})`);}));
     ev('lxFVerif()');propre(w,ou+' vérifiée');
     ok(st().res.filter(r=>r==='ko').length===A.cartes.length,ou+' : correction de la fiche');
-    ev('lxSuivante()');return;
+    ev('lxSuivante()');if(A.etapes)etapes();return;
   }
   if(T==='reperer'){
     A.lignes.forEach(x=>(x.segs||[]).forEach((s,si)=>{if(s.ex||s.k==null)return;ev(`lxRSur('${s.k}');lxRSeg('${x.n}.${si}')`);}));
@@ -126,6 +131,7 @@ function resoudre(w,A,ou){
     ok(ev(`!!(S.gram&&S.gram['${A.fiche.gid}']&&S.gram['${A.fiche.gid}'].vu)`),ou+' : la fiche de grammaire ne s’ouvre pas');
     A.fiche.cartes.forEach((c,ci)=>{if(ci)ev('lxCarte(1)');propre(w,ou+' carte '+(ci+1));});
     ev('lxAtE(3)');
+    if(A.etapes){etapes();return;}
     A.appl.forEach((it,i)=>{propre(w,ou+' appliquer '+(i+1));ev(`lxQPick(${it.a});lxQVerif()`);ok(ev(`lxCtxSt()[1].r[${i}].st`)==='correct',ou+' appliquer '+(i+1)+' refusé');ev('lxQSuite()');});
     return;
   }
@@ -140,6 +146,39 @@ function resoudre(w,A,ou){
       propre(w,ou+' item '+(i+1)+' juste');ev('lxQSuite()');
     });
     return;
+  }
+  if(T==='arbre'){
+    A.pas.forEach((q,i)=>{
+      propre(w,ou+' passage '+(i+1));
+      const r=()=>st().r[i],noms=q.poser.filter(x=>!x[2]),mal=noms.length>1&&i%2===0;
+      /* une erreur d’abord (deux noms échangés), un passage sur deux */
+      q.poser.forEach(x=>{const k=noms.indexOf(x),v=mal&&k>=0&&k<2?noms[1-k][1]:x[1];ev(`lxArbPrend('${v}');lxArbTap('${x[0]}')`);});
+      ev('lxArbVerif()');propre(w,ou+' passage '+(i+1)+' vérifié');
+      if(mal){ok(r().st==='wrong1'&&r().faux.length===2,ou+' passage '+(i+1)+' : erreur non signalée');
+        noms.slice(0,2).forEach(x=>ev(`lxArbPose('${x[0]}','${x[1]}')`));ev('lxArbVerif()');}
+      ok(r().st==='correct',ou+' passage '+(i+1)+' : bonnes places refusées '+JSON.stringify(r()));
+      propre(w,ou+' passage '+(i+1)+' juste');ev('lxArbSuite()');
+    });return;
+  }
+  if(T==='casse'){
+    propre(w,ou+' consigne');ev('lxCasPret(1)');propre(w,ou);
+    const S=Object.entries(A.sol).filter(([c])=>!A.donne[c]);
+    ok(A.indices.every((x,k)=>ev(`lxIndiceOk(lxCtxSt()[0].arbre,lxCtxSt()[0].sol,lxCtxSt()[0].indices[${k}])`)),ou+' : un indice contredit la solution');
+    /* deux noms échangés : refusé, avec au moins un indice contredit */
+    S.forEach(([c,n],k)=>{const v=k<2?S[1-k][1]:n;if(k===2){ev(`ctx.slot='${c}';render()`);propre(w,ou+' choix d’un nom');}ev(`lxCasPose('${c}','${v}')`);});
+    ev('lxCasInd(0)');propre(w,ou+' indice ouvert');ev('lxCasVerif()');propre(w,ou+' erreur');
+    ok(st().r.faux.length===2&&st().r.contre.length>0&&!st().r.fini,ou+' : erreur mal signalée');
+    S.slice(0,2).forEach(([c,n])=>ev(`lxCasNom('${n}');lxCasTap('${c}')`));ev('lxCasVerif()');
+    ok(st().r.fini===1&&st().res[0]==='mi',ou+' : solution refusée');propre(w,ou+' résolu');ev('lxSuivante()');return;
+  }
+  if(T==='repondre'){
+    A.items.forEach((it,i)=>{
+      propre(w,ou+' message '+(i+1));
+      ev(`document.getElementById('lx-rp').value=${JSON.stringify(it.ex)};lxRepEnvoie()`);propre(w,ou+' message '+(i+1)+' répondu');
+      const r=st().r[i];ok(r.ok,ou+' message '+(i+1)+' : réponse modèle refusée '+JSON.stringify(r.ctrl));
+      if(i===0){ev('lxRepRefaire()');propre(w,ou+' réécrire');ev(`document.getElementById('lx-rp').value=${JSON.stringify(it.ex)};lxRepEnvoie()`);}
+      ev('lxOralSuite()');
+    });return;
   }
   if(T==='oral'||T==='oral_libre'){
     A.items.forEach((it,i)=>{

@@ -239,18 +239,23 @@ def lire_lecon(f):
     return json.loads(s[s.index(']=') + 2:s.rstrip().rindex(';')])
 
 def phrases(lec):
-    """Toutes les phrases chinoises qu’un exercice fait écouter."""
-    out = []
-    def a(x):
+    """Toutes les phrases chinoises qu’un exercice fait écouter : {phrase: personnage ou None}
+    (les messages vocaux ont la voix de leur personnage, voix.json « messages »)."""
+    out = {}
+    def a(x, qui=None):
         x = re.sub(r'\[[bo]:([^\]]+)\]', r'\1', x or '')
         if re.search('[一-鿿]', x) and x not in out:
-            out.append(x)
+            out[x] = qui
     for P in lec['parties']:
         for b in (P.get('doc') or {}).get('blocs', []):
             a(''.join(l['hz'] for l in b['lignes']))
-        for A in P['acts']:
+        for l in (P.get('doc') or {}).get('lignes', []) if (P.get('doc') or {}).get('forme') == 'pyq' else []:
+            a(l['hz'])
+        for A in [y for x in P['acts'] for y in [x] + (x.get('etapes') or [])]:
             for it in A.get('items', []) or []:
-                a(it.get('hz'))
+                a(it.get('hz'), (it.get('voc') or {}).get('id'))
+                if it.get('base'):
+                    a(it['base'][0])
                 if A['type'] == 'ordre':
                     a(''.join(t[0] for t in it['toks']))
                 if it.get('zh'):
@@ -323,12 +328,13 @@ def traiter(f):
         ffmpeg('-f', 'concat', '-safe', '0', '-i', str(lst), '-c', 'copy', str(wav))
         mp3(wav, sortie / (P['id'] + '.mp3'), CFG['debit_dialogue'])
         AU['docs'][P['id']] = {'src': P['id'] + '.mp3', 'duree': round(t, 2), 'lignes': lignes, 'empreinte': empreinte}
-    for x in phrases(lec):
-        cle = h('chirp3hd', neutre['voice'], x)
+    for x, qui in phrases(lec).items():
+        voix = VOIX.get('messages', {}).get(lid + '/' + qui, neutre)['voice'] if qui else neutre['voice']
+        cle = h('chirp3hd', voix, x)
         nom = 'p/' + cle + '.mp3'
         if AU['phr'].get(x) == nom and (sortie / nom).exists():
             continue
-        w = prise(x, neutre['voice'], '', 'chirp')
+        w = prise(x, voix, '', 'chirp')
         if w:
             mp3(w, sortie / nom, CFG['debit_phrase'])
             AU['phr'][x] = nom

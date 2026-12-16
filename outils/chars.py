@@ -208,6 +208,8 @@ def fiche(h, MD, TR, B, W, GL, G):
             ty = MMH.get((d.get('etymology') or {}).get('type'))
             if ty == 'phono': ty = None
             manque.append('type à relire (élément de son invisible)')
+    if g.get('son'):  # élément de son et de sens donnés à la main (颜 : 彦 et 页 ; 16 décembre)
+        son, sem = g['son'], g.get('sem', sem)
     if 'type' in g:  # chars-gloses.json tranche quand la source ne le fait pas (null : pas de type)
         ty = g['type']
         manque[:] = [x for x in manque if not x.startswith('type')]

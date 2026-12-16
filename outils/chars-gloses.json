@@ -277,5 +277,272 @@
  },
  "率": {
   "py": "shuài"
+ },
+ "厉": {
+  "py": "lì",
+  "fr": "sévère, fort ; dans 厉害, impressionnant",
+  "type": null
+ },
+ "妹": {
+  "fr": "petite sœur"
+ },
+ "棕": {
+  "fr": "palmier ; brun"
+ },
+ "爸": {
+  "fr": "papa"
+ },
+ "磨": {
+  "py": "mó",
+  "fr": "frotter, user ; dans 磨蹭, traîner"
+ },
+ "蹭": {
+  "py": "cèng",
+  "fr": "frotter contre ; dans 磨蹭, traîner"
+ },
+ "跳": {
+  "fr": "sauter"
+ },
+ "舞": {
+  "fr": "danse"
+ },
+ "無": {
+  "py": "wú",
+  "fr": "ne pas avoir (forme traditionnelle de 无)"
+ },
+ "舛": "deux pieds qui s’écartent",
+ "父": "père",
+ "害": {
+  "py": "hài",
+  "fr": "nuire ; dans 厉害, impressionnant",
+  "type": null,
+  "explic": [
+   {
+    "type": "phono",
+    "fr": "宀 « le toit » et 口 « la bouche » donnent le sens, 丯 donne le son : des paroles blessantes dans la maison.",
+    "src": "Shuowen"
+   },
+   {
+    "type": "indic",
+    "fr": "Une lance, avec une marque 口 pour la distinguer.",
+    "src": "He Linyi"
+   },
+   {
+    "type": "picto",
+    "fr": "Un couvercle : l’ancienne forme de 盖, « couvrir ».",
+    "src": "Guo Moruo"
+   },
+   {
+    "type": "phono",
+    "fr": "Un élément 𡩜 (xiàn) donnerait le son.",
+    "src": "Li Xueqin, 2012"
+   },
+   {
+    "type": "picto",
+    "fr": "Les chevrons d’un toit, empruntés pour leur son.",
+    "src": "Gao Hongying"
+   }
+  ]
+ },
+ "金": {
+  "fr": "or ; métal",
+  "type": null,
+  "explic": [
+   {
+    "type": "phono",
+    "fr": "Deux blocs de métal (les deux points), avec 今 (jīn) en haut pour le son. Le mot désignait d’abord le cuivre.",
+    "src": "formes anciennes"
+   },
+   {
+    "type": "picto",
+    "fr": "Du métal enfoui dans la terre (土).",
+    "src": "Shuowen, démenti par les formes anciennes"
+   }
+  ]
+ },
+ "颜": {
+  "fr": "visage ; dans 颜色, couleur",
+  "type": "phono",
+  "son": "彦",
+  "sem": "页"
+ },
+ "彦": {
+  "py": "yàn",
+  "fr": "homme de talent"
+ },
+ "蓝": {
+  "fr": "bleu",
+  "type": "phono",
+  "son": "监",
+  "sem": "艹"
+ },
+ "监": {
+  "py": "jiān",
+  "fr": "surveiller"
+ },
+ "爷": {
+  "fr": "grand-père",
+  "type": null,
+  "py": "yé"
+ },
+ "奶": {
+  "fr": "lait ; grand-mère paternelle"
+ },
+ "乃": {
+  "py": "nǎi",
+  "fr": "donc"
+ },
+ "叔": {
+  "fr": "oncle (frère cadet du père)",
+  "explic": [
+   {
+    "type": "ideo",
+    "fr": "Une main (又) qui plante un pieu (尗) dans la terre ; le mot a été emprunté pour « oncle ».",
+    "src": "formes anciennes"
+   },
+   {
+    "type": "phono",
+    "fr": "尗 (shū) donne aussi le son.",
+    "src": "formes anciennes"
+   }
+  ]
+ },
+ "阿": {
+  "py": "ā",
+  "fr": "préfixe familier ; dans 阿姨, tante"
+ },
+ "姨": {
+  "fr": "tante (sœur de la mère)"
+ },
+ "姑": {
+  "fr": "tante (sœur du père)"
+ },
+ "舅": {
+  "fr": "oncle (frère de la mère)"
+ },
+ "伯": {
+  "py": "bó",
+  "fr": "oncle (frère aîné du père)",
+  "explic": [
+   {
+    "type": "phono",
+    "fr": "亻 « la personne » donne le sens, 白 (bái) donne le son.",
+    "src": "formes anciennes"
+   },
+   {
+    "type": "ideo",
+    "fr": "白 « blanc » ferait aussi penser aux cheveux blancs de l’aîné.",
+    "src": "étymologie populaire"
+   }
+  ]
+ },
+ "丈": {
+  "fr": "dix pieds (mesure) ; dans 丈夫, mari"
+ },
+ "婆": {
+  "fr": "vieille femme ; dans 外婆, grand-mère maternelle"
+ },
+ "波": {
+  "py": "bō",
+  "fr": "vague"
+ },
+ "姥": {
+  "py": "lǎo",
+  "fr": "dans 姥姥, grand-mère maternelle (Nord)",
+  "explic": [
+   {
+    "type": "phono",
+    "fr": "女 « la femme » donne le sens, 老 (lǎo) donne le son.",
+    "src": "formes anciennes"
+   },
+   {
+    "type": "ideo",
+    "fr": "女 « la femme » et 老 « âgée » : une femme âgée.",
+    "src": "autre lecture"
+   }
+  ]
+ },
+ "宝": {
+  "fr": "trésor ; dans 宝宝, bébé",
+  "type": null,
+  "explic": [
+   {
+    "type": "ideo",
+    "fr": "Du jade (玉) sous un toit (宀) : un trésor dans la maison. La forme traditionnelle 寶 y ajoutait un coquillage, 貝.",
+    "src": "formes anciennes"
+   }
+  ]
+ },
+ "饺": {
+  "fr": "ravioli"
+ },
+ "鱼": {
+  "fr": "poisson"
+ },
+ "画": {
+  "fr": "dessiner ; dessin"
+ },
+ "位": {
+  "fr": "place ; personne (poli, classificateur)"
+ },
+ "全": {
+  "fr": "entier, tout"
+ },
+ "入": "entrer",
+ "臼": "mortier",
+ "男": "homme",
+ "午": {
+  "fr": "midi",
+  "explic": [
+   {
+    "type": "picto",
+    "fr": "Un pilon à décortiquer le grain, aujourd’hui écrit 杵. Le caractère a été emprunté pour désigner le milieu du jour.",
+    "src": "formes anciennes"
+   }
+  ]
+ },
+ "哇": {
+  "fr": "waouh !",
+  "explic": [
+   {
+    "type": "phono",
+    "fr": "口 « la bouche » donne le sens, 圭 (guī) donnait autrefois le son.",
+    "src": "formes anciennes"
+   },
+   {
+    "type": "ideo",
+    "fr": "圭 se lit souvent comme deux 土 « la terre », mais le rapprochement est tardif.",
+    "src": "étymologie populaire"
+   }
+  ]
+ },
+ "圈": {
+  "fr": "cercle"
+ },
+ "狗": {
+  "fr": "chien",
+  "explic": [
+   {
+    "type": "phono",
+    "fr": "犭 « l’animal » donne le sens, 句 (jù) donnait autrefois le son.",
+    "src": "formes anciennes"
+   }
+  ]
+ },
+ "夫": {
+  "py": "fū",
+  "fr": "homme ; dans 丈夫, mari",
+  "explic": [
+   {
+    "type": "picto",
+    "fr": "Un homme debout, variante de 大.",
+    "src": "formes anciennes"
+   },
+   {
+    "type": "picto",
+    "fr": "大 avec un trait en haut : l’épingle à cheveux que l’on portait à vingt ans, âge adulte.",
+    "src": "Shuowen"
+   }
+  ]
  }
 }

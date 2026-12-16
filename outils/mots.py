@@ -225,7 +225,7 @@ def _paires(o, acc):
         if isinstance(o.get('hz'), str) and isinstance(o.get('py'), str) and HZ.search(o['hz']):
             acc.append({'hz': o['hz'], 'py': o['py'], 'fr': o.get('fr', '') if isinstance(o.get('fr'), str) else ''})
         for k, v in o.items():
-            if k not in ('lexique', 'noms', 'cats'): _paires(v, acc)
+            if k not in ('lexique', 'noms', 'cats', 'chips', 'ok'): _paires(v, acc)
     elif isinstance(o, list):
         if len(o) >= 2 and isinstance(o[0], str) and isinstance(o[1], str) and HZ.search(o[0]) \
                 and not _LAT.search(o[0]) and o[1] and _PY.match(o[1]):

@@ -1,0 +1,423 @@
+{
+ "id": "famille-2",
+ "titre": "La famille",
+ "hsk": 2,
+ "etape": "famille",
+ "duree": 178.0,
+ "parties": [
+  {
+   "id": "p1",
+   "titre": "Qui est qui ?",
+   "meta": "Audio · deux voix · ≈ 70 min",
+   "desc": "Deux personnes regardent des photos sur un téléphone.",
+   "acts": [
+    {
+     "id": "p1-route",
+     "nom": "Mise en route : la famille proche",
+     "court": "mise en route",
+     "sous": "Révision",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p1-intro",
+     "nom": "Avant d’écouter : le document",
+     "court": "",
+     "sous": "Introduction",
+     "min": 0.5,
+     "num": 0
+    },
+    {
+     "id": "p1-glob",
+     "nom": "Comprendre la situation",
+     "court": "comprendre la situation",
+     "sous": "Compréhension globale",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p1-arbre",
+     "nom": "L’arbre de la famille de Meiling",
+     "court": "l’arbre de la famille",
+     "sous": "Compréhension détaillée",
+     "min": 9,
+     "num": 1
+    },
+    {
+     "id": "p1-vf",
+     "nom": "Vrai ou faux : ce que Lao Wang croyait",
+     "court": "vrai ou faux",
+     "sous": "Compréhension fine",
+     "min": 5,
+     "num": 1
+    },
+    {
+     "id": "p1-rep",
+     "nom": "Surligner : expliquer un lien, montrer quelqu’un",
+     "court": "surligner",
+     "sous": "Repérer",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p1-atelier",
+     "nom": "Atelier : « le frère de ma mère »",
+     "court": "l’atelier 我妈妈的弟弟",
+     "sous": "Atelier de grammaire",
+     "min": 16,
+     "num": 1
+    },
+    {
+     "id": "p1-relier",
+     "nom": "Caractère, pinyin, sens : les mots de la famille",
+     "court": "caractère, pinyin, sens",
+     "sous": "Caractère, pinyin, sens",
+     "min": 5,
+     "num": 1
+    },
+    {
+     "id": "p1-phrases",
+     "nom": "Une autre famille : phrases à compléter",
+     "court": "les phrases à compléter",
+     "sous": "Retenir",
+     "min": 8,
+     "num": 1
+    },
+    {
+     "id": "p1-casse",
+     "nom": "Le casse-tête de la famille Zhang",
+     "court": "le casse-tête",
+     "sous": "Retenir",
+     "min": 15,
+     "num": 1
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "titre": "Dimanche",
+   "meta": "Écrit et messages vocaux · ≈ 70 min",
+   "desc": "Meiling publie des photos, et cinq personnes prennent la parole.",
+   "acts": [
+    {
+     "id": "p2-intro",
+     "nom": "Avant de lire : le document",
+     "court": "",
+     "sous": "Introduction",
+     "min": 0.5,
+     "num": 0
+    },
+    {
+     "id": "p2-glob",
+     "nom": "Comprendre la situation",
+     "court": "comprendre la situation",
+     "sous": "Compréhension globale",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p2-fiche",
+     "nom": "Qui a fait quoi ?",
+     "court": "qui a fait quoi",
+     "sous": "Compréhension détaillée",
+     "min": 6,
+     "num": 1
+    },
+    {
+     "id": "p2-vf",
+     "nom": "Vrai ou faux : lire entre les lignes",
+     "court": "vrai ou faux",
+     "sous": "Compréhension fine",
+     "min": 5,
+     "num": 1
+    },
+    {
+     "id": "p2-rep",
+     "nom": "Surligner : qui l’a fait, comment, lequel",
+     "court": "surligner",
+     "sous": "Repérer",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p2-atelier",
+     "nom": "Atelier : « les plats que fait grand-mère »",
+     "court": "l’atelier 奶奶做的菜",
+     "sous": "Atelier de grammaire",
+     "min": 15,
+     "num": 1
+    },
+    {
+     "id": "p2-registre",
+     "nom": "Le bon mot selon la personne",
+     "court": "le bon mot",
+     "sous": "Retenir",
+     "min": 5,
+     "num": 1
+    },
+    {
+     "id": "p2-raconter",
+     "nom": "Raconter en enchaînant",
+     "court": "raconter en enchaînant",
+     "sous": "Retenir",
+     "min": 7,
+     "num": 1
+    },
+    {
+     "id": "p2-chasse",
+     "nom": "Chasse aux erreurs",
+     "court": "la chasse aux erreurs",
+     "sous": "Retenir",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p2-vocaux",
+     "nom": "Les messages vocaux du groupe familial",
+     "court": "les messages vocaux",
+     "sous": "Écouter et répondre",
+     "min": 16,
+     "num": 1
+    },
+    {
+     "id": "p2-relier",
+     "nom": "Caractère, pinyin, sens : les mots du dimanche",
+     "court": "caractère, pinyin, sens",
+     "sous": "Caractère, pinyin, sens",
+     "min": 4,
+     "num": 1
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "titre": "À vous",
+   "meta": "Écrit, oral et conversation · ≈ 35 min",
+   "desc": "Vous parlez de votre famille, puis vous publiez un vrai message.",
+   "acts": [
+    {
+     "id": "p3-chat",
+     "nom": "Une amie vous écrit sur WeChat",
+     "court": "les messages WeChat",
+     "sous": "Produire",
+     "min": 8,
+     "num": 1
+    },
+    {
+     "id": "p3-oral",
+     "nom": "Parler de la famille au micro",
+     "court": "parler de la famille",
+     "sous": "Produire",
+     "min": 9,
+     "num": 1
+    },
+    {
+     "id": "p3-libre",
+     "nom": "Raconter un moment en famille",
+     "court": "raconter un moment",
+     "sous": "Produire",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p3-conv",
+     "nom": "Conversation : vos photos de famille",
+     "court": "la conversation",
+     "sous": "Interagir",
+     "min": 6,
+     "num": 1
+    },
+    {
+     "id": "p3-tache",
+     "nom": "Tâche finale : votre 朋友圈",
+     "court": "la tâche finale",
+     "sous": "Tâche finale",
+     "min": 6,
+     "num": 1
+    },
+    {
+     "id": "p3-commentaires",
+     "nom": "Répondre aux commentaires",
+     "court": "répondre aux commentaires",
+     "sous": "Tâche finale",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p3-bilan",
+     "nom": "Bilan de la leçon",
+     "court": "",
+     "sous": "Bilan",
+     "min": 1,
+     "num": 1
+    }
+   ]
+  }
+ ],
+ "n": 3,
+ "situations": "Qui est qui ? · Dimanche · À vous",
+ "gram_court": "的 devant le nom",
+ "gram_txt": "Décrire devant le nom : <span class=\"zh\">我妈妈的弟弟, 奶奶做的菜</span>",
+ "gram_long": "Empiler les liens : <span class=\"zh\">我妈妈的弟弟</span> · désigner une chose par celui qui l’a faite : <span class=\"zh\">奶奶做的菜</span>",
+ "mots_txt": "<span class=\"zh\">爷爷, 奶奶, 外公, 外婆, 伯伯, 叔叔, 姑姑, 舅舅, 阿姨, 丈夫, 妻子, 生日</span>, et une révision du HSK 1",
+ "objectifs": [
+  "Dire qui est qui dans une famille, du côté du père et du côté de la mère",
+  "Montrer quelqu’un par un détail, et demander quel lien unit deux personnes",
+  "Raconter un moment en famille, et dire qui a fait quoi"
+ ],
+ "gram": [
+  {
+   "id": "g331",
+   "nom": "的 devant le nom",
+   "titre": "Décrire devant le nom",
+   "ex": [
+    {
+     "hz": "他是我妈妈的弟弟。",
+     "py": "Tā shì wǒ mā ma de dì di.",
+     "fr": "C’est le petit frère de ma mère."
+    },
+    {
+     "hz": "我喜欢奶奶做的菜。",
+     "py": "Wǒ xǐ huan nǎi nai zuò de cài.",
+     "fr": "J’aime les plats que fait ma grand-mère."
+    }
+   ]
+  }
+ ],
+ "mots": [
+  {
+   "hz": "爷爷",
+   "py": "yé ye",
+   "fr": "grand-père paternel"
+  },
+  {
+   "hz": "奶奶",
+   "py": "nǎi nai",
+   "fr": "grand-mère paternelle"
+  },
+  {
+   "hz": "外公",
+   "py": "wài gōng",
+   "fr": "grand-père maternel"
+  },
+  {
+   "hz": "外婆",
+   "py": "wài pó",
+   "fr": "grand-mère maternelle"
+  },
+  {
+   "hz": "伯伯",
+   "py": "bó bo",
+   "fr": "oncle (frère aîné du père)"
+  },
+  {
+   "hz": "叔叔",
+   "py": "shū shu",
+   "fr": "oncle (frère cadet du père)"
+  },
+  {
+   "hz": "姑姑",
+   "py": "gū gu",
+   "fr": "tante (sœur du père)"
+  },
+  {
+   "hz": "舅舅",
+   "py": "jiù jiu",
+   "fr": "oncle (frère de la mère)"
+  },
+  {
+   "hz": "阿姨",
+   "py": "ā yí",
+   "fr": "tante (sœur de la mère)"
+  },
+  {
+   "hz": "丈夫",
+   "py": "zhàng fu",
+   "fr": "mari"
+  },
+  {
+   "hz": "妻子",
+   "py": "qī zi",
+   "fr": "épouse"
+  },
+  {
+   "hz": "小孩儿",
+   "py": "xiǎo háir",
+   "fr": "enfant"
+  },
+  {
+   "hz": "照片",
+   "py": "zhào piàn",
+   "fr": "photo"
+  },
+  {
+   "hz": "全家",
+   "py": "quán jiā",
+   "fr": "toute la famille"
+  },
+  {
+   "hz": "生日",
+   "py": "shēng rì",
+   "fr": "anniversaire"
+  }
+ ],
+ "oral": [
+  {
+   "hz": "老公",
+   "py": "lǎo gōng",
+   "fr": "mon mari",
+   "neutre": "丈夫"
+  },
+  {
+   "hz": "老婆",
+   "py": "lǎo po",
+   "fr": "ma femme",
+   "neutre": "妻子"
+  },
+  {
+   "hz": "我家那位",
+   "py": "wǒ jiā nà wèi",
+   "fr": "ma moitié",
+   "neutre": "我丈夫 / 我妻子"
+  },
+  {
+   "hz": "宝宝",
+   "py": "bǎo bao",
+   "fr": "bébé, petit bout",
+   "neutre": "孩子"
+  },
+  {
+   "hz": "姥姥",
+   "py": "lǎo lao",
+   "fr": "mamie (Nord, côté mère)",
+   "neutre": "外婆"
+  },
+  {
+   "hz": "姥爷",
+   "py": "lǎo ye",
+   "fr": "papi (Nord, côté mère)",
+   "neutre": "外公"
+  }
+ ],
+ "revision": [
+  "爸爸",
+  "妈妈",
+  "哥哥",
+  "姐姐",
+  "弟弟",
+  "妹妹",
+  "儿子",
+  "女儿",
+  "孩子",
+  "家",
+  "家人",
+  "口",
+  "猫",
+  "狗",
+  "男朋友",
+  "女朋友",
+  "小朋友",
+  "有",
+  "没有"
+ ]
+}

@@ -30,7 +30,7 @@ OFF = json.load(open(ICI / "hsk_officiel.json", encoding="utf-8"))["niveaux"]
 NIVEAUX = [f"HSK{i}" for i in range(1, 7)]
 RUBRIQUES = P["lignes"]
 # Fiches du programme de grammaire (référence : artifact « programme de grammaire HSK 4 et au-delà »).
-FICHES = ([f"g{n}" for n in range(101, 105)] + [f"g{n}" for n in range(201, 211)]
+FICHES = ([f"g{n}" for n in range(101, 105)] + [f"g{n}" for n in range(201, 212)]
           + [f"g{n}" for n in range(301, 335)] + [f"g{n}" for n in range(401, 416)]
           + [f"g{n}" for n in range(501, 517)] + [f"g{n}" for n in range(601, 613)]
           + [f"gO{n}" for n in range(1, 7)])

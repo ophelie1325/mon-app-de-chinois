@@ -1,0 +1,467 @@
+{
+ "id": "decrire-2",
+ "titre": "Présenter et décrire quelqu’un",
+ "hsk": 2,
+ "etape": "decrire",
+ "duree": 146.0,
+ "parties": [
+  {
+   "id": "p1",
+   "titre": "À la gare",
+   "meta": "Audio · trois voix · ≈ 50 min",
+   "desc": "Un coup de téléphone dans une gare pleine de monde.",
+   "acts": [
+    {
+     "id": "p1-route",
+     "nom": "Mise en route : les mots du HSK 1",
+     "court": "mise en route",
+     "sous": "Révision",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p1-intro",
+     "nom": "Avant d’écouter : le document",
+     "court": "",
+     "sous": "Introduction",
+     "min": 0.5,
+     "num": 0
+    },
+    {
+     "id": "p1-glob",
+     "nom": "Comprendre la situation",
+     "court": "comprendre la situation",
+     "sous": "Compréhension globale",
+     "min": 3,
+     "num": 1
+    },
+    {
+     "id": "p1-avis",
+     "nom": "Avis de recherche",
+     "court": "l’avis de recherche",
+     "sous": "Compréhension détaillée",
+     "min": 6,
+     "num": 1
+    },
+    {
+     "id": "p1-vf",
+     "nom": "Vrai ou faux : Dawei cherche, Xiao Zhou explique",
+     "court": "vrai ou faux",
+     "sous": "Compréhension fine",
+     "min": 5,
+     "num": 1
+    },
+    {
+     "id": "p1-rep",
+     "nom": "Surligner les mots qui décrivent",
+     "court": "surligner la description",
+     "sous": "Repérer",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p1-atelier",
+     "nom": "Atelier : décrire quelqu’un",
+     "court": "l’atelier « décrire »",
+     "sous": "Atelier de grammaire",
+     "min": 14,
+     "num": 1
+    },
+    {
+     "id": "p1-portraits",
+     "nom": "Associer les descriptions et les portraits",
+     "court": "associer les portraits",
+     "sous": "Retenir",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p1-relier",
+     "nom": "Caractère, pinyin, sens : 眼睛 / 眼镜",
+     "court": "caractère, pinyin, sens",
+     "sous": "Caractère, pinyin, sens",
+     "min": 5,
+     "num": 1
+    },
+    {
+     "id": "p1-dictee",
+     "nom": "Dictée de mots",
+     "court": "la dictée",
+     "sous": "Retenir",
+     "min": 5,
+     "num": 1
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "titre": "Sur une appli",
+   "meta": "Écrit · ≈ 65 min",
+   "desc": "Lucas lit une page sur son téléphone avant de se décider.",
+   "acts": [
+    {
+     "id": "p2-intro",
+     "nom": "Avant de lire : le document",
+     "court": "",
+     "sous": "Introduction",
+     "min": 0.5,
+     "num": 0
+    },
+    {
+     "id": "p2-glob",
+     "nom": "Comprendre la situation",
+     "court": "comprendre la situation",
+     "sous": "Compréhension globale",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p2-fiche",
+     "nom": "Tableau comparatif : les deux professeurs",
+     "court": "le tableau comparatif",
+     "sous": "Compréhension détaillée",
+     "min": 6,
+     "num": 1
+    },
+    {
+     "id": "p2-vf",
+     "nom": "Vrai ou faux : que choisir pour Lucas ?",
+     "court": "vrai ou faux",
+     "sous": "Compréhension fine",
+     "min": 5,
+     "num": 1
+    },
+    {
+     "id": "p2-rep",
+     "nom": "Surligner les jugements avec 得",
+     "court": "surligner les jugements",
+     "sous": "Repérer",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p2-atelier",
+     "nom": "Atelier : verbe + 得",
+     "court": "l’atelier 得",
+     "sous": "Atelier de grammaire",
+     "min": 16,
+     "num": 1
+    },
+    {
+     "id": "p2-lier",
+     "nom": "Atelier : ajouter une remarque",
+     "court": "l’atelier 也, 还, 但是, 所以",
+     "sous": "Atelier de grammaire",
+     "min": 12,
+     "num": 1
+    },
+    {
+     "id": "p2-chasse",
+     "nom": "Chasse aux erreurs",
+     "court": "la chasse aux erreurs",
+     "sous": "Retenir",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p2-relier",
+     "nom": "Caractère, pinyin, sens : 快 / 块",
+     "court": "caractère, pinyin, sens",
+     "sous": "Caractère, pinyin, sens",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p2-trad",
+     "nom": "Traduire en chinois, avec des étiquettes",
+     "court": "traduire en chinois",
+     "sous": "Retenir",
+     "min": 7,
+     "num": 1
+    },
+    {
+     "id": "p2-ecoute",
+     "nom": "Écouter, puis choisir le sens",
+     "court": "écouter, puis choisir",
+     "sous": "Écouter et choisir",
+     "min": 4,
+     "num": 1
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "titre": "À vous",
+   "meta": "Écrit, oral et conversation · ≈ 30 min",
+   "desc": "Vous décrivez quelqu’un que vous connaissez, puis vous publiez un vrai avis.",
+   "acts": [
+    {
+     "id": "p3-ecrit",
+     "nom": "Le portrait de quelqu’un que vous connaissez",
+     "court": "votre portrait",
+     "sous": "Produire",
+     "min": 7,
+     "num": 1
+    },
+    {
+     "id": "p3-oral",
+     "nom": "Décrire au micro une personne sur une image",
+     "court": "décrire au micro",
+     "sous": "Produire",
+     "min": 6,
+     "num": 1
+    },
+    {
+     "id": "p3-libre",
+     "nom": "Présenter quelqu’un de votre entourage",
+     "court": "présenter un proche",
+     "sous": "Produire",
+     "min": 4,
+     "num": 1
+    },
+    {
+     "id": "p3-conv",
+     "nom": "Conversation : vous avez perdu votre ami",
+     "court": "la conversation",
+     "sous": "Interagir",
+     "min": 6,
+     "num": 1
+    },
+    {
+     "id": "p3-tache",
+     "nom": "Tâche finale : votre avis sur l’appli",
+     "court": "la tâche finale",
+     "sous": "Tâche finale",
+     "min": 6,
+     "num": 1
+    },
+    {
+     "id": "p3-bilan",
+     "nom": "Bilan de la leçon",
+     "court": "",
+     "sous": "Bilan",
+     "min": 1,
+     "num": 1
+    }
+   ]
+  }
+ ],
+ "n": 2,
+ "situations": "À la gare · Sur une appli · À vous",
+ "gram_court": "得",
+ "gram_txt": "Dire ce que quelqu’un fait bien ou mal : <span class=\"zh\">得</span> · relier des remarques : <span class=\"zh\">也, 还, 但是, 所以</span>",
+ "gram_long": "Dire ce que quelqu’un fait bien ou mal : <span class=\"zh\">她说得很慢</span> · relier des remarques : <span class=\"zh\">也, 还, 但是, 所以</span>",
+ "mots_txt": "<span class=\"zh\">个子, 头发, 眼睛, 眼镜, 年轻, 瘦, 矮, 颜色, 快, 慢, 家教</span>, et une révision du HSK 1",
+ "objectifs": [
+  "Décrire l’apparence de quelqu’un : taille, silhouette, cheveux, yeux, âge",
+  "Dire ce que quelqu’un fait bien ou mal",
+  "Enchaîner deux ou trois remarques, avec une réserve ou une conséquence"
+ ],
+ "gram": [
+  {
+   "id": "g302",
+   "nom": "得",
+   "titre": "Juger une action",
+   "ex": [
+    {
+     "hz": "她说得很慢。",
+     "py": "Tā shuō de hěn màn.",
+     "fr": "Elle parle lentement."
+    },
+    {
+     "hz": "他汉字写得不漂亮。",
+     "py": "Tā Hàn zì xiě de bú piào liang.",
+     "fr": "Il n’écrit pas joliment les caractères."
+    }
+   ]
+  },
+  {
+   "id": "g211",
+   "nom": "也, 还, 但是, 所以",
+   "titre": "Enchaîner des remarques",
+   "ex": [
+    {
+     "hz": "他很高，还戴眼镜。",
+     "py": "Tā hěn gāo, hái dài yǎn jìng.",
+     "fr": "Il est grand, et il porte aussi des lunettes."
+    }
+   ]
+  },
+  {
+   "id": "g202",
+   "nom": "很, 不, 的",
+   "titre": "Décrire sans « être » ni « avoir »",
+   "ex": [
+    {
+     "hz": "她头发很长。",
+     "py": "Tā tóu fa hěn cháng.",
+     "fr": "Elle a les cheveux longs."
+    }
+   ]
+  }
+ ],
+ "mots": [
+  {
+   "hz": "个子",
+   "py": "gè zi",
+   "fr": "taille, stature"
+  },
+  {
+   "hz": "头发",
+   "py": "tóu fa",
+   "fr": "cheveux"
+  },
+  {
+   "hz": "长",
+   "py": "cháng",
+   "fr": "long"
+  },
+  {
+   "hz": "短",
+   "py": "duǎn",
+   "fr": "court"
+  },
+  {
+   "hz": "高",
+   "py": "gāo",
+   "fr": "grand"
+  },
+  {
+   "hz": "矮",
+   "py": "ǎi",
+   "fr": "petit (de taille)"
+  },
+  {
+   "hz": "胖",
+   "py": "pàng",
+   "fr": "rond, gros"
+  },
+  {
+   "hz": "瘦",
+   "py": "shòu",
+   "fr": "mince"
+  },
+  {
+   "hz": "年轻",
+   "py": "nián qīng",
+   "fr": "jeune"
+  },
+  {
+   "hz": "老",
+   "py": "lǎo",
+   "fr": "vieux"
+  },
+  {
+   "hz": "眼镜",
+   "py": "yǎn jìng",
+   "fr": "lunettes"
+  },
+  {
+   "hz": "戴",
+   "py": "dài",
+   "fr": "porter (lunettes…)"
+  },
+  {
+   "hz": "颜色",
+   "py": "yán sè",
+   "fr": "couleur"
+  },
+  {
+   "hz": "黑色",
+   "py": "hēi sè",
+   "fr": "noir"
+  },
+  {
+   "hz": "金色",
+   "py": "jīn sè",
+   "fr": "doré, blond"
+  },
+  {
+   "hz": "咖啡色",
+   "py": "kā fēi sè",
+   "fr": "marron, châtain"
+  },
+  {
+   "hz": "蓝色",
+   "py": "lán sè",
+   "fr": "bleu"
+  },
+  {
+   "hz": "绿色",
+   "py": "lǜ sè",
+   "fr": "vert"
+  },
+  {
+   "hz": "快",
+   "py": "kuài",
+   "fr": "rapide"
+  },
+  {
+   "hz": "慢",
+   "py": "màn",
+   "fr": "lent"
+  },
+  {
+   "hz": "坏",
+   "py": "huài",
+   "fr": "mauvais, méchant"
+  },
+  {
+   "hz": "家教",
+   "py": "jiā jiào",
+   "fr": "professeur particulier"
+  }
+ ],
+ "oral": [
+  {
+   "hz": "牛",
+   "py": "niú",
+   "fr": "trop fort !",
+   "neutre": "很厉害"
+  },
+  {
+   "hz": "厉害了",
+   "py": "lì hai le",
+   "fr": "chapeau !",
+   "neutre": "真了不起"
+  },
+  {
+   "hz": "磨蹭",
+   "py": "mó ceng",
+   "fr": "qui traîne",
+   "neutre": "动作很慢"
+  },
+  {
+   "hz": "美女",
+   "py": "měi nǚ",
+   "fr": "mademoiselle ! (pour interpeller)",
+   "neutre": "小姐"
+  },
+  {
+   "hz": "帅哥",
+   "py": "shuài gē",
+   "fr": "jeune homme ! (pour interpeller)",
+   "neutre": "先生"
+  },
+  {
+   "hz": "大高个儿",
+   "py": "dà gāo gèr",
+   "fr": "un grand gaillard",
+   "neutre": "个子很高的人"
+  }
+ ],
+ "revision": [
+  "大",
+  "小",
+  "新",
+  "漂亮",
+  "好看",
+  "好听",
+  "高兴",
+  "非常",
+  "真",
+  "很",
+  "太",
+  "了"
+ ]
+}

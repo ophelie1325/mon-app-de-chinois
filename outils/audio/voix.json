@@ -1,11 +1,58 @@
 {
   "_note": "Voix gravées des personnages des leçons (Gemini TTS). Choisies par Claude le 11 décembre 2026, à réécouter par Ophélie : une voix changée régénère les audios de ce personnage. Trois voix au plus par document HSK 1–2, très contrastées (homme / femme, âge).",
   "model": "gemini-3.8-flash-tts",
-  "neutre": {"voice": "cmn-CN-Chirp3-HD-Kore", "moteur": "Google Cloud TTS, Chirp 3 HD (gratuit jusqu’à 1 million de caractères par mois)"},
+  "neutre": {
+    "voice": "cmn-CN-Chirp3-HD-Kore",
+    "moteur": "Google Cloud TTS, Chirp 3 HD (gratuit jusqu’à 1 million de caractères par mois)"
+  },
   "personnages": {
-    "presenter-2/w": {"voice": "Sulafat", "profil": "王老师, a warm Chinese woman teacher in her fifties, welcoming new students at an evening event"},
-    "presenter-2/s": {"voice": "Leda", "profil": "苏菲, a young French woman in her twenties who speaks good Mandarin with a light foreign touch"},
-    "presenter-2/m": {"voice": "Puck", "profil": "马克, a cheerful young German man in his twenties speaking fluent Mandarin"},
-    "presenter-2/d": {"voice": "Charon", "profil": "a talkative Chengdu taxi driver in his fifties, friendly and curious"}
+    "presenter-2/w": {
+      "voice": "Sulafat",
+      "profil": "王老师, a warm Chinese woman teacher in her fifties, welcoming new students at an evening event"
+    },
+    "presenter-2/s": {
+      "voice": "Leda",
+      "profil": "苏菲, a young French woman in her twenties who speaks good Mandarin with a light foreign touch"
+    },
+    "presenter-2/m": {
+      "voice": "Puck",
+      "profil": "马克, a cheerful young German man in his twenties speaking fluent Mandarin"
+    },
+    "presenter-2/d": {
+      "voice": "Charon",
+      "profil": "a talkative Chengdu taxi driver in his fifties, friendly and curious"
+    },
+    "decrire-2/z": {
+      "voice": "Aoede",
+      "profil": "小周, a lively Chinese woman in her twenties, on the phone, cheerful and a little amused"
+    },
+    "decrire-2/d": {
+      "voice": "Orus",
+      "profil": "大伟, a good-natured Chinese man in his thirties, on the phone in a crowded station, slightly impatient"
+    },
+    "decrire-2/m": {
+      "voice": "Leda",
+      "profil": "玛丽, a young French woman in her twenties who speaks good Mandarin with a light foreign touch"
+    },
+    "famille-2/m": {
+      "voice": "Aoede",
+      "profil": "李美玲, a cheerful Chinese woman of 28, showing family photos to a colleague at the office"
+    },
+    "famille-2/w": {
+      "voice": "Charon",
+      "profil": "老王, a friendly, curious Chinese man of 45, colleague at the office"
+    }
+  },
+  "messages": {
+    "_note": "Voix des messages vocaux (Chirp 3 HD, gratuit).",
+    "famille-2/mama": {
+      "voice": "cmn-CN-Chirp3-HD-Vindemiatrix"
+    },
+    "famille-2/jiujiu": {
+      "voice": "cmn-CN-Chirp3-HD-Charon"
+    },
+    "famille-2/duoduo": {
+      "voice": "cmn-CN-Chirp3-HD-Leda"
+    }
   }
 }

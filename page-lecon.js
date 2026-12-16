@@ -173,13 +173,14 @@ function lxPStop(){
   LXP.jeu=false;
   if(LXP.tick){clearInterval(LXP.tick);LXP.tick=null;}
 }
-function lxPJouer(){
+function lxPJouer(fin){
   const P=lxP();if(!P)return;
+  LXP.fin=fin||0;                       /* numéro de la dernière réplique du passage, 0 : jusqu’au bout */
   if(LXP.t>=lxDuree()-.1)LXP.t=0;
   LXP.jeu=true;
   if(LXP.el){
     try{LXP.el.playbackRate=LXP.vit;LXP.el.currentTime=LXP.t;
-      const pr=LXP.el.play();if(pr&&pr.catch)pr.catch(()=>{LXP.el=null;lxPJouer();});}catch(e){LXP.el=null;}
+      const pr=LXP.el.play();if(pr&&pr.catch)pr.catch(()=>{LXP.el=null;lxPJouer(fin);});}catch(e){LXP.el=null;}
   }
   if(!LXP.el)lxTtsDepuis(lxLigneA(LXP.t));
   if(!LXP.tick)LXP.tick=setInterval(lxPTick,250);
@@ -190,7 +191,7 @@ function lxPJouer(){
 function lxTtsDepuis(i){
   const P=lxP();if(!P)return;
   const L=P.doc.lignes,T=P.doc._t;
-  if(i>=L.length){LXP.jeu=false;LXP.t=lxDuree();lxPDessine();return;}
+  if(i>=L.length||(LXP.fin&&i>=LXP.fin)){LXP.jeu=false;LXP.t=LXP.fin?T[LXP.fin-1][1]:lxDuree();lxPDessine();return;}
   const my=++LXP.tts;
   LXP.t=T[i][0];LXP.ligne=i;
   const per=(P.doc.perso||[]).find(p=>p.id===L[i].w)||{};
@@ -201,7 +202,11 @@ function lxTtsDepuis(i){
 }
 function lxPTick(){
   if(!LXP.jeu)return;
-  if(LXP.el&&!LXP.el.paused){LXP.t=LXP.el.currentTime;}
+  if(LXP.el&&!LXP.el.paused){
+    LXP.t=LXP.el.currentTime;
+    const P=lxP();
+    if(LXP.fin&&P&&LXP.t>=P.doc._t[LXP.fin-1][1]+.1){lxPPause();return;}
+  }
   else if(!LXP.el){
     const P=lxP();if(!P)return;
     const T=P.doc._t[LXP.ligne];
@@ -246,7 +251,13 @@ function lxQuiParle(){
 /* Le lecteur, grand ou compact. Il est redessiné en place à chaque tic. */
 function lxLecteur(lid,pi,mini){
   lxPArmer(lid,pi);
-  return `<section aria-label="Lecteur audio" class="lx-lec${mini?' mini':''}" id="lx-lec" data-mini="${mini?1:0}">${lxLecteurDedans(mini)}</section>`;
+  const P=LECONS[lid].parties[pi],ph=(P.doc||{}).photos;
+  return `<section aria-label="Lecteur audio" class="lx-lec${mini?' mini':''}" id="lx-lec" data-mini="${mini?1:0}">${lxLecteurDedans(mini)}</section>${ph&&!mini?`<div class="lx-photo" id="lx-photo" data-img="${lxPhotoCour(P)}">${lxImage(lid,lxPhotoCour(P))}</div>`:''}`;
+}
+/* Photos que les personnages regardent : celle du passage en cours, sans légende. */
+function lxPhotoCour(P){
+  const n=lxLigneA(LXP.t)+1,ph=P.doc.photos;
+  return (ph.slice().reverse().find(x=>n>=x.de)||ph[0]).img;
 }
 function lxLecteurDedans(mini){
   const P=lxP();if(!P)return '';
@@ -282,6 +293,9 @@ function lxLecteurDedans(mini){
     ${ctx.cacheTexte?`<div class="lx-cache">${LXI.cadenas()}<span>Texte caché : on comprend à l’oreille.</span><button onclick="lxRecours()">Dernier recours</button></div>`:''}`;
 }
 function lxPDessine(){
+  const ph=document.getElementById('lx-photo');
+  if(ph&&lxP()){const c=lxPhotoCour(lxP());if(ph.getAttribute('data-img')!==c){ph.setAttribute('data-img',c);ph.innerHTML=lxImage(LXP.lid,c);}}
+  const sg=document.getElementById('lx-seg');if(sg)sg.innerHTML=lxSegBouton();
   const el=document.getElementById('lx-lec');
   if(!el)return;
   /* Le curseur qu’on fait glisser au doigt ne doit pas être redessiné sous le doigt. */
@@ -319,24 +333,27 @@ function lxEntete(L,P,o){
 function lxBarre(f){return `<div role="progressbar" aria-label="Avancée de l’activité" aria-valuenow="${Math.round(f*100)}" aria-valuemin="0" aria-valuemax="100" class="lx-prog"><div style="width:${(f*100).toFixed(0)}%"></div></div>`;}
 function lxMeta(A){
   return `<div><div class="lx-tags"><span class="lx-tag1">${esc(A.sous)}</span><span class="lx-tag2">${esc(A.comp_aff||A.comp)}</span><span class="lx-dur">≈ ${A.min} min</span></div>
-    <div class="lx-obj"><b>Objectif :</b> ${esc(A.obj)}</div></div>`;
+    <div class="lx-obj"><b>Objectif :</b> ${esc(A.obj)}</div></div>${A._at?lxEtapes(3):''}${A._titre?`<div class="lx-sst">${A._titre}</div>`:''}`;
 }
 function lxConsigne(A){
-  const plie=!!(LX_PLIE[A.id]);
+  const cid=A._cid||A.id,plie=!!(LX_PLIE[cid]);
   return `<section aria-label="Consigne" class="lx-cons${plie?' plie':''}">
-    <div class="lx-cons-h"><h2>Ce qu’il faut faire</h2><button class="lx-repl" onclick="LX_PLIE['${A.id}']=!LX_PLIE['${A.id}'];render()">${plie?'Déplier':'Replier'}</button></div>
+    <div class="lx-cons-h"><h2>Ce qu’il faut faire</h2><button class="lx-repl" onclick="LX_PLIE['${cid}']=!LX_PLIE['${cid}'];render()">${plie?'Déplier':'Replier'}</button></div>
     ${plie?'':`<ol>${A.consigne.map((c,i)=>`<li><span aria-hidden="true" class="lx-num">${i+1}</span><span>${c}</span></li>`).join('')}</ol>
     ${A.exemple?`<div class="lx-exd"><b>Exemple déjà fait :</b> ${A.exemple}</div>`:''}`}
-  </section>`;
+  </section>${A.arbre&&A.type!=='arbre'&&A.type!=='casse'?lxArbreVue(A.arbre):''}${A.img?`<div class="lx-photo">${lxImage(ctx.l,A.img)}</div>`:''}`;
 }
 const LX_PLIE={};
 function lxFb(cl,titre,txt){return `<div role="status" class="lx-fb ${cl}"><div>${titre}</div><div>${txt}</div></div>`;}
 function lxB1(lab,fn,dis){return `<button class="lx-b1" ${dis?'disabled':''} onclick="${fn}">${lab}</button>`;}
 
 /* Écran d’une activité : en-tête, barre, puis le corps propre au type. */
+/* Espace insécable devant ; : ? ! » et après «, dans le texte affiché seulement. */
+function lxInsec(h){return String(h).replace(/>[^<]+/g,t=>t.replace(/ ([;:?!»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'));}
 function lxEcran(L,P,A,f,corps,o){
   o=o||{};
-  return `<div class="lx${o.porc?' porc':''}">${o.porc?`<div class="lx-porc-top">${lxEntete(L,P)}</div>`:lxEntete(L,P)+lxBarre(f)}${corps}</div>`;
+  if(A._nk)f=(A._k+f)/A._nk;
+  return `<div class="lx${o.porc?' porc':''}">${o.porc?`<div class="lx-porc-top">${lxEntete(L,P)}</div>`:lxEntete(L,P)+lxBarre(f)}${lxInsec(corps)}</div>`;
 }
 /* Mise en page : une colonne sur téléphone ; sur tablette, le lecteur à
    gauche et l’exercice à droite (maquette A-Tablette). */
@@ -397,7 +414,12 @@ function lxAidCour(){const L=LECONS[ctx.l];if(!L||ctx.p==null)return '';const P=
 function lxSuivante(){
   const L=LECONS[ctx.l],P=L.parties[ctx.p],A=P.acts[ctx.a];
   lxChrono(L.id,A.id);
-  const st=lxA(L.id,A.id);
+  const st=lxA(L.id,A.id),E=lxEtapesDe(A,st);
+  if((E&&(st.k||0)+1<E.length)||(A.type==='fiche'&&A.etapes&&!st.suite)){
+    if(E)st.k=(st.k||0)+1;else{st.suite=1;st.k=0;}
+    ctx={l:L.id,p:ctx.p,a:ctx.a};NAVDIR='in-r';save();LX_T0=Date.now();render();scrollTo(0,0);return;
+  }
+  if(E&&!st.fusion){Object.keys(st.subs||{}).forEach(k=>{st.res=(st.res||[]).concat(st.subs[k].res||[]);});st.fusion=1;}
   if(st.appl&&!st.applFusion){st.res=(st.res||[]).concat(st.appl.res);st.applFusion=1;}
   st.fini=true;st.score=lxScore(st);
   if(st.best){if(LX_RANG[st.best.score]>LX_RANG[st.score]){st.score=st.best.score;st.res=st.best.res;}delete st.best;}
@@ -419,6 +441,8 @@ function vAct(){
   const P=L.parties[ctx.p],A=P&&P.acts[ctx.a];
   if(!A)return vParcours();
   LX_CUR.lid=L.id;LX_CUR.pi=P._i;LX_CUR.ai=A._i;
+  const st0=lxA(L.id,A.id),E=lxEtapesDe(A,st0);
+  if(E){const [B,s]=lxSous(A,st0,E);return LX_TYPES[B.type](L,P,B,s);}
   const T=LX_TYPES[A.type];
   if(!T)return lxEcran(L,P,A,0,`<div class="lx-corps"><p>Type d’activité inconnu : ${esc(A.type)}</p></div>`);
   return T(L,P,A,lxA(L.id,A.id));
@@ -469,10 +493,11 @@ function lxTexteDoc(L,P,o){
 /* --- Document écrit (profils, messages) ------------------------------- */
 function lxEcrit(L,P,o){
   const d=P.doc;o=o||{};
+  if(d.forme==='pyq')return lxPyq(L,P);
   return `<div class="lx-fiches2">${(d.blocs||[]).map(b=>`<section class="lx-fiche" style="padding:12px">
     <h3><span aria-hidden="true" class="lx-av" style="background:${b.coul||'#3D7A69'}">${esc(b.av||'')}</span><span class="zh">${esc(b.titre)}</span></h3>
     ${b.meta?`<div class="lx-pet" style="margin:2px 0 6px">${esc(b.meta)}</div>`:''}
-    ${b.lignes.map(l=>`<div style="margin-top:4px"><div class="lx-rhz">${esc(l.hz)}</div>${o.py!==false?`<div class="lx-rpy">${esc(l.py)}</div>`:''}</div>`).join('')}
+    ${b.lignes.map(l=>`<div style="margin-top:4px">${l.auteur?`<div class="lx-avis"><span class="zh">${esc(l.auteur)}</span> <span class="et" role="img" aria-label="${l.etoiles} étoiles sur cinq">${'★'.repeat(l.etoiles)}<i>${'★'.repeat(5-l.etoiles)}</i></span></div>`:''}<div class="lx-rhz">${esc(l.hz)}</div>${o.py!==false?`<div class="lx-rpy">${esc(l.py)}</div>`:''}</div>`).join('')}
     <button class="lx-b3" style="height:36px;font-size:13px" onclick="lxDire('${jq(b.lignes.map(l=>l.hz).join(''))}')">Écouter</button>
   </section>`).join('')}</div>`;
 }
@@ -489,7 +514,7 @@ LX_TYPES.qcm=function(L,P,A,st){
   const done=r.st==='correct'||r.st==='revealed';
   const audio=A.ecoute&&P.doc&&P.doc.nature!=='ecrit';
   if(audio)ctx.cacheTexte=!A.texte;else ctx.cacheTexte=false;
-  const bouton=(lab,k,cl,ico,dis,fn,py)=>`<button class="lx-opt ${cl}" ${dis?'disabled':''} onclick="${fn}(${k})"><span aria-hidden="true" class="lx-dot">${ico}</span><span${it.zh||py!=null?' class="zh"':''}>${esc(lab)}${py?`<span class="lx-py" style="display:block">${esc(py)}</span>`:''}</span></button>`;
+  const bouton=(lab,k,cl,ico,dis,fn,py)=>it.oi&&fn==='lxQPick'?`<button class="lx-optimg ${cl}" ${dis?'disabled':''} onclick="${fn}(${k})">${lxImage(ctx.l,it.oi[k])}<span><span aria-hidden="true" class="lx-dot">${ico}</span>${esc(lab)}</span></button>`:`<button class="lx-opt ${cl}" ${dis?'disabled':''} onclick="${fn}(${k})"><span aria-hidden="true" class="lx-dot">${ico}</span><span${it.zh||py!=null?' class="zh"':''}>${esc(lab)}${py?`<span class="lx-py" style="display:block">${esc(py)}</span>`:''}</span></button>`;
   const opts=it.o.map((lab,k)=>{
     const isSel=k===r.sel,isAns=k===it.a;let cl='',ico='';
     if(ph2){
@@ -528,10 +553,11 @@ LX_TYPES.qcm=function(L,P,A,st){
   const fin=i===N-1;
   const pret=ph2?(r.csel!=null&&r.csel>=0):r.sel>=0;
   const q=`<section aria-label="Question" style="display:flex;flex-direction:column;gap:10px">
-    ${it.hz?`<div class="lx-carte lx-qo"><button class="lx-ecou" aria-label="Écouter" onclick="lxDire('${jq(it.hz)}')">${LXI.hp}</button>
+    ${it.img?`<div class="lx-photo">${lxImage(ctx.l,it.img)}</div>`:''}
+    ${it.voc?lxVocal(it,done):it.hz?`<div class="lx-carte lx-qo"><button class="lx-ecou" aria-label="Écouter" onclick="lxDire('${jq(it.hz)}')">${LXI.hp}</button>
       <div style="min-width:0">${it.sur?`<div class="lx-pet">${esc(it.sur)}</div>`:''}${it.cache&&!done?'':`<div class="lx-hz18">${esc(it.hz)}</div>${it.py?`<div class="lx-py">${esc(it.py)}</div>`:''}`}${it.fr?`<div class="lx-fr">${esc(it.fr)}</div>`:''}</div></div>`:''}
     <h3 class="lx-q">${it.q}</h3>
-    <div class="lx-opts${LX_SECOUE&&!ph2?' lx-shake':''}">${opts}</div>
+    <div class="lx-opts${it.oi?' img':''}${LX_SECOUE&&!ph2?' lx-shake':''}">${opts}</div>
     ${corr}${fb}
     ${done?lxB1(fin?'Terminer':'Question suivante','lxQSuite()'):lxB1('Vérifier','lxQVerif()',!pret)}
   </section>`;
@@ -544,8 +570,27 @@ LX_TYPES.qcm=function(L,P,A,st){
 LX_TYPES.vf=LX_TYPES.qcm;
 LX_TYPES.choisir=LX_TYPES.qcm;
 let LX_SECOUE=false;
+/* Activités en plusieurs étapes (16 décembre 2026) : « serie », l’étape
+   « Appliquer » d’un atelier, la suite d’une fiche. Chaque étape a son type
+   et son propre état (st.subs[k]) ; les fonctions d’action passent toutes
+   par lxCtxSt et travaillent donc sur l’étape en cours. */
+function lxEtapesDe(A,st){
+  if(!A.etapes)return null;
+  if(A.type==='serie')return A.etapes;
+  if(A.type==='atelier')return st.e>=3?A.etapes:null;
+  if(A.type==='fiche')return st.suite?A.etapes:null;
+  return null;
+}
+function lxSous(A,st,E){
+  const k=Math.min(st.k||0,E.length-1),e=E[k];
+  st.subs=st.subs||{};
+  const s=st.subs[k]=st.subs[k]||{i:0,r:{},res:[]};
+  return [Object.assign({id:A.id,nom:A.nom,sous:A.sous,comp:A.comp,comp_aff:A.comp_aff,min:A.min,obj:A.obj},e,
+    {_k:k,_nk:E.length,_titre:e.nom,_at:A.type==='atelier',_cid:A.id+'.'+k}),s];
+}
 function lxCtxSt(){
-  const A=LECONS[ctx.l].parties[ctx.p].acts[ctx.a],st=lxA(ctx.l,A.id);
+  const A=LECONS[ctx.l].parties[ctx.p].acts[ctx.a],st=lxA(ctx.l,A.id),E=lxEtapesDe(A,st);
+  if(E)return lxSous(A,st,E);
   if(A.type==='atelier'&&st.e>=3){st.appl=st.appl||{i:0,r:{},res:[]};return [lxApplA(A),st.appl];}
   return [A,st];
 }
@@ -760,7 +805,7 @@ LX_TYPES.ordre=function(L,P,A,st){
   else if(r.st==='correct')fb=lxFb('ok','C’est juste.',it.why);
   else if(r.st==='revealed')fb=lxFb('ko','La bonne phrase : <span class="zh">'+esc(it.toks.map(t=>t[0]).join(''))+'</span>',it.why);
   return lxEcran(L,P,A,(i+(done?1:0))/N,`<div class="lx-corps">${lxMeta(A)}${lxConsigne(A)}
-    <div class="lx-afr"><div class="l">Écrivez en chinois</div><div class="f">« ${esc(it.fr)} »</div></div>
+    <div class="lx-afr"><div class="l">${esc(it.sur||A.sur||'Écrivez en chinois')}</div>${it.base?`<div class="lx-hz18">${esc(it.base[0])}</div>${it.base[1]?`<div class="lx-py">${esc(it.base[1])}</div>`:''}`:''}${it.fr?`<div class="f"${it.base?' style="font-size:15px;font-weight:600"':''}>« ${esc(it.fr)} »</div>`:''}</div>
     <div aria-label="Votre phrase" class="lx-ligne-rep${LX_SECOUE?' lx-shake':''}">${pose}</div>
     ${done?`<button class="lx-b2" onclick="lxDire('${jq(it.toks.map(t=>t[0]).join(''))}')">Écouter la phrase</button>`:`<div class="lx-sac">${sac}</div>`}
     ${it.note||A.note?`<p class="lx-petit">${esc(it.note||A.note)}</p>`:''}
@@ -1026,11 +1071,12 @@ LX_TYPES.ecrit=function(L,P,A,st){
   else if(r.st==='conteste')fb=lxFb('mi','Gardé à revoir.','Votre réponse est acceptée et marquée à revoir dans le bilan.');
   return lxEcran(L,P,A,(i+(done?1:0))/N,`<div class="lx-corps">${lxMeta(A)}${lxConsigne(A)}
     <div class="lx-afr"><div class="l">${esc(it.sur||'Complétez la phrase')}</div><div class="f">${esc(it.fr)}</div></div>
+    ${it.base?`<div class="lx-carte lx-qo"><button class="lx-ecou" aria-label="Écouter" onclick="lxDire('${jq(it.base[0])}')">${LXI.hp}</button><div><div class="lx-hz18">${esc(it.base[0])}</div><div class="lx-py">${esc(it.base[1])}</div></div></div>`:''}
     <div class="lx-carte" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-family:'Noto Sans SC',sans-serif;font-size:20px">
       <span>${esc(it.avant)}</span><input id="lx-ec" class="lx-champ" lang="zh-CN" style="width:150px;font-size:20px;height:48px" value="${esc(r.v)}" ${done?'disabled':''} onkeydown="if(event.key==='Enter')lxEVerif()"><span>${esc(it.apres)}</span></div>
     ${fb}
     ${done?lxB1(i+1<N?'Phrase suivante':'Terminer','lxQSuite()'):lxB1('Vérifier','lxEVerif()')}
-    ${(r.st==='wrong1'||r.st==='ia')?'<button class="lx-b3" onclick="lxConteste()">Je pense que c’est juste</button>':''}</div>`);
+    ${((r.st==='wrong1'&&!it.ok)||r.st==='ia')?'<button class="lx-b3" onclick="lxConteste()">Je pense que c’est juste</button>':''}</div>`);
 };
 function lxProfil(){
   const [A,st]=lxCtxSt();const v=st.r.profil=st.r.profil||{};
@@ -1041,6 +1087,13 @@ async function lxEVerif(){
   const [A,st]=lxCtxSt(),L=LECONS[ctx.l],i=st.i,it=A.items[i],r=st.r[i];
   const e=document.getElementById('lx-ec');r.v=e?e.value.trim():r.v;
   if(!r.v)return toast('Écrivez d’abord votre réponse.');
+  if(it.ok){
+    /* Réponses fermées : le code tranche seul, sans IA. */
+    if(it.ok.some(x=>normZh(x)===normZh(r.v))){r.st='correct';st.res[i]=r.deja?'mi':'ok';beep('ok');}
+    else if(r.st==='wrong1'){r.st='revealed';st.res[i]='ko';beep('no');}
+    else{r.st='wrong1';r.deja=1;beep('no');}
+    save();render();return;
+  }
   if(lxCat(L,it.cat,r.v)&&(!it.re||new RegExp(it.re).test(normZh(r.v)))){r.st='correct';st.res[i]=r.deja?'mi':'ok';beep('ok');save();render();return;}
   if(lxIA()&&r.st!=='ia'){
     r.st='ia';r.ia='Vérification en cours…';save();render();
@@ -1071,6 +1124,7 @@ LX_TYPES.oral=function(L,P,A,st){
   return lxEcran(L,P,A,(i+(r.fait?1:0))/N,`<div class="lx-corps">${lxMeta(A)}${lxConsigne(A)}
     <div class="lx-carte lx-qo"><button class="lx-ecou" aria-label="Écouter" onclick="lxDire('${jq(it.hz)}')">${LXI.hp}</button>
       <div><div class="lx-pet">${esc(it.sur||'La question')}</div>${it.cache_hz?'':`<div class="lx-hz18">${esc(it.hz)}</div><div class="lx-py">${esc(it.py)}</div>`}${it.fr&&it.montrer_fr?`<div class="lx-fr">${esc(it.fr)}</div>`:''}</div></div>
+    ${it.img?`<div class="lx-photo">${lxImage(ctx.l,it.img)}</div>`:''}
     ${it.aide?`<p class="lx-note" style="text-align:left">${it.aide}</p>`:''}
     <div class="lx-micz"><button aria-label="Parler" class="lx-mic${ecoute?' on':' lx-pulse'}" onclick="lxMic()">${LXI.micro}</button><span style="font-size:13px;color:#776E66">${ecoute?'Je vous écoute… touchez pour arrêter':'Touchez pour parler'}</span></div>
     ${err}${compris}${ia}
@@ -1100,7 +1154,7 @@ async function lxOralJuge(alts){
   if(lxIA()){
     r.ia='Le correcteur lit votre réponse…';render();
     try{
-      r.ia=await lxIATexte(`Tu es un professeur de chinois bienveillant. L’apprenante (francophone, HSK 2) répond à l’oral à une question ; tu lis la transcription automatique de sa voix. Réponds en français, en deux ou trois phrases : dis ce que tu as compris, si c’est clair et naturel, et propose une formulation plus naturelle seulement si elle existe (en chinois, sans pinyin). Pas d’échec sec, pas de préambule.${it.consigne_ia?' '+it.consigne_ia:''}`,
+      r.ia=await lxIATexte(`Tu es un professeur de chinois bienveillant. ${A.type==='repondre'?'L’apprenante (francophone, HSK 2) répond par écrit à un message dans une messagerie. Si elle utilise un mot de parenté qui n’est pas le bon, dis-le et donne le bon. Ne pénalise jamais l’absence de 了.':'L’apprenante (francophone, HSK 2) répond à l’oral à une question ; tu lis la transcription automatique de sa voix.'} Réponds en français, en deux ou trois phrases : dis ce que tu as compris, si c’est clair et naturel, et propose une formulation plus naturelle seulement si elle existe (en chinois, sans pinyin). Pas d’échec sec, pas de préambule.${it.consigne_ia?' '+it.consigne_ia:''}`,
         `Question : ${it.hz}\nCe qui est attendu : ${it.attendu||''}\nTranscription : ${t}`,'low');
     }catch(e){r.ia='';}
     save();render();
@@ -1139,10 +1193,16 @@ async function lxConvEnvoie(t){
   if(!t)return;
   st.r.msgs.push({role:'user',text:t});st.r.attente=1;save();render();
   try{
-    const rep=await iaTexte(S.settings.provider,S.settings.apikey.trim(),A.role,st.r.msgs.map(x=>({role:x.role,text:x.text})),'low',false);
+    const rep=await iaTexte(S.settings.provider,S.settings.apikey.trim(),A.role+lxConvAvec(A),st.r.msgs.map(x=>({role:x.role,text:x.text})),'low',false);
     st.r.msgs.push({role:'assistant',text:rep.trim()});lxDire(rep.trim());
   }catch(e){toast('L’IA ne répond pas : '+e.message);}
   st.r.attente=0;save();render();
+}
+/* Conversation qui part d’un texte écrit plus tôt par l’apprenante (tâche finale). */
+function lxConvAvec(A){
+  if(!A.avec)return '';
+  const t=((lxA(ctx.l,A.avec).r||{}).v||'').trim();
+  return t?'\n她写的内容：「'+t+'」':'';
 }
 async function lxConvFin(){
   const [A,st]=lxCtxSt();
@@ -1167,7 +1227,7 @@ LX_TYPES.tache=function(L,P,A,st){
       <textarea id="lx-ta" class="lx-ta" lang="zh-CN" oninput="document.getElementById('lx-nb').textContent=hanChars(this.value).length">${esc(r.v||'')}</textarea></label>
     <p class="lx-note" style="text-align:right"><span id="lx-nb">${hanChars(r.v||'').length}</span> caractères</p>
     ${ctl}${ia}
-    ${r.fini?lxB1('Voir le bilan de la leçon','lxSuivante()'):lxB1('Vérifier mon message','lxTache()')}</div>`);
+    ${r.fini?lxB1((P.acts[ctx.a+1]||{}).type==='bilan'?'Voir le bilan de la leçon':'Continuer','lxSuivante()'):lxB1('Vérifier mon message','lxTache()')}</div>`);
 };
 async function lxTache(){
   const [A,st]=lxCtxSt(),r=st.r;
@@ -1249,7 +1309,7 @@ function lxRefaireLecon(lid){
 function lxRefaire(aid,tout){
   const L=LECONS[ctx.l],A=L._acts[aid],e=lxEtat(L.id);
   if(tout){e.acts[aid]=lxRejouer(e.acts[aid]);save();}
-  else{const st=e.acts[aid];if(st){st.i=0;st.revue=1;}}
+  else{const st=e.acts[aid];if(st){st.i=0;st.revue=1;st.k=0;st.suite=0;Object.keys(st.subs||{}).forEach(k=>{st.subs[k].i=0;});}}
   lxOuvrir(L.id,A._p,A._i);
 }
 function lxVersPlan(){
