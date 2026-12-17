@@ -95,10 +95,12 @@
   "photo-xiaolin": {
    "statut": "à revoir",
    "traits_rates": [
+    "Are there exactly four people? → no.",
+    "Is there only one child in the picture? → no.",
     "Is there an old woman with short hair? → no."
    ],
-   "graine": 1,
-   "date": "2026-12-16"
+   "graine": 1001,
+   "date": "2026-12-17"
   }
  }
 }
