@@ -311,7 +311,9 @@
   "fr": "ne pas avoir (forme traditionnelle de 无)"
  },
  "舛": "deux pieds qui s’écartent",
- "父": "père",
+ "父": {
+  "fr": "père (父母 : les parents)"
+ },
  "害": {
   "py": "hài",
   "fr": "nuire ; dans 厉害, impressionnant",
@@ -563,5 +565,41 @@
  "运": {
   "fr": "mouvoir, transporter ; chance (运动 : sport)"
  },
- "多": "beaucoup"
+ "多": "beaucoup",
+ "增": {
+  "fr": "augmenter, accroître (增长 : croître)"
+ },
+ "展": {
+  "fr": "déployer, étendre ; exposition (发展 : se développer)",
+  "type": null
+ },
+ "母": {
+  "fr": "mère (父母 : les parents)"
+ },
+ "活": {
+  "fr": "vivre ; vivant (生活 : la vie)",
+  "type": null
+ },
+ "济": {
+  "fr": "secourir ; traverser (经济 : économie)",
+  "type": null
+ },
+ "育": {
+  "fr": "élever, éduquer (教育 : éducation)"
+ },
+ "苹": {
+  "fr": "dans 苹果, pomme"
+ },
+ "讨": {
+  "fr": "discuter ; réclamer (讨论 : discuter)",
+  "type": null
+ },
+ "验": {
+  "fr": "examiner, vérifier (经验 : expérience)",
+  "type": null
+ },
+ "龄": {
+  "fr": "âge (年龄 : âge)"
+ },
+ "齿": "dents"
 }

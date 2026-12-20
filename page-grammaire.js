@@ -1115,11 +1115,14 @@ function composerSeance(ids,n,parler){
   };
   garantir('dic',2);
   if(parler)garantir('dire',Math.floor(out.length/2));
-  /* « Dire » jamais deux fois de suite, ni en tout premier. */
-  for(let i=0;i<out.length;i++){
-    if(out[i].t==='dire'&&(i===0||out[i-1].t==='dire')){
-      const j=out.findIndex((x,m)=>m>i+1&&x.t!=='dire'&&(m+1>=out.length||out[m+1].t!=='dire'));
-      if(j>0){const t=out[i];out[i]=out[j];out[j]=t;}
+  /* S’il le faut, les « Dire » sont répartis entre les autres exercices,
+     dans l’ordre : jamais en tête, jamais deux de suite. */
+  const mal=out.length&&(out[0].t==='dire'||out.some((x,m)=>m>0&&x.t==='dire'&&out[m-1].t==='dire'));
+  if(mal){
+    const D=out.filter(x=>x.t==='dire'),A=out.filter(x=>x.t!=='dire');
+    if(D.length<=A.length){
+      out.length=0;let mis=0;
+      A.forEach((x,m)=>{out.push(x);if(Math.floor((m+1)*D.length/A.length)>mis)out.push(D[mis++]);});
     }
   }
   return out;
