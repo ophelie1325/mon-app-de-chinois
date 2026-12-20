@@ -4420,6 +4420,11 @@
    "texte": "哈哈，保密！",
    "voix": "cmn-CN-Chirp3-HD-Kore",
    "lu": "哈哈! 宝蜜!"
+  },
+  "f6670d87df4b0600": {
+   "texte": "不大",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": "不达"
   }
  },
  "a_ecouter": {
@@ -4820,5 +4825,5 @@
    "voix": "cmn-CN-Chirp3-HD-Kore"
   }
  },
- "chirp_car_mois": 7222
+ "chirp_car_mois": 7234
 }
