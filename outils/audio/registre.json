@@ -4425,6 +4425,11 @@
    "texte": "不大",
    "voix": "cmn-CN-Chirp3-HD-Kore",
    "lu": "不达"
+  },
+  "e30bd76c2076e9b1": {
+   "texte": "了",
+   "voix": "cmn-CN-Chirp3-HD-Kore",
+   "lu": " like"
   }
  },
  "a_ecouter": {
@@ -4825,5 +4830,5 @@
    "voix": "cmn-CN-Chirp3-HD-Kore"
   }
  },
- "chirp_car_mois": 7244
+ "chirp_car_mois": 7253
 }
