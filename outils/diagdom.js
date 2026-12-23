@@ -1,5 +1,5 @@
 /* diagdom.js — diagnostic de rendu sous jsdom.
-   Les treize pages sont remontées hors ligne : chaque <script src> local
+   Les quatorze pages sont remontées hors ligne : chaque <script src> local
    est recopié en clair à sa place exacte, HanziWriter est remplacé par un
    bouchon, les polices Google et la feuille de style sont retirées.
    On attend l’événement « load » (on ne le déclenche pas).
@@ -12,7 +12,7 @@ const fs=require('fs'),path=require('path');
 const {JSDOM,VirtualConsole}=require('jsdom');
 const RACINE=path.resolve(__dirname,'..');
 const PAGES=['index','vocabulaire','caracteres','grammaire','ecoute','lecture','production',
-  'conversation','traducteur','parcours','hsk','progres','reglages'];
+  'conversation','traducteur','parcours','hsk','progres','reglages','histoire'];
 const BUILD=(fs.readFileSync(path.join(RACINE,'core.js'),'utf8').match(/BUILD='([^']+)'/)||[])[1];
 
 let n=0; const echecs=[];
@@ -46,7 +46,7 @@ const app=w=>w.document.getElementById('app').innerHTML;
 const casse=h=>/n’a pas pu s’afficher/.test(h);
 
 (async()=>{
-  /* 1. Les treize pages : rendu d’accueil sans erreur. */
+  /* 1. Les quatorze pages : rendu d’accueil sans erreur. */
   for(const p of PAGES){
     const {w,erreurs}=await monter(p);
     const h=app(w);
@@ -306,7 +306,7 @@ const casse=h=>/n’a pas pu s’afficher/.test(h);
   ok(r4.w.eval('view')==='parcours'&&!r4.erreurs.length,'parcours.html?l=inconnue');
   ok(!erreurs.length,'grammaire : erreurs JS — '+erreurs.slice(0,3).join(' | '));
   console.log(`fiche en cartes : ${nMots} exemples découpés, ${nAnim} animations et cases de moule contrôlées`);
-  console.log(`diagdom.js — 13 pages, ${G.length} fiches, ${n} contrôles de rendu.`);
+  console.log(`diagdom.js — 14 pages, ${G.length} fiches, ${n} contrôles de rendu.`);
   console.log(`Échecs : ${echecs.length}`); echecs.slice(0,60).forEach(e=>console.log('  ✗ '+e));
   process.exit(echecs.length?1:0);
 })();

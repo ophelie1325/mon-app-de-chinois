@@ -1,0 +1,104 @@
+{
+ "titre": "Les Qing",
+ "sous": "Un empire de plusieurs peuples, puis l’assaut des puissances",
+ "parties": [
+  {
+   "t": "Un empire de plusieurs peuples",
+   "min": 6,
+   "ecrans": [
+    [
+     "1.1",
+     "Qui sont les Mandchous ?"
+    ],
+    [
+     "1.2",
+     "1644 : la conquête"
+    ],
+    [
+     "1.3",
+     "Conquérir, réunir : deux mots pour la même chose"
+    ],
+    [
+     "1.4",
+     "Terres pleines, montagnes ouvertes"
+    ],
+    [
+     "1.5",
+     "Des livres copiés, des livres brûlés"
+    ]
+   ]
+  },
+  {
+   "t": "L’opium, la guerre, les départs",
+   "min": 5,
+   "ecrans": [
+    [
+     "2.1",
+     "Canton : du thé contre de l’opium"
+    ],
+    [
+     "2.2",
+     "Une guerre pour l’opium (1839-1842)"
+    ],
+    [
+     "2.3",
+     "Les traités inégaux"
+    ],
+    [
+     "2.4",
+     "Partir au loin"
+    ]
+   ]
+  },
+  {
+   "t": "Révoltes, famine, réformes",
+   "min": 7,
+   "ecrans": [
+    [
+     "3.1",
+     "Le Royaume céleste des Taiping (1851-1864)"
+    ],
+    [
+     "3.2",
+     "La grande faim du Nord (1876-1879)"
+    ],
+    [
+     "3.3",
+     "Se renforcer, puis perdre contre le Japon (1861-1895)"
+    ],
+    [
+     "3.4",
+     "Les Boxers et les huit armées (1899-1901)"
+    ],
+    [
+     "3.5",
+     "Réformer (1898-1911)"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 3,
+   "ecrans": [
+    [
+     "4.1",
+     "Des mots qui font l’aller-retour"
+    ],
+    [
+     "4.2",
+     "Trois caractères"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "5.1",
+     "La mémoire du « siècle d’humiliation »"
+    ]
+   ]
+  }
+ ]
+}

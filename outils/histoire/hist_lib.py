@@ -1,0 +1,161 @@
+# -*- coding: utf-8 -*-
+"""hist_lib.py — fabrique un module d’Histoire ou de Société.
+
+Le texte validé (outils/histoire/textes/*.md) n’est jamais recopié à la
+main : il est lu, découpé en blocs, et ses mots chinois sont reliés à un
+lexique (pinyin, sens). Tout écart bloque l’émission."""
+import json, re, os, sys, unicodedata
+RACINE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+HAN = r'\u3400-\u9fff'
+PY = r"A-Za-zÀ-ÿĀ-ǿǍ-ǜ’\- "
+echecs = []
+def ko(m): echecs.append(m)
+
+# Titres d’encadrés -> type. Le type fixe la couleur, partout la même.
+ENC = {'Un débat chinois.': 'debat', 'Comment le raconter ?': 'debat', 'Des Chinois en débattent.': 'debat',
+       'Le mot juste.': 'juste', 'Combien de morts ?': 'sait', 'À retenir pour la suite du cours.': 'retenir',
+       'La règle.': 'regle', 'La pratique.': 'prat', 'Ce qu’on ne sait pas.': 'sait'}
+
+def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+def nbsp(t):
+    t = re.sub(r' ([:;?!»%])', '\u00a0\\1', t).replace('« ', '«\u00a0')
+    t = re.sub(r'(\d) (\d{3})(?!\d)', '\\1\u00a0\\2', t)
+    t = re.sub(r'(\d) (millions?|taels|caisses|tonnes|jours|ans|provinces|voix|morts)\b', '\\1\u00a0\\2', t)
+    return t.replace('av. J.-C.', 'av.\u00a0J.\u2011C.')
+
+class Module:
+    def __init__(s, id, md, lexique, montre=()):
+        s.id, s.lex, s.montre, s.vus = id, lexique, set(montre), set()
+        t = open(os.path.join(RACINE, 'outils/histoire/textes', md), encoding='utf-8').read()
+        t, _, s.src = t.partition('\n### Sources principales')
+        t = t.split('\n---')[0]
+        s.titre = re.search(r'^# Module \S+ — (.+?)(?: \((.+?)\))?$', t, re.M).groups()
+        s.sous = re.search(r'^\*(.+)\*$', t, re.M).group(1)
+        s.parties = []
+        for p in re.split(r'(?m)^## Partie ', t)[1:]:
+            tete, _, corps = p.partition('\n')
+            P = {'t': nbsp(tete.split(' — ', 1)[1].strip()), 'ecrans': []}
+            for e in re.split(r'(?m)^### Écran ', corps)[1:]:
+                h, _, b = e.partition('\n'); num, ti = h.split(' — ', 1)
+                P['ecrans'].append({'id': num, 't': nbsp(ti.strip()), 'mots': len(re.findall(r"[\wÀ-ÿ’\-]+", b)), 'blocs': s.blocs(num, b.strip())})
+            s.parties.append(P)
+
+    # ---- texte en ligne
+    def mot(s, hz, py=None, apres='', num=''):
+        hz2 = hz
+        if hz2 not in s.lex: ko(f'{num} : « {hz} » absent du lexique'); return hz
+        L = s.lex[hz2]
+        if py:
+            n = lambda x: re.sub(r'[\s’\-,]', '', unicodedata.normalize('NFC', x)).lower()
+            if n(py) != n(L[0]): ko(f'{num} : pinyin de {hz} — texte « {py} », lexique « {L[0]} »')
+        s.vus.add(hz2)
+        aff = f'<i class="hs-py">{L[0]}</i>' if num[0] in s.montre and py else ''
+        return f'\x01{hz2}\x02{(" " + aff) if aff else ""}{nbsp(apres)}'
+    def ligne(s, t, num):
+        if "'" in t: ko(f'{num} : apostrophe droite — {t[:50]}')
+        t = esc(t); T = []
+        def garde(x): T.append(x); return f'\x03{len(T)-1}\x04'
+        # 汉字 (pinyin, suite)
+        def a(m):
+            if '，' in m[1]: return garde(s.mot(m[1], m[3] + (m[4] or ''), '', num)) + (m[2] or '')
+            return garde(s.mot(m[1], m[3], (' (' + m[4].lstrip(', ') + ')') if m[4] else '', num)) + (m[2] or '')
+        t = re.sub(rf'([{HAN}，]+)(\*\*)? \(([{PY}]+?)(, [^)]*)?\)', a, t)
+        # (汉字, pinyin, suite)
+        def b(m): return '(' + garde(s.mot(m[1], m[2], m[3] or '', num)) + ')'
+        t = re.sub(rf'\(([{HAN}]+), ([{PY}]+?)(, [^)]*)?\)', b, t)
+        t = re.sub(rf'[{HAN}]+', lambda m: garde(s.mot(m[0], None, '', num)), t)
+        t = nbsp(t)
+        t = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t); t = re.sub(r'\*(.+?)\*', r'<em>\1</em>', t)
+        # une date par paragraphe ressort, et les grandeurs chiffrées
+        t = re.sub(r'(?<![\d\u00a0-])((?:1er |\d{1,2} )?(?:janvier |février |mars |avril |mai |juin |juillet |août |septembre |octobre |novembre |décembre )?(?:1[5-9]|20)\d\d(?:-1[5-9]\d\d)?)(?![\d\u00a0-])', r'<b class="hs-dt">\1</b>', t, count=1)
+        t = re.sub(r'(?<![\w>])(\d[\d\u00a0,]*(?:\u00a0(?:millions?|caisses|tonnes|taels|voix|morts))+)', r'<b class="hs-nb">\1</b>', t)
+        while '\x03' in t: t = re.sub('\x03(\\d+)\x04', lambda m: T[int(m[1])], t)
+        if '*' in t: ko(f'{num} : astérisque resté — {t[:60]}')
+        # les mots deviennent des boutons
+        t = re.sub('\\(\x01[^\x02]{1,9}\x02(?:\\)[,.;]?)?', lambda m: f'<span class="hs-np">{m[0]}</span>', t)
+        return re.sub('\x01(.+?)\x02', lambda m: f'<button class="hs-mot" lang="zh" onclick="hsMot(\'{m[1]}\')">{m[1]}</button>', t)
+
+    def blocs(s, num, b):
+        out = []
+        for par in re.split(r'\n\s*\n', b):
+            par = par.strip()
+            m = re.match(rf'^\*\*([{HAN}]) \(([{PY}]+)\), (.+?)\.\*\* (.+)$', par.split('\n')[0])
+            if m:
+                s.mot(m[1], m[2], '', num); L = par.split('\n')
+                out.append({'k': 'car', 'c': m[1], 'py': m[2], 'sens': m[3], 'h': s.ligne(m[4], num), 'auj': s.ligne(L[1].split(' : ', 1)[1], num) if len(L) > 1 else ''}); continue
+            if par.startswith('- '):
+                its = [x[2:] for x in par.split('\n')]
+                lab = [re.match(r'^\*\*(.+?)\*\* : (.+)$', x) for x in its]
+                if all(lab) and all(re.match(r'^1[5-9]\d\d|^20\d\d', m[1]) for m in lab):
+                    out.append({'k': 'fig', 'f': {'type': 'frise', 'nu': 1, 'pts': [[nbsp(m[1]), s.ligne(m[2][0].upper() + m[2][1:], num)] for m in lab]}}); continue
+                out.append({'k': 'ul', 'li': [s.ligne(x, num) for x in its]}); continue
+            m = re.match(r'^\*\*(.+?)\*\* (.+)$', par, re.S)
+            if m and m[1] in ENC:
+                out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(m[1].rstrip('.').strip()), 'h': s.ligne(m[2], num)}); continue
+            out.append({'k': 'p', 'h': s.ligne(par.replace('\n', ' '), num)})
+        return out
+
+    @staticmethod
+    def typo(f):
+        def g(v): return nbsp(v) if isinstance(v, str) else [g(x) for x in v] if isinstance(v, list) else v
+        return {k: v if k in ('type', 'img', 'vb', 'cote', 'eau', 'route', 'tr', 'lien') else g(v) for k, v in f.items()}
+
+    def poser(s, num, apres, *figs):
+        """Glisse des figures après le bloc n° apres (0 = après le premier)."""
+        for P in s.parties:
+            for e in P['ecrans']:
+                if e['id'] == num:
+                    if apres >= len(e['blocs']): ko(f'{num} : pas de bloc {apres}')
+                    e['blocs'][apres].setdefault('_', []).extend(s.typo(f) for f in figs); return
+        ko(f'écran {num} introuvable')
+
+    def sources(s):
+        out = []
+        for l in s.src.strip().split('\n'):
+            if not l.startswith('- '): continue
+            u = []; titre = None
+            for seg in l[2:].split(' ; '):
+                m = re.match(r'^(?:(.+?) : )?(https?://\S+)(?: \((.+)\))?$', seg)
+                if not m: ko('source illisible : ' + seg[:80]); continue
+                nom = m[1] or ''
+                if titre is None: titre = nom; nom = ''
+                u.append([nbsp(nom or m[3] or ''), m[2]])
+            out.append([nbsp(titre or ''), u])
+        return out
+
+    def emettre(s, figs_mots=()):
+        for h in list(s.lex):
+            if h not in s.vus and h not in figs_mots: ko(f'lexique : « {h} » jamais employé')
+        for P in s.parties:
+            for e in P['ecrans']:
+                L = []
+                for b in e['blocs']:
+                    f = b.pop('_', []); L.append(b); L += [{'k': 'fig', 'f': x} for x in f]
+                e['blocs'] = L
+        # contrôle du pinyin contre pypinyin, noms propres compris
+        try:
+            from pypinyin import pinyin, Style
+            n = lambda x: re.sub(r'[\s’\-,，]', '', x).lower()
+            for h, (py, *_) in list(s.lex.items()):
+                o = pinyin(h.replace('，', ''), style=Style.TONE, heteronym=True); q = n(py)
+                g = lambda i, r: r == '' if i == len(o) else any(r.startswith(x) and g(i+1, r[len(x):]) for x in o[i])
+                if not g(0, q): ko(f'pinyin à vérifier : {h} — {py}')
+                # syllabes séparées, pour colorer chaque ton et pour les exercices de vocabulaire
+                def coupe(i, r):
+                    if i == len(o): return [] if r == '' else None
+                    for x in o[i]:
+                        if r.startswith(x):
+                            z = coupe(i+1, r[len(x):])
+                            if z is not None: return [x] + z
+                s.lex[h] = (py, *_[:2], ' '.join(coupe(0, q) or []))
+        except ImportError: ko('pypinyin absent')
+        if echecs:
+            print('\n'.join('ÉCHEC ' + e for e in echecs)); sys.exit(1)
+        D = {'id': s.id, 'titre': s.titre[0], 'sous': nbsp(s.sous), 'mots': {h: list(v) for h, v in s.lex.items()}, 'parties': s.parties, 'sources': s.sources()}
+        j = json.dumps(D, ensure_ascii=False, separators=(',', ':'))
+        open(os.path.join(RACINE, 'histoire', s.id + '.js'), 'w', encoding='utf-8').write(
+            f'/* Produit par outils/histoire/{s.id}.py : ne pas modifier à la main. */\n(window.HISTMODS=window.HISTMODS||{{}})["{s.id}"]={j};\n')
+        R = {'titre': s.titre[0], 'sous': nbsp(s.sous), 'parties': [{'t': P['t'], 'min': max(1, round(sum(e['mots'] for e in P['ecrans']) / 170)), 'ecrans': [[e['id'], e['t']] for e in P['ecrans']]} for P in s.parties]}
+        os.makedirs(os.path.join(RACINE, 'outils/histoire/resumes'), exist_ok=True)
+        json.dump(R, open(os.path.join(RACINE, 'outils/histoire/resumes', s.id + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print(s.id, ':', sum(len(P['ecrans']) for P in s.parties), 'écrans,', len(s.lex), 'mots,', len(j) // 1024, 'Ko')

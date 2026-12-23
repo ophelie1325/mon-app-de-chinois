@@ -45,3 +45,11 @@ Voir `outils/programme/LISEZMOI.md` : copie du tableau (`programme.json`), relec
 - `lecons/cassetete.py` — liens de parenté calculés sur l’arbre, unicité de la solution, indices indispensables. Le même calcul est dans `lxLien` : modifier les deux ensemble.
 - `lecons/rencontres.py` — `python3 outils/lecons/rencontres.py famille-2 舅舅 姑姑 …` : 10 rencontres au moins pour un mot exigé.
 - Audio : `voix.json`, rubrique `messages`, donne la voix de chaque personnage des messages vocaux.
+
+## Histoire et société (23 décembre 2026)
+- `histoire/textes/*.md` — le texte validé, tel qu’il est dans le projet (`claude/histoire/`), sans les notes de travail, sauf les sources. On ne corrige un texte que là, puis on relance le script.
+- `histoire/hist_lib.py` — lit le texte et le découpe : paragraphes, encadrés (`ENC` : le titre décide de la couleur), listes datées (frise), fiches de caractère, sources. Bloque l’émission si un mot chinois manque au lexique, si son pinyin diffère du texte ou de pypinyin, si une apostrophe est droite ou un lien illisible.
+- `histoire/qing.py` — un script par module : lexique (`'n'` nom propre, `'m'` mot qui peut se garder), figures (`poser(écran, bloc, figure…)`), filigranes. Figures : frise, barres, foule, duo, chiffres, chaine, carte, glisse. **Uniquement des chiffres et des dates du texte ; jamais de point inventé entre deux valeurs connues.** Une ville ne réagit au toucher que si le cours en parle.
+- `histoire/index.py` — catalogue `data-histoire.js` (époques, familles, modules codés). À relancer après chaque module, avec le sceau du module dans `SCEAU`.
+- `histoire/cartes/` — `qing.json` (tracés), `traces.py` et `relief.py` (comment ils ont été obtenus). Frontières : Cliopatria (Bennett et al., 2025, CC BY 4.0, à citer sous chaque carte) ; côtes et fleuves : Natural Earth ; relief : image de Natural Earth fournie par le paquet basemap-data. Toujours comparer les contours au texte et dire l’écart.
+- `diaghist.js` — `NODE_PATH=<jsdom> node outils/diaghist.js` : zéro échec exigé.

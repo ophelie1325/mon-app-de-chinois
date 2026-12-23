@@ -7,7 +7,7 @@
    tons, le son, les boîtes de Leitner, la coque de navigation et le
    dessin d’écran. Une correction faite ici vaut pour toutes les pages.
    ===================================================================== */
-const BUILD='20261223a';
+const BUILD='20261223b';
 
 /* --- Modèle d’IA -------------------------------------------------------
    Retenu après le banc d’essai du 7 novembre 2026 (page test-ia.html) :
@@ -76,7 +76,7 @@ const KEY='coach-chinois-v2';
 let memoryOnly=false;
 
 function loadState(){
-  const base={items:{},written:[],lessons:{},streak:{n:0,last:''},lastLesson:'',fav:[],enrich:{},charsIA:{},
+  const base={items:{},written:[],lessons:{},hist:{},streak:{n:0,last:''},lastLesson:'',fav:[],enrich:{},charsIA:{},
     settings:{level:2,theme:'all',provider:'none',apikey:'',rate:.85,font:'sans',
       pause:.7,sfx:true,auto:false,flow:'decoupe',gmodel:'',gver:'v1beta',gauth:'query',gjson:true,backup:'none',backupKey:'',chatOneQ:true,chatTurns:7,chatDemote:true,
       voices:{d:'',A:'',B:'',C:''}}};
@@ -130,6 +130,8 @@ function normState(S){
                 : [];
   }
   S.lecons=obj(S.lecons);
+  /* Histoire et société : par module, l’écran en cours, les écrans lus, la fin. */
+  S.hist=obj(S.hist);
   S.written=Array.isArray(S.written)?S.written:[];
   S.streak=obj(S.streak);
   S.streak.n=Number(S.streak.n)||0;
@@ -1209,6 +1211,7 @@ const MODULES=[
   {id:'trad',    em:'译',c:'gold',  n:'Traducteur',          d:'Traduire, puis garder au carnet'},
   {id:'chars',   em:'字',c:'indigo',n:'Caractères',          d:'Ordre des traits'},
   {id:'gram',    em:'法',c:'jade',  n:'Grammaire',           d:'Fiches et exercices'},
+  {id:'hist',    em:'史',c:'bronze',n:'Histoire et société', d:'Des premiers royaumes à la Chine d’aujourd’hui',wide:1},
   {id:'co',      em:'听',c:'plum',  n:'Compréhension orale', d:'Écouter puis répondre'},
   {id:'ce',      em:'读',c:'gold',  n:'Compréhension écrite',d:'Lire puis répondre'},
   {id:'prod',    em:'写',c:'clay',  n:'Production écrite',   d:'Guidée, puis libre'},
@@ -1245,7 +1248,7 @@ const PAGES={
   home:'index.html', vocab:'vocabulaire.html', chars:'caracteres.html',
   gram:'grammaire.html', co:'ecoute.html', ce:'lecture.html',
   prod:'production.html', hsk:'hsk.html', parcours:'parcours.html',
-  chat:'conversation.html', trad:'traducteur.html',
+  chat:'conversation.html', trad:'traducteur.html', hist:'histoire.html',
   progres:'progres.html', reglages:'reglages.html'
 };
 /* Quelle page est ouverte : sert à allumer le bon onglet. */
@@ -1473,7 +1476,7 @@ function importJSON(inp){
 
 function wipe(){
   if(!confirm('Effacer toute la progression ? Cette action est définitive.'))return;
-  S.items={};S.written=[];S.lessons={};S.streak={n:0,last:''};save();render();toast('Progression effacée.');
+  S.items={};S.written=[];S.lessons={};S.hist={};S.streak={n:0,last:''};save();render();toast('Progression effacée.');
 }
 
 /* Fiche d’un mot ou d’un caractère (16 novembre 2026, souhait d’Ophélie) :

@@ -1,5 +1,5 @@
 /* =====================================================================
-   core.css — livraison 20261223a
+   core.css — livraison 20261223b
 
    Deux registres, et rien entre les deux.
 
@@ -53,7 +53,7 @@
   --tx-4:30px;  /* titre      */
   --tx-5:42px;  /* caractère isolé */
 
-  --build:'20261223a';   /* marqueur de livraison, lu par l’écran Réglages */
+  --build:'20261223b';   /* marqueur de livraison, lu par l’écran Réglages */
 
   --bg:#FBF6EE;
   --card:#FFFFFF;
@@ -199,6 +199,7 @@ button{font-family:inherit;font-weight:700;cursor:pointer;border:0;background:no
    data-em). La couleur du module passe par --c. */
 .c-red{--c:var(--red)}     .c-gold{--c:var(--gold-d)}     .c-jade{--c:var(--jade)}
 .c-indigo{--c:var(--indigo)} .c-plum{--c:var(--plum)}     .c-clay{--c:var(--clay)}
+.c-bronze{--c:#3B6152}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
 .mod{
   position:relative;overflow:hidden;
@@ -236,6 +237,7 @@ button{font-family:inherit;font-weight:700;cursor:pointer;border:0;background:no
 .c-indigo .emb,.c-indigo b{color:var(--indigo)} .c-indigo .bar i{background:var(--indigo)}
 .c-plum .emb,.c-plum b{color:var(--plum)}       .c-plum .bar i{background:var(--plum)}
 .c-clay .emb,.c-clay b{color:var(--clay)}       .c-clay .bar i{background:var(--clay)}
+.c-bronze .emb,.c-bronze b{color:#3B6152}
 
 /* La tuile du module en cours : le filet or et quatre cornières or. */
 .mod.cur{border-color:var(--or-filet)}

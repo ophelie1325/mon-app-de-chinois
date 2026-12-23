@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="google" content="notranslate">
+<meta name="theme-color">
+<title>Histoire et société — Coach de chinois</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;600&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="core.css?v=20261223b">
+<link rel="stylesheet" href="histoire.css?v=20261223b">
+</head>
+<body class="hs">
+<div id="app" class="wrap"></div>
+<nav class="tabs" id="tabs"></nav>
+
+<script src="core.js?v=20261223b"></script>
+<script src="speech.js?v=20261223b"></script>
+<script src="data-words.js?v=20261223b"></script>
+<script src="data-histoire.js?v=20261223b"></script>
+<script src="page-histoire.js?v=20261223b"></script>
+<script>
+window.VIEWS={home:vHist,plan:vHsPlan,lire:vHsLire};
+/* Le plan et la lecture sont plein écran : pas de barre d’onglets. */
+window.PLEINVIEWS=['plan','lire'];
+window.MOUNT=hsMonte;
+</script>
+</body>
+</html>
