@@ -2246,7 +2246,7 @@ const GRAMMAR=[
 },
 /* ------------------------------------------------------------------ */
 {
-  id:'g301', hsk:3, fam:'phrase', th:['presenter','passe'],
+  id:'g301', hsk:2, fam:'phrase', th:['presenter','passe'],
   title:'La structure 是…的 : préciser les circonstances',
   resume:'On ne raconte plus l’action : on la tient pour acquise et on met en relief l’une de ses circonstances — quand, où, comment, avec qui.',
 
@@ -2535,7 +2535,7 @@ const GRAMMAR=[
 
 /* ------------------------------------------------------------------ */
 {
-  id:'g302', hsk:3, fam:'verbe', th:['decrire'],
+  id:'g302', hsk:2, fam:'verbe', th:['decrire'],
   title:'Le complément de degré : verbe + 得',
   resume:'得 relie l’action à un jugement sur la façon dont elle se déroule : non pas ce qu’on fait, mais comment on le fait.',
   equiv:[['怎么样','咋样'],['很','挺','特别']],
@@ -2795,7 +2795,7 @@ const GRAMMAR=[
 },
 /* ------------------------------------------------------------------ */
 {
-  id:'g303', hsk:3, fam:'verbe', th:['passe','quotidien'],
+  id:'g303', hsk:2, fam:'verbe', th:['passe','quotidien'],
   title:'了 : l’action accomplie et le changement d’état',
   equiv:[['没','没有']],
   resume:'了 ne marque pas le passé, mais l’achèvement. Posé après le verbe, il clôt une action ; posé en fin de phrase, il annonce que la situation a changé.',
@@ -3086,7 +3086,7 @@ const GRAMMAR=[
 
 /* ------------------------------------------------------------------ */
 {
-  id:'g304', hsk:3, fam:'verbe', th:['voyage','passe'],
+  id:'g304', hsk:2, fam:'verbe', th:['voyage','passe'],
   title:'过 : l’expérience déjà vécue',
   equiv:[['吗','没有','没']],
   resume:'过 ne raconte aucun événement : il verse une action au compte de l’expérience. On l’a déjà faite au moins une fois dans sa vie, et on en est revenu.',
@@ -3355,7 +3355,7 @@ const GRAMMAR=[
 
 /* ------------------------------------------------------------------ */
 {
-  id:'g305', hsk:3, fam:'verbe', th:['quotidien','decrire'],
+  id:'g305', hsk:2, fam:'verbe', th:['quotidien','decrire'],
   title:'L’action en cours : 在, 正在, 呢 — et 着',
   equiv:[['什么','啥'],['干什么','干吗','干啥'],['在','正在']],
   resume:'Le chinois ne conjugue pas, mais il sait dire qu’une action se déroule : 在 devant le verbe suffit, 正在 insiste, 呢 adoucit. 着 est tout autre chose : un état installé qui dure.',
@@ -3619,7 +3619,7 @@ const GRAMMAR=[
 },
 /* ------------------------------------------------------------------ */
 {
-  id:'g306', hsk:3, fam:'verbe', th:['quotidien','travail'],
+  id:'g306', hsk:2, fam:'verbe', th:['quotidien','travail'],
   title:'Le complément de résultat : ce que devient l’action',
   equiv:[['吗','没'],['弄','搞']],
   resume:'Le chinois ne dit pas seulement ce qu’on fait, mais comment cela finit. Un second élément se soude au verbe et donne son issue : 看完, 听懂, 找到.',
@@ -4158,7 +4158,7 @@ const GRAMMAR=[
 
 /* ------------------------------------------------------------------ */
 {
-  id:'g308', hsk:3, fam:'verbe', th:['quotidien','logement'],
+  id:'g308', hsk:2, fam:'verbe', th:['quotidien','logement'],
   title:'Les compléments de direction : 来, 去 et les composés',
   resume:'Le chinois ne dit pas seulement l’action : il ajoute le trajet qu’elle suit, et le point de vue depuis lequel on la regarde.',
 
@@ -5403,7 +5403,7 @@ const GRAMMAR=[
 
 /* ------------------------------------------------------------------ */
 {
-  id:'g312', hsk:3, fam:'verbe', th:['temps','sante'],
+  id:'g312', hsk:2, fam:'verbe', th:['temps','sante'],
   title:'Dire combien de temps',
   resume:'Le français distingue « depuis » et « pendant ». Le chinois pose la même durée au même endroit, après le verbe, et laisse un second 了 dire si cela dure encore.',
   equiv:[['好久','很久'],['多长时间','多久']],
@@ -6223,7 +6223,7 @@ const GRAMMAR=[
 
 /* ------------------------------------------------------------------ */
 {
-  id:'g315', hsk:3, fam:'phrase', th:['logement','espace'],
+  id:'g315', hsk:2, fam:'phrase', th:['logement','espace'],
   title:'Ce qu’il y a quelque part',
   resume:'Le lieu passe devant, sans 在, et ce qui suit 有 est toujours du neuf. Dès que la chose est connue, tout se renverse : elle repasse en tête et le lieu prend 在.',
   equiv:[['有没有','有'],['没有','没']],
@@ -6750,7 +6750,7 @@ const GRAMMAR=[
 
 /* ------------------------------------------------------------------ */
 {
-  id:'g317', hsk:3, fam:'verbe', th:['decrire','quotidien'],
+  id:'g317', hsk:2, fam:'verbe', th:['decrire','quotidien'],
   title:'Dire la manière : 地, et les trois de',
   resume:'Le français place l’adverbe après le verbe, le chinois le place avant et le rattache par 地. Trois caractères se lisent de : 的 devant un nom, 地 devant un verbe, 得 après un verbe. Seule la place les distingue.',
   equiv:[['慢慢','慢慢地'],['好好','好好地'],['很','非常']],
@@ -6768,7 +6768,7 @@ const GRAMMAR=[
 
 /* ------------------------------------------------------------------ */
 {
-  id:'g318', hsk:3, fam:'verbe', th:['quotidien','avis'],
+  id:'g318', hsk:2, fam:'verbe', th:['quotidien','avis'],
   title:'Redoubler le verbe : 看看, 试试, 想一想',
   resume:'Redoubler le verbe allège la demande : 看 <i>regarder</i> devient 看看 <i>jeter un œil</i>. Une syllabe se redouble en VV ou V一V, deux syllabes en ABAB, et un verbe qui porte déjà son objet ne redouble que sa première moitié : 聊天 donne 聊聊天.',
   equiv:[['看看','看一看'],['试试','试一试'],['想想','想一想'],['等等','等一等']],
@@ -6876,7 +6876,7 @@ const GRAMMAR=[
 
 /* ------------------------------------------------------------------ */
 {
-  id:'g324', hsk:3, fam:'phrase', th:['espace','voyage'],
+  id:'g324', hsk:2, fam:'phrase', th:['espace','voyage'],
   title:'Distance et trajet : 离, 往, 一直走',
   resume:'Deux mots que le français confond sous « de » : 从 ouvre un trajet, 离 mesure un écart sans que personne bouge. Puis tout ce qu’il faut pour indiquer un chemin — 往左拐, 一直走, 过马路 — et les points cardinaux, que le chinois emploie là où le français dit à gauche.',
   equiv:[['一直','直'],['旁边','边上']],
@@ -6930,7 +6930,7 @@ const GRAMMAR=[
 
 /* ------------------------------------------------------------------ */
 {
-  id:'g325', hsk:3, fam:'verbe', th:['quotidien','travail'],
+  id:'g325', hsk:2, fam:'verbe', th:['quotidien','travail'],
   title:'Les verbes qui se coupent en deux : 见面, 帮忙, 生气',
   resume:'Certains verbes chinois contiennent déjà leur objet. Ils ne peuvent donc pas en recevoir un second, et tout ce que le français mettrait derrière — le partenaire, le compte, la durée, le possessif — vient se loger entre leurs deux syllabes.',
   hsk3:['三05','三06'],
@@ -7006,7 +7006,7 @@ const GRAMMAR=[
 
 /* ------------------------------------------------------------------ */
 {
-  id:'g329', hsk:3, fam:'phrase', th:['avis','logement'],
+  id:'g329', hsk:4, fam:'phrase', th:['avis','logement'],
   title:'Les connecteurs : 并且, 不光⋯还, 首先⋯然后, 一方面, 不是⋯就是',
   resume:'Cinq façons d’accrocher une proposition à la suivante : ajouter, renchérir, ordonner des étapes, présenter deux côtés, fermer le champ à deux possibilités. Chacune a sa forme écrite et sa forme parlée.',
   hsk3:['三30','三61','三62','三64','三67'],
@@ -7044,7 +7044,7 @@ const GRAMMAR=[
 
 /* ------------------------------------------------------------------ */
 {
-  id:'g331', hsk:3, fam:'nom', th:['achats','nourriture'],
+  id:'g331', hsk:2, fam:'nom', th:['achats','nourriture'],
   title:'Autour du nom : 红的, 我买的书, 我朋友小王',
   resume:'Tout ce qui qualifie un nom se place devant lui, et 的 ferme le groupe : un adjectif, un possesseur, une proposition entière. Quand le nom est déjà connu, il tombe, et 的 reste seul.',
   hsk3:[],

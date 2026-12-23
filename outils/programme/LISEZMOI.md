@@ -26,6 +26,9 @@ le script ne les reprend pas.
 - pinyin : une syllabe par caractère (le 儿 final compte avec sa syllabe), tons identiques à la
   liste officielle ; le changement de ton de 一 et de 不 doit être noté dans le mot ;
 - mots « Exigés ici par exception » (ligne Documents sources) : dans la liste officielle, niveau annoncé exact et supérieur à la case, pinyin conforme ;
+- mots avancés, « (HSK n, avancé) » : admis dans une case d’un niveau inférieur, niveau annoncé exact ;
+- mots « (HSK 7-9) » : hors de la liste suivie ici, admis au HSK 6 seulement ;
+- aucune ligne « Réemploi », « Sans fiche » ou « En reconnaissance » vide, aucune fiche citée deux fois dans une case ;
 - chaque fiche du programme de grammaire a une séquence principale et une seule ;
 - pas d’apostrophe droite, accord de « caractère(s) nouveau(x) ».
 
@@ -39,3 +42,10 @@ Limite connue : un ton neutre noté d’un seul côté (chez nous ou dans la lis
 
 `hsk_officiel.json` vient de drkameleon/complete-hsk-vocabulary (`wordlists/exclusive/newest`),
 sous licence MIT, © 2026 Yanis Zafirópulos.
+
+## Ligne « Grammaire » d’une case (depuis le 23 décembre 2026)
+
+- « Fiches de la séquence » et « À revoir » : le statut, puis ce que la case exige de la fiche (« partie HSK 2 : … »).
+- « Sans fiche » : points du niveau qu’aucune fiche n’enseigne encore, à traiter dans la leçon.
+- « En reconnaissance » : points au-dessus du niveau, jamais exigés en production.
+- L’étiquette `hsk` d’une fiche dans `data-gram.js` suit le niveau de sa séquence principale, sauf pour les fiches g2xx rattachées à une case HSK 1, qui restent HSK 2.

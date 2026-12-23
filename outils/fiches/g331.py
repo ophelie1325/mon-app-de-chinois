@@ -444,7 +444,7 @@ reemploi = [
 ]
 
 fiche = {
-  'id': 'g331', 'hsk': 3, 'fam': 'nom', 'th': ['achats', 'nourriture'],
+  'id': 'g331', 'hsk': 2, 'fam': 'nom', 'th': ['achats', 'nourriture'],
   'title': 'Autour du nom : 红的, 我买的书, 我朋友小王',
   'resume': 'Tout ce qui qualifie un nom se place devant lui, et 的 ferme le groupe : un adjectif, un possesseur, une proposition entière. Quand le nom est déjà connu, il tombe, et 的 reste seul.',
   'hsk3': [],

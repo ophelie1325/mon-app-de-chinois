@@ -10,6 +10,9 @@
     changement de ton de 一 et 不 ;
   - grammaire : chaque fiche du programme de grammaire a une séquence principale et une seule ;
     aucune fiche inconnue n’est citée ;
+  - mots avancés : « (HSK n, avancé) » admis à un niveau inférieur, niveau annoncé exact ;
+    « (HSK 7-9) » admis au HSK 6 seulement ;
+  - rubriques : tout « Réemploi » a au moins un mot, tout « Sans fiche » et « En reconnaissance » aussi ;
   - typographie : pas d’apostrophe droite, accord de « caractère(s) nouveau(x) ».
 Avertissements (à examiner, pas bloquants) :
   - alerte lexique (seuils par niveau) ;
@@ -30,7 +33,7 @@ OFF = json.load(open(ICI / "hsk_officiel.json", encoding="utf-8"))["niveaux"]
 NIVEAUX = [f"HSK{i}" for i in range(1, 7)]
 RUBRIQUES = P["lignes"]
 # Fiches du programme de grammaire (référence : artifact « programme de grammaire HSK 4 et au-delà »).
-FICHES = ([f"g{n}" for n in range(101, 105)] + [f"g{n}" for n in range(201, 212)]
+FICHES = ([f"g{n}" for n in range(101, 105)] + [f"g{n}" for n in range(201, 214)]
           + [f"g{n}" for n in range(301, 335)] + [f"g{n}" for n in range(401, 416)]
           + [f"g{n}" for n in range(501, 517)] + [f"g{n}" for n in range(601, 613)]
           + [f"gO{n}" for n in range(1, 7)])
@@ -191,6 +194,7 @@ YI_ORDINAL = set()
 
 attribution = defaultdict(list)  # mot -> [(lieu, niveau, pinyin)]
 HORS = " (hors HSK)"
+HORS79 = " (HSK 7-9)"  # mots de la bande 7-9 : hors de la liste officielle suivie ici, admis au HSK 6 seulement
 hors = {}  # mot hors liste officielle -> (lieu, niveau, ligne sans la marque)
 avances = {}  # mot avancé à un niveau inférieur (décision d’Ophélie) -> (lieu, niveau, niveau officiel annoncé)
 for et in etapes:
@@ -198,8 +202,10 @@ for et in etapes:
         for ligne in cell["Lexique"].split("\n"):
             if not ligne.strip():
                 continue
-            if ligne.endswith(HORS):
-                ligne = ligne[:-len(HORS)]
+            if ligne.endswith(HORS79) and nv != "HSK6":
+                E(f"lexique : {ligne} ({et['id']} {nv}) : les mots HSK 7-9 ne vont qu’au HSK 6")
+            if ligne.endswith((HORS, HORS79)):
+                ligne = ligne[:-len(HORS if ligne.endswith(HORS) else HORS79)]
                 hz = ligne.split(" ", 1)[0]
                 if hz in hors:
                     E(f"lexique : {hz} (hors HSK) apparaît deux fois")
@@ -378,6 +384,22 @@ for f in FICHES:
                                     + (" (en réserve)" if f in RESERVE else ""))
     elif principales[f] > 1:
         E(f"grammaire : {f} est fiche principale de {principales[f]} séquences")
+
+# ---------- rubriques vides, fiche citée à la fois comme principale et « à revoir »
+for et in etapes:
+    for nv, cell in et["niveaux"].items():
+        for r in ("Grammaire", "Documents sources"):
+            for ligne in cell[r].split("\n"):
+                if re.search(r" : *$", ligne):
+                    E(f"rubrique : ligne sans contenu dans {et['id']} {nv} « {r} » : {ligne}")
+        roles = defaultdict(list)
+        for ligne in cell["Grammaire"].split("\n"):
+            if ligne.startswith(("Fiches de la séquence", "À revoir")):
+                for f in re.findall(r"(?:: |· )(g(?:\d{3}|O\d)) ", ligne):
+                    roles[f].append(ligne.split(" :")[0])
+        for f, ou in roles.items():
+            if len(ou) > 1:
+                E(f"grammaire : {f} citée {len(ou)} fois dans {et['id']} {nv}")
 
 # ---------- typographie
 for et in etapes:

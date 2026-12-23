@@ -75,7 +75,7 @@ const casse=h=>/n’a pas pu s’afficher/.test(h);
   }
   const ordre=ev('ordreProg().map(g=>g.id)');
   ok(ordre.length===G.length&&new Set(ordre).size===G.length,'ordre du programme : fiches perdues');
-  ok(ordre.indexOf('gO2')>ordre.indexOf('g210')&&ordre.indexOf('gO2')<ordre.indexOf('g301')&&ordre.indexOf('gO3')===ordre.length-1-G.filter(g=>g.hsk>3).length,'ordre du programme : reprises orales mal placées');
+  ok(ordre.indexOf('gO2')===G.filter(g=>g.hsk<=2).length-1&&ordre.indexOf('gO3')===ordre.length-1-G.filter(g=>g.hsk>3).length,'ordre du programme : reprises orales mal placées');
   ev(`GF.mode='famille'`);
   const hfa=rend('home',{});
   ok(ev('FAM').every(f=>!G.some(g=>g.fam===f.k)||hfa.includes(f.n.replace(/’/g,'’'))),'familles : tuile manquante');
@@ -95,7 +95,7 @@ const casse=h=>/n’a pas pu s’afficher/.test(h);
   /* États : une fiche fragile, une sue à revoir, une découverte non exercée. */
   ev(`S.items.g303={box:0,due:0,seen:3,ok:1,ko:2};S.items.g304={box:5,due:0,seen:6,ok:6,ko:0};S.gram=S.gram||{};S.gram.g305={vu:1,essais:0,best:0}`);
   ok(ev(`etatFiche('g303')`)==='frag'&&ev(`etatFiche('g304')`)==='su'&&ev(`aRevoirFiche('g304')`)&&ev(`etatFiche('g305')`)==='cours'&&ev(`etatFiche('g306')`)==='neuf','états des fiches');
-  ev(`GF={q:'',pill:'revoir',mode:'ordre',lvl:3,fam:'',oral:false,ouvert:false,anim:false}`);
+  ev(`GF={q:'',pill:'revoir',mode:'ordre',lvl:2,fam:'',oral:false,ouvert:false,anim:false}`);
   const hr=rend('home',{});
   ok(hr.includes(ev(`esc(gById('g303').title)`))&&hr.includes(ev(`esc(gById('g304').title)`))&&!hr.includes(ev(`esc(gById('g306').title)`)),'pastille À revoir');
   ok(/2<\/b><small>à revoir/.test(hr),'carte du jour : décompte');
