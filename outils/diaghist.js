@@ -34,6 +34,7 @@ const compte=(h,re)=>(h.match(re)||[]).length;
     const {w,err}=await monter(tab),ev=s=>w.eval(s),T=tab?'tablette':'téléphone';
     const H=ev('HISTOIRE'),D=w.document;
     let h=propre(w,T+' entrée');
+    ok(!/class="hs-ep-b" aria-expanded="true"/.test(h)&&!/class="hs-t-\w+"[^>]*aria-pressed="true"/.test(h)&&!h.includes('hs-mods'),T+' : une époque est déjà ouverte à l’arrivée');
     ok(H.epoques.length===6&&compte(h,/class="hs-ep /g)===6,T+' : six époques');
     ok(tab||compte(h,/hs-seg[ "]/g)===6,T+' : barre des époques');
     H.epoques.forEach((e,i)=>{ev(`HSUI.ep=${i};render()`);const x=propre(w,T+' époque '+e.n);ok(e.mods.every(m=>x.includes(ev(`esc(${JSON.stringify(m[1])})`))),T+' '+e.n+' : module absent');
