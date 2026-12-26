@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Printemps et Automnes, Royaumes combattants (module 3). Texte : textes/module-03-royaumes-combattants.md."""
 from hist_lib import Module
-from fonds import plaine, lieu, habiller
+from fonds import plaine, photo, oeuvre, WM, lieu, habiller
 LEX = {
 '晋': ('Jìn', 'L’État de Jin, dans les vallées du Shanxi.', 'n'), '齐': ('Qí', 'L’État de Qi, près de la mer.', 'n'), '楚': ('Chǔ', 'L’État de Chu, au sud.', 'n'), '秦': ('Qín', 'L’État de Qin, à l’ouest.', 'n'),
 '华夏': ('Huáxià', 'Huaxia, le nom que se donnent les États du centre.', 'n'), '春秋': ('Chūnqiū', 'Les Printemps et Automnes : une chronique, puis une époque.', 'n'),
@@ -36,6 +36,9 @@ M.poser('2.2', 3, plaine('Une bataille, un ouvrage d’eau', [
  {'type': 'frise', 't': 'Qin se renforce', 'pts': [['375', 'Il inscrit les foyers dans des registres.'], ['356 et 350', 'Réformes de Shang Yang.'], ['316', 'Il conquiert Shu et Ba, au Sichuan.'], ['260', 'Bataille de Changping.'], ['Vers 256', 'Li Bing construit Dujiangyan.']], 'n': 'Dates av. J.-C.'})
 M.poser('2.3', 1, {'type': 'barres', 't': 'Le grain, en mesures de millet', 'l': [['Récolte', '150', 150], ['Nourriture', '90', 90], ['Impôt', '15', 15], ['Reste à vendre', '45', 45]], 'max': 150},
  {'type': 'barres', 't': 'L’argent, en pièces', 'l': [['Vente du grain', '1 350', 1350], ['Vêtements', '1 500', 1500], ['Fêtes et sacrifices', '300', 300], ['Ce qui manque', '450', 450]], 'max': 1500})
+M.poser('2.1', 2, photo('Une monnaie de Qi', oeuvre('couteau', 'Pièce de bronze en forme de couteau, terminée par un anneau.', 'Monnaie en forme de couteau, royaume de Qi.', 'Photo Windmemories, Wikimedia Commons (recadrée)', WM + '20241025_Knife_Coin_of_Qi_State,_Warring_States_Period.jpg', ('CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/deed.fr'))))
+M.poser('2.2', 1, photo('Une pièce d’arbalète', oeuvre('arbalete', 'Support de bronze incrusté d’argent, terminé par une tête d’animal.', 'Support d’arbalète incrusté d’argent, 300-200 av. J.-C. Une pièce de luxe, pas l’arme d’un paysan.', 'Musée de Cleveland', 'https://clevelandart.org/art/1947.3')))
+M.poser('4.1', 2, photo('Écrire sur du bambou', oeuvre('bambou', 'De longues lamelles de bambou, alignées et couvertes d’écriture.', 'Détail de lamelles du royaume de Chu, musée provincial du Hubei.', 'Photo Gary Todd, Wikimedia Commons (recadrée)', WM + 'Warring_States_Bamboo_Slips,_Chu_State_(10162428194).jpg')))
 habiller(M, {'霸': [['月', 'yuè', 'le sens', 'la lune']], '法': [['灋', 'fǎ', 'la forme ancienne', 'eau, animal, 去']], '兵': [['斤', 'jīn', 'le sens', 'une hache']]},
  {'1.1': '春', '1.2': '霸', '2.1': '国', '2.2': '战', '2.3': '家', '3.1': '士', '3.2': '道', '3.3': '法', '4.1': '册', '4.2': '兵', '5.1': '忆'})
 M.emettre()
