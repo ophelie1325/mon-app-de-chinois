@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Des origines au bronze (module 1). Texte : textes/module-01-origines.md."""
 from hist_lib import Module
-from fonds import plaine, asie, lieu, habiller
+from fonds import plaine, photo, oeuvre, WM, asie, lieu, habiller
 LEX = {
 '秦岭': ('Qínlǐng', 'Les monts Qinling.', 'n'), '淮河': ('Huái hé', 'La rivière Huai.', 'n'),
 '黄河': ('Huáng Hé', 'Le fleuve Jaune.', 'n'), '黄土': ('huángtǔ', 'lœss, terre jaune', 'm'), '长江': ('Cháng Jiāng', 'Le Yangtze, « long fleuve ».', 'n'),
@@ -45,6 +45,11 @@ M.poser('3.2', 2, asie('Deux mondes loin de la Plaine centrale', [
   [171.7, 196.0, 'Baodun', 0, 22, 'middle', '宝墩', 'Dans la plaine de Chengdu : de grandes enceintes, du riz dans les terres humides et du millet sur les terres sèches.']],
   noms=[['l', 180, 92, 'Désert de Gobi'], ['e', 178, 137, 'Fleuve Jaune'], ['e', 214, 212, 'Yangtze']]))
 M.poser('4.1', 1, {'type': 'chiffres', 't': 'Ce que dit l’étude de 2019', 'l': [['109', 'langues comparées'], ['5 900 ans', 'environ depuis la séparation de la famille'], ['Plusieurs siècles', 'de marge d’erreur']]})
+M.poser('2.1', 1, photo('Le disque et le tube', 
+  oeuvre('bi', 'Disque de jade vert sombre, percé d’un trou rond au centre.', 'Disque bi, culture de Liangzhu, 3300-2200 av. J.-C. Il mesure 32 centimètres.', 'Musée de Cleveland', 'https://clevelandart.org/art/1917.974'),
+  oeuvre('cong', 'Haut tube de jade noir, carré à l’extérieur, avec des bandes gravées aux angles.', 'Tube cong, culture de Liangzhu, vers 2400 av. J.-C. Des visages simples ornent les angles.', 'Metropolitan Museum, New York', 'https://www.metmuseum.org/art/collection/search/72376')))
+M.poser('2.3', 0, photo('Une coupe noire de Longshan', oeuvre('longshan', 'Coupe noire à haut pied, aux parois très fines.', 'Coupe à pied, Shandong, 2400-1900 av. J.-C. Elle mesure 17,8 centimètres.', 'Metropolitan Museum, New York', 'https://www.metmuseum.org/art/collection/search/42698')))
+M.poser('3.1', 2, photo('Des spirales noires', oeuvre('majiayao', 'Grande jarre de terre ocre couverte de spirales noires.', 'Jarre de Majiayao, 3300-2650 av. J.-C.', 'Musée de Cleveland', 'https://clevelandart.org/art/2004.64')))
 habiller(M, {'夯': [['大', 'dà', 'en haut', 'grand'], ['力', 'lì', 'en bas', 'la force']], '巫': []},
  {'1.1': '米', '1.2': '村', '1.3': '星', '2.1': '玉', '2.2': '水', '2.3': '土', '3.1': '路', '3.2': '沙', '4.1': '语', '4.2': '夯', '5.1': '禹'})
 M.emettre(figs_mots=('塔里木',))

@@ -108,7 +108,7 @@ class Module:
 
     @staticmethod
     def typo(f):
-        def g(v): return nbsp(v) if isinstance(v, str) else [g(x) for x in v] if isinstance(v, list) else v
+        def g(v): return insec(nbsp(v)) if isinstance(v, str) else [g(x) for x in v] if isinstance(v, list) else v
         return {k: v if k in ('type', 'img', 'vb', 'cote', 'eau', 'route', 'trait', 'tr', 'lien') else g(v) for k, v in f.items()}
 
     def poser(s, num, apres, *figs):

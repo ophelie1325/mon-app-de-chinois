@@ -22,3 +22,11 @@ def habiller(M, comp, fil):
             e['fil'] = fil[e['id']]
             for b in e['blocs']:
                 if b['k'] == 'car': b['comp'] = comp[b['c']]
+
+CC0 = ('domaine public (CC0)', 'https://creativecommons.org/publicdomain/zero/1.0/deed.fr')
+def oeuvre(fichier, alt, legende, credit, lien, licence=CC0):
+    from PIL import Image
+    w, h = Image.open(os.path.join(RACINE, 'img/histoire/oeuvres', fichier + '.webp')).size
+    return [fichier, w, h, alt, legende, credit, lien, *licence]
+def photo(t, *oe): return {'type': 'photo', 't': t, 'l': list(oe)}
+WM = 'https://commons.wikimedia.org/wiki/File:'

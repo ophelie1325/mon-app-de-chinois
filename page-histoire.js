@@ -198,6 +198,8 @@ function hsFigC(f,k){
   if(f.type==='duo')return `<div class="hs-duo"><div style="grid-template-columns:${f.a[0]}fr ${f.b[0]}fr"><b>${f.a[0]}</b><b>${f.b[0]}</b></div><p><span>${esc(f.a[1])}</span><span>${esc(f.b[1])}</span></p></div>`;
   if(f.type==='chiffres')return `<div class="hs-ch">${f.l.map(x=>`<div><b>${esc(x[0]).replace(/ /g,'\u00a0')}</b><span>${esc(x[1])}</span></div>`).join('')}</div>`;
   if(f.type==='chaine')return `<ol class="hs-cn">${f.l.map((x,j)=>`<li style="--d:${j*260}ms">${esc(x)}</li>`).join('')}</ol>`;
+  /* Œuvres : [fichier, largeur, hauteur, description, légende, crédit, adresse de la fiche, licence, adresse de la licence]. */
+  if(f.type==='photo')return `<div class="hs-ph n${f.l.length}">${f.l.map(x=>`<div><img src="img/histoire/oeuvres/${x[0]}.webp?v=${BUILD}" width="${x[1]}" height="${x[2]}" alt="${esc(x[3])}"><p>${esc(x[4])}</p><small><a href="${esc(x[6])}" target="_blank" rel="noopener">${esc(x[5])}</a>, ${x[8]?`<a href="${esc(x[8])}" target="_blank" rel="noopener">${esc(x[7])}</a>`:esc(x[7])}</small></div>`).join('')}</div>`;
   /* Durées : une barre par culture ou par personne, du début à la fin, sur la même échelle. */
   if(f.type==='durees')return `<div class="hs-du">${f.l.map((x,j)=>`<div><span><b>${esc(x[0])}</b><i>${esc(x[1])}</i></span><u><s style="margin-left:${100*(x[2]-f.de)/(f.a-f.de)}%;width:${100*(x[3]-x[2])/(f.a-f.de)}%;--d:${j*160}ms"></s></u></div>`).join('')}<p aria-hidden="true"><span>${esc(f.bornes[0])}</span><span>${esc(f.bornes[1])}</span></p></div>`;
   if(f.type==='carte'||f.type==='glisse')return hsCarte(f,k);

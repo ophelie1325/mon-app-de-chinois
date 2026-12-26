@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Xia, Shang et Zhou (module 2). Texte : textes/module-02-shang-zhou.md."""
 from hist_lib import Module
-from fonds import plaine, lieu, habiller
+from fonds import plaine, photo, oeuvre, WM, lieu, habiller
 LEX = {
 '夏': ('Xià', 'Les Xia, première dynastie de la tradition. Seul, le caractère veut aussi dire « été ».', 'n'), '商': ('Shāng', 'Les Shang, deuxième dynastie de la tradition.', 'n'), '周': ('Zhōu', 'Les Zhou, troisième dynastie de la tradition.', 'n'),
 '二里头': ('Èrlǐtou', 'Erlitou, grande cité du bronze, au Henan.', 'n'), '许宏': ('Xǔ Hóng', 'Xu Hong, archéologue chinois.', 'n'),
@@ -37,6 +37,10 @@ M.poser('3.2', 0, plaine('Des terres confiées à la famille', [
   lieu('jin', 'Jin', -11, 0, 'end', '晋', 'Un des États fondés sous les Zhou. Son caractère sert encore d’abréviation pour le Shanxi.'),
   lieu('lu', 'Lu', 12, 4, 'start', '鲁', 'Un des États fondés sous les Zhou. Son caractère sert encore d’abréviation pour le Shandong.')], 'Pas de frontières sur cette carte : pour cette époque, on ne les connaît pas assez bien.'))
 M.poser('3.3', 1, {'type': 'chaine', 't': 'Une querelle de famille', 'l': ['Le roi You écarte son fils héritier.', 'La famille maternelle du prince s’allie aux Quanrong.', 'Le roi est tué.', 'La cour s’installe à Luoyang.']})
+M.poser('2.1', 3, photo('Un calendrier sur un os', oeuvre('os-inscrit', 'Omoplate de bœuf blanchie, couverte de colonnes de petits signes gravés.', 'Omoplate de bœuf trouvée à Yinxu, sous les deux derniers rois Shang. On y a gravé la table complète des soixante jours.', 'Photo Gary Todd, Wikimedia Commons', WM + 'Shang_Ox_Scapula_Oracle_Bones_1.jpg')))
+M.poser('2.3', 1, photo('Des yeux qui sortent du visage', oeuvre('masque', 'Grand masque de bronze aux pupilles en forme de cylindres et aux larges oreilles.', 'Un des plus grands masques du site, musée de Sanxingdui.', 'Photo Gary Todd, Wikimedia Commons', WM + 'Ancient_Bronze_Mask_from_Sanxingdui_with_Protruding_Eyes_%26_Ears_c.jpg')))
+M.poser('4.1', 3, photo('L’inscription du He zun', oeuvre('he-zun', 'Estampage noir et blanc de l’inscription, en colonnes de caractères anciens.', 'Estampage de l’inscription, début des Zhou. C’est le plus ancien objet connu où l’on lit les deux caractères de « Chine ».', 'Wikimedia Commons', WM + 'He_zun_inscription.jpg', ('domaine public', ''))))
+M.poser('4.1', 4, photo('Un trépied ding', oeuvre('ding', 'Vase de bronze verdi, à trois pieds et deux anses, décoré de motifs en relief.', 'Trépied des Shang, 1200-1100 av. J.-C. Le mot 鼎 (dǐng) désigne ce type de vase.', 'Musée de Cleveland', 'https://clevelandart.org/art/1960.288')))
 habiller(M, {'天': [['大', 'dà', 'le dessin', 'une personne debout'], ['一', 'yī', 'selon le Shuowen', 'un trait au-dessus']], '命': [['口', 'kǒu', 'le sens', 'la bouche'], ['令', 'lìng', 'le sens et le son', 'ordonner']], '封': [['丰', 'fēng', 'le son', 'dans une forme ancienne']]},
  {'1.1': '夏', '1.2': '铜', '2.1': '甲', '2.2': '后', '2.3': '星', '3.1': '天', '3.2': '封', '3.3': '东', '4.1': '字', '5.1': '命'})
 M.emettre()
