@@ -7,7 +7,7 @@
    tons, le son, les boîtes de Leitner, la coque de navigation et le
    dessin d’écran. Une correction faite ici vaut pour toutes les pages.
    ===================================================================== */
-const BUILD='20261226i';
+const BUILD='20261226j';
 
 /* --- Modèle d’IA -------------------------------------------------------
    Retenu après le banc d’essai du 7 novembre 2026 (page test-ia.html) :
@@ -132,6 +132,8 @@ function normState(S){
   S.lecons=obj(S.lecons);
   /* Histoire et société : par module, l’écran en cours, les écrans lus, la fin. */
   S.hist=obj(S.hist);
+  /* Ses exercices : les points du cours, par partie de module. */
+  S.histex=obj(S.histex);
   S.written=Array.isArray(S.written)?S.written:[];
   S.streak=obj(S.streak);
   S.streak.n=Number(S.streak.n)||0;
@@ -1476,7 +1478,7 @@ function importJSON(inp){
 
 function wipe(){
   if(!confirm('Effacer toute la progression ? Cette action est définitive.'))return;
-  S.items={};S.written=[];S.lessons={};S.hist={};S.streak={n:0,last:''};save();render();toast('Progression effacée.');
+  S.items={};S.written=[];S.lessons={};S.hist={};S.histex={};S.streak={n:0,last:''};save();render();toast('Progression effacée.');
 }
 
 /* Fiche d’un mot ou d’un caractère (16 novembre 2026, souhait d’Ophélie) :

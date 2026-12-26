@@ -12,23 +12,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;600&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="core.css?v=20261226i">
-<link rel="stylesheet" href="histoire.css?v=20261226i">
+<link rel="stylesheet" href="core.css?v=20261226j">
+<link rel="stylesheet" href="histoire.css?v=20261226j">
+<link rel="stylesheet" href="histoire-exos.css?v=20261226j">
 </head>
 <body class="hs">
 <div id="app" class="wrap"></div>
 <nav class="tabs" id="tabs"></nav>
 
-<script src="core.js?v=20261226i"></script>
-<script src="speech.js?v=20261226i"></script>
-<script src="data-words.js?v=20261226i"></script>
-<script src="data-histoire.js?v=20261226i"></script>
-<script src="page-histoire.js?v=20261226i"></script>
+<script src="core.js?v=20261226j"></script>
+<script src="speech.js?v=20261226j"></script>
+<script src="data-words.js?v=20261226j"></script>
+<script src="data-histoire.js?v=20261226j"></script>
+<script src="page-histoire.js?v=20261226j"></script>
+<script src="page-histoire-exos.js?v=20261226j"></script>
 <script>
-window.VIEWS={home:vHist,plan:vHsPlan,lire:vHsLire};
-/* Le plan et la lecture sont plein écran : pas de barre d’onglets. */
-window.PLEINVIEWS=['plan','lire'];
-window.MOUNT=hsMonte;
+window.VIEWS={home:vHist,plan:vHsPlan,lire:vHsLire,hxh:vHxHub,hxo:vHxo,hxb:vHxBilan,hxr:vHxRev};
+/* Le plan, la lecture et les exercices sont plein écran : pas de barre d’onglets. */
+window.PLEINVIEWS=['plan','lire','hxh','hxo','hxb','hxr'];
+window.MOUNT=hxMonte;
 </script>
 </body>
 </html>

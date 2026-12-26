@@ -97,9 +97,9 @@ function hsSociete(){
 function vHist(){
   document.body.classList.add('hs');document.body.classList.remove('hs-lit');
   const corps=HSUI.onglet==='h'?hsFrise():hsSociete();
-  if(!HS_TAB)return hsTete()+`<div class="hs-col">${HSUI.onglet==='h'?hsReprendre():''}${corps}</div>`;
+  if(!HS_TAB)return hsTete()+`<div class="hs-col">${HSUI.onglet==='h'?hsReprendre():''}${hxAccueil()}${corps}</div>`;
   const id=HSUI.onglet==='h'?hsSel():hsSelS();
-  return `<div class="hs-deux"><aside>${hsTete()}<div class="hs-col">${corps}</div></aside><main>${id?hsDetail(id):`<div class="hs-det">${banban('lanterne','hs-bb3',1)}<h2>Société</h2><p>Ces modules sont en cours d’écriture.</p></div>`}</main></div>`;
+  return `<div class="hs-deux"><aside>${hsTete()}<div class="hs-col">${hxAccueil()}${corps}</div></aside><main>${id?hsDetail(id):`<div class="hs-det">${banban('lanterne','hs-bb3',1)}<h2>Société</h2><p>Ces modules sont en cours d’écriture.</p></div>`}</main></div>`;
 }
 function hsDetail(id){
   const p=hsPret(id),I=hsInfos(id),e=hsEtat(id),L=hsEcrans(id),i=Math.min(hsProg(id).i,L.length-1),m=hsMatiere(id);
@@ -116,7 +116,7 @@ function hsPlanListe(id){
   if(ctx.o===undefined){ctx.o=Math.max(0,deb.reduce((a,d,k)=>d<=Math.max(0,ici)?k:a,0));}
   return `<div class="hs-parts">${p.parties.map((P,k)=>{const o=ctx.o===k;
     return `<section${o?' class="on"':''}><button aria-expanded="${o}" onclick="ctx.o=${o?-1:k};render()"><b>${esc(P.t)}</b><small>${P.min}\u00a0min</small></button>
-    ${o?`<div>${P.ecrans.map((e,j)=>`<button class="${h.lus[e[0]]?'lu':''}${deb[k]+j===ici?' ici':''}" onclick="hsLire('${id}',${deb[k]+j})"><span class="hs-los" aria-hidden="true"></span><span>${esc(e[1])}</span></button>`).join('')}</div>`:''}</section>`;}).join('')}</div>`;
+    ${o?`<div>${P.ecrans.map((e,j)=>`<button class="${h.lus[e[0]]?'lu':''}${deb[k]+j===ici?' ici':''}" onclick="hsLire('${id}',${deb[k]+j})"><span class="hs-los" aria-hidden="true"></span><span>${esc(e[1])}</span></button>`).join('')}${hxPlan(id,k+1)}</div>`:''}</section>`;}).join('')}</div>`;
 }
 function vHsPlan(){
   document.body.classList.add('hs');document.body.classList.remove('hs-lit');
@@ -153,11 +153,13 @@ function vHsLire(){
   const corps=!x?hsFin(M):deux
     ?`<div class="hs-lire2"><div>${B.filter(b=>b[0].k!=='fig').map(b=>b[1]).join('')}</div><div>${B.filter(b=>b[0].k==='fig').map(b=>b[1]).join('')}</div></div>`
     :B.map(b=>b[1]).join('');
+  /* Dernier écran d’une partie : l’entrée vers ses exercices. */
+  const exos=x&&(i===n-1||L[i+1].k!==x.k)?hxFinPartie(ctx.m,x.k+1):'';
   return `<header class="hs-ltete hs-t-${m}">${hsMat(m)}<span class="hs-fil" lang="zh" aria-hidden="true" style="right:6px;top:-8px;font-size:96px">${p.zh}</span>
       <div><button class="hs-rond" aria-label="Fermer" onclick="back()">${ico('close')}</button><div class="hs-lt"><b>${esc(M.titre)}</b><small>${esc(x?x.P.t:'Sources')}</small></div></div>
       <div class="hs-av" role="progressbar" aria-label="Avancée dans le module" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(100*(i+1)/(n+1))}"><i style="width:${100*(i+1)/(n+1)}%"></i></div></header>
     <article class="hs-art" id="hs-art"><span class="hs-fil" lang="zh" aria-hidden="true" style="right:-26px;top:20px;font-size:190px">${x?x.e.fil:'源'}</span>
-      <h1><span class="ink">${esc(x?x.e.t:'Sources du module')}${encre()}</span></h1>${corps}</article>
+      <h1><span class="ink">${esc(x?x.e.t:'Sources du module')}${encre()}</span></h1>${corps}${exos}</article>
     <nav class="hs-bas deux" aria-label="Changer d’écran"><button class="hs-prec" aria-label="Écran précédent" ${i?'':'disabled'} onclick="hsVa(-1)">${ico('back')}</button><button class="hs-b1" onclick="hsVa(1)">${i<n-1?'Continuer':i===n-1?'Terminer le module':'Revenir au plan'}</button></nav>`;
 }
 function hsVa(d){

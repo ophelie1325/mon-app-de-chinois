@@ -25,6 +25,9 @@ nb = lambda t: t.replace('av. J.-C.', 'av.\u00a0J.\u2011C.').replace(' ?', '\u00
 P = {}
 for f in sorted(glob.glob(os.path.join(R, 'outils/histoire/resumes/*.json'))):
     i = os.path.basename(f)[:-5]; assert os.path.exists(os.path.join(R, 'histoire', i + '.js')); P[i] = dict(json.load(open(f, encoding='utf-8')), zh=SCEAU[i])
+# Exercices : par partie, le nombre de points du cours (outils/histoire/exercices.py).
+for f in sorted(glob.glob(os.path.join(R, 'histoire/exos/*.js'))):
+    i, n = os.path.basename(f)[:-3].rsplit('-', 1); x = open(f, encoding='utf-8').read(); P[i].setdefault('exos', {})[n] = len(json.loads(x[x.index(']=') + 2:x.rindex(';')])['pts'])
 D = {'epoques': [{'n': n, 'd': nb(d), 'z': z, 'r': r, 'm': m, 'mods': [[a, b, nb(c)] for a, b, c in L]} for n, d, z, r, m, L in EP], 'familles': [{'n': n, 'z': z, 'mods': [[a, nb(b)] for a, b in L]} for n, z, L in FA], 'prets': P}
 ids = [m[0] for e in D['epoques'] + D['familles'] for m in e['mods']]
 assert len(ids) == len(set(ids)) == 43 and set(P) <= set(ids)
