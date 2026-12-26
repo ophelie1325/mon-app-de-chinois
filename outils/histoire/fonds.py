@@ -34,6 +34,12 @@ def habiller(M, comp, fil):
                 if b['k'] == 'car': b['comp'] = comp[b['c']]
 
 CC0 = ('domaine public (CC0)', 'https://creativecommons.org/publicdomain/zero/1.0/deed.fr')
+BYSA = ('CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/deed.fr')
+BYSA3 = ('CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0/deed.fr')
+BY3 = ('CC BY 3.0', 'https://creativecommons.org/licenses/by/3.0/deed.fr')
+BY2 = ('CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/deed.fr')
+DP = ('domaine public', '')
+def commons(auteur, coupe=False): return ('Photo ' + auteur + ', ' if auteur else '') + 'Wikimedia Commons' + (' (recadrée)' if coupe else '')
 def oeuvre(fichier, alt, legende, credit, lien, licence=CC0):
     from PIL import Image
     w, h = Image.open(os.path.join(RACINE, 'img/histoire/oeuvres', fichier + '.webp')).size

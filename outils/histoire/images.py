@@ -9,11 +9,11 @@ Commons répond souvent 429 : c’est une limite partagée. On attend et on reco
 import json, re, subprocess, sys, time, urllib.parse
 UA = 'CoachChinois/1.0 (https://chinese.peiban.fr; projet pedagogique)'
 def curl(u, sortie=None):
-    for k in range(20):
+    for k in range(60):
         r = subprocess.run(['curl', '-s', '-L', '-m', '60', '-A', UA, '-o', sortie or '/tmp/_images', '-w', '%{http_code}', u], capture_output=True, text=True).stdout
         if r == '200': return sortie or open('/tmp/_images', encoding='utf-8').read()
         if r == '404': break
-        time.sleep(15)
+        time.sleep(4)   # Commons annonce « retry-after: 1 »
     sys.exit(f'{r} {u}')
 net = lambda t: re.sub('<[^>]+>', '', t or '').strip().replace('\n', ' ')
 def cherche(q):
