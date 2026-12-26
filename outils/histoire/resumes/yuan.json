@@ -1,0 +1,70 @@
+{
+ "titre": "Yuan",
+ "sous": "Conquête, mélanges, théâtre et révoltes",
+ "parties": [
+  {
+   "t": "La conquête",
+   "min": 3,
+   "ecrans": [
+    [
+     "1.1",
+     "Du Nord dévasté au Sud conquis"
+    ],
+    [
+     "1.2",
+     "Kubilai construit Dadu"
+    ],
+    [
+     "1.3",
+     "Provinces, royaumes, défaites"
+    ]
+   ]
+  },
+  {
+   "t": "Vivre sous les Yuan",
+   "min": 4,
+   "ecrans": [
+    [
+     "2.1",
+     "Quatre groupes, des droits inégaux"
+    ],
+    [
+     "2.2",
+     "L’injustice faite à Dou E"
+    ],
+    [
+     "2.3",
+     "Routes, billets, porcelaine"
+    ],
+    [
+     "2.4",
+     "Pourquoi les Yuan tombent"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 2,
+   "ecrans": [
+    [
+     "3.1",
+     "Un empire à plusieurs langues"
+    ],
+    [
+     "3.2",
+     "Trois caractères venus de la steppe, ou presque"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "4.1",
+     "Les Yuan sont-ils la Chine ?"
+    ]
+   ]
+  }
+ ]
+}
