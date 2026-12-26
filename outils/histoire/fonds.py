@@ -5,6 +5,7 @@ from hist_lib import RACINE
 _l = lambda n: json.load(open(os.path.join(RACINE, 'outils/histoire/cartes', n), encoding='utf-8'))
 PL, AS = _l('plaine.json'), _l('qing.json')['A']
 EM = _l('empires.json'); PL['pts'].update(EM['pP'])
+DY = _l('dynasties.json'); DA, DO = DY['dA'], DY['dO']; PL['pts'] = {**DY['dP'], **PL['pts']}; EM.update({k: DY[k] for k in ('tang', 'song', 'yuan')})
 NE = 'Relief, côtes et fleuves : Natural Earth.'
 FLEUVES = [['e', 166, 58, 'Fleuve Jaune'], ['e', 236, 226, 'Yangtze']]
 def lieu(cle, nom, dx, dy, a='start', hz=None, txt=None, genre=None):
@@ -37,6 +38,8 @@ CC0 = ('domaine public (CC0)', 'https://creativecommons.org/publicdomain/zero/1.
 BYSA = ('CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/deed.fr')
 BYSA3 = ('CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0/deed.fr')
 BY3 = ('CC BY 3.0', 'https://creativecommons.org/licenses/by/3.0/deed.fr')
+BYSA2 = ('CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0/deed.fr')
+BYSA25 = ('CC BY-SA 2.5', 'https://creativecommons.org/licenses/by-sa/2.5/deed.fr')
 BY2 = ('CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/deed.fr')
 DP = ('domaine public', '')
 def commons(auteur, coupe=False): return ('Photo ' + auteur + ', ' if auteur else '') + 'Wikimedia Commons' + (' (recadrée)' if coupe else '')

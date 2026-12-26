@@ -17,6 +17,10 @@ ENC = {'Un débat chinois.': 'debat', 'Comment le raconter ?': 'debat', 'Des Chi
        'Un débat chinois de deux mille ans.': 'debat', 'Un État ?': 'debat', 'Une histoire de mot.': 'juste', 'Nous et les autres.': 'juste',
        'Un réflexe à garder.': 'retenir', 'Et l’écriture ?': 'sait',
        'Fallait-il tout cela ?': 'debat', 'Le mot « Han ».': 'juste', 'La langue des Xiongnu ?': 'sait',
+       'Fallait-il ce canal ?': 'debat', 'Et le papier ?': 'retenir', '« L’âge d’or » ?': 'debat',
+       'Honte ou bonne affaire ?': 'debat', 'Un grand débat politique.': 'debat', '« Révolution » ?': 'debat', 'Qui raconte ?': 'debat', 'Une question d’aujourd’hui.': 'debat',
+       'Une dynastie « faible » ?': 'debat', 'Attention aux raccourcis.': 'retenir', 'Une leçon plus utile.': 'retenir',
+       'Pourquoi Pékin ?': 'retenir', 'Mais attention au mot « système ».': 'juste', 'Les lettrés, « neuvièmes » ?': 'debat', '« Paix mongole » ?': 'juste', 'Le Tibet.': 'debat',
        'La règle.': 'regle', 'La pratique.': 'prat', 'Ce qu’on ne sait pas.': 'sait'}
 
 def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
@@ -147,7 +151,8 @@ class Module:
                 e['blocs'] = L
         # contrôle du pinyin contre pypinyin, noms propres compris
         try:
-            from pypinyin import pinyin, Style
+            from pypinyin import pinyin, Style, load_phrases_dict
+            load_phrases_dict({'秦桧': [['qín'], ['huì']]})   # erreur de pypinyin (guì) : le nom se lit huì, voir le Xiandai Hanyu cidian
             n = lambda x: re.sub(r'[\s’\-,，]', '', x).lower()
             for h, (py, *_) in list(s.lex.items()):
                 o = pinyin(h.replace('，', ''), style=Style.TONE, heteronym=True); q = n(py)

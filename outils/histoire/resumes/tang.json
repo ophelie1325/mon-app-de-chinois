@@ -1,0 +1,88 @@
+{
+ "titre": "Sui et Tang",
+ "sous": "Un empire ouvert, puis une guerre qui change tout",
+ "parties": [
+  {
+   "t": "Les Sui : réunir, construire, s’épuiser",
+   "min": 3,
+   "ecrans": [
+    [
+     "1.1",
+     "589 : le Nord et le Sud ensemble"
+    ],
+    [
+     "1.2",
+     "Le Grand Canal"
+    ],
+    [
+     "1.3",
+     "La guerre de trop"
+    ]
+   ]
+  },
+  {
+   "t": "Les Tang",
+   "min": 4,
+   "ecrans": [
+    [
+     "2.1",
+     "Chang’an, la ville quadrillée"
+    ],
+    [
+     "2.2",
+     "L’Asie vue de plusieurs côtés"
+    ],
+    [
+     "2.3",
+     "Talas (751) : une bataille devenue légende"
+    ],
+    [
+     "2.4",
+     "À Dunhuang, des femmes s’organisent"
+    ]
+   ]
+  },
+  {
+   "t": "La guerre et après",
+   "min": 3,
+   "ecrans": [
+    [
+     "3.1",
+     "An Lushan (755-763)"
+    ],
+    [
+     "3.2",
+     "Des poètes dans la guerre"
+    ],
+    [
+     "3.3",
+     "Encore cent quarante ans (763-907)"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 2,
+   "ecrans": [
+    [
+     "4.1",
+     "Lire tout haut"
+    ],
+    [
+     "4.2",
+     "Trois mots pour l’étranger, trois expressions"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "5.1",
+     "L’époque préférée"
+    ]
+   ]
+  }
+ ]
+}
