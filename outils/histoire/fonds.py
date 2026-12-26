@@ -41,6 +41,7 @@ BY3 = ('CC BY 3.0', 'https://creativecommons.org/licenses/by/3.0/deed.fr')
 BYSA2 = ('CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0/deed.fr')
 BYSA25 = ('CC BY-SA 2.5', 'https://creativecommons.org/licenses/by-sa/2.5/deed.fr')
 BY2 = ('CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/deed.fr')
+BY4 = ('CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/deed.fr')
 DP = ('domaine public', '')
 def commons(auteur, coupe=False): return ('Photo ' + auteur + ', ' if auteur else '') + 'Wikimedia Commons' + (' (recadrée)' if coupe else '')
 def oeuvre(fichier, alt, legende, credit, lien, licence=CC0):

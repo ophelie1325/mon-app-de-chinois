@@ -1,0 +1,88 @@
+{
+ "titre": "Song, Liao, Xia et Jin",
+ "sous": "Trois siècles de partage, de commerce, de livres et de voisins aussi forts que soi",
+ "parties": [
+  {
+   "t": "Vivre entre voisins",
+   "min": 5,
+   "ecrans": [
+    [
+     "1.1",
+     "Quatre États pour un seul mot"
+    ],
+    [
+     "1.2",
+     "Acheter la paix ?"
+    ],
+    [
+     "1.3",
+     "Une société d’examens"
+    ],
+    [
+     "1.4",
+     "Les Liao et les Xia, vus chez eux"
+    ],
+    [
+     "1.5",
+     "1127 : Kaifeng tombe"
+    ]
+   ]
+  },
+  {
+   "t": "Le temps des villes et des livres",
+   "min": 4,
+   "ecrans": [
+    [
+     "2.1",
+     "Riz, marchés et villes ouvertes"
+    ],
+    [
+     "2.2",
+     "Quatre inventions, et d’où elles viennent"
+    ],
+    [
+     "2.3",
+     "Du papier contre des pièces"
+    ]
+   ]
+  },
+  {
+   "t": "Les idées et les armes",
+   "min": 2,
+   "ecrans": [
+    [
+     "3.1",
+     "Zhu Xi : devenir meilleur par l’étude"
+    ],
+    [
+     "3.2",
+     "Yue Fei et Qin Hui"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 2,
+   "ecrans": [
+    [
+     "4.1",
+     "Écrire comme on parle, écrire sa langue"
+    ],
+    [
+     "4.2",
+     "Trois caractères, trois expressions"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "5.1",
+     "« Song » comme un art de vivre"
+    ]
+   ]
+  }
+ ]
+}
