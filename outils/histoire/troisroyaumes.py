@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Trois Royaumes, Jin, dynasties du Nord et du Sud (module 5). Texte : textes/module-05-trois-royaumes-nord-sud.md."""
 from hist_lib import Module
-from fonds import plaine, glisse, lieu, habiller
+from fonds import plaine, glisse, lieu, habiller, photo, oeuvre, WM, BYSA, DP, commons
 LEX = {
 '曹操': ('Cáo Cāo', 'Cao Cao, maître du Nord.', 'n'), '魏': ('Wèi', 'Wei, le royaume du Nord.', 'n'), '刘备': ('Liú Bèi', 'Liu Bei, maître du Sichuan.', 'n'), '蜀': ('Shǔ', 'Shu, le royaume de l’Ouest. Aussi un nom du Sichuan.', 'n'),
 '诸葛亮': ('Zhūgě Liàng', 'Zhuge Liang, conseiller de Liu Bei, modèle d’intelligence et de loyauté.', 'n'), '孙权': ('Sūn Quán', 'Sun Quan, maître du Sud-Est.', 'n'), '吴': ('Wú', 'Wu, le royaume du Sud-Est.', 'n'),
@@ -31,12 +31,15 @@ M.poser('1.1', 2, plaine('Trois royaumes', [
   lieu('falaises', 'Falaises rouges', 0, 23, 'middle', '赤壁', 'En 208, une flotte incendiée y arrête Cao Cao, qui voulait prendre le Sud.')],
   'Le nom de chaque royaume est posé sur sa capitale. Le lieu exact de la bataille est discuté.', fleuves=False, noms=[['e', 166, 58, 'Fleuve Jaune'], ['e', 160, 196, 'Yangtze']]))
 M.poser('1.1', 3, {'type': 'frise', 't': 'D’un empire à l’autre', 'pts': [['208', 'Cao Cao est arrêté aux Falaises rouges.'], ['220', 'Son fils fonde le royaume de Wei.'], ['280', 'Les Jin prennent Wu.']]})
+M.poser('1.1', 4, photo('Un roman jamais oublié', oeuvre('trois-royaumes-1591', 'Double page d’un livre ancien, gravée : un homme prie devant un autel, des soldats portent des drapeaux.', 'Page des Trois Royaumes, édition de 1591. Zhuge Liang appelle le vent avant la bataille des Falaises rouges.', commons('', True), WM + '新刊校正古本大字音释三国志通俗演义_明万历十九年书林周曰校刊本_099.jpg', DP)))
 M.poser('1.2', 3, {'type': 'frise', 't': 'Vingt-cinq ans de crise', 'pts': [['291', 'Les princes Jin commencent à s’entretuer.'], ['304', 'Liu Yuan, un chef xiongnu, se proclame roi de Han.'], ['306', 'Fin de la guerre des princes.'], ['311', 'Luoyang est prise et saccagée.'], ['316', 'Chang’an tombe à son tour.']]})
 LUO = 'Capitale prise et saccagée en 311. Bien plus tard, l’empereur Xiaowen y installe la cour des Wei du Nord.'
 JIAN = 'L’actuelle Nankin. La cour des Jin s’y installe en 317, puis quatre courtes dynasties du Sud.'
 M.poser('2.1', 1, plaine('Du Nord vers le Yangtze', [
   lieu('luoyang', 'Luoyang', 0, -13, 'middle', '洛阳', LUO), lieu('nankin', 'Jiankang', 0, -13, 'middle', '建康', JIAN)]))
 M.poser('2.1', 1, {'type': 'barres', 't': 'Combien de réfugiés ?', 'l': [['Estimation basse', '900 000', 0.9], ['Estimation haute', 'plus de 2 millions', 2]], 'max': 2.1, 'n': 'Selon les historiens, en plusieurs vagues et sur plus d’un siècle.'})
+M.poser('2.2', 1, photo('Les Sept Sages, sur le mur d’une tombe', oeuvre('sept-sages', 'Estampage en noir et blanc : des hommes en robe ample, assis sous des arbres, boivent ou jouent de la cithare.', 'Estampage d’un relief de briques trouvé dans une tombe à Nankin.', commons(''), WM + 'Seven_Sages_in_Bamboo_Glove_1.JPG', DP)))
+M.poser('2.2', 2, photo('La préface de Wang Xizhi', oeuvre('lanting', 'Colonnes de caractères à l’encre noire, souples et réguliers, à côté de nombreux sceaux.', 'Le début du texte, dans une copie ancienne à la main. Musée du Palais, Pékin.', commons(''), WM + 'LangTingXu_3rd_1_before_Restration.JPG', DP)))
 M.poser('2.3', 0, glisse(plaine('Le pays se divise, se réunit, se divise', [
   lieu('luoyang', 'Luoyang', 0, -13, 'middle', '洛阳', LUO), lieu('nankin', 'Jiankang', 0, -13, 'middle', '建康', JIAN), lieu('chengdu', 'Chengdu', 0, -9, 'middle')],
   'Chaque trait entoure un État. Contours approximatifs, connus seulement à ces six dates. L’extrême Sud et l’extrême Ouest sont hors du cadre.'), 'nordsud',
@@ -45,10 +48,14 @@ M.poser('2.3', 0, glisse(plaine('Le pays se divise, se réunit, se divise', [
   jouer='Voir le pays changer'))
 M.poser('2.3', 3, {'type': 'frise', 't': 'Les Wei du Nord', 'pts': [['386', 'Les Tuoba fondent la dynastie.'], ['439', 'Ils réunissent le Nord.'], ['485', 'L’État distribue la terre.'], ['495', 'Le xianbei est interdit à la cour.'], ['523', 'Les garnisons de la frontière se révoltent.']]})
 M.poser('2.4', 1, {'type': 'chaine', 't': 'L’histoire de Mulan', 'l': ['Elle part à la guerre à la place de son père.', 'Dix ans plus tard, elle rentre et refuse les honneurs.', 'Elle remet sa robe.', 'Ses compagnons découvrent qu’elle est une femme.']})
+M.poser('2.4', 3, photo('Un cheval et ses étriers', oeuvre('cheval-etriers', 'Cheval de terre cuite rouge, avec une selle ; un étrier est modelé sur le côté.', 'Cheval de terre cuite des Wei du Nord. L’étrier est sur le côté de la selle. Musée de l’Histoire du Shaanxi, Xi’an.', commons('Gary Todd', True), WM + 'Northern_Wei_Pottery_Horse_with_Stirrups_(9947983364).jpg')))
+M.poser('2.5', 1, photo('Yungang, taillé dans la falaise', oeuvre('yungang-falaise', 'Falaise percée de grottes et de niches. Un visiteur, tout petit, donne l’échelle.', 'Les grottes, vues du pied de la falaise.', commons('Charlotte Marillet'), WM + "CHINA_-_Shanxi_-_Vue_d'ensemble_de_plusieurs_grottes_(2179013875).jpg", ('CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0/deed.fr')),
+  oeuvre('yungang-bouddha', 'Immense bouddha assis, sculpté dans la roche.', 'Un des grands bouddhas : 16 mètres.', commons('Mario Biondi'), WM + 'Great.Buddha.Datong.jpg', ('CC BY-SA 2.5', 'https://creativecommons.org/licenses/by-sa/2.5/deed.fr'))))
 M.poser('2.5', 1, plaine('Des falaises sculptées, des textes traduits', [
   lieu('yungang', 'Yungang', 0, -13, 'middle', '云冈', 'Après 460, on y taille dans la falaise des statues géantes du Bouddha.'),
   lieu('longmen', 'Longmen', 6, 20, 'start', '龙门', 'Près de Luoyang. On y taille des statues dans la falaise, après celles de Yungang.'),
   lieu('xian', 'Chang’an', 0, -13, 'middle', '长安', 'Kumarajiva, né dans l’oasis de Kucha, y dirige une équipe de traducteurs.')], fleuves=False, noms=[['e', 146, 58, 'Fleuve Jaune'], ['e', 236, 226, 'Yangtze']]))
+M.poser('2.5', 2, photo('Une stèle offerte', oeuvre('stele-500', 'Stèle de pierre : un bouddha debout, la main levée, entre deux petits personnages.', 'Stèle de l’an 500. Au dos, une inscription : un moine l’a commandée pour ses parents, sa famille et ses maîtres.', 'Musée de Cleveland (recadrée)', 'https://clevelandart.org/art/1959.130')))
 M.poser('3.1', 3, {'type': 'chaine', 't': 'Un son avec deux caractères', 'l': ['On garde le début du premier caractère.', 'On garde la fin du second.', 'Ensemble, ils donnent la prononciation.']})
 habiller(M, {'佛': [['亻', 'rén', 'le sens', 'la personne'], ['弗', 'fú', 'le son', 'fú, proche de fó']], '华': [['華', 'huá', 'la forme traditionnelle', 'une plante en fleur']], '蛮': [['虫', 'chóng', 'le sens', 'serpents et insectes']]},
  {'1.1': '魏', '1.2': '乱', '2.1': '南', '2.2': '竹', '2.3': '北', '2.4': '木', '2.5': '佛', '3.1': '声', '3.2': '字', '4.1': '合'})
