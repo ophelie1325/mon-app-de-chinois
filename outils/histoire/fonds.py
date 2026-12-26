@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Fonds de carte partagés : « plaine » (Chine du Nord et du Yangtze) et « asie » (tout l’espace des Qing)."""
+"""Fonds de carte partagés : « plaine » (Chine du Nord et du Yangtze) « asie » (tout l’espace des Qing) et « ouest » (de Xi’an à la Bactriane)."""
 import json, os
 from hist_lib import RACINE
 _l = lambda n: json.load(open(os.path.join(RACINE, 'outils/histoire/cartes', n), encoding='utf-8'))
 PL, AS = _l('plaine.json'), _l('qing.json')['A']
+EM = _l('empires.json'); PL['pts'].update(EM['pP'])
 NE = 'Relief, côtes et fleuves : Natural Earth.'
 FLEUVES = [['e', 166, 58, 'Fleuve Jaune'], ['e', 236, 226, 'Yangtze']]
 def lieu(cle, nom, dx, dy, a='start', hz=None, txt=None, genre=None):
@@ -15,6 +16,15 @@ def plaine(t, villes, n='', noms=(), fleuves=True, ligne=False):
     return f
 def asie(t, villes, n='', noms=()):
     return {'type': 'carte', 't': t, 'img': 'img/histoire/qing-etendue.webp', 'vb': '0 0 358 290', 'cote': AS['land'], 'eau': AS['riv'], 'noms': [list(x) for x in noms], 'villes': villes, 'aide': 'Les lieux entourés se touchent.', 'n': (n + ' ' + NE).strip()}
+def ouest(t, villes, n='', noms=()):
+    O = EM['ouest']
+    return {'type': 'carte', 't': t, 'img': 'img/histoire/ouest.webp', 'vb': O['vb'], 'cote': O['land'], 'eau': O['riv'], 'noms': [list(x) for x in noms], 'villes': villes, 'aide': 'Les lieux entourés se touchent.', 'n': (n + ' ' + NE).strip()}
+def glisse(fond, cle, leg, ans=None, **plus):
+    """Change un fond en carte qui glisse, avec les contours de empires.json (Cliopatria)."""
+    f = dict(fond, type='glisse', ans=ans or list(EM[cle]), tr=list(EM[cle].values()), leg=leg, **plus)
+    f['n'] = f['n'].replace(NE, 'Données : Cliopatria (Bennett et al., 2025, CC BY 4.0), simplifiées. ' + NE)
+    f['lien'] = ['Cliopatria', 'https://github.com/Seshat-Global-History-Databank/cliopatria', 'Licence CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/']
+    return f
 def habiller(M, comp, fil):
     """Composants des fiches de caractère et filigrane de chaque écran."""
     for P in M.parties:

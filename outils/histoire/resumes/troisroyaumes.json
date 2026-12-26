@@ -1,0 +1,70 @@
+{
+ "titre": "Trois Royaumes, Nord et Sud",
+ "sous": "Trois Royaumes, Jin, dynasties du Nord et du Sud",
+ "parties": [
+  {
+   "t": "L’empire se partage",
+   "min": 2,
+   "ecrans": [
+    [
+     "1.1",
+     "Les Trois Royaumes"
+    ],
+    [
+     "1.2",
+     "Pourquoi le Nord bascule (291-316)"
+    ]
+   ]
+  },
+  {
+   "t": "Le Sud et le Nord",
+   "min": 6,
+   "ecrans": [
+    [
+     "2.1",
+     "Vers le Sud"
+    ],
+    [
+     "2.2",
+     "Une liberté inquiète"
+    ],
+    [
+     "2.3",
+     "Au Nord, les Wei des Tuoba"
+    ],
+    [
+     "2.4",
+     "Mulan et les gens du Nord"
+    ],
+    [
+     "2.5",
+     "Le bouddhisme, pour tous"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 2,
+   "ecrans": [
+    [
+     "3.1",
+     "Des accents, des tons, des langues du Sud"
+    ],
+    [
+     "3.2",
+     "Trois caractères, trois expressions"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "4.1",
+     "Diviser, mélanger, raconter"
+    ]
+   ]
+  }
+ ]
+}

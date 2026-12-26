@@ -1,0 +1,78 @@
+{
+ "titre": "Qin et Han",
+ "sous": "Unifier, administrer, rencontrer les autres",
+ "parties": [
+  {
+   "t": "Qin",
+   "min": 4,
+   "ecrans": [
+    [
+     "1.1",
+     "221 av. J.‑C. : un seul souverain"
+    ],
+    [
+     "1.2",
+     "Mesurer, écrire, relier"
+    ],
+    [
+     "1.3",
+     "Des gens sous l’empire"
+    ],
+    [
+     "1.4",
+     "Tyran ou unificateur ?"
+    ]
+   ]
+  },
+  {
+   "t": "Les Han",
+   "min": 6,
+   "ecrans": [
+    [
+     "2.1",
+     "Un paysan devient empereur"
+    ],
+    [
+     "2.2",
+     "L’empereur Wu : la gloire et la facture"
+    ],
+    [
+     "2.3",
+     "Les Xiongnu : un autre empire"
+    ],
+    [
+     "2.4",
+     "Zhang Qian et les routes de l’Ouest"
+    ],
+    [
+     "2.5",
+     "Les Han de l’Est (25-220)"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 2,
+   "ecrans": [
+    [
+     "3.1",
+     "Le Shuowen et les écritures"
+    ],
+    [
+     "3.2",
+     "Trois caractères, trois expressions"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "4.1",
+     "Être « Han », et regarder vers l’ouest"
+    ]
+   ]
+  }
+ ]
+}

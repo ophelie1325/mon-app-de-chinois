@@ -16,6 +16,7 @@ ENC = {'Un débat chinois.': 'debat', 'Comment le raconter ?': 'debat', 'Des Chi
        'Le mot juste.': 'juste', 'Combien de morts ?': 'sait', 'À retenir pour la suite du cours.': 'retenir',
        'Un débat chinois de deux mille ans.': 'debat', 'Un État ?': 'debat', 'Une histoire de mot.': 'juste', 'Nous et les autres.': 'juste',
        'Un réflexe à garder.': 'retenir', 'Et l’écriture ?': 'sait',
+       'Fallait-il tout cela ?': 'debat', 'Le mot « Han ».': 'juste', 'La langue des Xiongnu ?': 'sait',
        'La règle.': 'regle', 'La pratique.': 'prat', 'Ce qu’on ne sait pas.': 'sait'}
 
 def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
@@ -88,10 +89,10 @@ class Module:
         out = []
         for par in re.split(r'\n\s*\n', b):
             par = par.strip()
-            m = re.match(rf'^\*\*([{HAN}]) \(([{PY}]+)\), (.+?)\.\*\* (.+)$', par.split('\n')[0])
+            m = re.match(rf'^\*\*([{HAN}]) \(([{PY}]+)\)(?:, (.+?))?\.\*\* (.+)$', par.split('\n')[0])
             if m:
                 s.mot(m[1], m[2], '', num); L = par.split('\n')
-                out.append({'k': 'car', 'c': m[1], 'py': m[2], 'sens': m[3], 'h': s.ligne(m[4], num), 'auj': s.ligne(L[1].split(' : ', 1)[1], num) if len(L) > 1 else ''}); continue
+                out.append({'k': 'car', 'c': m[1], 'py': m[2], 'sens': m[3] or '', 'h': s.ligne(m[4], num), 'auj': s.ligne(re.sub(r'^Aujourd’hui(?: :|,) ', '', L[1]), num) if len(L) > 1 else ''}); continue
             if par.startswith('> '):
                 out.append({'k': 'cit', 'h': s.ligne(par[2:], num)}); continue
             if par.startswith('- '):
