@@ -3,6 +3,7 @@
 Figures : uniquement des chiffres et des dates présents dans le texte."""
 import json, os
 from hist_lib import Module, RACINE
+from fonds import photo, oeuvre, WM, BYSA, BYSA3, DP, commons
 # hanzi : (pinyin, sens, 'n' nom propre | 'm' mot qui peut se garder)
 LEX = {
 '东北': ('Dōngběi', 'Le Nord-Est de la Chine : Heilongjiang, Jilin et Liaoning.', 'n'),
@@ -82,6 +83,19 @@ G = json.load(open(os.path.join(RACINE, 'outils/histoire/cartes/qing.json'), enc
 NE = 'Relief, côtes et fleuves : Natural Earth.'
 B = lambda t, v, n: [t, v, n]
 
+# photos : musées et Wikimedia Commons, fiches lues, images regardées
+M.poser('1.1', 1, photo('Des soldats de la bannière bleue', oeuvre('banniere-bleue', 'Peinture : des rangs serrés de soldats en armure bleue et casque pointu, avec des drapeaux rouges.', 'Défilé devant l’empereur Qianlong, au XVIIIᵉ siècle.', commons(''), WM + 'Emperor_qianlong_blue_banner.jpg', DP)))
+M.poser('1.3', 3, photo('Lhassa, au Tibet', oeuvre('potala', 'Grand palais blanc et rouge, bâti en haut d’une colline.', 'Le Potala, palais des dalaï-lamas, aujourd’hui.', commons('Antoine Taveneaux'), WM + 'Potala_Palace,_August_2009.jpg', BYSA3)))
+M.poser('1.5', 0, photo('Le dictionnaire de Kangxi', oeuvre('kangxi', 'Trois piles de livres anciens à couverture de papier brun.', 'Des éditions anciennes, au musée du Dictionnaire chinois.', commons('Underbar dk', True), WM + 'Kangxi_Dictionary_-_Chinese_Dictionary_Museum_2.JPG', BYSA)))
+M.poser('2.1', 0, photo('Les comptoirs étrangers de Canton', oeuvre('canton', 'Peinture : une rangée de maisons blanches à l’occidentale au bord du fleuve, avec des drapeaux.', 'Peinture attribuée à Lam Qua, un peintre de Canton, entre 1825 et 1835.', commons(''), WM + 'Foreign_factories,_Canton.jpg', DP)))
+M.poser('2.2', 0, photo('Humen, 1839', oeuvre('humen', 'Maquette : de grands bassins au bord de l’eau, entourés d’ouvriers, de soldats et de drapeaux.', 'La destruction de l’opium, en maquette. Musée d’Histoire de Hong Kong.', commons('Gary Todd'), WM + 'Model_Showing_Destruction_of_Opium,_1839_(10097957635).jpg')))
+M.poser('2.3', 2, photo('Ce qui reste du Yuanmingyuan', oeuvre('yuanmingyuan', 'Blocs de pierre sculptés, tombés dans l’herbe, près d’un ancien bassin.', 'Les ruines aujourd’hui, dans la partie de style européen.', commons('我乃野云鹤'), WM + 'Haiyantang_ruins_in_Yuanmingyuan.jpg', BYSA)))
+M.poser('2.4', 3, photo('Sur le chantier, en Californie', oeuvre('rail-californie', 'Photo ancienne : des hommes à chapeau travaillent au milieu de gros rochers.', 'Des ouvriers chinois près du tunnel du Sommet, entre 1865 et 1867.', 'Photo Alfred A. Hart, Wikimedia Commons (recadrée)', WM + 'Chinese_railroad_workers_near_Summit_Tunnel,_California,_1865–1867.jpg', DP)))
+M.poser('3.3', 0, photo('Un cuirassé de la flotte du Nord', oeuvre('dingyuan', 'Photo ancienne d’un grand navire de guerre à deux mâts et deux cheminées.', 'Le Dingyuan, fabriqué en Allemagne.', commons(''), WM + 'Dingyuan_(ship,_1884)_-_NH_1926_-_cropped.jpg', DP)))
+M.poser('3.4', 1, photo('Après le siège', oeuvre('legation', 'Photo ancienne : l’entrée d’une légation derrière un mur abîmé, des gravats et des charrettes.', 'L’entrée barricadée de la légation britannique, à Pékin, en août 1900.', 'Photo C. A. Killie, Wikimedia Commons', WM + 'Sikh_troops_in_front_of_the_barricaded_entrance_to_the_British_Legation_during_the_Boxer_Rebellion,_Peking,_August_1900.jpg', DP)))
+M.poser('3.5', 1, photo('Un lieu d’examen, à Canton', oeuvre('cellules', 'Photo ancienne : une longue allée de pierre et, de chaque côté, des rangées de petites cellules.', 'Des milliers de cellules, une par candidat. Photo de 1873.', commons(''), WM + 'Exam_cells-large.jpg', DP)))
+M.poser('4.1', 0, photo('Deux langues sur la même enseigne', oeuvre('enseigne', 'Panneau bleu à cadre rouge : à gauche trois caractères chinois, à droite des lettres mandchoues, écrites de haut en bas.', 'Une porte de la Cité interdite : le chinois à gauche, le mandchou à droite.', commons('', True), WM + 'Publicdomainpictures-plaque-19570.jpg')))
+M.poser('4.2', 2, photo('Le « pays » des Taiping', oeuvre('monnaie-taiping', 'Les deux faces d’une pièce ronde à trou carré, avec deux caractères sur chaque face.', 'Une pièce des Taiping. À gauche, en bas, le caractère s’écrit avec le roi au centre.', commons('Gohyuloong'), WM + 'Tian_Guo_Tong_Bao.jpg', BYSA)))
 M.poser('1.1', 3, {'type': 'foule', 't': 'Combien sont-ils ?', 'l': [['Huit Bannières, vers 1648', '1,3 à 2,4 millions', 2, 0], ['La Chine des Ming', 'plus de 100 millions', 100, 0]], 'n': 'Un carré représente environ 1 million de personnes.'})
 M.poser('1.2', 2, {'type': 'frise', 't': 'Quarante ans de conquête', 'pts': [['Avril 1644', 'Li Zicheng et ses paysans révoltés entrent dans Pékin.'], ['Juin 1644', 'Les Mandchous entrent dans Pékin.'], ['1645', 'La natte est imposée à tous les hommes.'], ['1662', 'Zheng Chenggong chasse les Hollandais de Taïwan.'], ['1683', 'Les Qing prennent Taïwan.']]})
 M.poser('1.3', 1, {'type': 'glisse', 't': 'L’empire s’agrandit, date par date', 'img': 'img/histoire/qing-etendue.webp', 'vb': '0 0 358 290', 'cote': G['A']['land'], 'eau': G['A']['riv'],
