@@ -1,0 +1,76 @@
+{
+ "titre": "Shang et Zhou",
+ "sous": "Des vases, des os inscrits et une idée qui dure : le mandat du Ciel",
+ "parties": [
+  {
+   "t": "Les Xia : une question ouverte",
+   "min": 2,
+   "ecrans": [
+    [
+     "1.1",
+     "Les Xia ont-ils existé ?"
+    ],
+    [
+     "1.2",
+     "Erlitou : le bronze à table"
+    ]
+   ]
+  },
+  {
+   "t": "Les Shang : la parole des os",
+   "min": 3,
+   "ecrans": [
+    [
+     "2.1",
+     "Une question posée aux ancêtres"
+    ],
+    [
+     "2.2",
+     "Yinxu, la dernière capitale"
+    ],
+    [
+     "2.3",
+     "D’autres mondes : Sanxingdui"
+    ]
+   ]
+  },
+  {
+   "t": "Les Zhou",
+   "min": 4,
+   "ecrans": [
+    [
+     "3.1",
+     "Le mandat du Ciel"
+    ],
+    [
+     "3.2",
+     "Fonder des États : le fengjian"
+    ],
+    [
+     "3.3",
+     "771 : la fin d’un monde"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 1,
+   "ecrans": [
+    [
+     "4.1",
+     "Quatre caractères du pouvoir"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "5.1",
+     "Le mandat du Ciel explique-t-il la Chine d’aujourd’hui ?"
+    ]
+   ]
+  }
+ ]
+}

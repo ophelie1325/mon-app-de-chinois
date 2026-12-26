@@ -18,6 +18,7 @@ body.hs{--hs-relief:inset 0 0 0 1.5px rgba(240,208,138,.75),inset 0 -4px 0 rgba(
 body.hs button{color:inherit}
 body.hs :focus-visible{outline:3px solid #2C2723;outline-offset:2px}
 .hs-rond{position:relative;flex:none;width:44px;height:44px;border-radius:50%;background:#FFFDF8;display:grid;place-items:center;border:1px solid var(--line2);box-shadow:0 3px 0 rgba(90,60,5,.22)}
+body.hs .hs-tete .hs-rond,body.hs .hs-ptete .hs-rond,body.hs .hs-ltete .hs-rond,.hs-feuille .hs-rond{color:#2C2723}
 .hs-rond svg{width:20px;height:20px}
 .hs-i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
@@ -147,6 +148,10 @@ body.hs .hs-car-c{width:92px;height:92px;flex:none;border-radius:18px;background
 .hs-fr li::before{content:'';position:absolute;left:4px;top:8px;width:10px;height:10px;transform:rotate(45deg);border-radius:2px;background:#D9A227;z-index:1}
 .hs-fr li::after{content:'';position:absolute;left:8px;top:12px;bottom:-10px;width:2px;background:#E8D3A0}.hs-fr li:last-child::after{display:none}.hs-fr li:last-child{padding-bottom:0}
 .hs-fr li>b{display:block;font-size:16px;color:#7A520A}
+.hs-cit{margin:0;padding:14px 16px 16px 20px;border-left:5px solid #D9A227;border-radius:4px 18px 18px 4px;background:#FFFDF8;box-shadow:var(--hs-doux);font-size:18px;line-height:1.55}
+.hs-du{padding:0 14px;display:flex;flex-direction:column;gap:12px}.hs-du span{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;font-size:16px;line-height:1.4}.hs-du i{font-style:normal;font-weight:700;color:var(--red-d)}
+.hs-du u{display:block;height:16px;margin-top:4px;border-radius:7px;background:#F3ECE1;text-decoration:none;overflow:hidden}.hs-du s{display:block;height:100%;border-radius:7px;background:linear-gradient(90deg,#D9A227,#B8342E);transform-origin:left;animation:hsBarre .9s var(--d) cubic-bezier(.2,.9,.3,1) backwards}
+.hs-du p{display:flex;justify-content:space-between;margin:0;font-size:14px;color:#6B5B4B}.hs-du p span{font-size:14px}
 .hs-ba{padding:0 14px;display:flex;flex-direction:column;gap:12px}
 .hs-ba span,.hs-fo span{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;font-size:16px;line-height:1.4}.hs-ba i,.hs-fo i{font-style:normal;font-weight:700;color:var(--red-d)}
 .hs-ba u{display:block;height:20px;margin-top:4px;border-radius:7px;background:#F3ECE1;text-decoration:none;overflow:hidden}
@@ -176,6 +181,7 @@ body.hs .hs-car-c{width:92px;height:92px;flex:none;border-radius:18px;background
 .hs-carte .cote{fill:none;stroke:#7B8C8E}.hs-carte .fleuve{fill:none;stroke:#2F7DB3;stroke-linejoin:round}
 .hs-carte .terr{fill:#E08A12;fill-opacity:.4;stroke:#8E2622;stroke-width:1.6;stroke-dasharray:4 2.5}
 .hs-carte .route{fill:none;stroke:#8E2622;stroke-width:3;stroke-linecap:round;stroke-dasharray:7 5;animation:hsRoute 2.4s linear infinite}
+.hs-carte .trait{fill:none;stroke:#8E2622;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:1 5}
 .hs-carte output{position:absolute;left:10px;bottom:10px;padding:3px 12px;border-radius:12px;background:rgba(255,253,248,.92);font-size:24px;font-weight:700;color:var(--red-d)}
 .hs-art .hs-aide{padding:9px 14px 0;font-size:14px;font-weight:600;color:#5B534C;line-height:1.35}
 .hs-gliss{padding:2px 14px 0}

@@ -4,7 +4,7 @@ import json, os, glob
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 # nom, dates, matière, repère, texture, modules [id, titre, dates]
 EP = [
- ['Premiers royaumes', 'Des origines à 221 av. J.-C.', '铜', '−2000', 'bronze', [['origines', 'Des origines au bronze', 'Avant 1600 av. J.-C.'], ['shang', 'Shang et Zhou', 'Vers 1600 à 475 av. J.-C.'], ['combattants', 'Royaumes combattants', '475 à 221 av. J.-C.']]],
+ ['Premiers royaumes', 'Des origines à 221 av. J.-C.', '铜', '−2000', 'bronze', [['origines', 'Des origines au bronze', 'Vers 8000 à 1800 av. J.-C.'], ['shang', 'Shang et Zhou', 'Vers 2000 à 771 av. J.-C.'], ['combattants', 'Royaumes combattants', '770 à 221 av. J.-C.']]],
  ['Premiers empires', '221 av. J.-C. à 589', '漆', '−221', 'laque', [['han', 'Qin et Han', '221 av. J.-C. à 220'], ['troisroyaumes', 'Trois Royaumes, Nord et Sud', '220 à 589']]],
  ['Des Sui aux Yuan', '581 à 1368', '瓷', '581', 'celadon', [['tang', 'Sui et Tang', '581 à 907'], ['song', 'Song, Liao, Xia et Jin', '907 à 1279'], ['yuan', 'Yuan', '1271 à 1368']]],
  ['Ming et Qing', '1368 à 1911', '绢', '1368', 'soie', [['ming', 'Les Ming', '1368 à 1644'], ['qing', 'Les Qing', '1644 à 1911']]],
@@ -20,7 +20,7 @@ FA = [
  ['Cultures et médias', '文', [['informer', 'S’informer'], ['cuisine', 'La cuisine'], ['oeuvres', 'Les grandes œuvres']]],
  ['Et aussi', '望', [['taiwan', 'Taïwan'], ['futur', 'Le futur']]],
 ]
-SCEAU = {'qing': '清'}
+SCEAU = {'origines': '源', 'shang': '鼎', 'combattants': '战', 'qing': '清'}
 nb = lambda t: t.replace('av. J.-C.', 'av.\u00a0J.\u2011C.').replace(' ?', '\u00a0?')
 P = {}
 for f in sorted(glob.glob(os.path.join(R, 'outils/histoire/resumes/*.json'))):

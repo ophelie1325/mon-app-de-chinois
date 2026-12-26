@@ -1,0 +1,80 @@
+{
+ "titre": "Des origines au bronze",
+ "sous": "Villages, jades et premières cités",
+ "parties": [
+  {
+   "t": "Des milieux et des gens",
+   "min": 3,
+   "ecrans": [
+    [
+     "1.1",
+     "Deux façons de se nourrir"
+    ],
+    [
+     "1.2",
+     "Une journée au village, il y a 6 000 ans"
+    ],
+    [
+     "1.3",
+     "Un ciel rempli d’étoiles"
+    ]
+   ]
+  },
+  {
+   "t": "L’eau, les murs, le pouvoir",
+   "min": 4,
+   "ecrans": [
+    [
+     "2.1",
+     "Liangzhu, une cité dans l’eau"
+    ],
+    [
+     "2.2",
+     "L’eau a-t-elle créé l’État ?"
+    ],
+    [
+     "2.3",
+     "Des murs de terre"
+    ]
+   ]
+  },
+  {
+   "t": "Des carrefours",
+   "min": 2,
+   "ecrans": [
+    [
+     "3.1",
+     "Le Nord-Ouest, porte ouverte"
+    ],
+    [
+     "3.2",
+     "Le Tarim et le Sichuan"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 2,
+   "ecrans": [
+    [
+     "4.1",
+     "Quelles langues parlait-on ?"
+    ],
+    [
+     "4.2",
+     "Deux caractères et trois expressions"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "5.1",
+     "« Cinq mille ans » et Yu le Grand"
+    ]
+   ]
+  }
+ ]
+}

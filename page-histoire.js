@@ -169,10 +169,11 @@ function hsVa(d){
 }
 function hsBloc(b,k){
   if(b.k==='p')return `<p>${b.h}</p>`;
+  if(b.k==='cit')return `<blockquote class="hs-cit">${b.h}</blockquote>`;
   if(b.k==='ul')return `<ul class="hs-ul">${b.li.map(x=>`<li>${x}</li>`).join('')}</ul>`;
   if(b.k==='enc')return `<section class="hs-enc e-${b.e}"><h2>${HS_ICO[b.e]}${esc(b.t)}</h2><p>${b.h}</p></section>`;
   if(b.k==='car')return `<section class="hs-car"><div><button class="hs-car-c" lang="zh" onclick="hsMot('${b.c}')">${b.c}</button><div><b>${pinyin(b.py)}</b><span>${esc(b.sens)}</span></div></div>
-    <div class="hs-comp">${b.comp.map(c=>`<span><b lang="zh">${c[0]}</b><i>${esc(c[2])}</i><small>${esc(c[3])}</small></span>`).join('')}</div><p>${b.h}</p>${b.auj?`<p class="hs-auj"><b>Aujourd’hui</b> ${b.auj}</p>`:''}</section>`;
+    ${b.comp.length?`<div class="hs-comp">${b.comp.map(c=>`<span><b lang="zh">${c[0]}</b><i>${esc(c[2])}</i><small>${esc(c[3])}</small></span>`).join('')}</div>`:''}<p>${b.h}</p>${b.auj?`<p class="hs-auj"><b>Aujourd’hui</b> ${b.auj}</p>`:''}</section>`;
   if(b.k==='fig')return hsFig(b.f,k);
   return '';
 }
@@ -194,6 +195,8 @@ function hsFigC(f,k){
   if(f.type==='duo')return `<div class="hs-duo"><div style="grid-template-columns:${f.a[0]}fr ${f.b[0]}fr"><b>${f.a[0]}</b><b>${f.b[0]}</b></div><p><span>${esc(f.a[1])}</span><span>${esc(f.b[1])}</span></p></div>`;
   if(f.type==='chiffres')return `<div class="hs-ch">${f.l.map(x=>`<div><b>${esc(x[0]).replace(/ /g,'\u00a0')}</b><span>${esc(x[1])}</span></div>`).join('')}</div>`;
   if(f.type==='chaine')return `<ol class="hs-cn">${f.l.map((x,j)=>`<li style="--d:${j*260}ms">${esc(x)}</li>`).join('')}</ol>`;
+  /* Durées : une barre par culture ou par personne, du début à la fin, sur la même échelle. */
+  if(f.type==='durees')return `<div class="hs-du">${f.l.map((x,j)=>`<div><span><b>${esc(x[0])}</b><i>${esc(x[1])}</i></span><u><s style="margin-left:${100*(x[2]-f.de)/(f.a-f.de)}%;width:${100*(x[3]-x[2])/(f.a-f.de)}%;--d:${j*160}ms"></s></u></div>`).join('')}<p aria-hidden="true"><span>${esc(f.bornes[0])}</span><span>${esc(f.bornes[1])}</span></p></div>`;
   if(f.type==='carte'||f.type==='glisse')return hsCarte(f,k);
   return '';
 }
@@ -207,9 +210,9 @@ function hsCarte(f,k){
     /* Une ville ne réagit que si le cours en parle : elle porte alors un halo. */
     return c[6]?`<g class="hs-ville" role="button" tabindex="0" aria-label="${esc(c[2])}" onclick="hsVille(${k},${j})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hsVille(${k},${j})}"><circle cx="${c[0]}" cy="${c[1]}" r="${8*z}" class="halo"/><circle cx="${c[0]}" cy="${c[1]}" r="${14*z}" class="cible"/><rect x="${c[5]==='end'?c[0]+c[3]-w:c[5]==='middle'?c[0]+c[3]-w/2:c[0]+c[3]}" y="${c[1]+c[4]-17*z}" width="${w}" height="${28*z}" class="cible"/>${r}${t}</g>`:r+t;};
   const terr=c=>`<g class="${c}"><path class="terr"/></g>`;
-  return `<div class="hs-carte" ${g?`id="hs-gl"`:''} style="aspect-ratio:${v[2]}/${v[3]}"><img src="${f.img}?v=${BUILD}" alt="" decoding="async"><svg viewBox="${f.vb}" role="group" aria-label="Carte : ${esc(f.t)}"><path d="${f.cote}" class="cote" style="stroke-width:${.6*z}px"/>${g?terr('a')+terr('b'):''}<path d="${f.eau}" class="fleuve" style="stroke-width:${1.5*z}px"/>${f.route?`<path d="${f.route}" class="route"/>`:''}${f.noms.map(nom).join('')}${f.villes.map(ville).join('')}</svg>${g?'<output aria-live="polite"></output>':''}</div>
-  ${f.villes.some(c=>c[6])?'<p class="hs-aide">Les villes entourées se touchent.</p>':''}
-  ${g?`<div class="hs-gliss"><input type="range" min="0" max="${N*100}" step="1" value="${N*100}" aria-label="Date de la carte" oninput="hsGl(+this.value)" onchange="hsGlCale()" onkeydown="hsGlTouche(event)"><div>${f.ans.map((a,j)=>`<button onclick="hsGlVa(${j})">${a}</button>`).join('')}</div><p></p><button class="hs-b2" onclick="hsGlJoue()">${hsI('<path d="M8 5l11 7-11 7z"/>')}Voir l’empire grandir</button></div>`:''}`;
+  return `<div class="hs-carte" ${g?`id="hs-gl"`:''} style="aspect-ratio:${v[2]}/${v[3]}"><img src="${f.img}?v=${BUILD}" alt=""><svg viewBox="${f.vb}" role="group" aria-label="Carte : ${esc(f.t)}"><path d="${f.cote}" class="cote" style="stroke-width:${.6*z}px"/>${g?terr('a')+terr('b'):''}<path d="${f.eau}" class="fleuve" style="stroke-width:${1.5*z}px"/>${f.route?`<path d="${f.route}" class="route"/>`:''}${f.trait?`<path d="${f.trait}" class="trait"/>`:''}${f.noms.map(nom).join('')}${f.villes.map(ville).join('')}</svg>${g?'<output aria-live="polite"></output>':''}</div>
+  ${f.villes.some(c=>c[6])?`<p class="hs-aide">${esc(f.aide||'Les villes entourées se touchent.')}</p>`:''}
+  ${g?`<div class="hs-gliss"><input type="range" min="0" max="${N*100}" step="1" value="${N*100}" aria-label="Date de la carte" oninput="hsGl(+this.value)" onchange="hsGlCale()" onkeydown="hsGlTouche(event)"><div>${f.ans.map((a,j)=>`<button onclick="hsGlVa(${j})">${a}</button>`).join('')}</div><p></p><button class="hs-b2" onclick="hsGlJoue()">${hsI('<path d="M8 5l11 7-11 7z"/>')}${esc(f.jouer||'Voir l’empire grandir')}</button></div>`:''}`;
 }
 /* La carte qui glisse : on ne connaît les contours qu’aux dates de la
    base ; entre deux, c’est un fondu, jamais un contour inventé. Tout se
@@ -240,7 +243,7 @@ function hsGlJoue(){
 }
 
 /* ---- Fin et sources ---- */
-const HS_SITES={'en.wikipedia.org':'Wikipédia, en anglais','www.aisixiang.com':'Aisixiang, en chinois','www.thepaper.cn':'The Paper, en chinois','visualizingcultures.mit.edu':'MIT, en anglais','china.usc.edu':'USC, en anglais','en.wiktionary.org':'Wiktionnaire, en anglais','www.zdic.net':'Dictionnaire Zdic, en chinois','www.stats.gov.cn':'Bureau national des statistiques, en chinois','www.mfa.gov.cn':'Ministère chinois des Affaires étrangères'};
+const HS_SITES={'en.wikipedia.org':'Wikipédia, en anglais','www.aisixiang.com':'Aisixiang, en chinois','www.thepaper.cn':'The Paper, en chinois','visualizingcultures.mit.edu':'MIT, en anglais','china.usc.edu':'USC, en anglais','en.wiktionary.org':'Wiktionnaire, en anglais','www.zdic.net':'Dictionnaire Zdic, en chinois','www.stats.gov.cn':'Bureau national des statistiques, en chinois','www.mfa.gov.cn':'Ministère chinois des Affaires étrangères','m.thepaper.cn':'The Paper, en chinois','cssn.cn':'Académie chinoise des sciences sociales, en chinois','www.cssn.cn':'Académie chinoise des sciences sociales, en chinois','www.news.cn':'Agence Xinhua, en chinois','www.chinanews.com.cn':'China News, en chinois','cn.chinadaily.com.cn':'China Daily, en chinois','pmc.ncbi.nlm.nih.gov':'PubMed Central, article scientifique en anglais','archaeology.pku.edu.cn':'Université de Pékin, archéologie, en chinois','news.ifeng.com':'Ifeng, en chinois','www.sohu.com':'Sohu, en chinois','plato.stanford.edu':'Stanford, en anglais','whc.unesco.org':'UNESCO','zh.wikisource.org':'Wikisource, en chinois','m.gmw.cn':'Guangming Daily, en chinois','www.scmp.com':'South China Morning Post, en anglais'};
 function hsSite(u){const h=(u.match(/^https?:\/\/([^/]+)/)||[])[1]||u;return HS_SITES[h]||h.replace(/^www\./,'');}
 function hsFin(M){
   const lu=hsProg(ctx.m).fini;

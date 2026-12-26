@@ -1,0 +1,80 @@
+{
+ "titre": "Royaumes combattants",
+ "sous": "De nombreuses principautés aux sept royaumes : rivalités, réformes et idées",
+ "parties": [
+  {
+   "t": "Les Printemps et Automnes (770‑476)",
+   "min": 3,
+   "ecrans": [
+    [
+     "1.1",
+     "Un roi sans pouvoir, cent États"
+    ],
+    [
+     "1.2",
+     "Les hégémons"
+    ]
+   ]
+  },
+  {
+   "t": "Les Royaumes combattants (475‑221)",
+   "min": 3,
+   "ecrans": [
+    [
+     "2.1",
+     "Sept royaumes"
+    ],
+    [
+     "2.2",
+     "Faire la guerre avec tout un peuple"
+    ],
+    [
+     "2.3",
+     "Le budget d’une famille"
+    ]
+   ]
+  },
+  {
+   "t": "Le temps des idées",
+   "min": 3,
+   "ecrans": [
+    [
+     "3.1",
+     "Des conseillers qui voyagent"
+    ],
+    [
+     "3.2",
+     "Laozi, Zhuangzi, Mozi et les autres"
+    ],
+    [
+     "3.3",
+     "Shang Yang : admiré et détesté"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 2,
+   "ecrans": [
+    [
+     "4.1",
+     "Se comprendre entre royaumes"
+    ],
+    [
+     "4.2",
+     "Trois caractères, trois expressions"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "5.1",
+     "Deux souvenirs d’une même époque"
+    ]
+   ]
+  }
+ ]
+}

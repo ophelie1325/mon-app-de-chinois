@@ -14,29 +14,34 @@ def ko(m): echecs.append(m)
 # Titres d’encadrés -> type. Le type fixe la couleur, partout la même.
 ENC = {'Un débat chinois.': 'debat', 'Comment le raconter ?': 'debat', 'Des Chinois en débattent.': 'debat',
        'Le mot juste.': 'juste', 'Combien de morts ?': 'sait', 'À retenir pour la suite du cours.': 'retenir',
+       'Un débat chinois de deux mille ans.': 'debat', 'Un État ?': 'debat', 'Une histoire de mot.': 'juste', 'Nous et les autres.': 'juste',
+       'Un réflexe à garder.': 'retenir', 'Et l’écriture ?': 'sait',
        'La règle.': 'regle', 'La pratique.': 'prat', 'Ce qu’on ne sait pas.': 'sait'}
 
 def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 def nbsp(t):
     t = re.sub(r' ([:;?!»%])', '\u00a0\\1', t).replace('« ', '«\u00a0')
     t = re.sub(r'(\d) (\d{3})(?!\d)', '\\1\u00a0\\2', t)
-    t = re.sub(r'(\d) (millions?|taels|caisses|tonnes|jours|ans|provinces|voix|morts)\b', '\\1\u00a0\\2', t)
+    t = re.sub(r'(\d) (millions?|taels|caisses|tonnes|jours|ans|provinces|voix|morts|hectares|mètres|personnes|pièces|langues)\b', '\\1\u00a0\\2', t)
     return t.replace('av. J.-C.', 'av.\u00a0J.\u2011C.')
 
+def insec(t): return re.sub(r'(?<=\d)-(?=\d)', '\u2011', t)   # 770-476 ne se coupe pas
+
 class Module:
-    def __init__(s, id, md, lexique, montre=()):
+    def __init__(s, id, md, lexique, montre=(), titre=None, sous=None):
         s.id, s.lex, s.montre, s.vus = id, lexique, set(montre), set()
         t = open(os.path.join(RACINE, 'outils/histoire/textes', md), encoding='utf-8').read()
         t, _, s.src = t.partition('\n### Sources principales')
         t = t.split('\n---')[0]
         s.titre = re.search(r'^# Module \S+ — (.+?)(?: \((.+?)\))?$', t, re.M).groups()
-        s.sous = re.search(r'^\*(.+)\*$', t, re.M).group(1)
+        if titre: s.titre = (titre, s.titre[1])
+        s.sous = sous or re.search(r'^\*(.+)\*$', t, re.M).group(1)
         s.parties = []
         for p in re.split(r'(?m)^## Partie ', t)[1:]:
             tete, _, corps = p.partition('\n')
-            P = {'t': nbsp(tete.split(' — ', 1)[1].strip()), 'ecrans': []}
+            P = {'t': insec(nbsp(tete.split(' — ', 1)[1].strip())), 'ecrans': []}
             for e in re.split(r'(?m)^### Écran ', corps)[1:]:
-                h, _, b = e.partition('\n'); num, ti = h.split(' — ', 1)
+                h, _, b = e.partition('\n'); num, ti = h.replace('*', '').split(' — ', 1)
                 P['ecrans'].append({'id': num, 't': nbsp(ti.strip()), 'mots': len(re.findall(r"[\wÀ-ÿ’\-]+", b)), 'blocs': s.blocs(num, b.strip())})
             s.parties.append(P)
 
@@ -65,12 +70,16 @@ class Module:
         t = re.sub(rf'\(([{HAN}]+), ([{PY}]+?)(, [^)]*)?\)', b, t)
         t = re.sub(rf'[{HAN}]+', lambda m: garde(s.mot(m[0], None, '', num)), t)
         t = nbsp(t)
+        t = re.sub(r'\*\*([^*]*)\*([^*]+)\*\*\*', r'<strong>\1<em>\2</em></strong>', t)
         t = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', t); t = re.sub(r'\*(.+?)\*', r'<em>\1</em>', t)
         # une date par paragraphe ressort, et les grandeurs chiffrées
-        t = re.sub(r'(?<![\d\u00a0-])((?:1er |\d{1,2} )?(?:janvier |février |mars |avril |mai |juin |juillet |août |septembre |octobre |novembre |décembre )?(?:1[5-9]|20)\d\d(?:-1[5-9]\d\d)?)(?![\d\u00a0-])', r'<b class="hs-dt">\1</b>', t, count=1)
+        avant, n_av = re.subn(r'(?<![\d\u00a0-])(\d{2,4}(?:(?:-| à | et )\d{2,4})?\u00a0av\.\u00a0J\.\u2011C\.)', r'<b class="hs-dt">\1</b>', t.replace(' av.\u00a0J', '\u00a0av.\u00a0J'), count=1)
+        if n_av: t = avant
+        else: t = re.sub(r'(?<![\d\u00a0-])((?:1er |\d{1,2} )?(?:janvier |février |mars |avril |mai |juin |juillet |août |septembre |octobre |novembre |décembre )?(?:1[5-9]|20)\d\d(?:-1[5-9]\d\d)?)(?![\d\u00a0-])', r'<b class="hs-dt">\1</b>', t, count=1)
         t = re.sub(r'(?<![\w>])(\d[\d\u00a0,]*(?:\u00a0(?:millions?|caisses|tonnes|taels|voix|morts))+)', r'<b class="hs-nb">\1</b>', t)
         while '\x03' in t: t = re.sub('\x03(\\d+)\x04', lambda m: T[int(m[1])], t)
         if '*' in t: ko(f'{num} : astérisque resté — {t[:60]}')
+        t = insec(t)
         # les mots deviennent des boutons
         t = re.sub('\\(\x01[^\x02]{1,9}\x02(?:\\)[,.;]?)?', lambda m: f'<span class="hs-np">{m[0]}</span>', t)
         return re.sub('\x01(.+?)\x02', lambda m: f'<button class="hs-mot" lang="zh" onclick="hsMot(\'{m[1]}\')">{m[1]}</button>', t)
@@ -83,6 +92,8 @@ class Module:
             if m:
                 s.mot(m[1], m[2], '', num); L = par.split('\n')
                 out.append({'k': 'car', 'c': m[1], 'py': m[2], 'sens': m[3], 'h': s.ligne(m[4], num), 'auj': s.ligne(L[1].split(' : ', 1)[1], num) if len(L) > 1 else ''}); continue
+            if par.startswith('> '):
+                out.append({'k': 'cit', 'h': s.ligne(par[2:], num)}); continue
             if par.startswith('- '):
                 its = [x[2:] for x in par.split('\n')]
                 lab = [re.match(r'^\*\*(.+?)\*\* : (.+)$', x) for x in its]
@@ -98,7 +109,7 @@ class Module:
     @staticmethod
     def typo(f):
         def g(v): return nbsp(v) if isinstance(v, str) else [g(x) for x in v] if isinstance(v, list) else v
-        return {k: v if k in ('type', 'img', 'vb', 'cote', 'eau', 'route', 'tr', 'lien') else g(v) for k, v in f.items()}
+        return {k: v if k in ('type', 'img', 'vb', 'cote', 'eau', 'route', 'trait', 'tr', 'lien') else g(v) for k, v in f.items()}
 
     def poser(s, num, apres, *figs):
         """Glisse des figures après le bloc n° apres (0 = après le premier)."""
@@ -119,7 +130,8 @@ class Module:
                 if not m: ko('source illisible : ' + seg[:80]); continue
                 nom = m[1] or ''
                 if titre is None: titre = nom; nom = ''
-                u.append([nbsp(nom or m[3] or ''), m[2]])
+                nom = nom or m[3] or ''
+                u.append([nbsp(nom[:1].upper() + nom[1:]), m[2]])
             out.append([nbsp(titre or ''), u])
         return out
 
@@ -138,6 +150,9 @@ class Module:
             n = lambda x: re.sub(r'[\s’\-,，]', '', x).lower()
             for h, (py, *_) in list(s.lex.items()):
                 o = pinyin(h.replace('，', ''), style=Style.TONE, heteronym=True); q = n(py)
+                # sandhi de 不 et de 一, notés dans le texte ; 家 et 子 au ton plein ou neutre
+                sand = {'不': ['bú'], '一': ['yí', 'yì'], '头': ['tou'], '了': ['le'], '子': ['zǐ']}
+                o = [x + [y for y in sand.get(c, []) if y not in x] for c, x in zip(h.replace('，', ''), o)]
                 g = lambda i, r: r == '' if i == len(o) else any(r.startswith(x) and g(i+1, r[len(x):]) for x in o[i])
                 if not g(0, q): ko(f'pinyin à vérifier : {h} — {py}')
                 # syllabes séparées, pour colorer chaque ton et pour les exercices de vocabulaire
