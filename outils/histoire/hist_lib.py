@@ -26,7 +26,7 @@ def nbsp(t):
     t = re.sub(r'(\d) (millions?|taels|caisses|tonnes|jours|ans|provinces|voix|morts|hectares|mètres|personnes|pièces|langues)\b', '\\1\u00a0\\2', t)
     return t.replace('av. J.-C.', 'av.\u00a0J.\u2011C.')
 
-def insec(t): return re.sub(r'(?<=\d)-(?=\d)', '\u2011', t)   # 770-476 ne se coupe pas
+def insec(t): return t if t.startswith('http') else re.sub(r'(?<=\d)-(?=\d)', '\u2011', t)   # 770-476 ne se coupe pas
 
 class Module:
     def __init__(s, id, md, lexique, montre=(), titre=None, sous=None):
