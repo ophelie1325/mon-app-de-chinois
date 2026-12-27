@@ -65,6 +65,8 @@ Loin de la cour, les romans circulent. Au milieu du XVIIIᵉ siècle, Cao Xueqin
 
 ### Écran 2.1 — Canton : du thé contre de l’opium
 
+Vers 1800, l’empire est déjà fragilisé. De 1796 à 1804, la révolte du Lotus blanc (白莲教, Báiliánjiào) coûte à l’État jusqu’à 120 millions de taels, d’après ses propres comptes. Une partie de l’argent est détournée. Au moment de la guerre de l’opium, les finances de l’État sont au plus mal.
+
 La Chine des Qing n’est pas fermée. Des jonques sillonnent l’Asie du Sud-Est, les Russes commercent à la frontière du Nord, les Portugais à Macao. Mais, à partir de 1757, les navires européens ne peuvent acheter et vendre qu’à **Canton** (广州, Guǎngzhōu), par l’intermédiaire de marchands agréés, réunis dans une guilde (公行, gōngháng).
 
 L’Europe veut du thé, de la soie, de la porcelaine. La Compagnie britannique des Indes orientales vend des lainages et du coton indien, mais pas assez pour payer le thé. Elle doit donc verser de l’argent métal. En 1793, un envoyé du roi d’Angleterre, Macartney, demande d’autres ports, un représentant à Pékin et même une île. L’empereur Qianlong refuse tout.
@@ -166,21 +168,25 @@ Après la défaite de 1900, la dynastie joue sa survie. À partir de 1901, la m�
 
 On construit des chemins de fer. En 1909, on élit des assemblées dans les provinces, avec très peu d’électeurs. Elles demandent un vrai parlement. En mai 1911, la cour forme un gouvernement dominé par des princes mandchous et nationalise des lignes de chemin de fer financées par des épargnants du Sichuan. On ne leur rend pas tout leur argent, et des banques étrangères prêtent à l’État pour ces lignes. La province se révolte.
 
-Voilà le paradoxe : ces réformes ont formé les officiers, les élus et les étudiants qui vont renverser la dynastie. La suite se joue à Wuchang, en octobre 1911 (module suivant).
+Voilà le paradoxe : ces réformes ont formé les officiers, les élus et les étudiants qui vont renverser la dynastie.
+
+La natte, signe de soumission aux Mandchous depuis 1645, est rejetée : des étudiants et des soldats de l’armée nouvelle la coupent. La suite se joue à Wuchang, en octobre 1911 (module suivant).
 
 ## Partie 4 — Point langue
 
 ### Écran 4.1 — Des mots qui font l’aller-retour
 
-**Un empire à plusieurs langues.** Le mandchou est une langue toungouse, sans parenté avec le chinois. Son écriture, créée en 1599, vient de l’écriture mongole, elle-même issue de l’écriture ouïghoure. Au palais, beaucoup d’enseignes et de stèles sont bilingues ; certaines ont quatre langues, avec le mongol et le tibétain. Aujourd’hui, le mandchou n’a presque plus de locuteurs de naissance. Une langue très proche, le sibe (锡伯, Xībó), se parle encore au Xinjiang, chez les descendants d’une garnison envoyée au XVIIIᵉ siècle.
+**Un empire à plusieurs langues.** Le mandchou est une langue toungouse, sans parenté avec le chinois. Son écriture, créée en 1599, vient de l’écriture mongole, elle-même issue de l’écriture ouïghoure. Au palais, beaucoup d’enseignes et de stèles sont bilingues ; certaines ont quatre langues, avec le mongol et le tibétain. Très peu nombreux face aux Han, les Mandchous ont peu à peu adopté le chinois, dès le XVIIIᵉ siècle. Aujourd’hui, leur langue n’a presque plus de locuteurs de naissance. Une langue très proche, le sibe (锡伯, Xībó), se parle encore au Xinjiang, chez les descendants d’une garnison envoyée au XVIIIᵉ siècle.
 
-**Nommer le monde nouveau.** À la fin du XIXᵉ siècle, il faut des mots pour « société » ou « économie ». On raconte souvent que la Chine les a tous pris au Japon. C’est plus intéressant que ça : beaucoup sont de vieux mots chinois, auxquels le Japon donne un sens nouveau, et qui reviennent changés.
+**Nommer le monde nouveau.** À la fin du XIXᵉ siècle, il faut des mots pour « société » ou « économie ». On raconte souvent que la Chine les a tous pris au Japon. C’est plus intéressant que ça : beaucoup sont de vieux mots chinois, auxquels le Japon donne un sens nouveau, et qui reviennent changés. Pourquoi le Japon ? Après 1868, il traduit en masse des livres occidentaux. Après la défaite de 1895, les étudiants chinois partis là-bas rapportent ces mots.
 
 - **经济** (jīngjì) : d’abord « gouverner et aider le peuple », puis « économie ».
 - **社会** (shèhuì) : d’abord une réunion autour de l’autel du dieu du sol, puis « société ».
-- **民主** (mínzhǔ) : dans les textes anciens, « le maître du peuple », donc le souverain ! Il désigne un régime politique occidental dès 1864, dans un livre traduit en Chine même.
+- **民主** (mínzhǔ) : dans les textes anciens, « le maître du peuple », donc le souverain ! Il désigne un régime politique occidental dès 1864, dans un livre traduit en Chine même. Ce mot-là n’a donc pas attendu le Japon.
 
 **Un mot du quotidien : 洋** (yáng), « l’océan », puis « venu d’outre-mer ». L’oignon est 洋葱 (yángcōng), la « ciboule d’outre-mer ». 洋气 (yángqì) veut dire « chic », et son contraire 土气 (tǔqì), « plouc » : un rapport de force resté dans la langue.
+
+**Une phrase à dire.** « En 1905, les examens impériaux ont été supprimés » : 一九零五年 (yī jiǔ líng wǔ nián), 科举取消了 (kējǔ qǔxiāo le). L’année se lit chiffre par chiffre. Le verbe 取消 (qǔxiāo), « annuler, supprimer », sert tous les jours : on l’emploie aussi pour un rendez-vous.
 
 ### Écran 4.2 — Trois caractères
 
@@ -197,11 +203,11 @@ Aujourd’hui : 国家 (guójiā), le pays, l’État. Le mot est déjà dans le
 
 ### Écran 5.1 — La mémoire du « siècle d’humiliation »
 
-En Chine, on appelle 百年国耻 (bǎinián guóchǐ), « cent ans de honte nationale », la période qui va de 1839 à 1949. Les faits sont là : vous venez de les lire. Chaque élève chinois les apprend.
+En Chine, on appelle 百年国耻 (bǎinián guóchǐ), « cent ans de honte nationale », la période qui va de 1839 à 1949, de la guerre de l’opium à la fondation de la République populaire. Les faits sont là : vous venez d’en lire une partie. Chaque élève chinois les apprend.
 
-**Qui entretient cette mémoire ?** L’État, surtout depuis l’« éducation patriotique » des années 1990. Mais il ne l’a pas inventée. Dès 1915, après un ultimatum du Japon, des écoles et des associations font du 9 mai un jour de la honte nationale. Sous la République, le calendrier a compté jusqu’à 26 dates de ce genre.
+**Qui entretient cette mémoire ?** L’État, surtout depuis l’« éducation patriotique » des années 1990. Elle est lancée après les manifestations de 1989 et leur répression : le Parti juge que la jeunesse connaît mal cette histoire. Mais l’État n’a pas inventé cette mémoire. Dès 1915, après un ultimatum du Japon, qui veut imposer à la Chine ses « Vingt et une demandes », des écoles et des associations font du 9 mai un jour de la honte nationale. Sous la République, le calendrier a compté jusqu’à 26 dates de ce genre.
 
-**À quoi sert-elle aujourd’hui ?** Dans le discours officiel, elle accompagne un récit tourné vers l’avenir, le « renouveau national » (民族复兴, mínzú fùxīng). Il arrive qu’un porte-parole y fasse une allusion directe : en août 2022, celle du ministère des Affaires étrangères a dit que les ministres du G7 semblaient se croire encore au temps de l’alliance des huit nations. Taïwan y tient une place à part : Pékin relie sa cession de 1895 à l’objectif de réunification, un récit que beaucoup de Taïwanais ne partagent pas.
+**À quoi sert-elle aujourd’hui ?** Dans le discours officiel, elle accompagne un récit tourné vers l’avenir, le « renouveau national » (民族复兴, mínzú fùxīng). Il arrive qu’un porte-parole y fasse une allusion directe : en août 2022, celle du ministère des Affaires étrangères a dit que les ministres du G7 semblaient se croire encore au temps de l’alliance des huit nations. C’est la coalition des huit armées de 1900. Taïwan tient une place à part dans cette mémoire : Pékin relie sa cession de 1895 à l’objectif de réunification, un récit que beaucoup de Taïwanais ne partagent pas. L’île a été japonaise de 1895 à 1945, et elle a son propre gouvernement depuis 1949.
 
 **Des Chinois en débattent.** Des historiens demandent qu’on enseigne aussi les responsabilités de la cour des Qing, sans excuser les agresseurs. D’autres craignent qu’à trop insister sur ces fautes, on oublie qui a envahi qui.
 
@@ -216,6 +222,7 @@ En Chine, on appelle 百年国耻 (bǎinián guóchǐ), « cent ans de honte nat
 - Zunghars : https://en.wikipedia.org/wiki/Dzungar_genocide
 - Population : https://en.wikipedia.org/wiki/Population_history_of_China ; impôt : https://www.stats.gov.cn/zs/tjlshi/gd/202301/t20230101_1903371.html ; plantes américaines : https://m.fbs.qq.com/read/1054346923/7 ; Huizhou : https://www.aisixiang.com/data/123442.html
 - Quatre Trésors : https://m.bjnews.com.cn/detail/157492645514874.html ; https://m.jiemian.com/article/1308965.html
+- Lotus blanc : https://www.jstor.org/stable/j.ctvhrd04n ; https://muse.jhu.edu/book/66085 (Dai Yingcong) ; finances de l’État avant la guerre de l’opium : https://www.cambridge.org/core/product/786CA3B86A8A76FE0BFB9FEF28F591A3/core-reader
 - Opium : https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay01.html ; https://en.wikipedia.org/wiki/History_of_opium_in_China ; Lin Man-houng : https://www.thepaper.cn/newsDetail_forward_1270877
 - Vote de 1840 : https://nufs-nuas.repo.nii.ac.jp/record/1687/files/B-NUFS10_10.pdf
 - Mao Haijian et Luo Zhitian : https://www.aisixiang.com/data/4719.html ; https://www.aisixiang.com/data/74473.html
@@ -228,5 +235,8 @@ En Chine, on appelle 百年国耻 (bǎinián guóchǐ), « cent ans de honte nat
 - Boxers : https://visualizingcultures.mit.edu/boxer_uprising_02/bx2_essay01.html ; https://visualizingcultures.mit.edu/boxer_uprising_02/bx2_essay03.html ; https://en.wikipedia.org/wiki/Boxer_Protocol ; affaire Bingdian : https://www.aisixiang.com/data/9363.html
 - Réformes de Cixi : https://explaininghistory.org/2025/11/13/the-new-policies-1901-1911-the-last-reform-movement-of-the-qing-dynasty/ ; chemins de fer du Sichuan : https://chiculture.org.hk/en/node/1821
 - Fin des examens : https://chiculture.org.hk/en/node/1789 ; étudiants au Japon : https://www.aisixiang.com/data/45070.html
+- La natte coupée : https://www.theworldofchinese.com/2019/07/hairy-history/ ; https://chinadigitaltimes.net/chinese/?p=178171
+- Mots venus du Japon : https://era.library.ualberta.ca/items/7a720afb-3af4-4105-9762-a99b2f61180a ; après 1895 : https://releve.erudit.org/fr/revues/meta/2016-v61-meta02902/1038685ar.pdf ; recul du mandchou : https://wikipedia.com/wiki/ISO_639:mnc
 - Langue : https://www.cuhk.edu.hk/ics/21c/media/articles/c056-199910047.pdf (民主) ; https://www.zdic.net/hans/禁 ; https://www.zdic.net/hans/旗 ; https://en.wiktionary.org/wiki/國 ; https://core.ac.uk/download/110065422.pdf (qipao)
+- Vingt et une demandes : https://chiculture.org.hk/en/photo-story/1562 ; « éducation patriotique » : https://www.almendron.com/tribuna/wp-content/uploads/2019/05/isq-zheng-wang-12-08.pdf
 - Honte nationale : https://www.aisixiang.com/data/100335.html ; G7 et huit nations : https://www.mfa.gov.cn/web/fyrbt_673021/202208/t20220804_10734474.shtml

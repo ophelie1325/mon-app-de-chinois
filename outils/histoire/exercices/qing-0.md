@@ -7,14 +7,14 @@ Texte de référence : `textes/module-10-qing.md`, tous les écrans. Circuit : `
 ### Sujet 1 — Un empire immense, puis humilié (écran 2.3, 13 min)
 - U1 [mécanisme] L’empire est immense et très peuplé, mais il a des fragilités : la terre manque, les pentes s’abîment, l’argent métal devient rare et l’impôt pèse plus lourd.
 - U2 [mécanisme] Des puissances défendent leurs intérêts par les armes. De 1842 à 1901, les traités ajoutent des ports, des terres et des indemnités.
-- U3 [mécanisme] Les guerres et les indemnités vident les caisses : la famine devient plus meurtrière, et l’argent versé au Japon renforce le vainqueur.
+- U3 [mécanisme] Dès la révolte du Lotus blanc (1796-1804), les guerres et les indemnités vident les caisses : la famine devient plus meurtrière, et l’argent versé au Japon renforce le vainqueur.
 - U4 [limite] Le cours montre plusieurs causes. Il n’en donne pas une seule qui expliquerait tout.
 
 ### Sujet 2 — Ce qui fait tomber la dynastie (écran 3.5, 11 min)
 - V1 [mécanisme] Les provinces : elles lèvent des armées contre les Taiping, pèsent ensuite plus lourd, élisent des assemblées en 1909. Le Sichuan se révolte en 1911.
 - V2 [mécanisme] Les réformes forment les officiers, les élus et les étudiants qui vont renverser la dynastie.
 - V3 [mécanisme] Le dedans et le dehors se mêlent : étrangers contre les Taiping, traités et sécheresse avant les Boxers, argent des émigrés pour la révolution.
-- V4 [mécanisme] Une dynastie mandchoue règne sur une majorité de Han : la natte imposée en 1645, des princes mandchous encore au gouvernement en 1911.
+- V4 [mécanisme] Une dynastie mandchoue règne sur une majorité de Han : la natte imposée en 1645, coupée par des jeunes vers 1911 ; des princes mandchous encore au gouvernement en 1911.
 
 ### Sujet 3 — Ce qui reste des Qing (écran 5.1, 8 min)
 - W1 [fait] La Chine actuelle a hérité d’une grande partie du territoire des Qing, mais pas de tout : des terres du Nord-Est sont passées à la Russie.
@@ -31,10 +31,11 @@ B : Une fragilité
 
 - [A] Il dépasse de loin le territoire des derniers Ming. (U1)
 - [B] Les pentes défrichées perdent leur terre. (U1)
-- [A] Une immense collection de livres est recopiée à la main. (U1)
+- [A] Il compte plus de 300 millions d’habitants. (U1)
 - [B] L’argent métal devient rare, et l’impôt pèse plus lourd. (U1, U3)
 - [B] Faute de terres, des familles pauvres vont défricher la montagne. (U1)
 - [A] Ses marchands commercent jusqu’en Asie du Sud-Est. (U1)
+- [B] La révolte du Lotus blanc a coûté une fortune à l’État. (U3)
 - [B] Face à un vapeur à coque de fer, le combat est inégal. (U2)
 
 Retour : Les deux colonnes sont vraies au même moment. Être grand et peuplé ne protège pas de tout.
@@ -46,16 +47,17 @@ Retour : Les deux colonnes sont vraies au même moment. Être grand et peuplé n
 - [x] Les guerres et les indemnités vident ses caisses. (U3)
 - [ ] La grande famine a conduit à la guerre de l’opium. (U3) — Elle a lieu plus de trente ans après.
 - [x] Les défaites s’enchaînent, et les traités s’ajoutent. (U2)
+- [x] Ses finances sont déjà au plus mal avant la guerre de l’opium. (U3)
 - [ ] Il n’a pas essayé de se moderniser. (U4) — Arsenaux et flotte moderne apparaissent à partir de 1861.
 
 Retour : Plusieurs causes se renforcent. Le cours n’en désigne pas une qui suffirait.
 
-### Q3 · CHAINE · Suivez l’argent : avant la grande famine, pendant, puis après 1895.
+### Q3 · CHAINE · Suivez l’argent, de 1796 à l’après-1895.
 
-1. Des guerres civiles et des indemnités coûtent très cher. (U3)
-2. Les caisses de l’État se vident. (U3)
+1. La révolte du Lotus blanc coûte des millions de taels. (U3)
+2. Les guerres du milieu du XIXᵉ siècle et les indemnités vident les caisses. (U3)
 3. Quand la pluie manque, les greniers sont dégarnis. (U3)
-4. Au Shanxi, il arrive trop peu de grain. (U3)
+4. Au Shanxi, l’argent des secours arrive, mais pas assez de grain. (U3)
 5. Après une nouvelle défaite, des millions de taels partent au Japon. (U2, U3)
 6. Cet argent aide à payer l’industrie et l’armée japonaises. (U3)
 - intrus : Londres rembourse les frais de la guerre de l’opium. (U2) — C’est la Chine qui paie, dès 1842.
@@ -88,7 +90,7 @@ Retour : Ports, terres, indemnités, usines, garnisons : de traité en traité, 
 ### Q5 · ERREUR · Une étape de ce raisonnement est fausse. Laquelle ?
 
 1. Vers 1800, l’empire est immense et très peuplé. (U1)
-2. Il a pourtant des fragilités : la terre, l’argent, l’impôt. (U1)
+2. Il a pourtant des fragilités : la terre, l’impôt, des caisses abîmées. (U1, U3)
 3. Des puissances l’attaquent pour défendre leurs intérêts. (U2)
 4. ✗ La défaite de 1842 explique toute la suite, jusqu’en 1911. (U4)
 5. Les guerres et les indemnités vident les caisses. (U3)
@@ -150,6 +152,7 @@ Retour : Sur la photo, la scène est banale. Il faut l’histoire de 1645 pour v
 - [x] Des élus qui demandaient un vrai parlement. (V1, V2)
 - [ ] Des lettrés de province, avec l’armée de Zeng Guofan. (V1) — Un demi-siècle plus tôt, cette armée a sauvé la dynastie.
 - [x] Des épargnants du Sichuan qui ont perdu de l’argent. (V1)
+- [x] Des étudiants qui ont coupé leur natte. (V4)
 - [x] Des émigrés, qui envoient de l’argent depuis l’étranger. (V3)
 
 Retour : Des gens très différents, chacun avec sa raison. La suite est dans le module sur la République.
@@ -303,10 +306,10 @@ Retour : En haut, l’empire et ceux qui l’attaquent ; en bas, ses crises et s
 ### Q20 · TROUS · La fiche du module : complétez-la, puis gardez-la.
 
 1. Un empire de plusieurs peuples. En 1644, les {Mandchous:V4} entrent dans Pékin, puis imposent la {natte:V4}. Au XVIIIᵉ siècle, l’empire s’étend jusqu’au {Xinjiang:W1}. En Chine, on parle d’unification ; pour les vaincus, c’est une {conquête:W2}.
-2. Grand, mais fragile. La population augmente, on défriche les {montagnes:U1}. L’argent métal devient {rare:U1} et l’impôt pèse plus lourd. Le cours montre plusieurs causes, sans en donner une {seule:U4}.
+2. Grand, mais fragile. La population augmente, on défriche les {montagnes:U1}. Le Lotus blanc a coûté des {millions:U3} à l’État. L’argent métal devient {rare:U1} et l’impôt pèse plus lourd. Le cours montre plusieurs causes, sans en donner une {seule:U4}.
 3. Les assauts. Londres fait la guerre pour l’{opium:U2}. Au fil des traités, la Chine ouvre des ports, cède des terres et paie des {indemnités:U3}. Les caisses se vident, et la sécheresse de 1876 tourne à la {famine:U3}. En 1895, {Taïwan:U2} passe au Japon.
 4. Dedans et dehors. Des {étrangers:V3} aident la cour contre les Taiping. Les {provinces:V1} en sortent plus fortes. Au Shandong, les {Boxers:V3} s’en prennent aux missionnaires et aux convertis.
-5. La chute et l’héritage. Les réformes forment des officiers, des étudiants et des {élus:V2}. En 1911, le {Sichuan:V1} se révolte. La Chine d’aujourd’hui a hérité d’une grande partie du {territoire:W1}, et d’une {mémoire:W3} : celle du « siècle d’humiliation ».
+5. La chute et l’héritage. Les réformes forment des officiers, des étudiants et des {élus:V2}. En 1911, le {Sichuan:V1} se révolte ; des jeunes ont coupé leur natte. La Chine d’aujourd’hui a hérité d’une grande partie du {territoire:W1}, et d’une {mémoire:W3} : celle du « siècle d’humiliation ».
 - intrus : Mongols, Guangxi, robe
 - intrus : plaines, léger, double
 - intrus : thé, Hainan, révolte

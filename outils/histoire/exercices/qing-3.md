@@ -47,6 +47,7 @@ Texte de référence : `textes/module-10-qing.md`, écrans 3.1 à 3.5. Circuit c
 - R5 [mécanisme] En mai 1911, un gouvernement dominé par des princes mandchous nationalise des lignes de chemin de fer financées par des épargnants du Sichuan. On ne leur rend pas tout leur argent, et des banques étrangères prêtent à l’État. La province se révolte.
 - R6 [mécanisme] Le paradoxe : les réformes forment les officiers, les élus et les étudiants qui renversent la dynastie.
 - R7 [mécanisme] En 1898, Cixi et une partie de la cour craignent de perdre la main. Après la défaite de 1900, la dynastie joue sa survie : Cixi réforme à son tour.
+- R8 [mécanisme] La natte, signe de soumission aux Mandchous depuis 1645, est rejetée : des étudiants et des soldats de l’armée nouvelle la coupent.
 
 ## Sujet 1
 
@@ -564,13 +565,14 @@ Figure : 3.5 photo
 
 Retour : Hong Xiuquan, recalé plusieurs fois, venait de ce monde-là. En 1905, c’est tout ce monde qui s’arrête.
 
-### Q42 · RELIER · Reliez chaque changement à ceux qu’il forme ou qu’il touche.
+### Q42 · RELIER · Reliez chaque changement à ceux qu’il forme, qu’il touche ou qui le portent.
 
 - L’armée nouvelle → des officiers (R2, R6)
 - Les assemblées de 1909 → des élus qui veulent un parlement (R4, R6)
 - Les études au Japon → des étudiants qui ont vu un autre pays (R3, R6)
 - La fin des examens → des lettrés sans avenir (R3)
 - La nationalisation des lignes → des épargnants en colère (R5)
+- La natte coupée → des jeunes qui refusent la soumission aux Mandchous (R8)
 - en trop : des lettrés plus puissants qu’avant (R3)
 - en trop : des princes mandchous écartés du gouvernement (R5)
 
@@ -609,7 +611,17 @@ Retour : L’argent perdu, les banques étrangères, un gouvernement de princes 
 
 Retour : Ce qui touche l’épargne des familles touche toute une province.
 
-### Q46 · PLUS · Le paradoxe : les réformes ont affaibli ceux qui les lançaient. Comment l’expliquer ?
+### Q46 · PLUS · Peu avant 1911, un étudiant se coupe la natte. Que peut dire ce geste ?
+
+- [x] Il refuse un signe de soumission aux Mandchous. (R8)
+- [ ] Il obéit à un ordre donné aux Han en 1645. (R8) — L’ordre de 1645 imposait la natte, sous peine de mort.
+- [x] Des soldats de l’armée nouvelle font le même choix. (R8)
+- [ ] Il montre qu’il prépare les examens impériaux. (R3, R8) — Ils sont abolis depuis 1905.
+- [x] Une coiffure peut avoir un sens politique. (R8)
+
+Retour : En 1645, on risquait sa tête pour garder ses cheveux. Vers 1911, couper la natte, c’est rompre avec la dynastie.
+
+### Q47 · PLUS · Le paradoxe : les réformes ont affaibli ceux qui les lançaient. Comment l’expliquer ?
 
 - [x] Elles forment des officiers et des étudiants. (R6)
 - [ ] Elles sont arrêtées dès 1901 par Cixi. (R2) — C’est alors qu’elle les lance.
@@ -622,7 +634,7 @@ Retour : Réformer crée des attentes. Quand le pouvoir n’y répond pas, ceux 
 
 ## Synthèse (12 min)
 
-### Q47 · CARTE · Où cela se passe-t-il ? Placez ces provinces et ces villes sur la carte sans noms.
+### Q48 · CARTE · Où cela se passe-t-il ? Placez ces provinces et ces villes sur la carte sans noms.
 
 Fond : crises
 
@@ -637,7 +649,7 @@ Fond : crises
 
 Retour : Shanxi (山西, Shānxī) veut dire « à l’ouest des monts », Shandong (山东, Shāndōng) « à l’est des monts ». Le Guangxi est tout au sud.
 
-### Q48 · DATE · Sur une frise vide de 1840 à 1920, placez ces événements.
+### Q49 · DATE · Sur une frise vide de 1840 à 1920, placez ces événements.
 
 - Les Taiping prennent Nankin → 1853 ± 4 (P2)
 - La grande faim commence dans le Nord → 1876 ± 4 (F1)
@@ -646,7 +658,7 @@ Retour : Shanxi (山西, Shānxī) veut dire « à l’ouest des monts », Shand
 
 Retour : Regardez les écarts : 23 ans, puis 19, puis 10. Les dates se rapprochent.
 
-### Q49 · ANNEE · C’était quand ? D’abord le siècle, puis la décennie, puis l’année si vous la savez.
+### Q50 · ANNEE · C’était quand ? D’abord le siècle, puis la décennie, puis l’année si vous la savez.
 
 - Hong Xiuquan proclame le Royaume céleste. → 1851 (P2) — Repère : neuf ans après le traité de Nankin.
 - La grande faim commence dans le Nord. → 1876 (F1) — Repère : douze ans après la fin des Taiping.
@@ -658,7 +670,7 @@ Retour : Regardez les écarts : 23 ans, puis 19, puis 10. Les dates se rapproche
 
 Retour : Le siècle et la décennie suffisent : vous avez une idée juste de l’époque. L’année exacte est un plus.
 
-### Q50 · RELIER · Que nous apprend chaque chiffre ?
+### Q51 · RELIER · Que nous apprend chaque chiffre ?
 
 - 11 ans à Nankin → les Taiping forment un véritable État rival (P2)
 - 18 millions de taels d’impôts abandonnés → l’État n’est pas resté sans rien faire (F4)
@@ -670,7 +682,7 @@ Retour : Le siècle et la décennie suffisent : vous avez une idée juste de l�
 
 Retour : Un chiffre se retient mieux avec l’idée qu’il montre.
 
-### Q51 · RELIER · Qui a fait quoi ?
+### Q52 · RELIER · Qui a fait quoi ?
 
 - Hong Xiuquan → proclame un royaume céleste (P2)
 - Zeng Guofan → lève une armée dans sa province (P4)
@@ -682,7 +694,7 @@ Retour : Un chiffre se retient mieux avec l’idée qu’il montre.
 
 Retour : Guangxu est un empereur, le Guangxi une province. Ils s’écrivent presque pareil : attention à ne pas les confondre.
 
-### Q52 · PLUS · Quels liens peut-on faire entre les crises de cette partie ?
+### Q53 · PLUS · Quels liens peut-on faire entre les crises de cette partie ?
 
 - [x] Les guerres et les indemnités vident les caisses avant la famine. (F2)
 - [x] La défaite de 1895 pousse des lettrés à réclamer des réformes. (R1)
@@ -693,7 +705,7 @@ Retour : Guangxu est un empereur, le Guangxi une province. Ils s’écrivent pre
 
 Retour : Ces crises ne sont pas une simple liste de malheurs. Plusieurs sont liées entre elles.
 
-### Q53 · CLASSER · Fait établi, estimation ou question discutée ?
+### Q54 · CLASSER · Fait établi, estimation ou question discutée ?
 
 A : Fait établi
 
@@ -713,7 +725,7 @@ Retour : Les trois cases demandent trois attitudes : retenir, citer avec prudenc
 
 ## Exercice final (8 min)
 
-### Q54 · MENTALE · La carte mentale
+### Q55 · MENTALE · La carte mentale
 
 Centre : Les Qing ébranlés | 1851-1911
 
@@ -739,13 +751,13 @@ D : Réformes | changer pour durer
 
 Retour : Révoltes, famine, défaites, réformes : les dernières forment ceux qui vont renverser la dynastie.
 
-### Q55 · TROUS · La fiche de la leçon : complétez-la, puis gardez-la.
+### Q56 · TROUS · La fiche de la leçon : complétez-la, puis gardez-la.
 
 1. Les Taiping. Au {Guangxi:P1}, on se dispute les terres. Hong Xiuquan proclame un royaume en 1851 et prend {Nankin:P2}. Le partage des terres est promis, mais pas {appliqué:P3}. Des armées levées par des {lettrés:P4} l’emportent, avec l’aide d’étrangers qui protègent leurs {avantages:P7}. Ensuite, les {provinces:P8} pèsent plus lourd face à la cour. Le nombre des morts est une {estimation:P5}.
 2. La grande faim. La {sécheresse:F1} déclenche la famine. Les caisses sont vides et les {greniers:F2} dégarnis. Au Shanxi, sans canal ni chemin de fer, il arrive de l’argent, mais trop peu de {grain:F3}. Des inconnus donnent, touchés par la {presse:F5} et des gravures.
 3. La guerre contre le Japon. Depuis 1861, la Chine a créé des {arsenaux:J1} et une flotte moderne. En 1894, une révolte en {Corée:J7} met les deux pays face à face. La Chine perd pourtant sa flotte à {Weihaiwei:J3}. En {1895:J4}, elle cède Taïwan. L’{indemnité:J6} aide le Japon à s’armer.
 4. Les Boxers. Ils naissent au {Shandong:X1}. Après la prise des forts de {Dagu:X2}, Cixi les soutient. Ils tuent des missionnaires et des {chrétiens:X3} chinois. Les armées alliées tuent des {civils:X4}. En 1901, la Chine doit payer {450:X5} millions de taels.
-5. Les réformes. En 1898, {Guangxu:R1} publie des édits, arrêtés par Cixi, qui craint de perdre la main. Après 1900, la dynastie joue sa {survie:R7} : Cixi lance des réformes plus {profondes:R2}. Les {examens:R3} disparaissent en 1905. En 1911, le {Sichuan:R5} se révolte. Les réformes ont formé ceux qui {renversent:R6} la dynastie.
+5. Les réformes. En 1898, {Guangxu:R1} publie des édits, arrêtés par Cixi, qui craint de perdre la main. Après 1900, la dynastie joue sa {survie:R7} : Cixi lance des réformes plus {profondes:R2}. Les {examens:R3} disparaissent en 1905. En 1911, le {Sichuan:R5} se révolte. Des étudiants coupent leur {natte:R8}. Les réformes ont formé ceux qui {renversent:R6} la dynastie.
 - intrus : Shandong, princes, certitude
 - intrus : inondation, navires, impôts
 - intrus : Port-Arthur, 1901, Mongolie

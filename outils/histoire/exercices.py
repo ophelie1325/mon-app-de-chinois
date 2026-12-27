@@ -175,7 +175,7 @@ def lire(cle):
             hasard.append((round(p), num, f))
     gr = [s['n'] for s in S]
     if court:
-        if any(q['g'] in ('syn', 'fin') for q in Q) or not 6 <= len(Q) <= 8: KO.append('format court : 6 à 8 questions, sans synthèse ni exercice final')
+        if any(q['g'] in ('syn', 'fin') for q in Q) or not 6 <= len(Q) <= 9: KO.append('format court : 6 à 9 questions, sans synthèse ni exercice final')
     for g in gr + ([] if court else ['syn', 'fin']):
         if not any(q['g'] == g for q in Q): KO.append('section sans question : ' + g)
     for g in () if court else ('MENTALE', 'TROUS'):

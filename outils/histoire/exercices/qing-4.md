@@ -5,12 +5,13 @@ Modèle : court
 
 ## Ce qu’il faut avoir compris
 
-### Sujet 1 — Des mots qui font l’aller-retour (écran 4.1, 8 min)
+### Sujet 1 — Des mots qui font l’aller-retour (écran 4.1, 10 min)
 - M1 [fait] Le mandchou est une langue toungouse, sans parenté avec le chinois. Son écriture vient de l’écriture mongole, elle-même issue de l’écriture ouïghoure.
-- M2 [fait] Le mandchou n’a presque plus de locuteurs de naissance. Le sibe, très proche, se parle encore au Xinjiang, chez les descendants d’une garnison.
-- M3 [mécanisme] De vieux mots chinois reçoivent au Japon un sens nouveau et reviennent changés : « économie », « société ».
+- M2 [fait] Très peu nombreux, les Mandchous adoptent peu à peu le chinois, dès le XVIIIᵉ siècle. Le mandchou n’a presque plus de locuteurs de naissance. Le sibe, très proche, se parle encore au Xinjiang, chez les descendants d’une garnison.
+- M3 [mécanisme] De vieux mots chinois reçoivent au Japon un sens nouveau et reviennent changés : « économie », « société ». Le Japon traduit en masse après 1868 ; des étudiants chinois rapportent les mots après 1895.
 - M4 [limite] Tous les mots modernes ne viennent pas du Japon : « démocratie », d’abord « le maître du peuple », désigne un régime politique dès 1864, dans un livre traduit en Chine.
 - M5 [mécanisme] 洋 (yáng), l’océan, veut ensuite dire « venu d’outre-mer ». « Chic » contre « plouc » : un rapport de force resté dans la langue.
+- M6 [fait] Dire que les examens ont été supprimés : 科举取消了 (kējǔ qǔxiāo le). 取消 (qǔxiāo) veut dire « annuler, supprimer » ; une année se lit chiffre par chiffre.
 
 ### Sujet 2 — Trois caractères (écran 4.2, 6 min)
 - N1 [mécanisme] Dans un caractère phono-sémantique, un élément donne le sens, un autre donne le son : la bannière, interdire.
@@ -25,10 +26,11 @@ Modèle : court
 - [x] Son écriture vient de l’écriture mongole. (M1)
 - [ ] C’est un dialecte du chinois. (M1) — C’est une langue toungouse, sans parenté avec le chinois.
 - [x] Elle n’a presque plus de locuteurs de naissance. (M2)
+- [x] Elle recule déjà au XVIIIᵉ siècle, sous les Qing. (M2)
 - [ ] Elle s’écrit en caractères chinois simplifiés. (M1) — Elle a sa propre écriture, créée en 1599.
 - [x] Une langue très proche se parle encore au Xinjiang. (M2)
 
-Retour : Régner sur la Chine n’a pas suffi à faire vivre la langue des vainqueurs.
+Retour : Très peu nombreux face aux Han, les vainqueurs ont fini par parler la langue des vaincus.
 
 ### Q2 · CHAINE · D’une écriture d’Asie centrale à une langue parlée aujourd’hui : remettez les étapes dans l’ordre.
 
@@ -50,15 +52,15 @@ Retour : Le mandchou s’est presque éteint. C’est loin du palais, au Xinjian
 - en trop : compter l’argent des impôts (M3)
 - en trop : la terre du pays (M5)
 
-Retour : Pour 民主 (mínzhǔ), le retournement est complet : d’un souverain, « le maître du peuple », à un régime politique où le peuple compte.
+Retour : Pour 民主 (mínzhǔ), le retournement est complet : d’un souverain, « le maître du peuple », à un régime politique occidental.
 
 ### Q4 · ERREUR · Une étape de ce récit est fausse. Laquelle ?
 
 1. Au XIXᵉ siècle, il faut des mots pour des idées nouvelles. (M3)
-2. Le Japon reprend de vieux mots chinois, comme 经济 (jīngjì). (M3)
-3. Il leur donne un sens nouveau, et ils reviennent en Chine. (M3)
+2. Après 1868, le Japon traduit en masse des livres occidentaux. (M3)
+3. Il donne un sens nouveau à de vieux mots chinois, comme 经济 (jīngjì). (M3)
 4. ✗ 民主 (mínzhǔ) prend lui aussi son sens politique au Japon, après 1900. (M4)
-5. Ces mots font aujourd’hui partie du chinois courant. (M3)
+5. Après 1895, des étudiants chinois rapportent beaucoup de ces mots. (M3)
 - [x] Ce sens est déjà dans un livre traduit en Chine en 1864.
 - [ ] Ce sens est déjà dans les textes chinois de l’Antiquité.
 - [ ] Ce sens est apporté par les Taiping en 1853, à Nankin.
@@ -75,9 +77,20 @@ Retour : « Tout vient du Japon » est un raccourci. Il faut regarder l’histoi
 
 Retour : 洋葱 (yángcōng), l’oignon, est la « ciboule d’outre-mer ».
 
+### Q6 · CHAINE · Dites en chinois : « En 1905, les examens impériaux ont été supprimés. » Commencez par l’année.
+
+1. 一九零五年 (yī jiǔ líng wǔ nián) (M6)
+2. 科举 (kējǔ) (M6)
+3. 取消 (qǔxiāo) (M6)
+4. 了 (le) (M6)
+- intrus : 禁止 (jìnzhǐ) (M6) — « Interdire » : ici, on supprime les examens.
+- intrus : 不 (bù) (M6) — La phrase n’est pas négative.
+
+Retour : 取消 (qǔxiāo) sert tous les jours, par exemple pour annuler un rendez-vous.
+
 ## Sujet 2
 
-### Q6 · RELIER · Que fait chaque élément dans son caractère ?
+### Q7 · RELIER · Que fait chaque élément dans son caractère ?
 
 - 其 (qí), dans 旗 (qí) → il donne le son, à l’identique (N1)
 - 林 (lín), dans 禁 (jìn) → il donne un son proche (N1)
@@ -89,7 +102,7 @@ Retour : 洋葱 (yángcōng), l’oignon, est la « ciboule d’outre-mer ».
 
 Retour : Dans 禁 (jìn), le bois donne le son. L’image d’un bois sacré est souvent proposée, sans certitude.
 
-### Q7 · CLASSER · D’après le cours, est-ce établi, ou est-ce une explication parmi d’autres ?
+### Q8 · CLASSER · D’après le cours, est-ce établi, ou est-ce une explication parmi d’autres ?
 
 A : Établi
 
@@ -105,10 +118,10 @@ B : Explication proposée
 
 Retour : Quand deux explications existent, on garde les deux.
 
-### Q8 · PLUS · Vous lisez 禁烟 (jìnyān) dans un texte de 1839, puis sur le mur d’une gare. Que faut-il comprendre ?
+### Q9 · PLUS · Vous lisez 禁烟 (jìnyān) dans un texte de 1839, puis sur le mur d’une gare. Que faut-il comprendre ?
 
 - [x] Dans le texte de 1839, il s’agit de l’opium. (N4)
-- [ ] Sur le mur, l’affiche rappelle la guerre de l’opium. (N4) — Elle demande de ne pas fumer.
+- [ ] Sur le mur, 禁烟 (jìnyān) annonce qu’un départ est annulé. (N4, M6) — « Annuler » se dit 取消 (qǔxiāo). L’affiche demande de ne pas fumer.
 - [x] Les caractères sont les mêmes, l’usage a changé. (N4)
 - [ ] 禁 (jìn) veut dire « fumée » et 烟 (yān) « interdire ». (N4) — C’est l’inverse.
 - [x] 禁 (jìn) est aussi dans le nom de la Cité interdite. (N4)

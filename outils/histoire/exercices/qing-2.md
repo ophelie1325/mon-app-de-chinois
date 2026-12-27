@@ -4,7 +4,7 @@ Texte de référence : `textes/module-10-qing.md`, écrans 2.1 à 2.4. Rédactio
 
 ## Ce qu’il faut avoir compris
 
-### Sujet 1 — Canton : du thé contre de l’opium (écran 2.1, 12 min)
+### Sujet 1 — Canton : du thé contre de l’opium (écran 2.1, 13 min)
 - C1 [fait] La Chine n’est pas fermée : elle commerce avec l’Asie du Sud-Est, les Russes, les Portugais ; à partir de 1757, les navires européens n’ont droit qu’à Canton, par une guilde.
 - C2 [fait] En 1793, Macartney demande d’autres ports, un représentant à Pékin et une île. Qianlong refuse tout.
 - C3 [mécanisme] L’Europe achète beaucoup et vend trop peu : elle paie en argent métal.
@@ -13,6 +13,7 @@ Texte de référence : `textes/module-10-qing.md`, écrans 2.1 à 2.4. Rédactio
 - C6 [mécanisme] L’argent devient cher ; les paysans gagnent du cuivre, mais l’impôt se calcule en argent : il pèse plus lourd.
 - C7 [débat] La rareté de l’argent a plusieurs causes. Lin Man-houng insiste sur les guerres d’Amérique latine. Les trafiquants restent responsables.
 - C8 [limite] Personne n’a compté les fumeurs : les chiffres sont des estimations.
+- C9 [mécanisme] L’empire est fragilisé avant la guerre : la révolte du Lotus blanc (1796-1804) coûte jusqu’à 120 millions de taels, dont une partie est détournée ; les finances de l’État sont au plus mal.
 
 ### Sujet 2 — Une guerre pour l’opium (écran 2.2, 10 min)
 - G1 [fait] En 1839, Lin Zexu se fait remettre plus de 20 000 caisses et les fait détruire en public à Humen.
@@ -44,7 +45,17 @@ Texte de référence : `textes/module-10-qing.md`, écrans 2.1 à 2.4. Rédactio
 
 ## Sujet 1
 
-### Q1 · CLASSER · Vers 1800, où chaque échange peut-il se faire ?
+### Q1 · PLUS · Vers 1800, l’empire paraît puissant. Quelles fragilités le cours signale-t-il déjà ?
+
+- [x] La révolte du Lotus blanc coûte une fortune. (C9)
+- [ ] La Chine paie une indemnité aux Britanniques. (C9, T1) — C’est en 1842, par le traité de Nankin.
+- [x] Une partie de l’argent de cette guerre est détournée. (C9)
+- [ ] Les Taiping ont déjà pris Nankin. (C9) — C’est en 1853, un demi-siècle plus tard.
+- [x] L’État aborde le XIXᵉ siècle avec des finances abîmées. (C9)
+
+Retour : La guerre de l’opium frappe un État aux finances déjà abîmées.
+
+### Q2 · CLASSER · Vers 1800, où chaque échange peut-il se faire ?
 
 A : Ailleurs qu’à Canton
 
@@ -61,7 +72,7 @@ C : Nulle part, c’est interdit
 
 Retour : Le commerce est encadré, pas fermé. Les Russes passent par la frontière du Nord, les Portugais par Macao. L’opium, lui, est interdit depuis 1729.
 
-### Q2 · PLUS · « La Chine des Qing était fermée au monde. » Quels faits contredisent cette phrase ?
+### Q3 · PLUS · « La Chine des Qing était fermée au monde. » Quels faits contredisent cette phrase ?
 
 - [x] Des jonques sillonnent l’Asie du Sud-Est. (C1)
 - [ ] Qianlong refuse les demandes de Macartney. (C2) — Vrai, mais ce fait ne contredit pas la phrase.
@@ -72,7 +83,7 @@ Retour : Le commerce est encadré, pas fermé. Les Russes passent par la fronti�
 
 Retour : Il ne suffit pas qu’un fait soit vrai : il doit répondre à la phrase. Quatre le font ici.
 
-### Q3 · ERREUR · Une étape de ce récit est fausse. Laquelle ?
+### Q4 · ERREUR · Une étape de ce récit est fausse. Laquelle ?
 
 1. À partir de 1757, les navires européens ne commercent qu’à Canton. (C1)
 2. Ils y passent par des marchands agréés, réunis en guilde. (C1)
@@ -85,7 +96,7 @@ Retour : Il ne suffit pas qu’un fait soit vrai : il doit répondre à la phras
 
 Retour : Le refus est complet. Pour la Compagnie, le problème du commerce avec la Chine reste entier.
 
-### Q4 · CHAINE · Reconstituez l’enchaînement, du thé jusqu’à l’impôt.
+### Q5 · CHAINE · Reconstituez l’enchaînement, du thé jusqu’à l’impôt.
 
 1. L’Europe achète beaucoup de thé, de soie et de porcelaine. (C3)
 2. Elle vend trop peu en échange et paie en argent métal. (C3)
@@ -98,7 +109,7 @@ Retour : Le refus est complet. Pour la Compagnie, le problème du commerce avec 
 
 Retour : L’opium n’est pas la seule cause de la rareté de l’argent, mais il y est pour quelque chose.
 
-### Q5 · PLUS · En quoi l’opium règle-t-il le problème de la Compagnie britannique ?
+### Q6 · PLUS · En quoi l’opium règle-t-il le problème de la Compagnie britannique ?
 
 - [ ] Il est légal en Chine, contrairement au coton. (C4) — C’est l’inverse : l’opium est interdit, le coton se vend à Canton.
 - [x] Elle en contrôle la production au Bengale. (C4)
@@ -108,7 +119,7 @@ Retour : L’opium n’est pas la seule cause de la rareté de l’argent, mais 
 
 Retour : La Compagnie vend aux enchères en Inde. Ce sont des marchands privés qui passent l’opium en Chine.
 
-### Q6 · RELIER · Reliez chaque fait à ce qu’il entraîne.
+### Q7 · RELIER · Reliez chaque fait à ce qu’il entraîne.
 
 - Les marchandises britanniques ne suffisent pas à payer le thé → la Compagnie verse de l’argent métal (C3)
 - L’opium est interdit en Chine → il y entre en fraude (C4)
@@ -119,7 +130,7 @@ Retour : La Compagnie vend aux enchères en Inde. Ce sont des marchands privés 
 
 Retour : Chaque lien se vérifie en disant « donc » entre les deux moitiés.
 
-### Q7 · DOC · Document : le graphique du cours, 4 000 caisses par an vers 1790, 40 000 vers 1839. Que peut-on affirmer avec lui et avec le cours ?
+### Q8 · DOC · Document : le graphique du cours, 4 000 caisses par an vers 1790, 40 000 vers 1839. Que peut-on affirmer avec lui et avec le cours ?
 
 Figure : 2.1 foule
 
@@ -131,7 +142,7 @@ Figure : 2.1 foule
 
 Retour : Un graphique répond à une question précise. Ici : combien de caisses entrent, pas combien de gens fument.
 
-### Q8 · CLASSER · Fait établi, estimation ou explication discutée ?
+### Q9 · CLASSER · Fait établi, estimation ou explication discutée ?
 
 A : Fait établi
 
@@ -148,7 +159,7 @@ C : Explication discutée
 
 Retour : Un chiffre précis n’est pas forcément un chiffre compté. Et deux causes peuvent agir en même temps.
 
-### Q9 · PLUS · L’historienne Lin Man-houng insiste sur une cause lointaine : les guerres d’Amérique latine. Si on la suit, que peut-on dire ?
+### Q10 · PLUS · L’historienne Lin Man-houng insiste sur une cause lointaine : les guerres d’Amérique latine. Si on la suit, que peut-on dire ?
 
 - [x] La rareté de l’argent a plusieurs causes. (C7)
 - [ ] Ses travaux mettent l’opium hors de cause. (C7) — Ajouter une cause n’efface pas les autres.
@@ -159,7 +170,7 @@ Retour : Un chiffre précis n’est pas forcément un chiffre compté. Et deux c
 
 Retour : C’est un cas d’histoire mondiale : l’argent circule d’un continent à l’autre.
 
-### Q10 · PLUS · Un site affirme : « En 1840, un recensement a compté 10 millions de Chinois dépendants à l’opium. » Que lui répondre ?
+### Q11 · PLUS · Un site affirme : « En 1840, un recensement a compté 10 millions de Chinois dépendants à l’opium. » Que lui répondre ?
 
 - [x] Personne n’a compté les fumeurs : c’est une estimation. (C8)
 - [ ] Le vrai chiffre est 40 000. (C5) — Ce sont des caisses, pas des personnes.
@@ -171,7 +182,7 @@ Retour : On parle d’une dizaine de millions de fumeurs, dont peut-être 2 mill
 
 ## Sujet 2
 
-### Q11 · CHAINE · De Canton à Nankin : remettez les étapes dans l’ordre.
+### Q12 · CHAINE · De Canton à Nankin : remettez les étapes dans l’ordre.
 
 1. Lin Zexu arrive à Canton. (G1)
 2. Il se fait remettre plus de 20 000 caisses d’opium. (G1)
@@ -184,7 +195,7 @@ Retour : On parle d’une dizaine de millions de fumeurs, dont peut-être 2 mill
 
 Retour : Trois ans séparent la destruction de l’opium du traité, de 1839 à 1842.
 
-### Q12 · DOC · Document : le vote de Londres, avril 1840. Pour la motion contre la politique du gouvernement : 262 voix. Contre la motion : 271. Que montre-t-il ?
+### Q13 · DOC · Document : le vote de Londres, avril 1840. Pour la motion contre la politique du gouvernement : 262 voix. Contre la motion : 271. Que montre-t-il ?
 
 Figure : 2.2 duo
 
@@ -196,7 +207,7 @@ Figure : 2.2 duo
 
 Retour : Un pays n’est pas un bloc. Critiquer cette guerre n’est pas une idée d’aujourd’hui.
 
-### Q13 · CLASSER · Quelle explication de la guerre chaque argument sert-il ?
+### Q14 · CLASSER · Quelle explication de la guerre chaque argument sert-il ?
 
 A : Un « choc des civilisations »
 
@@ -211,7 +222,7 @@ B : Un conflit d’intérêts
 
 Retour : Les traités avec la Russie et l’égalité refusée affaiblissent la première explication, donc ils servent la seconde.
 
-### Q14 · ERREUR · Une étape de ce raisonnement est fausse. Laquelle ?
+### Q15 · ERREUR · Une étape de ce raisonnement est fausse. Laquelle ?
 
 1. Les Qing avaient signé des traités avec la Russie dès 1689. (G3)
 2. Ils savaient donc passer un accord avec un État européen. (G3)
@@ -224,7 +235,7 @@ Retour : Les traités avec la Russie et l’égalité refusée affaiblissent la 
 
 Retour : L’étape 4 aide à trouver : des traités imposés ne vont pas avec une guerre pour l’égalité.
 
-### Q15 · RELIER · Qui pourrait dire cela ? Les idées sont reformulées.
+### Q16 · RELIER · Qui pourrait dire cela ? Les idées sont reformulées.
 
 - Mao Haijian, historien → « Un héros et un traître, cela console, mais cela explique mal la défaite. » (G5)
 - Luo Zhitian, historien → « Les gens de 1840 ne connaissaient pas la suite. » (G5)
@@ -235,7 +246,7 @@ Retour : L’étape 4 aide à trouver : des traités imposés ne vont pas avec u
 
 Retour : Attribuer une idée n’oblige pas à la partager. Trois de ces quatre voix sont celles d’historiens chinois ou taïwanais.
 
-### Q16 · PLUS · Le Nemesis est un vapeur britannique. Pourquoi rend-il le combat inégal ?
+### Q17 · PLUS · Le Nemesis est un vapeur britannique. Pourquoi rend-il le combat inégal ?
 
 - [x] Il remonte les fleuves, loin de la mer. (G4)
 - [ ] Il attaque surtout en pleine mer. (G4) — Il remonte les fleuves, donc il entre dans le pays.
@@ -245,7 +256,7 @@ Retour : Attribuer une idée n’oblige pas à la partager. Trois de ces quatre 
 
 Retour : La vapeur donne la liberté de mouvement, même aux voiliers, qu’il tire derrière lui.
 
-### Q17 · ERREUR · Une étape de ce résumé est fausse. Laquelle ?
+### Q18 · ERREUR · Une étape de ce résumé est fausse. Laquelle ?
 
 1. En 1839, Lin Zexu fait détruire l’opium à Humen. (G1)
 2. Londres répond par la guerre. (G2)
@@ -258,7 +269,7 @@ Retour : La vapeur donne la liberté de mouvement, même aux voiliers, qu’il t
 
 Retour : L’opposition entre Lin Zexu et Qishan est le récit habituel, celui que Mao Haijian discute.
 
-### Q18 · RELIER · Reliez chaque fait à ce qu’il entraîne.
+### Q19 · RELIER · Reliez chaque fait à ce qu’il entraîne.
 
 - Le trafic d’opium rapporte → Londres le défend par les armes (G3)
 - Un vapeur remorque les voiliers sur les fleuves → la guerre peut entrer dans le pays (G4)
@@ -269,7 +280,7 @@ Retour : L’opposition entre Lin Zexu et Qishan est le récit habituel, celui q
 
 Retour : La scène de Humen porte un nom, 虎门销烟 (Hǔmén xiāoyān).
 
-### Q19 · PLUS · Mao Haijian et Luo Zhitian discutent de cette guerre. Que peut-on dire sans se tromper ?
+### Q20 · PLUS · Mao Haijian et Luo Zhitian discutent de cette guerre. Que peut-on dire sans se tromper ?
 
 - [ ] Si l’un a raison, l’autre a tort. (G5) — Ils ne répondent pas tout à fait à la même question.
 - [x] Mao critique un récit qu’il trouve trop simple. (G5)
@@ -281,7 +292,7 @@ Retour : L’un parle de l’explication, l’autre du jugement. Il n’y a pas 
 
 ## Sujet 3
 
-### Q20 · CARTE · Sur la carte sans noms, touchez les cinq ports ouverts en 1842, puis l’île cédée.
+### Q21 · CARTE · Sur la carte sans noms, touchez les cinq ports ouverts en 1842, puis l’île cédée.
 
 Fond : ports
 
@@ -297,7 +308,7 @@ Fond : ports
 
 Retour : Les cinq ports suivent la côte, du sud vers le Yangtze. Nankin donne son nom au traité, mais n’est pas dans la liste.
 
-### Q21 · CLASSER · À quel moment chaque concession est-elle obtenue ?
+### Q22 · CLASSER · À quel moment chaque concession est-elle obtenue ?
 
 A : 1842
 
@@ -319,7 +330,7 @@ D : 1860
 
 Retour : D’abord les ports, puis la justice, puis la circulation dans le pays et de grands territoires au nord.
 
-### Q22 · ERREUR · Une étape de ce raisonnement est fausse. Laquelle ?
+### Q23 · ERREUR · Une étape de ce raisonnement est fausse. Laquelle ?
 
 1. En 1842, cinq ports s’ouvrent par le traité de Nankin. (T1)
 2. En 1843-1844, des étrangers obtiennent d’être jugés par leurs consuls. (T2)
@@ -332,7 +343,7 @@ Retour : D’abord les ports, puis la justice, puis la circulation dans le pays 
 
 Retour : Le nom trompe : « la plus favorisée » veut dire que personne ne peut être moins favorisé que les autres.
 
-### Q23 · PLUS · Un cas imaginé : en 1850, à Shanghai, un marchand britannique est accusé de vol. Que se passe-t-il d’après les traités ?
+### Q24 · PLUS · Un cas imaginé : en 1850, à Shanghai, un marchand britannique est accusé de vol. Que se passe-t-il d’après les traités ?
 
 - [x] Le consul britannique le juge. (T2)
 - [ ] Un juge chinois décide, puis le consul donne son avis. (T2) — Le consul juge lui-même.
@@ -342,7 +353,7 @@ Retour : Le nom trompe : « la plus favorisée » veut dire que personne ne peut
 
 Retour : C’est le 领事裁判权 (lǐngshì cáipànquán), le droit d’être jugé par son propre consul.
 
-### Q24 · CHAINE · Remettez ces événements dans l’ordre.
+### Q25 · CHAINE · Remettez ces événements dans l’ordre.
 
 1. L’opium est détruit à Humen. (G1)
 2. Cinq ports s’ouvrent aux étrangers. (T1)
@@ -355,7 +366,7 @@ Retour : C’est le 领事裁判权 (lǐngshì cáipànquán), le droit d’êtr
 
 Retour : En vingt ans, l’opium détruit devant tous devient un produit légal. C’est un bon résumé du rapport de force.
 
-### Q25 · CLASSER · 1858-1860 : qui fait quoi ?
+### Q26 · CLASSER · 1858-1860 : qui fait quoi ?
 
 A : Les Britanniques seulement
 
@@ -371,7 +382,7 @@ C : Les deux
 
 Retour : Refuser l’incendie n’efface pas le pillage : les soldats français y avaient déjà pris part.
 
-### Q26 · PLUS · Les ruines du Yuanmingyuan ont été laissées telles quelles. Que peut-on en dire ?
+### Q27 · PLUS · Les ruines du Yuanmingyuan ont été laissées telles quelles. Que peut-on en dire ?
 
 - [x] Elles servent à se souvenir. (T6)
 - [ ] On ignore qui a mis le feu. (T6) — Lord Elgin l’a fait brûler par les troupes britanniques.
@@ -381,7 +392,7 @@ Retour : Refuser l’incendie n’efface pas le pillage : les soldats français 
 
 Retour : Un lieu de mémoire est un choix : on aurait pu reconstruire, on a gardé la trace.
 
-### Q27 · PLUS · À quoi voit-on que ces traités sont « inégaux » (不平等, bù píngděng) ?
+### Q28 · PLUS · À quoi voit-on que ces traités sont « inégaux » (不平等, bù píngděng) ?
 
 - [x] Une seule partie décide. (T7)
 - [ ] La Chine reçoit les mêmes droits en Europe. (T7) — Les concessions ne vont que dans un sens.
@@ -392,7 +403,7 @@ Retour : Un lieu de mémoire est un choix : on aurait pu reconstruire, on a gard
 
 Retour : Le premier point est la définition. Les trois autres sont ses effets : sur la justice, le commerce, le territoire.
 
-### Q28 · CARTE · Sur la carte sans noms, placez ces territoires perdus par les Qing.
+### Q29 · CARTE · Sur la carte sans noms, placez ces territoires perdus par les Qing.
 
 Fond : empire
 
@@ -407,7 +418,7 @@ Retour : Les Britanniques prennent un petit point sur la côte, utile au commerc
 
 ## Sujet 4
 
-### Q29 · CLASSER · Après 1840, les départs augmentent. D’où vient chaque cause ?
+### Q30 · CLASSER · Après 1840, les départs augmentent. D’où vient chaque cause ?
 
 A : De Chine
 
@@ -425,7 +436,7 @@ C : Ce n’est pas une cause
 
 Retour : Il faut les deux côtés : des raisons de partir, et quelqu’un qui cherche des travailleurs.
 
-### Q30 · RELIER · Reliez chaque lieu à ce qui s’y passe.
+### Q31 · RELIER · Reliez chaque lieu à ce qui s’y passe.
 
 - L’Asie du Sud-Est → des Chinois du Sud s’y installent depuis des siècles (D1)
 - Cuba → des hommes trompés ou forcés y ont des contrats de huit ans (D3)
@@ -436,7 +447,7 @@ Retour : Il faut les deux côtés : des raisons de partir, et quelqu’un qui ch
 
 Retour : « Émigrer » recouvre des réalités très différentes : s’installer, être forcé, travailler, envoyer de l’argent.
 
-### Q31 · ERREUR · Une étape de ce récit est fausse. Laquelle ?
+### Q32 · ERREUR · Une étape de ce récit est fausse. Laquelle ?
 
 1. À partir de 1847, des travailleurs chinois partent pour Cuba. (D3)
 2. Ils signent des contrats de huit ans, trompés ou forcés. (D3)
@@ -449,7 +460,7 @@ Retour : « Émigrer » recouvre des réalités très différentes : s’install
 
 Retour : Le trafic s’arrête en 1874, l’année même de l’enquête.
 
-### Q32 · PLUS · Pourquoi les témoignages de 1874 sont-ils précieux pour un historien ?
+### Q33 · PLUS · Pourquoi les témoignages de 1874 sont-ils précieux pour un historien ?
 
 - [x] Les travailleurs y parlent eux-mêmes. (D4)
 - [ ] Ils ont été écrits par les planteurs. (D4) — Ce sont ceux des travailleurs.
@@ -460,7 +471,7 @@ Retour : Le trafic s’arrête en 1874, l’année même de l’enquête.
 
 Retour : Devant une source, trois questions : qui parle, quand, et à qui ? Ici, des témoins directs parlent à des envoyés de leur État.
 
-### Q33 · CHAINE · Des départs jusqu’à la révolution : remettez dans l’ordre.
+### Q34 · CHAINE · Des départs jusqu’à la révolution : remettez dans l’ordre.
 
 1. Guerres et manque de terres poussent des gens du Sud à partir. (D2)
 2. Des Chinois construisent une grande partie du chemin de fer en Californie. (D5)
@@ -471,7 +482,7 @@ Retour : Devant une source, trois questions : qui parle, quand, et à qui ? Ici,
 
 Retour : Ceux qui sont partis pèsent encore sur leur pays : leur argent compte en 1911.
 
-### Q34 · PLUS · Que peut-on dire de la loi américaine de 1882 ?
+### Q35 · PLUS · Que peut-on dire de la loi américaine de 1882 ?
 
 - [ ] Elle ferme l’entrée aux étrangers, d’où qu’ils viennent. (D5) — Elle ne vise que les Chinois.
 - [x] Elle nomme les Chinois. (D5)
@@ -482,7 +493,7 @@ Retour : Ceux qui sont partis pèsent encore sur leur pays : leur argent compte 
 
 Retour : Une loi qui vise un peuple par son nom, c’est une discrimination écrite dans le droit.
 
-### Q35 · PLUS · « Les Chinois n’ont commencé à émigrer qu’après 1840, chassés par la guerre. » Que faut-il corriger ?
+### Q36 · PLUS · « Les Chinois n’ont commencé à émigrer qu’après 1840, chassés par la guerre. » Que faut-il corriger ?
 
 - [x] Des gens du Sud partaient déjà depuis des siècles. (D1)
 - [ ] Les départs diminuent en réalité après 1840. (D2) — Ils changent d’échelle, vers le haut.
@@ -493,7 +504,7 @@ Retour : Une loi qui vise un peuple par son nom, c’est une discrimination écr
 
 Retour : La phrase contient deux erreurs : la date du début et la cause unique.
 
-### Q36 · PLUS · Un cas imaginé : un village du Guangdong en 1890, avec beaucoup d’émigrés. Qu’est-ce qui est vraisemblable ?
+### Q37 · PLUS · Un cas imaginé : un village du Guangdong en 1890, avec beaucoup d’émigrés. Qu’est-ce qui est vraisemblable ?
 
 - [x] Des familles y vivent de l’argent envoyé. (D6)
 - [ ] On y recrute encore des hommes sous contrat pour Cuba. (D4) — Ce trafic s’est arrêté en 1874.
@@ -505,7 +516,7 @@ Retour : Regarder un village aide à comprendre un phénomène mondial : qui par
 
 ## Synthèse (10 min)
 
-### Q37 · DATE · Sur une frise vide de 1720 à 1900, placez ces événements.
+### Q38 · DATE · Sur une frise vide de 1720 à 1900, placez ces événements.
 
 - Les navires européens sont limités à Canton → 1757 ± 8 (C1)
 - Qianlong refuse les demandes de Macartney → 1793 ± 6 (C2)
@@ -515,7 +526,7 @@ Retour : Regarder un village aide à comprendre un phénomène mondial : qui par
 
 Retour : L’important est de tomber dans la bonne période. La marge est plus large pour les dates anciennes.
 
-### Q38 · RELIER · Au bout de vingt ans, qui a obtenu quoi, ou perdu quoi ?
+### Q39 · RELIER · Au bout de vingt ans, qui a obtenu quoi, ou perdu quoi ?
 
 - Les Britanniques → Hong Kong, puis Kowloon (T1, T5)
 - La Russie → de vastes terres au nord-est (T5)
@@ -526,7 +537,7 @@ Retour : L’important est de tomber dans la bonne période. La marge est plus l
 
 Retour : Les Britanniques ont eux aussi leurs consuls juges, mais ce sont les seuls ici à recevoir Hong Kong. Shanghai s’ouvre, mais n’est pas cédée par ces traités.
 
-### Q39 · PLUS · Pourquoi cette période compte-t-elle encore en Chine ?
+### Q40 · PLUS · Pourquoi cette période compte-t-elle encore en Chine ?
 
 - [x] La scène de Humen est connue de chaque écolier. (G1)
 - [ ] Les historiens chinois s’accordent sur les raisons de la défaite. (G5) — Mao Haijian et Luo Zhitian en discutent.
@@ -536,7 +547,7 @@ Retour : Les Britanniques ont eux aussi leurs consuls juges, mais ce sont les se
 
 Retour : La partie 5 du module reprend cette mémoire, celle du « siècle d’humiliation ».
 
-### Q40 · ANNEE · C’était quand ? D’abord le siècle, puis la décennie, puis l’année si vous la savez.
+### Q41 · ANNEE · C’était quand ? D’abord le siècle, puis la décennie, puis l’année si vous la savez.
 
 - Canton devient le seul port ouvert aux navires européens. → 1757 (C1) — Repère : 85 ans avant le traité de Nankin.
 - Qianlong refuse les demandes de Macartney. → 1793 (C2) — Repère : 36 ans après 1757, et rien n’a changé pour les Européens.
@@ -549,9 +560,10 @@ Retour : La partie 5 du module reprend cette mémoire, celle du « siècle d’h
 
 Retour : Le siècle et la décennie suffisent : vous avez une idée juste de l’époque. L’année exacte est un plus.
 
-### Q41 · RELIER · Que nous apprend chaque chiffre ?
+### Q42 · RELIER · Que nous apprend chaque chiffre ?
 
 - 5 ports ouverts en 1842 → le commerce européen n’est plus limité à Canton (T1)
+- Jusqu’à 120 millions de taels contre le Lotus blanc → l’État est affaibli avant même la guerre de l’opium (C9)
 - 9 voix d’écart à Londres → cette guerre est très contestée dans le pays qui la mène (G2)
 - 10 fois plus de caisses en cinquante ans → l’interdiction de l’opium n’arrête pas le trafic (C4, C5)
 - 8 ans de contrat à Cuba → les travailleurs sont tenus pour longtemps, après avoir été trompés ou forcés (D3)
@@ -561,7 +573,7 @@ Retour : Le siècle et la décennie suffisent : vous avez une idée juste de l�
 
 Retour : Un chiffre se retient mieux avec l’idée qu’il montre.
 
-### Q42 · RELIER · Qui a fait quoi ?
+### Q43 · RELIER · Qui a fait quoi ?
 
 - Lin Zexu → fait détruire l’opium en public (G1)
 - Qianlong → refuse d’ouvrir d’autres ports (C2)
@@ -575,7 +587,7 @@ Retour : Cinq noms suffisent pour raconter la période. L’enquête à Cuba est
 
 ## Exercice final (8 min)
 
-### Q43 · MENTALE · La carte mentale
+### Q44 · MENTALE · La carte mentale
 
 Centre : Guerre de l’opium | 1839-1842
 
@@ -600,9 +612,9 @@ D : Plus tard | 1843-1860
 
 Retour : Derrière le déclencheur, il y a un trafic qui rapporte.
 
-### Q44 · TROUS · La fiche de la leçon : complétez-la, puis gardez-la.
+### Q45 · TROUS · La fiche de la leçon : complétez-la, puis gardez-la.
 
-1. Le commerce. L’Europe achète du {thé:C3} à la Chine, mais lui vend trop peu. Ses navires n’ont droit qu’à un port, {Canton:C1}. Elle paie donc en {argent métal:C3}. La Compagnie britannique trouve une solution : l’{opium:C4} du {Bengale:C4}, qui entre en fraude.
+1. Le commerce. Vers 1800, une révolte a déjà coûté une fortune aux {caisses:C9} de l’État. L’Europe achète du {thé:C3} à la Chine, mais lui vend trop peu. Ses navires n’ont droit qu’à un port, {Canton:C1}. Elle paie donc en {argent métal:C3}. La Compagnie britannique trouve une solution : l’{opium:C4} du {Bengale:C4}, qui entre en fraude.
 2. La guerre. En {1839:G1}, {Lin Zexu:G1} fait détruire l’opium à Humen. Londres choisit la guerre, d’abord pour des {intérêts:G3}. Au Parlement, la motion contre cette politique est repoussée de {neuf:G2} voix.
 3. Les traités. En {1842:T1}, le traité de Nankin ouvre {cinq:T1} ports et cède {Hong Kong:T1}. Ensuite, des étrangers sont jugés par leurs {consuls:T2}, et chaque avantage s’{étend:T3} aux autres pays. En {1860:T6}, le Yuanmingyuan est pillé, puis brûlé. Une seule partie {décide:T7} : voilà pourquoi on parle de traités inégaux.
 4. Les départs. Après 1840, ils changent d’échelle : la Chine manque de {terres:D2}, et l’Amérique cherche des {bras:D2}. À {Cuba:D3}, des hommes trompés ou forcés signent pour {huit:D3} ans, jusqu’à l’enquête de {1874:D4}. L’argent des émigrés fait vivre des {villages:D6}.
