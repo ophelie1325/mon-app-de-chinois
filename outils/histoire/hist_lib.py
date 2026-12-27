@@ -21,6 +21,7 @@ ENC = {'Un débat chinois.': 'debat', 'Comment le raconter ?': 'debat', 'Des Chi
        'Honte ou bonne affaire ?': 'debat', 'Un grand débat politique.': 'debat', '« Révolution » ?': 'debat', 'Qui raconte ?': 'debat', 'Une question d’aujourd’hui.': 'debat',
        'Une dynastie « faible » ?': 'debat', 'Attention aux raccourcis.': 'retenir', 'Une leçon plus utile.': 'retenir',
        'Pourquoi Pékin ?': 'retenir', 'Mais attention au mot « système ».': 'juste', 'Les lettrés, « neuvièmes » ?': 'debat', '« Paix mongole » ?': 'juste', 'Le Tibet.': 'debat',
+       'Une expression à la mode.': 'juste', 'Que faire des voisins ?': 'debat', 'Le mot.': 'juste', 'Paisible ?': 'debat', 'Deux regards.': 'debat', 'Le climat n’a pas renversé les Ming tout seul.': 'retenir',
        'La règle.': 'regle', 'La pratique.': 'prat', 'Ce qu’on ne sait pas.': 'sait'}
 
 def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
@@ -157,7 +158,7 @@ class Module:
             for h, (py, *_) in list(s.lex.items()):
                 o = pinyin(h.replace('，', ''), style=Style.TONE, heteronym=True); q = n(py)
                 # sandhi de 不 et de 一, notés dans le texte ; 家 et 子 au ton plein ou neutre
-                sand = {'不': ['bú'], '一': ['yí', 'yì'], '头': ['tou'], '了': ['le'], '子': ['zǐ']}
+                sand = {'不': ['bú'], '一': ['yí', 'yì'], '头': ['tou'], '了': ['le'], '子': ['zǐ'], '系': ['xi']}   # 关系 : ton neutre courant
                 o = [x + [y for y in sand.get(c, []) if y not in x] for c, x in zip(h.replace('，', ''), o)]
                 g = lambda i, r: r == '' if i == len(o) else any(r.startswith(x) and g(i+1, r[len(x):]) for x in o[i])
                 if not g(0, q): ko(f'pinyin à vérifier : {h} — {py}')

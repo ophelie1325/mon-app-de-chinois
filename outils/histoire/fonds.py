@@ -6,6 +6,7 @@ _l = lambda n: json.load(open(os.path.join(RACINE, 'outils/histoire/cartes', n),
 PL, AS = _l('plaine.json'), _l('qing.json')['A']
 EM = _l('empires.json'); PL['pts'].update(EM['pP'])
 DY = _l('dynasties.json'); DA, DO = DY['dA'], DY['dO']; PL['pts'] = {**DY['dP'], **PL['pts']}; EM.update({k: DY[k] for k in ('tang', 'song', 'yuan')})
+MG = _l('ming.json'); PL['pts'].update({k: v for k, v in MG['pP'].items() if k not in PL['pts']})   # Ming : océan, Pacifique, canal, Muraille
 NE = 'Relief, côtes et fleuves : Natural Earth.'
 FLEUVES = [['e', 166, 58, 'Fleuve Jaune'], ['e', 236, 226, 'Yangtze']]
 def lieu(cle, nom, dx, dy, a='start', hz=None, txt=None, genre=None):
@@ -20,6 +21,10 @@ def asie(t, villes, n='', noms=()):
 def ouest(t, villes, n='', noms=()):
     O = EM['ouest']
     return {'type': 'carte', 't': t, 'img': 'img/histoire/ouest.webp', 'vb': O['vb'], 'cote': O['land'], 'eau': O['riv'], 'noms': [list(x) for x in noms], 'villes': villes, 'aide': 'Les lieux entourés se touchent.', 'n': (n + ' ' + NE).strip()}
+def fond_ming(cle, t, villes, n='', noms=()):
+    """« ocean » : de l’Afrique à la Chine. « argent » : le Pacifique. Avec leur route, schématique."""
+    O = MG[cle]
+    return {'type': 'carte', 't': t, 'img': 'img/histoire/' + {'ocean': 'zheng-he.webp', 'argent': 'route-argent.webp'}[cle], 'vb': O['vb'], 'cote': O['land'], 'eau': O['riv'], 'route': O['route'], 'noms': [list(x) for x in noms], 'villes': villes, 'aide': 'Les lieux entourés se touchent.', 'n': (n + ' ' + NE).strip()}
 def glisse(fond, cle, leg, ans=None, **plus):
     """Change un fond en carte qui glisse, avec les contours de empires.json (Cliopatria)."""
     f = dict(fond, type='glisse', ans=ans or list(EM[cle]), tr=list(EM[cle].values()), leg=leg, **plus)
