@@ -1,0 +1,66 @@
+{
+ "titre": "Quatorze ans de guerre, puis la guerre civile",
+ "sous": "Une autre Seconde Guerre mondiale",
+ "parties": [
+  {
+   "t": "La guerre contre le Japon",
+   "min": 6,
+   "ecrans": [
+    [
+     "1.1",
+     "Une guerre qui commence en 1931"
+    ],
+    [
+     "1.2",
+     "Shanghai, Nankin, 1937"
+    ],
+    [
+     "1.3",
+     "Tenir derrière les montagnes"
+    ],
+    [
+     "1.4",
+     "La guerre des gens ordinaires"
+    ],
+    [
+     "1.5",
+     "1945 : gagner, et après ?"
+    ]
+   ]
+  },
+  {
+   "t": "La guerre civile",
+   "min": 2,
+   "ecrans": [
+    [
+     "2.1",
+     "Pourquoi les communistes gagnent (1945-1949)"
+    ],
+    [
+     "2.2",
+     "1949 : deux rives"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 1,
+   "ecrans": [
+    [
+     "3.1",
+     "Des mots de guerre et de pouvoir"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "4.1",
+     "La guerre n’est pas si loin"
+    ]
+   ]
+  }
+ ]
+}
