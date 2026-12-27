@@ -50,7 +50,13 @@ LEX = {
 '洪秀全': ('Hóng Xiùquán', 'Hong Xiuquan, chef des Taiping.', 'n'),
 '太平天国': ('Tàipíng Tiānguó', 'Le « Royaume céleste de la Grande Paix ».', 'n'),
 '曾国藩': ('Zēng Guófān', 'Zeng Guofan, lettré et chef d’armée contre les Taiping.', 'n'),
-'丁戊奇荒': ('Dīng-Wù qíhuāng', 'La grande famine de 1876-1879.', 'n'),
+'丁戊奇荒': ('Dīng-Wù qíhuāng', 'La grande famine de 1876-1879. Dans l’ancien calendrier, chaque année porte un nom de deux caractères : 1877 est une année ding, 1878 une année wu. Ce sont les deux pires.', 'n'),
+'客家': ('Kèjiā', 'Les Hakkas, « familles invitées » : des Han venus du Nord par vagues, au fil des siècles, et installés dans le Sud. Ils ont leur propre langue.', 'n'),
+'两': ('liǎng', 'Le tael : un poids d’argent métal, environ 37 grammes. Il sert à compter les impôts et les indemnités. C’est aussi le 两 qui veut dire « deux ».', 'n'),
+'教民': ('jiàomín', 'Les convertis : à l’époque, le nom des Chinois devenus chrétiens.', 'n'),
+'使馆': ('shǐguǎn', 'Ici, les légations : les représentations des pays étrangers à Pékin, réunies dans un même quartier. Aujourd’hui, le mot veut dire « ambassade ».', 'n'),
+'太后': ('tàihòu', 'Impératrice douairière : le titre de la mère de l’empereur, ou de la veuve de l’empereur précédent. Cixi est la mère de l’empereur Tongzhi, puis elle choisit son neveu Guangxu pour lui succéder.', 'n'),
+'辛丑条约': ('Xīnchǒu tiáoyuē', 'Un protocole est un accord signé entre États. Celui-ci est signé le 7 septembre 1901 avec onze pays. 辛丑 est le nom de l’année 1901 dans l’ancien calendrier.', 'n'),
 '洋务运动': ('Yángwù yùndòng', 'Le « mouvement des affaires occidentales », lancé en 1861.', 'n'),
 '中学为体，西学为用': ('Zhōngxué wéi tǐ, Xīxué wéi yòng', '« Le savoir chinois comme base, le savoir occidental comme outil ».', 'n'),
 '旅顺': ('Lǚshùn', 'Port-Arthur, port du Nord-Est.', 'n'),
@@ -80,6 +86,8 @@ LEX = {
 '民族复兴': ('mínzú fùxīng', 'Le « renouveau national ».', 'n'),
 # villes des cartes
 '北京': ('Běijīng', 'Pékin.', 'n'), '拉萨': ('Lāsà', 'Lhassa.', 'n'), '台湾': ('Táiwān', 'Taïwan.', 'n'), '香港': ('Xiānggǎng', 'Hong Kong.', 'n'),
+'广西': ('Guǎngxī', 'Le Guangxi, dans le Sud.', 'n'), '南京': ('Nánjīng', 'Nankin.', 'n'), '山西': ('Shānxī', 'Le Shanxi, « à l’ouest des monts ».', 'n'), '山东': ('Shāndōng', 'Le Shandong, « à l’est des monts ».', 'n'), '四川': ('Sìchuān', 'Le Sichuan.', 'n'),
+'汉城': ('Hànchéng', 'Séoul, sous son ancien nom chinois. Aujourd’hui, on dit 首尔 (Shǒu’ěr).', 'n'), '威海卫': ('Wēihǎiwèi', 'Weihaiwei, base de la flotte du Nord. Aujourd’hui, la ville s’appelle Weihai.', 'n'),
 }
 M = Module('qing', 'module-10-qing.md', LEX, montre='4')
 G = json.load(open(os.path.join(RACINE, 'outils/histoire/cartes/qing.json'), encoding='utf-8'))
@@ -100,6 +108,12 @@ M.poser('3.5', 1, photo('Un lieu d’examen, à Canton', oeuvre('cellules', 'Pho
 M.poser('4.1', 0, photo('Deux langues sur la même enseigne', oeuvre('enseigne', 'Panneau bleu à cadre rouge : à gauche trois caractères chinois, à droite des lettres mandchoues, écrites de haut en bas.', 'Une porte de la Cité interdite : le chinois à gauche, le mandchou à droite.', commons('', True), WM + 'Publicdomainpictures-plaque-19570.jpg')))
 M.poser('4.2', 2, photo('Le « pays » des Taiping', oeuvre('monnaie-taiping', 'Les deux faces d’une pièce ronde à trou carré, avec deux caractères sur chaque face.', 'Une pièce des Taiping. À gauche, en bas, le caractère s’écrit avec le roi au centre.', commons('Gohyuloong'), WM + 'Tian_Guo_Tong_Bao.jpg', BYSA)))
 M.poser('1.2', 1, photo('Le front rasé et la natte', oeuvre('barbier-natte', 'Photo ancienne : dans la rue, un barbier rase la tête d’un homme assis, qui porte une longue natte.', 'Un barbier dans une rue de Hankou, dans le Hubei, en 1874 : la coiffure imposée en 1645 est toujours là.', 'Photo Adolf Boyarsky, Wikimedia Commons (recadrée)', WM + 'Barber_on_the_Street_Shaving_Male_Customer._Hankou,_Hubei_Province,_China,_1874_WDL1944.png', DP)))
+M.poser('3.1', 0, {'type': 'carte', 't': 'Où cela se passe-t-il ?', 'img': 'img/histoire/qing-etendue.webp', 'vb': '142 100 192 160', 'z': 0.6, 'cote': G['A']['land'], 'eau': G['A']['riv'], 'aide': 'Les lieux entourés se touchent.',
+  'noms': [['l', 296, 122, 'Corée'], ['e', 220, 186, 'Yangtze']],
+  'villes': [[203, 241.3, 'Guangxi', 0, 9, 'middle', '广西', 'Les Taiping partent d’ici, en 1851.'], [257.9, 179.4, 'Nankin', 0, 8, 'middle', '南京', 'La capitale des Taiping, de 1853 à 1864.'], [218.1, 145.5, 'Shanxi', 0, 9, 'middle', '山西', 'La province la plus touchée par la grande famine de 1876-1879.'],
+             [251.2, 150.5, 'Shandong', 0, 9, 'middle', '山东', 'Les Boxers y apparaissent à la fin du XIXᵉ siècle.'], [238, 126.8, 'Pékin', -6, 1, 'end', '北京', 'Le quartier des légations y est assiégé en 1900, puis la ville est prise par huit armées.'], [172, 194.2, 'Sichuan', 0, 9, 'middle', '四川', 'La province se révolte en 1911 pour ses chemins de fer.'],
+             [295.7, 133.5, 'Séoul', 5, 2, 'start', '汉城', 'L’armée japonaise occupe le palais royal en juillet 1894.'], [264.1, 130.7, 'Port-Arthur', 0, -5, 'middle', '旅顺', 'Les soldats japonais y massacrent les habitants en novembre 1894.'], [270.3, 139, 'Weihaiwei', 2, 9, 'middle', '威海卫', 'La flotte du Nord y disparaît en février 1895.']],
+  'n': 'Pour les provinces, le point est placé au milieu. ' + NE})
 M.poser('3.1', 2, photo('La reprise de Nankin, vue par les vainqueurs', oeuvre('reprise-nankin', 'Peinture : une armée entoure une grande ville fermée par une longue muraille ; des drapeaux partout.', 'Les armées des Qing reprennent la ville. Peinture de Wu Youru, 1886.', commons('', True), WM + 'Regaining_Jinling.jpg', DP)))
 M.poser('3.2', 2, photo('Une gravure de 1878', oeuvre('famine-1878', 'Gravure : devant une porte, un petit enfant est tiré entre deux adultes. Une famille en habits rapiécés, un homme bien habillé qui regarde.', 'Des familles affamées vendent leurs enfants. Un dessinateur chinois a fait cette image, publiée par un comité de secours.', commons(''), WM + 'Famine_Victims_Selling_Their_Children_from_The_Famine_in_China,_Illustrations_by_a_Native_Artist_(1878).jpg', DP)))
 M.poser('1.1', 3, {'type': 'foule', 't': 'Combien sont-ils ?', 'l': [['Huit Bannières, vers 1648', '1,3 à 2,4 millions', 2, 0], ['La Chine des Ming', 'plus de 100 millions', 100, 0]], 'n': 'Un carré représente environ 1 million de personnes.'})
@@ -139,4 +153,4 @@ for P in M.parties:
 FIL = {'1.1': '旗', '1.2': '征', '1.3': '统', '1.4': '山', '1.5': '书', '2.1': '茶', '2.2': '烟', '2.3': '约', '2.4': '海', '3.1': '乱', '3.2': '荒', '3.3': '船', '3.4': '拳', '3.5': '变', '4.1': '洋', '4.2': '字', '5.1': '忆'}
 for P in M.parties:
     for e in P['ecrans']: e['fil'] = FIL[e['id']]
-M.emettre(figs_mots=('北京', '拉萨', '台湾', '香港'))
+M.emettre(figs_mots=('北京', '拉萨', '台湾', '香港', '广西', '南京', '山西', '山东', '四川', '汉城', '威海卫'))

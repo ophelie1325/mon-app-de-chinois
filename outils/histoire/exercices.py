@@ -32,13 +32,19 @@ FONDS = {
    'Taïwan': (279.7, 234.3, 0, 10, 'middle'), 'Canton': (231.5, 244.1, 4, 1, 'start'), 'Pékin': (238, 126.8, 0, -5, 'middle')}},
  'guerre1894': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [204, 104, 130, 144], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
    'Séoul': (295.7, 133.5, 0, -5, 'middle'), 'Port-Arthur': (264.1, 130.7, 0, -4, 'middle'), 'Weihaiwei': (270.3, 139, 0, 8, 'middle'), 'Taïwan': (279.7, 234.3, -5, 2, 'end'), 'Shanghai': (274.1, 182.7, 4, 1, 'start'), 'Pékin': (238, 126.8, 0, -5, 'middle')}},
+ 'module': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [0, 0, 358, 290], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
+   'Djoungarie et Tarim': (73.2, 107.8, 0, 31, 'middle', 16), 'Terres à l’est de l’Oussouri': (321, 67, 30, 31, 'end', 14), 'Nankin': (257.9, 179.4, 9, 4, 'start'), 'Canton': (231.5, 244.1, 4, 18, 'middle'),
+   'Taïwan': (279.7, 234.3, 10, 4, 'start'), 'Sichuan': (172, 194.2, 0, 27, 'middle', 13), 'Mongolie du Nord': (172, 77.5, 0, -18, 'middle', 14), 'Shandong': (251.2, 150.5, 15, 4, 'start', 10), 'Guangxi': (203, 241.3, -13, 2, 'end', 10)}},
 }
 PT = r'\(([A-Z]\d(?:, [A-Z]\d)*)\)'
 typo = lambda t: insec(nbsp(t.strip()))
 def lire(cle):
     KO = []; t = open(os.path.join(DOS, cle + '.md'), encoding='utf-8').read(); ident, np = cle.rsplit('-', 1)
     js = open(os.path.join(RACINE, 'histoire', ident + '.js'), encoding='utf-8').read()
-    M = json.loads(re.search(r'\]=(\{.*\});?\s*$', js, re.S)[1]); part = M['parties'][int(np) - 1]; ecr = {e['id']: e for e in part['ecrans']}
+    M = json.loads(re.search(r'\]=(\{.*\});?\s*$', js, re.S)[1])
+    # <id>-0 : la synthèse du module entier. « Modèle : court » : une petite partie, sans repères ni exercice final.
+    synt = np == '0'; court = bool(re.search(r'^Modèle : court$', t, re.M))
+    part = {'t': 'Tout le module', 'ecrans': [e for p in M['parties'] for e in p['ecrans']]} if synt else M['parties'][int(np) - 1]; ecr = {e['id']: e for e in part['ecrans']}
     # --- sujets et points
     haut, suite = t.split('\n## Sujet 1\n', 1); suite = '\n## Sujet 1\n' + suite
     S, P = [], {}
@@ -168,12 +174,15 @@ def lire(cle):
             if p < 15: e(f'trop facile au hasard : une chance sur {p}')
             hasard.append((round(p), num, f))
     gr = [s['n'] for s in S]
-    for g in gr + ['syn', 'fin']:
+    if court:
+        if any(q['g'] in ('syn', 'fin') for q in Q) or not 6 <= len(Q) <= 8: KO.append('format court : 6 à 8 questions, sans synthèse ni exercice final')
+    for g in gr + ([] if court else ['syn', 'fin']):
         if not any(q['g'] == g for q in Q): KO.append('section sans question : ' + g)
-    for g in ('MENTALE', 'TROUS'):
+    for g in () if court else ('MENTALE', 'TROUS'):
         if sum(q['f'] == g and q['g'] == 'fin' for q in Q) != 1: KO.append('exercice final : une question ' + g + ' exigée')
     for p in P:
-        if len(app[p]) < 3 or len(set(app[p].values())) < 2: KO.append(f'point {p} : 3 questions et 2 formes au moins — {dict(app[p])}')
+        mn = 2 if court or synt else 3
+        if len(app[p]) < mn or len(set(app[p].values())) < 2: KO.append(f'point {p} : {mn} questions et 2 formes au moins — {dict(app[p])}')
     if re.search(r"'|\"|…\.|  \S", t): KO.append('apostrophe droite, guillemet droit ou espace double : ' + re.search(r".{0,20}('|\"|…\.|  \S)", t)[0])
     # --- pinyin
     for hz, py in re.findall(r'([\u4e00-\u9fff]+)(?:,| \() ?([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü’A-ZĀÁǍÀĒÉĚÈ ]+)\)', t):

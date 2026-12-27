@@ -1,16 +1,18 @@
 # Les Qing, partie 3 : Révoltes, famine, réformes — exercices
 
-Texte de référence : `textes/module-10-qing.md`, écrans 3.1 à 3.5. Circuit complet (élève, professeur, relecteur) fait le 27 décembre 2026. À valider par Ophélie. Format : `outils/LISEZMOI.md`, « Exercices d’histoire ».
+Texte de référence : `textes/module-10-qing.md`, écrans 3.1 à 3.5. Circuit complet (élève, professeur, relecteur) fait le 27 décembre 2026. Questions sur les causes ajoutées au cours le 27 décembre 2026 au soir. Format : `outils/LISEZMOI.md`, « Exercices d’histoire ».
 
 ## Ce qu’il faut avoir compris
 
-### Sujet 1 — Les Taiping (écran 3.1, 10 min)
+### Sujet 1 — Les Taiping (écran 3.1, 12 min)
 - P1 [mécanisme] Au Guangxi, les bonnes terres manquent ; des Hakkas, arrivés plus tard, et des habitants plus anciens se les disputent. C’est là que Hong Xiuquan prêche.
 - P2 [fait] Hong Xiuquan, recalé plusieurs fois aux examens, se dit frère cadet de Jésus. Il proclame le Royaume céleste en 1851 et prend Nankin en 1853, sa capitale pour onze ans.
 - P3 [mécanisme] Le programme promet le partage des terres ; il n’est pas appliqué. Les chefs ont de nombreuses épouses et des paysans se soulèvent contre l’impôt taiping.
 - P4 [mécanisme] Des armées levées par des lettrés des provinces, dont Zeng Guofan, l’emportent avec l’aide de forces étrangères. Les deux camps massacrent et affament des civils.
 - P5 [limite] « 20 à 30 millions » de morts : une estimation d’étrangers, sans vraie base. Des démographes chinois, avec les registres, arrivent à 70 millions ou plus, surtout par la faim et la maladie.
 - P6 [débat] Paysans révolutionnaires pour les uns, pouvoir religieux destructeur pour d’autres historiens chinois.
+- P7 [mécanisme] Les étrangers aident les Qing pour protéger les avantages obtenus par les traités.
+- P8 [mécanisme] Après la guerre, les provinces pèsent plus lourd face à la cour.
 
 ### Sujet 2 — La grande faim du Nord (écran 3.2, 10 min)
 - F1 [fait] De 1876 à 1879, la pluie manque dans cinq provinces du Nord. Le Shanxi est le plus atteint.
@@ -20,13 +22,14 @@ Texte de référence : `textes/module-10-qing.md`, écrans 3.1 à 3.5. Circuit c
 - F5 [fait] Des marchands et des notables de Shanghai, Suzhou et Hangzhou collectent plus d’un million de taels pour des inconnus, avec la presse et des gravures.
 - F6 [mécanisme] Le climat provoque la mauvaise récolte ; les institutions, les transports et les réserves décident du nombre des morts.
 
-### Sujet 3 — Se renforcer, puis perdre contre le Japon (écran 3.3, 11 min)
+### Sujet 3 — Se renforcer, puis perdre contre le Japon (écran 3.3, 13 min)
 - J1 [fait] À partir de 1861, de hauts fonctionnaires créent arsenaux, chantiers navals, écoles de langues, télégraphe et flotte moderne.
 - J2 [mécanisme] Leur idée : le savoir chinois comme base, le savoir occidental comme outil.
 - J3 [fait] En juillet 1894, le Japon occupe le palais royal de Séoul. À Port-Arthur, ses soldats massacrent les habitants. La flotte du Nord disparaît à Weihaiwei en février 1895.
 - J4 [fait] Shimonoseki, 1895 : Taïwan et les Pescadores cédées, 200 millions de taels, usines japonaises en Chine. À Taïwan, la population résiste.
 - J5 [débat] Une modernisation « seulement technique » ? Les historiens ajoutent le manque d’argent, des armées mal coordonnées et la préparation du Japon.
 - J6 [mécanisme] L’indemnité chinoise aide à payer l’industrie et l’armée japonaises.
+- J7 [mécanisme] La Corée est depuis longtemps liée à la Chine et le Japon veut y prendre l’avantage. Au printemps 1894, une révolte paysanne y éclate ; les deux pays envoient des troupes.
 
 ### Sujet 4 — Les Boxers et les huit armées (écran 3.4, 12 min)
 - X1 [mécanisme] Au Shandong, missionnaires protégés par un traité, prise de la baie de Jiaozhou par l’Allemagne, inondations puis sécheresse : des villageois formés aux arts martiaux s’organisent.
@@ -36,13 +39,14 @@ Texte de référence : `textes/module-10-qing.md`, écrans 3.1 à 3.5. Circuit c
 - X5 [fait] Protocole de 1901 : 450 millions de taels sur 39 ans, environ 982 millions avec les intérêts, et des garnisons étrangères entre Pékin et la mer.
 - X6 [débat] Patriotes ou foule xénophobe ? En 2006, l’article de Yuan Weishi fait suspendre plusieurs semaines le supplément qui l’a publié.
 
-### Sujet 5 — Réformer (écran 3.5, 12 min)
+### Sujet 5 — Réformer (écran 3.5, 14 min)
 - R1 [fait] Été 1898 : l’empereur Guangxu publie des dizaines d’édits. Cixi reprend le pouvoir le 21 septembre ; six réformateurs sont exécutés.
 - R2 [mécanisme] À partir de 1901, la même Cixi lance des réformes plus profondes : ministères, police, codes de lois, armée nouvelle, écoles.
 - R3 [mécanisme] En 1905, les examens impériaux, vieux de 1 300 ans, sont abolis. Des lettrés perdent leur avenir ; des jeunes partent étudier au Japon.
 - R4 [fait] En 1909, des assemblées sont élues dans les provinces par très peu d’électeurs. Elles demandent un vrai parlement.
-- R5 [mécanisme] En mai 1911, un gouvernement dominé par des princes mandchous nationalise des lignes de chemin de fer financées par des épargnants du Sichuan. La province se révolte.
+- R5 [mécanisme] En mai 1911, un gouvernement dominé par des princes mandchous nationalise des lignes de chemin de fer financées par des épargnants du Sichuan. On ne leur rend pas tout leur argent, et des banques étrangères prêtent à l’État. La province se révolte.
 - R6 [mécanisme] Le paradoxe : les réformes forment les officiers, les élus et les étudiants qui renversent la dynastie.
+- R7 [mécanisme] En 1898, Cixi et une partie de la cour craignent de perdre la main. Après la défaite de 1900, la dynastie joue sa survie : Cixi réforme à son tour.
 
 ## Sujet 1
 
@@ -92,9 +96,30 @@ Retour : Un programme dit ce qu’un pouvoir veut montrer. Pour le juger, on reg
 - [ ] Des chrétiens d’Europe, venus aider Hong Xiuquan. (P4) — Des forces étrangères aident au contraire à le vaincre.
 - [x] Zeng Guofan. (P4)
 
-Retour : Les Taiping se réclament de Jésus, et pourtant des forces étrangères aident les Qing contre eux.
+Retour : La cour ne gagne pas seule : elle doit beaucoup à des lettrés de province et à des étrangers.
 
-### Q5 · DOC · Document : le graphique du cours. Que peut-on dire de ces deux estimations ?
+### Q5 · PLUS · Le chef des Taiping se dit frère de Jésus, et pourtant des étrangers aident les Qing contre lui. Comment l’expliquer ?
+
+- [x] Ils ont obtenu des avantages par les traités. (P7)
+- [ ] Ils défendent leurs diplomates assiégés à Pékin. (P7, X3) — C’est en 1900, face aux Boxers.
+- [ ] Ils craignent que les Taiping relancent la vente d’opium. (P3, P7) — Les Taiping promettent au contraire de l’interdire.
+- [ ] Ils veulent que les terres soient partagées. (P3, P7) — C’est une promesse des Taiping, pas un but des étrangers.
+- [ ] Ils veulent rendre à la Chine les ports ouverts. (P7) — Au contraire, ils tiennent à ces ports.
+
+Retour : La religion ne suffit pas à faire des alliés. Ici, ce sont les traités qui comptent.
+
+### Q6 · RELIER · 1864, la guerre est finie. Reliez chacun à ce qu’elle change, ou non, pour lui.
+
+- Les étrangers → conservent les avantages des traités (P7)
+- Les provinces → pèsent plus lourd face à la cour (P8)
+- Les Qing → restent au pouvoir (P4)
+- Les Taiping → perdent leur capitale (P2, P4)
+- en trop : obtiennent enfin le partage des terres (P3)
+- en trop : perdent les ports ouverts en 1842 (P7)
+
+Retour : La dynastie est sauvée, mais par des armées levées dans les provinces. Le rapport de force n’est plus tout à fait le même.
+
+### Q7 · DOC · Document : le graphique du cours. Que peut-on dire de ces deux estimations ?
 
 Figure : 3.1 barres
 
@@ -107,7 +132,7 @@ Figure : 3.1 barres
 
 Retour : Avant de citer un bilan, deux questions : qui l’a établi, et à partir de quoi ?
 
-### Q6 · DOC · Document : cette peinture de 1886 montre la reprise de Nankin par les armées des Qing. Que faut-il se dire en la regardant ?
+### Q8 · DOC · Document : cette peinture de 1886 montre la reprise de Nankin par les armées des Qing. Que faut-il se dire en la regardant ?
 
 Figure : 3.1 photo
 
@@ -119,7 +144,7 @@ Figure : 3.1 photo
 
 Retour : Une image de victoire est faite pour être admirée. Ce qu’elle ne montre pas compte autant.
 
-### Q7 · RELIER · Trois façons de parler des Taiping, et une affirmation sur leur bilan. Reliez chacune à ce qui la soutient.
+### Q9 · RELIER · Trois façons de parler des Taiping, et une affirmation sur leur bilan. Reliez chacune à ce qui la soutient.
 
 - « Des paysans révolutionnaires » → le programme promet la terre partagée (P3, P6)
 - « Un pouvoir religieux » → le chef se dit frère cadet de Jésus (P2, P6)
@@ -130,7 +155,7 @@ Retour : Une image de victoire est faite pour être admirée. Ce qu’elle ne mo
 
 Retour : Les historiens chinois ont longtemps célébré les Taiping ; d’autres les décrivent autrement. Chacun met en avant des faits différents.
 
-### Q8 · PLUS · En Chine, on a longtemps célébré les Taiping. D’autres historiens chinois sont sévères. Comment un même mouvement peut-il être raconté de deux façons ?
+### Q10 · PLUS · En Chine, on a longtemps célébré les Taiping. D’autres historiens chinois sont sévères. Comment un même mouvement peut-il être raconté de deux façons ?
 
 - [x] On peut insister sur ses promesses ou sur ses actes. (P3, P6)
 - [ ] Les historiens sévères sont des étrangers. (P6) — Le débat a lieu entre historiens chinois.
@@ -142,7 +167,7 @@ Retour : Pour lire un récit, on peut se demander quels faits il met en avant, e
 
 ## Sujet 2
 
-### Q9 · CLASSER · La grande faim de 1876-1879 : quel rôle joue chaque fait ?
+### Q11 · CLASSER · La grande faim de 1876-1879 : quel rôle joue chaque fait ?
 
 A : Il déclenche
 
@@ -160,7 +185,7 @@ C : Il secourt
 
 Retour : Une sécheresse devient une hécatombe quand tout le reste est déjà fragile.
 
-### Q10 · CHAINE · Reconstituez l’enchaînement, en partant de ce qui existait avant la sécheresse.
+### Q12 · CHAINE · Reconstituez l’enchaînement, en partant de ce qui existait avant la sécheresse.
 
 1. Guerres civiles et indemnités vident les caisses de l’État. (F2)
 2. Les greniers publics sont dégarnis. (F2)
@@ -172,7 +197,7 @@ Retour : Une sécheresse devient une hécatombe quand tout le reste est déjà f
 
 Retour : L’histoire commence avant la sécheresse. Les années de guerre ont préparé la catastrophe.
 
-### Q11 · PLUS · Un cas imaginé : deux provinces manquent de pluie la même année. La province A a un canal et des greniers pleins ; la province B est entourée de montagnes, greniers vides. Que peut-on prévoir ?
+### Q13 · PLUS · Un cas imaginé : deux provinces manquent de pluie la même année. La province A a un canal et des greniers pleins ; la province B est entourée de montagnes, greniers vides. Que peut-on prévoir ?
 
 - [x] Les deux auront une mauvaise récolte. (F6)
 - [ ] Les deux compteront à peu près autant de morts. (F6) — Les réserves et les transports changent tout.
@@ -182,7 +207,7 @@ Retour : L’histoire commence avant la sécheresse. Les années de guerre ont p
 
 Retour : C’est l’idée centrale de cet écran, et elle vaut pour d’autres famines : la nature commence, la société décide de la suite.
 
-### Q12 · ERREUR · Une étape de ce raisonnement est fausse. Laquelle ?
+### Q14 · ERREUR · Une étape de ce raisonnement est fausse. Laquelle ?
 
 1. La sécheresse détruit les récoltes du Nord. (F1)
 2. L’État renonce à des impôts et distribue des taels. (F4)
@@ -195,7 +220,7 @@ Retour : C’est l’idée centrale de cet écran, et elle vaut pour d’autres 
 
 Retour : Le problème n’est pas seulement d’avoir de quoi payer. Il faut des routes, des canaux ou des trains.
 
-### Q13 · DOC · Document : le graphique des secours, en millions de taels. Que peut-on affirmer avec lui et avec le cours ?
+### Q15 · DOC · Document : le graphique des secours, en millions de taels. Que peut-on affirmer avec lui et avec le cours ?
 
 Figure : 3.2 barres
 
@@ -207,7 +232,7 @@ Figure : 3.2 barres
 
 Retour : Dire « l’État n’a rien fait » serait faux. Dire « l’État a sauvé la province » aussi.
 
-### Q14 · DOC · Document : une gravure de 1878, faite par un dessinateur chinois et publiée par un comité de secours. À quoi sert une image comme celle-ci ?
+### Q16 · DOC · Document : une gravure de 1878, faite par un dessinateur chinois et publiée par un comité de secours. À quoi sert une image comme celle-ci ?
 
 Figure : 3.2 photo
 
@@ -219,7 +244,7 @@ Figure : 3.2 photo
 
 Retour : C’est nouveau pour l’époque : grâce à la presse et aux gravures, on aide des gens qu’on ne rencontrera pas.
 
-### Q15 · PLUS · « Cette famine est une catastrophe naturelle, et ce sont surtout des étrangers qui ont aidé. » Que faut-il corriger ?
+### Q17 · PLUS · « Cette famine est une catastrophe naturelle, et ce sont surtout des étrangers qui ont aidé. » Que faut-il corriger ?
 
 - [x] La sécheresse n’explique pas tout. (F2, F6)
 - [ ] La sécheresse a touché le Sud plutôt que le Nord. (F1) — Les cinq provinces sont au Nord.
@@ -231,7 +256,7 @@ Retour : Corriger une phrase ne veut pas dire affirmer l’inverse : la séchere
 
 ## Sujet 3
 
-### Q16 · CLASSER · Modernisation, guerre ou traité ?
+### Q18 · CLASSER · Modernisation, guerre ou traité ?
 
 A : Mouvement des affaires occidentales
 
@@ -249,7 +274,7 @@ C : Traité de Shimonoseki
 
 Retour : Des années de modernisation, puis une défaite et un traité : des lettrés réclament ensuite des changements profonds.
 
-### Q17 · PLUS · « Sous les Qing, la Chine refusait la technique étrangère. » Quels faits contredisent cette phrase ?
+### Q19 · PLUS · « Sous les Qing, la Chine refusait la technique étrangère. » Quels faits contredisent cette phrase ?
 
 - [x] Des arsenaux et des chantiers navals sont créés. (J1)
 - [ ] Le Japon occupe le palais royal de Séoul. (J3) — Vrai, mais cela ne dit rien des choix chinois.
@@ -260,7 +285,7 @@ Retour : Des années de modernisation, puis une défaite et un traité : des let
 
 Retour : Le vrai débat n’est pas « moderniser ou non », mais « jusqu’où changer ».
 
-### Q18 · CLASSER · 中学为体 (Zhōngxué wéi tǐ), 西学为用 (Xīxué wéi yòng) : appliquez la formule. Où se rangerait chaque chose ?
+### Q20 · CLASSER · 中学为体 (Zhōngxué wéi tǐ), 西学为用 (Xīxué wéi yòng) : appliquez la formule. Où se rangerait chaque chose ?
 
 A : La base, qui reste chinoise
 
@@ -274,7 +299,29 @@ B : L’outil, qu’on prend à l’Occident
 
 Retour : Ces exemples sont imaginés, la formule vient du cours. En 1898, des édits toucheront aussi les examens et l’armée.
 
-### Q19 · CARTE · La guerre de 1894-1895, sur la carte sans noms : placez ces quatre lieux.
+### Q21 · CHAINE · 1894 : comment la guerre commence-t-elle ? Remettez les étapes dans l’ordre.
+
+1. La Corée est liée à la Chine depuis longtemps. (J7)
+2. Le Japon veut y prendre l’avantage. (J7)
+3. Une révolte paysanne éclate en Corée. (J7)
+4. La Chine et le Japon y envoient des troupes. (J7)
+5. L’armée japonaise occupe le palais royal de Séoul. (J3, J7)
+- intrus : Le Japon reçoit Taïwan et les Pescadores. (J4) — C’est à la fin de la guerre, par le traité.
+- intrus : Les Boxers assiègent les légations. (X3) — C’est en 1900, à Pékin.
+
+Retour : La révolte est l’occasion. La rivalité entre les deux pays existait avant elle.
+
+### Q22 · PLUS · Pourquoi cette guerre entre la Chine et le Japon commence-t-elle en Corée ?
+
+- [x] Les deux pays veulent peser sur le même voisin. (J7)
+- [ ] La Corée vient d’être cédée au Japon par un traité. (J4, J7) — C’est Taïwan qui est cédée, en 1895.
+- [x] Une révolte y amène des troupes des deux côtés. (J7)
+- [ ] La flotte chinoise vient d’y être détruite, à Weihaiwei. (J3, J7) — Weihaiwei est en Chine, et c’est la fin de la guerre.
+- [ ] Le Japon vient venger ses habitants tués à Port-Arthur. (J3, J7) — Ce sont des habitants chinois qui y sont massacrés, en novembre.
+
+Retour : Une cause de fond, la rivalité ; un déclencheur, la révolte.
+
+### Q23 · CARTE · La guerre de 1894-1895, sur la carte sans noms : placez ces quatre lieux.
 
 Fond : guerre1894
 
@@ -287,7 +334,7 @@ Fond : guerre1894
 
 Retour : La guerre commence en Corée et finit sur les côtes chinoises. Taïwan est loin de la Corée, et pourtant cédée ; sa population résiste.
 
-### Q20 · PLUS · Pourquoi la Chine perd-elle ? Quelles explications le cours cite-t-il ?
+### Q24 · PLUS · Pourquoi la Chine perd-elle ? Quelles explications le cours cite-t-il ?
 
 - [x] L’argent manque. (J5)
 - [x] Les armées régionales se coordonnent mal. (J5)
@@ -298,7 +345,7 @@ Retour : La guerre commence en Corée et finit sur les côtes chinoises. Taïwan
 
 Retour : La dernière explication est la plus répandue. Les historiens l’ont complétée par les trois autres.
 
-### Q21 · CHAINE · De la guerre à la puissance japonaise : remettez les étapes dans l’ordre.
+### Q25 · CHAINE · De la guerre à la puissance japonaise : remettez les étapes dans l’ordre.
 
 1. L’armée japonaise occupe le palais royal de Séoul. (J3)
 2. La Chine perd des navires en mer Jaune. (J3)
@@ -310,7 +357,7 @@ Retour : La dernière explication est la plus répandue. Les historiens l’ont 
 
 Retour : Le vaincu finance le vainqueur : l’écart entre les deux pays va encore grandir.
 
-### Q22 · PLUS · À Port-Arthur, les estimations vont de 2 600 civils à 20 000 morts, soldats compris. Comment lire ces deux nombres ?
+### Q26 · PLUS · À Port-Arthur, les estimations vont de 2 600 civils à 20 000 morts, soldats compris. Comment lire ces deux nombres ?
 
 - [x] Ils ne comptent pas les mêmes personnes. (J3)
 - [ ] Il faut prendre la moyenne des deux. (J3) — Une moyenne mélangerait deux choses différentes.
@@ -320,22 +367,23 @@ Retour : Le vaincu finance le vainqueur : l’écart entre les deux pays va enco
 
 Retour : Vous avez déjà vu cela avec Jiangyin et les Taiping : devant un bilan, demander qui est compté.
 
-### Q23 · RELIER · Reliez chaque clause ou chaque fait à sa conséquence.
+### Q27 · RELIER · Reliez chaque clause ou chaque fait à sa conséquence.
 
 - 200 millions de taels sont versés au Japon → son industrie et son armée se renforcent (J6)
 - Taïwan est cédée → la population de l’île résiste (J4)
 - Des usines japonaises sont autorisées en Chine → un étranger peut produire sur place (J4)
+- Une révolte éclate en Corée → la Chine et le Japon y envoient des troupes (J7)
 - La défaite choque les lettrés → certains réclament des changements profonds (R1)
 - en trop : la Corée devient une province chinoise (J3)
 - en trop : le Japon doit réduire son armée (J6)
 
 Retour : Le choc de la défaite mène à l’écran sur les réformes.
 
-### Q24 · ERREUR · Une étape de ce résumé est fausse. Laquelle ?
+### Q28 · ERREUR · Une étape de ce résumé est fausse. Laquelle ?
 
 1. À partir de 1861, de hauts fonctionnaires créent arsenaux et écoles. (J1)
 2. Ils veulent garder le savoir chinois comme base. (J2)
-3. En 1894, la guerre commence en Corée. (J3)
+3. En 1894, la guerre commence en Corée. (J3, J7)
 4. ✗ La Chine est battue car elle n’avait rien modernisé. (J1, J5)
 5. L’indemnité chinoise aide ensuite le Japon à s’armer. (J6)
 - [x] Elle avait modernisé, mais manquait d’argent et de coordination.
@@ -346,7 +394,7 @@ Retour : L’étape 1 contredit l’étape 4 : des arsenaux et des écoles exist
 
 ## Sujet 4
 
-### Q25 · PLUS · Au Shandong, vers 1898, qu’est-ce qui nourrit la colère des villageois ?
+### Q29 · PLUS · Au Shandong, vers 1898, qu’est-ce qui nourrit la colère des villageois ?
 
 - [x] Des missionnaires défendent leurs convertis au tribunal. (X1)
 - [x] L’Allemagne a pris la baie de Jiaozhou. (X1)
@@ -356,7 +404,7 @@ Retour : L’étape 1 contredit l’étape 4 : des arsenaux et des écoles exist
 
 Retour : Pour ces villageois, l’étranger n’est pas une idée lointaine : il est au tribunal, et sur la côte.
 
-### Q26 · CHAINE · Des villages du Shandong au protocole de 1901 : remettez les étapes dans l’ordre.
+### Q30 · CHAINE · Des villages du Shandong au protocole de 1901 : remettez les étapes dans l’ordre.
 
 1. Des villageois du Shandong s’organisent. (X1)
 2. La cour hésite sur ce qu’il faut faire d’eux. (X2)
@@ -369,7 +417,7 @@ Retour : Pour ces villageois, l’étranger n’est pas une idée lointaine : il
 
 Retour : La prise des forts change tout : après elle, la cour choisit la guerre.
 
-### Q27 · CLASSER · Qui fait quoi, de 1899 à 1901 ?
+### Q31 · CLASSER · Qui fait quoi, de 1899 à 1901 ?
 
 A : Les Boxers
 
@@ -386,7 +434,7 @@ C : Le protocole de 1901
 
 Retour : Les deux camps s’en prennent à des civils. Parler des uns en oubliant les autres, c’est déjà prendre parti.
 
-### Q28 · PLUS · Que sait-on des victimes de cette guerre ?
+### Q32 · PLUS · Que sait-on des victimes de cette guerre ?
 
 - [x] Des chrétiens chinois sont morts en très grand nombre. (X3)
 - [x] Le nombre des civils tués par les alliés est mal connu. (X4)
@@ -396,7 +444,7 @@ Retour : Les deux camps s’en prennent à des civils. Parler des uns en oublian
 
 Retour : Un nombre inconnu n’est pas un petit nombre. Il faut le dire, au lieu de l’oublier.
 
-### Q29 · DOC · Document : la légation britannique à Pékin, août 1900. Que peut-on dire avec cette photo et avec le cours ?
+### Q33 · DOC · Document : la légation britannique à Pékin, août 1900. Que peut-on dire avec cette photo et avec le cours ?
 
 Figure : 3.4 photo
 
@@ -408,7 +456,7 @@ Figure : 3.4 photo
 
 Retour : Cette photo montre un lieu occupé par des étrangers, pas les villages brûlés.
 
-### Q30 · DOC · Document : le graphique de l’indemnité de 1901. Que montre-t-il ?
+### Q34 · DOC · Document : le graphique de l’indemnité de 1901. Que montre-t-il ?
 
 Figure : 3.4 barres
 
@@ -420,7 +468,7 @@ Figure : 3.4 barres
 
 Retour : 200 millions en 1895, 450 en 1901 : deux fardeaux en six ans pour un État déjà pauvre.
 
-### Q31 · PLUS · En 2006, l’historien Yuan Weishi écrit sur les Boxers dans les manuels ; le supplément qui le publie est suspendu. Que peut-on en déduire ?
+### Q35 · PLUS · En 2006, l’historien Yuan Weishi écrit sur les Boxers dans les manuels ; le supplément qui le publie est suspendu. Que peut-on en déduire ?
 
 - [x] Cette histoire est encore un sujet sensible. (X6)
 - [ ] Yuan Weishi nie l’agression étrangère. (X6) — Il rappelle que l’invasion était une agression.
@@ -430,7 +478,7 @@ Retour : 200 millions en 1895, 450 en 1901 : deux fardeaux en six ans pour un É
 
 Retour : Patriotes ou foule xénophobe ? Le débat reste ouvert, et la question touche à la façon d’enseigner l’histoire.
 
-### Q32 · CLASSER · Taiping ou Boxers ? On les confond souvent.
+### Q36 · CLASSER · Taiping ou Boxers ? On les confond souvent.
 
 A : Les Taiping
 
@@ -448,7 +496,7 @@ C : Les deux
 
 Retour : Un repère : les Taiping se battent contre les Qing au nom d’une foi nouvelle ; les Boxers s’en prennent aux étrangers et à leur religion.
 
-### Q33 · RELIER · Quel fait chaque point de vue sur les Boxers peut-il citer ?
+### Q37 · RELIER · Quel fait chaque point de vue sur les Boxers peut-il citer ?
 
 - « Ils défendaient leur pays » → l’Allemagne avait pris une baie, et des traités protégeaient les missionnaires (X1, X6)
 - « C’était une foule xénophobe » → des missionnaires et leurs familles ont été tués (X3, X6)
@@ -461,7 +509,7 @@ Retour : Chaque phrase s’appuie sur un fait vrai. C’est leur poids qui fait 
 
 ## Sujet 5
 
-### Q34 · CLASSER · 1898 ou 1901 ?
+### Q38 · CLASSER · 1898 ou 1901 ?
 
 A : Les Cent Jours, 1898
 
@@ -476,10 +524,12 @@ C : Les deux
 - [B] On crée des ministères et une police. (R2)
 - [C] L’armée doit changer. (R1, R2)
 - [B] Les examens impériaux sont abolis. (R3)
+- [A] Une partie de la cour craint de perdre la main. (R7)
+- [B] La dynastie joue sa survie. (R7)
 
 Retour : Les Cent Jours touchent aux examens, mais c’est en 1905 qu’ils disparaissent.
 
-### Q35 · ERREUR · Une étape de ce récit est fausse. Laquelle ?
+### Q39 · ERREUR · Une étape de ce récit est fausse. Laquelle ?
 
 1. En 1895, la Chine est battue par le Japon. (R1)
 2. En 1898, Guangxu publie des dizaines d’édits. (R1)
@@ -492,7 +542,17 @@ Retour : Les Cent Jours touchent aux examens, mais c’est en 1905 qu’ils disp
 
 Retour : La même personne arrête une réforme en 1898, puis en lance de plus profondes trois ans après.
 
-### Q36 · DOC · Document : des cellules d’examen à Canton, en 1873. Que se passe-t-il autour de la fin des examens, en 1905 ?
+### Q40 · PLUS · Cixi arrête les réformes en 1898, puis en lance de plus profondes en 1901. Comment l’expliquer ?
+
+- [x] En 1898, elle craint de perdre la main. (R7)
+- [ ] En 1901, Guangxu l’oblige à reprendre ses édits. (R1, R7) — C’est elle qui tient le pouvoir depuis septembre 1898.
+- [x] Après la défaite de 1900, la dynastie est menacée. (R7)
+- [ ] En 1901, le protocole lui impose un parlement. (X5, R7) — Il impose une indemnité et des garnisons.
+- [x] Réformer elle-même est un moyen de durer. (R2, R7)
+
+Retour : Entre les deux, il y a la défaite de 1900. La même personne, dans une autre situation, fait un autre choix.
+
+### Q41 · DOC · Document : des cellules d’examen à Canton, en 1873. Que se passe-t-il autour de la fin des examens, en 1905 ?
 
 Figure : 3.5 photo
 
@@ -504,7 +564,7 @@ Figure : 3.5 photo
 
 Retour : Hong Xiuquan, recalé plusieurs fois, venait de ce monde-là. En 1905, c’est tout ce monde qui s’arrête.
 
-### Q37 · RELIER · Reliez chaque réforme à ceux qu’elle forme ou qu’elle touche.
+### Q42 · RELIER · Reliez chaque changement à ceux qu’il forme ou qu’il touche.
 
 - L’armée nouvelle → des officiers (R2, R6)
 - Les assemblées de 1909 → des élus qui veulent un parlement (R4, R6)
@@ -516,7 +576,7 @@ Retour : Hong Xiuquan, recalé plusieurs fois, venait de ce monde-là. En 1905, 
 
 Retour : Officiers, élus et étudiants vont compter en 1911. La dynastie les a formés elle-même.
 
-### Q38 · PLUS · Que peut-on dire des assemblées élues en 1909 ?
+### Q43 · PLUS · Que peut-on dire des assemblées élues en 1909 ?
 
 - [x] Elles sont élues dans les provinces. (R4)
 - [ ] La plupart des adultes votent. (R4) — Il y a très peu d’électeurs.
@@ -524,34 +584,45 @@ Retour : Officiers, élus et étudiants vont compter en 1911. La dynastie les a 
 - [ ] Elles gouvernent à la place de la cour. (R4, R5) — En 1911, c’est la cour qui forme le gouvernement.
 - [x] Leurs élus vont compter dans la chute de la dynastie. (R4, R6)
 
-Retour : Ce n’est pas encore une démocratie. Mais une fois qu’on a élu quelqu’un, il demande à être écouté.
+Retour : Ce n’est pas encore une démocratie. Mais ces élus demandent déjà davantage.
 
-### Q39 · CHAINE · 1911, au Sichuan : reconstituez l’enchaînement.
+### Q44 · PLUS · 1911, au Sichuan : que sait-on de la situation quand la province se révolte ?
+
+- [x] Des épargnants n’ont pas récupéré tout leur argent. (R5)
+- [ ] Les lignes de la province sont données au Japon. (J4, R5) — L’État les nationalise. Au Japon, la Chine a cédé Taïwan.
+- [x] Des banques étrangères prêtent à l’État pour les chemins de fer. (R5)
+- [ ] La cour refuse de construire des chemins de fer. (R5) — Elle veut au contraire tenir ces lignes elle-même.
+- [x] Des princes mandchous dominent le gouvernement. (R5)
+
+Retour : L’argent perdu, les banques étrangères, un gouvernement de princes : mis ensemble, ces faits aident à comprendre la révolte.
+
+### Q45 · CHAINE · 1911, au Sichuan : reconstituez l’enchaînement.
 
 1. Des épargnants du Sichuan financent des lignes de chemin de fer. (R5)
 2. La cour forme un gouvernement dominé par des princes mandchous. (R5)
 3. Ce gouvernement nationalise les lignes. (R5)
-4. La province se révolte. (R5)
-5. En octobre, tout se joue à Wuchang. (R6)
-- intrus : Le Sichuan prend les armes pour obtenir un chemin de fer. (R5) — Il défend des lignes que ses épargnants financent déjà.
+4. Les épargnants ne récupèrent pas tout leur argent. (R5)
+5. La province se révolte. (R5)
+6. En octobre, tout se joue à Wuchang. (R6)
+- intrus : Des banques étrangères rachètent leurs parts aux épargnants. (R5) — Elles prêtent à l’État, qui ne rend pas tout l’argent.
 - intrus : Les assemblées de province votent la nationalisation. (R4, R5) — C’est une décision de la cour.
 
 Retour : Ce qui touche l’épargne des familles touche toute une province.
 
-### Q40 · PLUS · Le paradoxe : les réformes ont affaibli ceux qui les lançaient. Comment l’expliquer ?
+### Q46 · PLUS · Le paradoxe : les réformes ont affaibli ceux qui les lançaient. Comment l’expliquer ?
 
 - [x] Elles forment des officiers et des étudiants. (R6)
 - [ ] Elles sont arrêtées dès 1901 par Cixi. (R2) — C’est alors qu’elle les lance.
 - [x] Elles donnent la parole à des élus. (R4, R6)
 - [ ] Elles redonnent aux lettrés leur place d’avant. (R3) — Des générations de lettrés perdent au contraire leur avenir.
 - [x] Elles font naître la demande d’un vrai parlement. (R4, R6)
-- [x] Un gouvernement de princes répond mal à cette demande. (R5, R6)
+- [x] La cour forme pourtant un gouvernement de princes. (R5, R6)
 
 Retour : Réformer crée des attentes. Quand le pouvoir n’y répond pas, ceux qu’il a formés se retournent contre lui.
 
 ## Synthèse (12 min)
 
-### Q41 · CARTE · Où cela se passe-t-il ? Placez ces provinces et ces villes sur la carte sans noms.
+### Q47 · CARTE · Où cela se passe-t-il ? Placez ces provinces et ces villes sur la carte sans noms.
 
 Fond : crises
 
@@ -566,7 +637,7 @@ Fond : crises
 
 Retour : Shanxi (山西, Shānxī) veut dire « à l’ouest des monts », Shandong (山东, Shāndōng) « à l’est des monts ». Le Guangxi est tout au sud.
 
-### Q42 · DATE · Sur une frise vide de 1840 à 1920, placez ces événements.
+### Q48 · DATE · Sur une frise vide de 1840 à 1920, placez ces événements.
 
 - Les Taiping prennent Nankin → 1853 ± 4 (P2)
 - La grande faim commence dans le Nord → 1876 ± 4 (F1)
@@ -575,7 +646,7 @@ Retour : Shanxi (山西, Shānxī) veut dire « à l’ouest des monts », Shand
 
 Retour : Regardez les écarts : 23 ans, puis 19, puis 10. Les dates se rapprochent.
 
-### Q43 · ANNEE · C’était quand ? D’abord le siècle, puis la décennie, puis l’année si vous la savez.
+### Q49 · ANNEE · C’était quand ? D’abord le siècle, puis la décennie, puis l’année si vous la savez.
 
 - Hong Xiuquan proclame le Royaume céleste. → 1851 (P2) — Repère : neuf ans après le traité de Nankin.
 - La grande faim commence dans le Nord. → 1876 (F1) — Repère : douze ans après la fin des Taiping.
@@ -587,7 +658,7 @@ Retour : Regardez les écarts : 23 ans, puis 19, puis 10. Les dates se rapproche
 
 Retour : Le siècle et la décennie suffisent : vous avez une idée juste de l’époque. L’année exacte est un plus.
 
-### Q44 · RELIER · Que nous apprend chaque chiffre ?
+### Q50 · RELIER · Que nous apprend chaque chiffre ?
 
 - 11 ans à Nankin → les Taiping forment un véritable État rival (P2)
 - 18 millions de taels d’impôts abandonnés → l’État n’est pas resté sans rien faire (F4)
@@ -599,7 +670,7 @@ Retour : Le siècle et la décennie suffisent : vous avez une idée juste de l�
 
 Retour : Un chiffre se retient mieux avec l’idée qu’il montre.
 
-### Q45 · RELIER · Qui a fait quoi ?
+### Q51 · RELIER · Qui a fait quoi ?
 
 - Hong Xiuquan → proclame un royaume céleste (P2)
 - Zeng Guofan → lève une armée dans sa province (P4)
@@ -611,17 +682,18 @@ Retour : Un chiffre se retient mieux avec l’idée qu’il montre.
 
 Retour : Guangxu est un empereur, le Guangxi une province. Ils s’écrivent presque pareil : attention à ne pas les confondre.
 
-### Q46 · PLUS · Quels liens peut-on faire entre les crises de cette partie ?
+### Q52 · PLUS · Quels liens peut-on faire entre les crises de cette partie ?
 
 - [x] Les guerres et les indemnités vident les caisses avant la famine. (F2)
 - [x] La défaite de 1895 pousse des lettrés à réclamer des réformes. (R1)
 - [ ] La révolte des Taiping commence à cause de la grande faim. (P1, F1) — Elle commence vingt-cinq ans plus tôt.
 - [x] Une indemnité payée au Japon renforce le vainqueur. (J6)
+- [x] La guerre des Taiping renforce les provinces. (P8)
 - [ ] La guerre des Boxers met fin aux réformes. (R2, X5) — Des réformes plus profondes commencent en 1901.
 
 Retour : Ces crises ne sont pas une simple liste de malheurs. Plusieurs sont liées entre elles.
 
-### Q47 · CLASSER · Fait établi, estimation ou question discutée ?
+### Q53 · CLASSER · Fait établi, estimation ou question discutée ?
 
 A : Fait établi
 
@@ -641,7 +713,7 @@ Retour : Les trois cases demandent trois attitudes : retenir, citer avec prudenc
 
 ## Exercice final (8 min)
 
-### Q48 · MENTALE · La carte mentale
+### Q54 · MENTALE · La carte mentale
 
 Centre : Les Qing ébranlés | 1851-1911
 
@@ -667,16 +739,16 @@ D : Réformes | changer pour durer
 
 Retour : Révoltes, famine, défaites, réformes : les dernières forment ceux qui vont renverser la dynastie.
 
-### Q49 · TROUS · La fiche de la leçon : complétez-la, puis gardez-la.
+### Q55 · TROUS · La fiche de la leçon : complétez-la, puis gardez-la.
 
-1. Les Taiping. Au {Guangxi:P1}, on se dispute les terres. Hong Xiuquan proclame un royaume en 1851 et prend {Nankin:P2}. Le partage des terres est promis, mais pas {appliqué:P3}. Des armées levées par des {lettrés:P4} l’emportent. Le nombre des morts est une {estimation:P5}.
+1. Les Taiping. Au {Guangxi:P1}, on se dispute les terres. Hong Xiuquan proclame un royaume en 1851 et prend {Nankin:P2}. Le partage des terres est promis, mais pas {appliqué:P3}. Des armées levées par des {lettrés:P4} l’emportent, avec l’aide d’étrangers qui protègent leurs {avantages:P7}. Ensuite, les {provinces:P8} pèsent plus lourd face à la cour. Le nombre des morts est une {estimation:P5}.
 2. La grande faim. La {sécheresse:F1} déclenche la famine. Les caisses sont vides et les {greniers:F2} dégarnis. Au Shanxi, sans canal ni chemin de fer, il arrive de l’argent, mais trop peu de {grain:F3}. Des inconnus donnent, touchés par la {presse:F5} et des gravures.
-3. La guerre contre le Japon. Depuis 1861, la Chine a créé des {arsenaux:J1} et une flotte moderne. Elle perd pourtant sa flotte à {Weihaiwei:J3}. En {1895:J4}, elle cède Taïwan. L’{indemnité:J6} aide le Japon à s’armer.
+3. La guerre contre le Japon. Depuis 1861, la Chine a créé des {arsenaux:J1} et une flotte moderne. En 1894, une révolte en {Corée:J7} met les deux pays face à face. La Chine perd pourtant sa flotte à {Weihaiwei:J3}. En {1895:J4}, elle cède Taïwan. L’{indemnité:J6} aide le Japon à s’armer.
 4. Les Boxers. Ils naissent au {Shandong:X1}. Après la prise des forts de {Dagu:X2}, Cixi les soutient. Ils tuent des missionnaires et des {chrétiens:X3} chinois. Les armées alliées tuent des {civils:X4}. En 1901, la Chine doit payer {450:X5} millions de taels.
-5. Les réformes. En 1898, {Guangxu:R1} publie des édits, arrêtés par Cixi. Elle lance ensuite des réformes plus {profondes:R2}. Les {examens:R3} disparaissent en 1905. En 1911, le {Sichuan:R5} se révolte. Les réformes ont formé ceux qui {renversent:R6} la dynastie.
+5. Les réformes. En 1898, {Guangxu:R1} publie des édits, arrêtés par Cixi, qui craint de perdre la main. Après 1900, la dynastie joue sa {survie:R7} : Cixi lance des réformes plus {profondes:R2}. Les {examens:R3} disparaissent en 1905. En 1911, le {Sichuan:R5} se révolte. Les réformes ont formé ceux qui {renversent:R6} la dynastie.
 - intrus : Shandong, princes, certitude
 - intrus : inondation, navires, impôts
-- intrus : Port-Arthur, 1901, révolte
+- intrus : Port-Arthur, 1901, Mongolie
 - intrus : Guangxi, 200, Séoul
 - intrus : Zeng Guofan, Shanxi, soutiennent
 

@@ -116,7 +116,7 @@ function hsPlanListe(id){
   if(ctx.o===undefined){ctx.o=Math.max(0,deb.reduce((a,d,k)=>d<=Math.max(0,ici)?k:a,0));}
   return `<div class="hs-parts">${p.parties.map((P,k)=>{const o=ctx.o===k;
     return `<section${o?' class="on"':''}><button aria-expanded="${o}" onclick="ctx.o=${o?-1:k};render()"><b>${esc(P.t)}</b><small>${P.min}\u00a0min</small></button>
-    ${o?`<div>${P.ecrans.map((e,j)=>`<button class="${h.lus[e[0]]?'lu':''}${deb[k]+j===ici?' ici':''}" onclick="hsLire('${id}',${deb[k]+j})"><span class="hs-los" aria-hidden="true"></span><span>${esc(e[1])}</span></button>`).join('')}${hxPlan(id,k+1)}</div>`:''}</section>`;}).join('')}</div>`;
+    ${o?`<div>${P.ecrans.map((e,j)=>`<button class="${h.lus[e[0]]?'lu':''}${deb[k]+j===ici?' ici':''}" onclick="hsLire('${id}',${deb[k]+j})"><span class="hs-los" aria-hidden="true"></span><span>${esc(e[1])}</span></button>`).join('')}${hxPlan(id,k+1)}</div>`:''}</section>`;}).join('')}</div>${hxModule(id)}`;
 }
 function vHsPlan(){
   document.body.classList.add('hs');document.body.classList.remove('hs-lit');
@@ -254,7 +254,7 @@ const HS_SITES={'en.wikipedia.org':'Wikipédia, en anglais','www.aisixiang.com':
 function hsSite(u){const h=(u.match(/^https?:\/\/([^/]+)/)||[])[1]||u;return HS_SITES[h]||h.replace(/^www\./,'');}
 function hsFin(M){
   const lu=hsProg(ctx.m).fini;
-  return `${lu?`<div class="hs-fin">${banban('saut','hs-saut',1)}<p>Module lu.${(S.fav||[]).some(f=>f.src==='histoire')?' Les mots que vous avez gardés vous attendent dans le Vocabulaire.':''}</p></div>`:''}
+  return `${lu?`<div class="hs-fin">${banban('saut','hs-saut',1)}<p>Module lu.${(S.fav||[]).some(f=>f.src==='histoire')?' Les mots que vous avez gardés vous attendent dans le Vocabulaire.':''}</p></div>`:''}${hxModule(M.id)}
     <ul class="hs-src">${M.sources.map(s=>`<li><b>${esc(s[0])}</b>${s[1].map(u=>`<a href="${esc(u[1])}" target="_blank" rel="noopener">${esc(u[0]?u[0]+' — '+hsSite(u[1]):hsSite(u[1]))}</a>`).join('')}</li>`).join('')}</ul>`;
 }
 

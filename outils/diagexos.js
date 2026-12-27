@@ -35,13 +35,13 @@ function propre(w,ou){
     const clic=(s,ou)=>{const b=D.querySelector(s);if(!b||b.disabled){ok(false,`${ou} : bouton absent ou inactif ${s}`);return false;}b.click();return true;};
     const c=x=>`[data-c="${x}"]`,b1=ou=>clic('.hx-bas .hs-b1',ou),nsp=ou=>clic('.hx-bas .hs-b2',ou);
     ev(lit('histoire/'+id+'.js'));ev(lit('histoire/exos/'+k+'.js'));
-    const X=ev(`HISTEXOS['${k}']`),pts=Object.keys(X.pts);
+    const X=ev(`HISTEXOS['${k}']`),pts=Object.keys(X.pts),court=!X.q.some(q=>q.g==='fin'),bloc=part?part-1:0;
     ok(ev(`HISTOIRE.prets['${id}'].exos['${part}']`)===pts.length,T+' : catalogue à relancer (index.py)');
     /* Entrées */
-    ev(`S.histex={};go('plan',{m:'${id}',o:${part-1}});ctx.o=${part-1};render()`);ok(propre(w,T+' plan').includes('Vérifier ce que j’ai compris'),T+' : entrée absente du plan');
-    const der=ev(`hsPlat(HISTMODS['${id}']).map(x=>x.k).lastIndexOf(${part-1})`);ev(`go('lire',{m:'${id}',i:${der}})`);ok(propre(w,T+' fin de partie').includes('hx-fp'),T+' : entrée absente en fin de partie');
-    ev(`ctx.i=${der-1};render()`);ok(!D.querySelector('.hx-fp')||ev(`hsPlat(hsMod())[${der-1}].k`)!==part-1,T+' : entrée hors de la fin de partie');
-    ev(`go('hxh',{m:'${id}',k:'${k}'})`);let h=propre(w,T+' tableau de bord');ok(X.sujets.every(s=>h.includes(ev(`esc(${JSON.stringify(s.t)})`))),T+' : sujet absent');ok(h.includes('Il s’ouvre quand'),T+' : exercice final déjà ouvert');
+    ev(`S.histex={};go('plan',{m:'${id}',o:${bloc}});ctx.o=${part?bloc:-1};render()`);ok(propre(w,T+' plan').includes(`hxOuvre('${k}')`),T+' : entrée absente du plan');
+    const der=ev(`${part?'':'hsPlat(HISTMODS[\''+id+'\']).length||'}hsPlat(HISTMODS['${id}']).map(x=>x.k).lastIndexOf(${part-1})`);ev(`go('lire',{m:'${id}',i:${der}})`);ok(propre(w,T+' fin de partie').includes(`hxOuvre('${k}')`),T+' : entrée absente en fin de partie');
+    ev(`ctx.i=${der-1};render()`);if(part)ok(!D.querySelector('.hx-fp')||ev(`hsPlat(hsMod())[${der-1}].k`)!==part-1,T+' : entrée hors de la fin de partie');
+    ev(`go('hxh',{m:'${id}',k:'${k}'})`);let h=propre(w,T+' tableau de bord');ok(X.sujets.every(s=>h.includes(ev(`esc(${JSON.stringify(s.t)})`))),T+' : sujet absent');ok(court?!h.includes('Exercice final')&&!h.includes('Retenir l’essentiel'):h.includes('Il s’ouvre quand'),T+' : exercice final');
     X.sujets.forEach((s,i)=>{ev(`HXO=${i};render()`);propre(w,T+' sujet '+i);});
     /* Jouer une question. mode : juste, faux, nsp. */
     const jouer=(q,mode)=>{
@@ -88,7 +88,7 @@ function propre(w,ou){
     ev(`hxLance('${k}','revoir')`);ok(ev(`HXS.g==='revoir'&&HXS.L.length>0&&HXS.L.length<=8`),T+' : révision');ok(ev(`(()=>{const D=hxD('${k}'),u=new Set([].concat(...HXS.L.map(x=>hxPtsQ(D.q.find(q=>q.id===x.q)))));return HXS.cible.every(c=>u.has(c));})()`),T+' : la révision ne couvre pas tous les points');
     ev('back()');ok(ev('view')==='hxh',T+' : retour au tableau de bord');ev(`hxCours('${X.sujets[0].e}')`);ok(ev('view')==='lire'&&ev('hsPlat(hsMod())[ctx.i].e.id')===X.sujets[0].e,T+' : passage du cours');
     ev(`go('home');render()`);ok(propre(w,T+' accueil').includes('hx-acc'),T+' : Réviser');ev(`go('hxr')`);propre(w,T+' réviser');
-    ['MENTALE','TROUS'].forEach(f=>{ev(`hxGardee('${k}','${f}')`);propre(w,T+' gardée '+f);});
+    if(!court)['MENTALE','TROUS'].forEach(f=>{ev(`hxGardee('${k}','${f}')`);propre(w,T+' gardée '+f);});
     ev(`go('hxh',{m:'${id}',k:'${k}'});HXS.k='${k}'`);Object.keys(X.termes).forEach(t=>{ev(`hxTerme(${JSON.stringify(t)})`);ok(D.getElementById('hs-voile'),T+' : terme '+t);ev('hsFerme()');});
     /* État abîmé */
     const E=JSON.parse(ev('JSON.stringify(S)'));for(const m of ["'x'","{'"+k+"':5}","{'"+k+"':{p:{"+p+":3,Z9:null},s:{L:3},fait:[]}}"]){const b=await monter(tab,Object.assign({},E,{histex:w.eval('('+m+')')}));b.w.eval(lit('histoire/'+id+'.js'));b.w.eval(lit('histoire/exos/'+k+'.js'));propre(b.w,T+' abîmé '+m);b.w.eval(`go('hxh',{m:'${id}',k:'${k}'})`);propre(b.w,T+' abîmé '+m);b.w.close();}

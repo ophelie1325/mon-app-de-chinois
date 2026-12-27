@@ -114,11 +114,11 @@ L’argent envoyé par ces émigrés fait vivre des villages entiers du Sud. Il 
 
 ### Écran 3.1 — Le Royaume céleste des Taiping (1851-1864)
 
-Le Guangxi est un pays de collines calcaires où les bonnes terres manquent. Des Hakkas, arrivés plus tard, et des habitants plus anciens se les disputent. C’est là que prêche Hong Xiuquan (洪秀全, Hóng Xiùquán), un Hakka qui a échoué plusieurs fois aux examens. Il se dit frère cadet de Jésus. En janvier 1851, il proclame le 太平天国 (Tàipíng Tiānguó), le « Royaume céleste de la Grande Paix ». En 1853, il prend Nankin et en fait sa capitale pour onze ans.
+Le Guangxi est un pays de collines calcaires où les bonnes terres manquent. Des Hakkas (客家, Kèjiā), arrivés plus tard, et des habitants plus anciens se les disputent. C’est là que prêche Hong Xiuquan (洪秀全, Hóng Xiùquán), un Hakka qui a échoué plusieurs fois aux examens. Il se dit frère cadet de Jésus. En janvier 1851, il proclame le 太平天国 (Tàipíng Tiānguó), le « Royaume céleste de la Grande Paix ». En 1853, il prend Nankin et en fait sa capitale pour onze ans.
 
 Le programme promet la terre partagée, l’interdiction de l’opium et des pieds bandés. Des femmes travaillent et combattent. Mais le partage des terres n’est pas appliqué, les chefs ont de nombreuses épouses, et des paysans se soulèvent contre l’impôt taiping lui-même, comme à Changshu.
 
-Des armées levées par des lettrés des provinces, dont celle de Zeng Guofan (曾国藩, Zēng Guófān), finissent par l’emporter, avec l’aide de forces étrangères. Les deux camps massacrent et affament des civils.
+Des armées levées par des lettrés des provinces, dont celle de Zeng Guofan (曾国藩, Zēng Guófān), finissent par l’emporter, avec l’aide de forces étrangères. Les étrangers protègent les avantages obtenus par les traités. Les deux camps massacrent et affament des civils. Après la guerre, les provinces pèsent plus lourd face à la cour.
 
 **Combien de morts ?** On lit souvent « 20 à 30 millions ». Ce sont des estimations d’étrangers de l’époque, sans vraie base. Des démographes chinois, en comparant les registres, arrivent à 70 millions ou plus, surtout par la faim et la maladie. C’est de toute façon la guerre civile la plus meurtrière du XIXᵉ siècle.
 
@@ -128,7 +128,7 @@ Des armées levées par des lettrés des provinces, dont celle de Zeng Guofan (�
 
 Pendant trois ans, la pluie manque dans le nord de la Chine. Cinq provinces sont touchées, soit environ 108 millions d’habitants. La plus atteinte est le Shanxi. On estime le nombre de morts entre 9,5 et 13 millions. En chinois, on parle de 丁戊奇荒 (Dīng-Wù qíhuāng), « l’extraordinaire famine des années *ding* et *wu* ».
 
-La sécheresse déclenche la famine. Elle ne suffit pas à l’expliquer. Les guerres civiles et les indemnités ont vidé les caisses de l’État, les greniers publics sont dégarnis. Le Shanxi, entouré de montagnes, n’a ni canal ni chemin de fer pour faire venir le grain. L’État renonce à plus de 18 millions de taels d’impôts et en distribue plus de 5 millions. Mais l’argent ne se mange pas : il arrive beaucoup plus d’argent que de grain.
+La sécheresse déclenche la famine. Elle ne suffit pas à l’expliquer. Les guerres civiles et les indemnités ont vidé les caisses de l’État, les greniers publics sont dégarnis. Le Shanxi, entouré de montagnes, n’a ni canal ni chemin de fer pour faire venir le grain. L’État renonce à plus de 18 millions de taels (两, liǎng) d’impôts et en distribue plus de 5 millions. Mais l’argent ne se mange pas : il arrive beaucoup plus d’argent que de grain.
 
 Quelque chose de nouveau se passe pourtant. Des marchands et des notables de Shanghai, de Suzhou, de Hangzhou collectent plus d’un million de taels pour des gens qu’ils ne connaissent pas, à des centaines de kilomètres. Ils utilisent la presse et des gravures. Des missionnaires étrangers apportent aussi des secours, pour des sommes bien plus petites.
 
@@ -138,7 +138,7 @@ Quelque chose de nouveau se passe pourtant. Des marchands et des notables de Sha
 
 À partir de 1861, des hauts fonctionnaires lancent le « mouvement des affaires occidentales » (洋务运动, Yángwù yùndòng). Ils créent des arsenaux, des chantiers navals, des écoles de langues, une compagnie de navigation, un télégraphe, une flotte moderne. On résumera plus tard leur idée par une formule : 中学为体，西学为用 (Zhōngxué wéi tǐ, Xīxué wéi yòng), « le savoir chinois comme base, le savoir occidental comme outil ».
 
-En juillet 1894, l’armée japonaise occupe le palais royal de Séoul et attaque des navires chinois. La guerre est déclarée le 1ᵉʳ août. En novembre, à Port-Arthur (旅顺, Lǚshùn), les soldats japonais massacrent les habitants pendant plusieurs jours. Les estimations vont de 2 600 civils à 20 000 morts, soldats compris.
+La Corée est depuis longtemps liée à la Chine, et le Japon veut y prendre l’avantage. Au printemps 1894, une révolte paysanne y éclate ; les deux pays envoient des troupes. En juillet 1894, l’armée japonaise occupe le palais royal de Séoul et attaque des navires chinois. La guerre est déclarée le 1ᵉʳ août. En novembre, à Port-Arthur (旅顺, Lǚshùn), les soldats japonais massacrent les habitants pendant plusieurs jours. Les estimations vont de 2 600 civils à 20 000 morts, soldats compris.
 
 La flotte du Nord perd cinq navires à la bataille de la mer Jaune en septembre 1894. Elle disparaît à Weihaiwei en février 1895 ; son amiral, Ding Ruchang (丁汝昌, Dīng Rǔchāng), s’est suicidé.
 
@@ -148,23 +148,23 @@ Pourquoi cette défaite ? On accuse souvent une modernisation « seulement techn
 
 ### Écran 3.4 — Les Boxers et les huit armées (1899-1901)
 
-Au Shandong, l’étranger a un visage précis : le missionnaire protégé par un traité, qui défend ses convertis au tribunal ; l’Allemagne, qui prend la baie de Jiaozhou en 1897. Ajoutez des inondations puis une sécheresse. Des villageois formés aux arts martiaux s’organisent : ce sont les 义和团 (Yìhétuán), les « milices de la justice et de la concorde », que les étrangers appellent Boxers.
+Au Shandong, l’étranger a un visage précis : le missionnaire protégé par un traité, qui défend ses convertis (教民, jiàomín) au tribunal ; l’Allemagne, qui prend la baie de Jiaozhou en 1897. Ajoutez des inondations puis une sécheresse. Des villageois formés aux arts martiaux s’organisent : ce sont les 义和团 (Yìhétuán), les « milices de la justice et de la concorde », que les étrangers appellent Boxers.
 
-Ils tuent environ 200 missionnaires et membres de leurs familles, et peut-être 32 000 chrétiens chinois. À Pékin, le quartier des légations est assiégé 55 jours, du 20 juin au 14 août 1900. La cour a d’abord hésité. Après la prise des forts de Dagu par les flottes étrangères, l’impératrice douairière Cixi (慈禧, Cíxǐ) soutient les Boxers par un décret de guerre, le 21 juin.
+Ils tuent environ 200 missionnaires et membres de leurs familles, et peut-être 32 000 chrétiens chinois. À Pékin, le quartier des légations (使馆, shǐguǎn) est assiégé 55 jours, du 20 juin au 14 août 1900. La cour a d’abord hésité. Après la prise des forts de Dagu par les flottes étrangères, l’impératrice douairière (太后, tàihòu) Cixi (慈禧, Cíxǐ) soutient les Boxers par un décret de guerre, le 21 juin.
 
 Près de 20 000 soldats marchent sur Pékin : Japonais, Russes, Britanniques et leurs troupes indiennes, Américains, Français. Allemands, Italiens et Austro-Hongrois complètent la coalition. Les soldats pillent, violent, tuent des civils. Des expéditions punitives, surtout allemandes, brûlent des villages jusqu’en 1901. On connaît assez bien le nombre des victimes étrangères. Celui des civils chinois tués par les alliés reste très mal connu.
 
-Le protocole de 1901 impose 450 millions de taels sur 39 ans, environ 982 millions avec les intérêts, et des garnisons étrangères entre Pékin et la mer.
+Le protocole de 1901 (辛丑条约, Xīnchǒu tiáoyuē) impose 450 millions de taels sur 39 ans, environ 982 millions avec les intérêts, et des garnisons étrangères entre Pékin et la mer.
 
 **Un débat chinois.** Patriotes ou foule xénophobe ? En 2006, un article de l’historien Yuan Weishi (袁伟时) sur les manuels scolaires fait suspendre pendant plusieurs semaines le supplément qui l’a publié, *Bingdian*. Il y rappelait pourtant que l’invasion était une agression.
 
 ### Écran 3.5 — Réformer (1898-1911)
 
-Après la défaite de 1895, des lettrés réclament des changements profonds. Pendant l’été 1898, le jeune empereur Guangxu (光绪, Guāngxù) publie des dizaines d’édits sur les écoles, les examens, l’armée : ce sont les **Cent Jours** (戊戌变法, Wùxū biànfǎ). Le 21 septembre, Cixi reprend le pouvoir. Six réformateurs sont exécutés, dont Tan Sitong (谭嗣同, Tán Sìtóng), qui a refusé de fuir.
+Après la défaite de 1895, des lettrés réclament des changements profonds. Pendant l’été 1898, le jeune empereur Guangxu (光绪, Guāngxù) publie des dizaines d’édits sur les écoles, les examens, l’armée : ce sont les **Cent Jours** (戊戌变法, Wùxū biànfǎ). Le 21 septembre, Cixi reprend le pouvoir. Elle et une partie de la cour craignent de perdre la main. Six réformateurs sont exécutés, dont Tan Sitong (谭嗣同, Tán Sìtóng), qui a refusé de fuir.
 
-Pourtant, à partir de 1901, la même Cixi lance des réformes plus profondes, les « nouvelles politiques » (新政, xīnzhèng) : ministères, police, codes de lois, armée nouvelle, écoles. En septembre 1905, l’empereur abolit les **examens impériaux** (科举, kējǔ), vieux de 1 300 ans. Des générations de lettrés perdent leur avenir. Les jeunes partent étudier au Japon : quelques dizaines en 1895, environ 8 000 vers 1905.
+Après la défaite de 1900, la dynastie joue sa survie. À partir de 1901, la même Cixi lance des réformes plus profondes, les « nouvelles politiques » (新政, xīnzhèng) : ministères, police, codes de lois, armée nouvelle, écoles. En septembre 1905, l’empereur abolit les **examens impériaux** (科举, kējǔ), vieux de 1 300 ans. Des générations de lettrés perdent leur avenir. Les jeunes partent étudier au Japon : quelques dizaines en 1895, environ 8 000 vers 1905.
 
-On construit des chemins de fer. En 1909, on élit des assemblées dans les provinces, avec très peu d’électeurs. Elles demandent un vrai parlement. En mai 1911, la cour forme un gouvernement dominé par des princes mandchous et nationalise des lignes de chemin de fer financées par des épargnants du Sichuan. La province se révolte.
+On construit des chemins de fer. En 1909, on élit des assemblées dans les provinces, avec très peu d’électeurs. Elles demandent un vrai parlement. En mai 1911, la cour forme un gouvernement dominé par des princes mandchous et nationalise des lignes de chemin de fer financées par des épargnants du Sichuan. On ne leur rend pas tout leur argent, et des banques étrangères prêtent à l’État pour ces lignes. La province se révolte.
 
 Voilà le paradoxe : ces réformes ont formé les officiers, les élus et les étudiants qui vont renverser la dynastie. La suite se joue à Wuchang, en octobre 1911 (module suivant).
 
@@ -222,10 +222,11 @@ En Chine, on appelle 百年国耻 (bǎinián guóchǐ), « cent ans de honte nat
 - Traités : https://china.usc.edu/node/2127 ; https://en.wikipedia.org/wiki/Treaty_of_the_Bogue ; https://worldjpn.net/documents/texts/pw/18581108.T1E.html ; https://china.usc.edu/node/2129
 - Yuanmingyuan : https://visualizingcultures.mit.edu/opium_wars_02/ow2_essay05.html
 - Cuba : https://www.cambridge.org/core/product/B9B72BC3032429366343F54A97CE30D7/core-reader ; https://history.state.gov/historicaldocuments/frus1875v01/d155
-- Taiping : https://www.aisixiang.com/data/122974.html (bilan) ; https://www.aisixiang.com/data/59104.html (programme non appliqué) ; https://www.hist.pku.edu.cn/docs/2023-01/cca99f1fcd2f4bbfb4f45376c4bd053e.pdf (révoltes contre l’impôt)
-- Famine de 1876-1879 : https://disasterhistory.org/north-china-famine-1876-79
-- 1894-1895 : https://en.wikipedia.org/wiki/Port_Arthur_massacre_(China) ; https://www.thepaper.cn/newsDetail_forward_30528675 ; https://news.ifeng.com/c/7fn353KGSTB
+- Taiping : https://www.aisixiang.com/data/122974.html (bilan) ; https://www.aisixiang.com/data/59104.html (programme non appliqué) ; https://www.hist.pku.edu.cn/docs/2023-01/cca99f1fcd2f4bbfb4f45376c4bd053e.pdf (révoltes contre l’impôt) ; https://chiculture.org.hk/en/photo-story/1189 (aide étrangère et poids des provinces) ; Hakkas : https://pages.ucsd.edu/~dkjordan/chin/HsiehHakkaHistory.html
+- Famine de 1876-1879 : https://disasterhistory.org/north-china-famine-1876-79 ; nom des années : https://www.mh.sinica.edu.tw/MHDocument/PublicationDetail/PublicationDetail_11034.pdf
+- 1894-1895 : https://en.wikipedia.org/wiki/Port_Arthur_massacre_(China) ; https://www.thepaper.cn/newsDetail_forward_30528675 ; https://news.ifeng.com/c/7fn353KGSTB ; origine de la guerre, en Corée : https://jacar.go.jp/english/jacarbl-fsjwar-e/about/p001.html
 - Boxers : https://visualizingcultures.mit.edu/boxer_uprising_02/bx2_essay01.html ; https://visualizingcultures.mit.edu/boxer_uprising_02/bx2_essay03.html ; https://en.wikipedia.org/wiki/Boxer_Protocol ; affaire Bingdian : https://www.aisixiang.com/data/9363.html
+- Réformes de Cixi : https://explaininghistory.org/2025/11/13/the-new-policies-1901-1911-the-last-reform-movement-of-the-qing-dynasty/ ; chemins de fer du Sichuan : https://chiculture.org.hk/en/node/1821
 - Fin des examens : https://chiculture.org.hk/en/node/1789 ; étudiants au Japon : https://www.aisixiang.com/data/45070.html
 - Langue : https://www.cuhk.edu.hk/ics/21c/media/articles/c056-199910047.pdf (民主) ; https://www.zdic.net/hans/禁 ; https://www.zdic.net/hans/旗 ; https://en.wiktionary.org/wiki/國 ; https://core.ac.uk/download/110065422.pdf (qipao)
 - Honte nationale : https://www.aisixiang.com/data/100335.html ; G7 et huit nations : https://www.mfa.gov.cn/web/fyrbt_673021/202208/t20220804_10734474.shtml
