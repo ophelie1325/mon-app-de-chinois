@@ -1,0 +1,94 @@
+{
+ "titre": "La Chine de Mao",
+ "sous": "Bâtir, bouleverser, survivre",
+ "parties": [
+  {
+   "t": "Un pays nouveau (1949‑1957)",
+   "min": 4,
+   "ecrans": [
+    [
+     "1.1",
+     "La terre, la famille, la peur"
+    ],
+    [
+     "1.2",
+     "La guerre de Corée (1950-1953)"
+    ],
+    [
+     "1.3",
+     "Le grain, le hukou, la parole"
+    ]
+   ]
+  },
+  {
+   "t": "La catastrophe et les progrès",
+   "min": 4,
+   "ecrans": [
+    [
+     "2.1",
+     "Le Grand Bond en avant (1958-1960)"
+    ],
+    [
+     "2.2",
+     "La grande famine (1959-1961)"
+    ],
+    [
+     "2.3",
+     "Vivre plus longtemps, apprendre à lire"
+    ]
+   ]
+  },
+  {
+   "t": "La Chine et le monde",
+   "min": 1,
+   "ecrans": [
+    [
+     "3.1",
+     "Ni Moscou, ni Washington"
+    ]
+   ]
+  },
+  {
+   "t": "La Révolution culturelle et la sortie",
+   "min": 5,
+   "ecrans": [
+    [
+     "4.1",
+     "La Révolution culturelle (1966-1976)"
+    ],
+    [
+     "4.2",
+     "Des vies dans la tourmente"
+    ],
+    [
+     "4.3",
+     "1976, l’année où tout bascule"
+    ],
+    [
+     "4.4",
+     "1977-1978 : le retour des examens"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 1,
+   "ecrans": [
+    [
+     "5.1",
+     "Une langue pour tous, des caractères plus simples"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "6.1",
+     "Ce que cette époque a laissé"
+    ]
+   ]
+  }
+ ]
+}

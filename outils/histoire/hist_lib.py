@@ -89,6 +89,7 @@ class Module:
         t = insec(t)
         # les mots deviennent des boutons
         t = re.sub('\\(\x01[^\x02]{1,9}\x02(?:\\)[,.;]?)?', lambda m: f'<span class="hs-np">{m[0]}</span>', t)
+        t = re.sub('(\x01[^\x02]{1,9}\x02)([,.;])', r'<span class="hs-np">\1\2</span>', t)   # la ponctuation reste avec le mot
         return re.sub('\x01(.+?)\x02', lambda m: f'<button class="hs-mot" lang="zh" onclick="hsMot(\'{m[1]}\')">{m[1]}</button>', t)
 
     def blocs(s, num, b):
