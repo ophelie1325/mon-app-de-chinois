@@ -284,7 +284,7 @@ Retour : Pour ceux qui y vivaient, ce territoire n’avait rien de nouveau. Un n
 ### Q21 · PLUS · Que peut-on dire de l’empire des Qing vers 1760, comparé à la Chine d’aujourd’hui ?
 
 - [x] La Chine actuelle en a hérité une grande partie. (E6)
-- [ ] Les deux territoires se recouvrent. (E6) — Une partie n’en est plus.
+- [ ] Les deux territoires sont identiques. (E6) — Une partie n’en est plus.
 - [x] Le territoire des derniers Ming était bien plus petit. (E6)
 - [ ] La Mongolie du Nord n’en faisait pas encore partie. (E1, E6) — Elle s’est placée sous son autorité en 1691.
 - [x] Le Tarim venait d’y entrer. (E3)
@@ -394,14 +394,14 @@ C : Aucun des deux
 
 Retour : Les 214 clés datent des Ming : le dictionnaire les reprend et les rend célèbres. Kangxi règne d’abord ; la collecte de Qianlong commence soixante ans après l’impôt bloqué.
 
-### Q29 · PLUS · En 1775, un lettré envoie ses vieux livres à la collecte. Un cas imaginé : que peut-il leur arriver ?
+### Q29 · PLUS · Un cas imaginé : en 1775, un lettré envoie ses vieux livres à la collecte. Que peut-il se passer ?
 
-- [x] Être recopiés à la main. (L2)
-- [x] Être détruits. (L3)
-- [ ] Être imprimés. (L2) — Les ouvrages sont recopiés à la main.
-- [x] Être retouchés. (L3)
-- [ ] Servir au dictionnaire de Kangxi. (L1) — Il a paru en 1716, bien avant la collecte.
-- [x] Lui coûter la vie, à lui ou à ses proches. (L4)
+- [x] Ils sont recopiés à la main. (L2)
+- [x] Ils sont détruits. (L3)
+- [ ] Ils sont imprimés. (L2) — Les ouvrages sont recopiés à la main.
+- [x] Ils sont retouchés. (L3)
+- [ ] Ils servent au dictionnaire de Kangxi. (L1) — Il a paru en 1716, bien avant la collecte.
+- [x] Une allusion lui coûte la vie, à lui ou à ses proches. (L4)
 
 Retour : Les mêmes caisses de livres servent à conserver et à surveiller. Le lettré ne sait pas d’avance de quel côté tombera son livre.
 
