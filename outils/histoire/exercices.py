@@ -21,6 +21,12 @@ FONDS = {
  'empire': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [0, 0, 358, 290], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
    'Rive gauche de l’Amour': (281, 30, -16, -14, 'end', 14), 'Terres à l’est de l’Oussouri': (321, 67, 30, 31, 'end', 14), 'Île de Hong Kong': (237.8, 249.3, 9, 9, 'start'),
    'Taïwan': (279.6, 233.6, 10, 4, 'start'), 'Mongolie': (172, 80.9, 0, -20, 'middle', 14), 'île de Hainan': (210.8, 272, -10, 4, 'end')}},
+ 'quatre': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [0, 0, 358, 290], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
+   'Mongolie du Sud': (218.6, 105.6, 0, 27, 'middle', 12), 'Mongolie du Nord': (172, 77.5, 0, -18, 'middle', 14), 'Tibet': (86.9, 181.3, 0, 30, 'middle', 16), 'Djoungarie et Tarim': (73.2, 107.8, 0, 31, 'middle', 16),
+   'Nord-Est': (279, 80.7, 0, -18, 'middle', 13), 'Taïwan': (279.6, 233.6, 10, 4, 'start'), 'Bas Yangtze': (265.2, 180.8, 0, 22, 'middle', 9)}},
+ 'nordest': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [218, 34, 104, 104], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
+   'Monts du Grand Khingan': (252.1, 64.8, -2, -7, 'middle', 14), 'Monts Changbai': (293.9, 102.2, 0, 9, 'middle', 14), 'Fleuve Amour': (278.8, 47.8, 0, -4, 'middle'),
+   'Pékin': (238, 126.8, 0, 7, 'middle'), 'Passe de Shanhai': (255.2, 123.8, 4, 1, 'start')}},
 }
 PT = r'\(([A-Z]\d(?:, [A-Z]\d)*)\)'
 typo = lambda t: insec(nbsp(t.strip()))
@@ -171,6 +177,10 @@ def lire(cle):
         if lu not in (att, lex): KO.append(f'pinyin à juger : {hz} {py} (attendu {att})')
     seuls = set(re.findall(r'[\u4e00-\u9fff]+(?![\u4e00-\u9fff]*(?:, | \())', t))
     if seuls: KO.append('chinois sans pinyin : ' + ' '.join(sorted(seuls)))
+    # --- mots qui trahissent la réponse (remarque de l’agent élève, 27 décembre 2026) : « tous », « jamais »… surtout dans les réponses fausses
+    ABS = r'\b(tou(?:s|te|tes|t)|jamais|seulement|exactement|aucune?|seule?s?|suffit|personne|rien)\b'
+    part_ = lambda v: [o[0] for q in Q if q['f'] in ('PLUS', 'DOC') for o in q['o'] if o[2] == v]; ab = lambda L: sum(bool(re.search(ABS, x, re.I)) for x in L) / max(1, len(L))
+    if ab(part_(0)) - ab(part_(1)) > .1: print(f'   À REVOIR : mots absolus dans {ab(part_(0)):.0%} des réponses fausses, contre {ab(part_(1)):.0%} des justes : on peut deviner.')
     D = {'cle': cle, 'm': ident, 'p': int(np), 't': part['t'], 'sujets': S, 'pts': P, 'q': Q, 'termes': termes, 'min': mini}
     print(cle, ':', len(P), 'points,', len(Q), 'questions ; les plus faciles au hasard :', sorted(hasard)[:4])
     print('   questions par point :', {p: len(app[p]) for p in P})

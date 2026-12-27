@@ -151,7 +151,7 @@ Retour : Un chiffre précis n’est pas forcément un chiffre compté. Et deux c
 ### Q9 · PLUS · L’historienne Lin Man-houng insiste sur une cause lointaine : les guerres d’Amérique latine. Si on la suit, que peut-on dire ?
 
 - [x] La rareté de l’argent a plusieurs causes. (C7)
-- [ ] L’opium n’a joué aucun rôle. (C7) — Ajouter une cause n’efface pas les autres.
+- [ ] Ses travaux mettent l’opium hors de cause. (C7) — Ajouter une cause n’efface pas les autres.
 - [x] Un événement en Amérique peut peser sur un paysan chinois. (C6, C7)
 - [x] Les trafiquants restent responsables de leur trafic. (C7)
 - [ ] L’impôt des paysans n’a donc pas pesé plus lourd. (C6) — L’effet reste le même, seule la cause est discutée.
@@ -192,7 +192,7 @@ Figure : 2.2 duo
 - [x] Presque la moitié des votants désapprouve cette politique. (G2)
 - [ ] Le gouvernement est obligé de renoncer à la guerre. (G2) — La motion est repoussée, il peut continuer.
 - [x] Cette guerre était déjà critiquée à l’époque, et en Grande-Bretagne. (G2)
-- [ ] Les Britanniques sont tous d’accord pour faire cette guerre. (G2) — 262 voix disent le contraire.
+- [ ] Le Parlement britannique est uni derrière cette guerre. (G2) — 262 voix disent le contraire.
 
 Retour : Un pays n’est pas un bloc. Critiquer cette guerre n’est pas une idée d’aujourd’hui.
 
@@ -238,7 +238,7 @@ Retour : Attribuer une idée n’oblige pas à la partager. Trois de ces quatre 
 ### Q16 · PLUS · Le Nemesis est un vapeur britannique. Pourquoi rend-il le combat inégal ?
 
 - [x] Il remonte les fleuves, loin de la mer. (G4)
-- [ ] Il ne se bat qu’en pleine mer. (G4) — Il remonte les fleuves, donc il entre dans le pays.
+- [ ] Il attaque surtout en pleine mer. (G4) — Il remonte les fleuves, donc il entre dans le pays.
 - [x] Sa coque est en fer. (G4)
 - [x] Il remorque les voiliers de guerre. (G4)
 - [ ] Les Qing en ont autant, mais moins bien armés. (G4) — Le cours décrit un combat très inégal.
@@ -271,7 +271,7 @@ Retour : La scène de Humen porte un nom, 虎门销烟 (Hǔmén xiāoyān).
 
 ### Q19 · PLUS · Mao Haijian et Luo Zhitian discutent de cette guerre. Que peut-on dire sans se tromper ?
 
-- [ ] L’un des deux a forcément tort. (G5) — Ils ne répondent pas tout à fait à la même question.
+- [ ] Si l’un a raison, l’autre a tort. (G5) — Ils ne répondent pas tout à fait à la même question.
 - [x] Mao critique un récit qu’il trouve trop simple. (G5)
 - [ ] Luo prend la défense du trafic britannique. (G5) — Il parle de la façon de juger les gens de 1840.
 - [x] Luo met en garde contre un jugement fait après coup. (G5)
@@ -376,7 +376,7 @@ Retour : Refuser l’incendie n’efface pas le pillage : les soldats français 
 - [x] Elles servent à se souvenir. (T6)
 - [ ] On ignore qui a mis le feu. (T6) — Lord Elgin l’a fait brûler par les troupes britanniques.
 - [x] Des objets du palais sont encore en Europe. (T6)
-- [ ] Les objets volés ont tous été rendus. (T6) — Certains sont toujours dans des musées et des collections.
+- [ ] Les objets pillés ont été rendus à la Chine. (T6) — Certains sont toujours dans des musées et des collections.
 - [ ] L’incendie date de la guerre de 1839-1842. (T1, T6) — Il a lieu en octobre 1860.
 
 Retour : Un lieu de mémoire est un choix : on aurait pu reconstruire, on a gardé la trace.
@@ -386,7 +386,7 @@ Retour : Un lieu de mémoire est un choix : on aurait pu reconstruire, on a gard
 - [x] Une seule partie décide. (T7)
 - [ ] La Chine reçoit les mêmes droits en Europe. (T7) — Les concessions ne vont que dans un sens.
 - [x] Des étrangers échappent aux tribunaux chinois. (T2)
-- [ ] Ils ne portent que sur l’opium. (T4) — Ils touchent aussi les ports, la justice, les missionnaires et les territoires.
+- [ ] Ils règlent surtout la vente de l’opium. (T4) — Ils touchent aussi les ports, la justice, les missionnaires et les territoires.
 - [x] Un avantage accordé à un pays s’étend aux autres. (T3)
 - [x] La Chine cède des terres et paie des indemnités. (T1, T5)
 
@@ -473,7 +473,7 @@ Retour : Ceux qui sont partis pèsent encore sur leur pays : leur argent compte 
 
 ### Q34 · PLUS · Que peut-on dire de la loi américaine de 1882 ?
 
-- [ ] Elle ferme l’entrée à tous les étrangers. (D5) — Elle ne vise que les Chinois.
+- [ ] Elle ferme l’entrée aux étrangers, d’où qu’ils viennent. (D5) — Elle ne vise que les Chinois.
 - [x] Elle nomme les Chinois. (D5)
 - [ ] Elle met fin au trafic vers Cuba. (D4) — Il s’est arrêté en 1874.
 - [ ] Elle répond à une demande de l’empereur. (D5) — C’est une décision des États-Unis.
@@ -489,7 +489,7 @@ Retour : Une loi qui vise un peuple par son nom, c’est une discrimination écr
 - [x] La guerre n’est pas la seule raison de partir. (D2)
 - [ ] C’étaient surtout des gens du Nord qui partaient. (D1) — Ils venaient du Fujian et du Guangdong.
 - [x] Il faut aussi regarder qui cherchait des travailleurs. (D2)
-- [ ] Tous ceux qui partaient l’avaient choisi. (D3) — Vers Cuba, beaucoup étaient trompés ou forcés.
+- [ ] Partir était alors un choix libre. (D3) — Vers Cuba, beaucoup étaient trompés ou forcés.
 
 Retour : La phrase contient deux erreurs : la date du début et la cause unique.
 
@@ -499,7 +499,7 @@ Retour : La phrase contient deux erreurs : la date du début et la cause unique.
 - [ ] On y recrute encore des hommes sous contrat pour Cuba. (D4) — Ce trafic s’est arrêté en 1874.
 - [x] Certains ont de la famille en Asie du Sud-Est. (D1)
 - [x] Partir aux États-Unis y est devenu très difficile. (D5)
-- [ ] Les émigrés n’ont plus aucun lien avec le village. (D6) — L’argent envoyé prouve le contraire.
+- [ ] Les émigrés ont coupé les liens avec le village. (D6) — L’argent envoyé prouve le contraire.
 
 Retour : Regarder un village aide à comprendre un phénomène mondial : qui part, qui reste, ce qui circule entre les deux.
 
@@ -529,7 +529,7 @@ Retour : Les Britanniques ont eux aussi leurs consuls juges, mais ce sont les se
 ### Q39 · PLUS · Pourquoi cette période compte-t-elle encore en Chine ?
 
 - [x] La scène de Humen est connue de chaque écolier. (G1)
-- [ ] Les historiens chinois sont tous d’accord sur la défaite. (G5) — Mao Haijian et Luo Zhitian en discutent.
+- [ ] Les historiens chinois s’accordent sur les raisons de la défaite. (G5) — Mao Haijian et Luo Zhitian en discutent.
 - [x] Les ruines du Yuanmingyuan se visitent encore. (T6)
 - [x] La Chine a perdu une part de son pouvoir sur son sol. (T2, T7)
 - [ ] La Chine a finalement gagné ces deux guerres. (T1, T4) — Elles se terminent par des concessions.
@@ -557,7 +557,7 @@ Retour : Le siècle et la décennie suffisent : vous avez une idée juste de l�
 - 8 ans de contrat à Cuba → les travailleurs sont tenus pour longtemps, après avoir été trompés ou forcés (D3)
 - 1 100 témoignages en 1874 → l’enquête des Qing repose sur la parole des travailleurs (D4)
 - en trop : la Chine et la Grande-Bretagne négocient d’égal à égal (T7)
-- en trop : le nombre de fumeurs est connu avec certitude (C8)
+- en trop : le nombre de fumeurs est connu (C8)
 
 Retour : Un chiffre se retient mieux avec l’idée qu’il montre.
 

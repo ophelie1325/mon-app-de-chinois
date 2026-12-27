@@ -10,9 +10,9 @@ Le Nord-Est (东北, Dōngběi) est un pays de forêts, de fleuves et de plaines
 
 À partir de 1601, un chef jurchen, Nurhaci (努尔哈赤, Nǔ’ěrhāchì), range les familles en unités appelées **bannières** (旗, qí) : quatre d’abord, huit vers 1615. Chaque bannière réunit des soldats, mais aussi leurs parents, leurs terres et leurs serviteurs. C’est une façon d’organiser toute la société.
 
-Son fils Hong Taiji (皇太极, Huáng Tàijí) donne à son peuple un nouveau nom, « Mandchou » (满洲, Mǎnzhōu), en 1635, puis à son État le nom de **Qing** (清, Qīng) en 1636.
+Son fils Hong Taiji (皇太极, Huáng Tàijí) donne à son peuple un nouveau nom, « Mandchou » (满洲, Mǎnzhōu), en 1635, puis à son État le nom de **Qing** (清, Qīng) en 1636. Les Qing existent donc huit ans avant la prise de Pékin.
 
-Les Huit Bannières (八旗, Bāqí) ne sont pas réservées aux Mandchous : il y a des bannières mongoles et des bannières han. Vers 1648, elles comptent entre 1,3 et 2,4 millions de personnes, serviteurs compris. En face, la Chine des Ming a sans doute plus de cent millions d’habitants.
+Les Huit Bannières (八旗, Bāqí) ne sont pas réservées aux Mandchous : il y a des bannières mongoles et des bannières han (汉族, Hànzú). Vers 1648, elles comptent entre 1,3 et 2,4 millions de personnes, serviteurs compris. En face, la Chine des Ming a sans doute plus de cent millions d’habitants.
 
 **Le mot juste.** On dit aujourd’hui 满族 (Mǎnzú) pour le peuple et 东北 pour la région. « Mandchourie » rappelle en Chine le Manzhouguo, l’État fantoche créé par le Japon en 1932.
 
@@ -20,7 +20,7 @@ Les Huit Bannières (八旗, Bāqí) ne sont pas réservées aux Mandchous : il 
 
 Les Mandchous n’ont pas pris Pékin aux Ming. En avril 1644, c’est une armée de paysans révoltés, menée par Li Zicheng (李自成, Lǐ Zìchéng), qui entre dans la capitale. L’empereur Chongzhen se suicide. Un général des Ming, Wu Sangui (吴三桂, Wú Sānguì), s’allie alors aux Mandchous. Ensemble, ils battent Li Zicheng près de la passe de Shanhai, là où la montagne touche la mer. Les Mandchous entrent dans Pékin en juin.
 
-La suite est longue et violente. En 1645, un ordre impose à tous les hommes de se raser le devant du crâne et de porter la natte, sous peine de mort (剃发令, tìfà lìng). Pour les Han, toucher aux cheveux reçus de ses parents est un outrage. Des villes du bas Yangtze se soulèvent, comme Jiading et Jiangyin. La répression est terrible. Les récits qui la racontent ont été écrits par des survivants et des fidèles des Ming ; les archives officielles, elles, se taisent sur Jiangyin. L’historien taïwanais Huang Yi-long invite donc à prendre les chiffres avec prudence, sans nier les massacres.
+La suite est longue et violente. En 1645, un ordre impose à tous les hommes de se raser le devant du crâne et de porter la natte, sous peine de mort (剃发令, tìfà lìng). C’est la coiffure des Mandchous : la porter montre qu’on se soumet. Pour les Han, toucher aux cheveux reçus de ses parents est un outrage. Des villes du bas Yangtze se soulèvent, comme Jiading et Jiangyin. La répression est terrible. Les récits qui la racontent ont été écrits par des survivants et des fidèles des Ming ; les archives officielles, elles, se taisent sur Jiangyin. L’historien taïwanais Huang Yi-long invite donc à prendre les chiffres avec prudence, sans nier les massacres.
 
 Des partisans des Ming tiennent encore le Sud pendant des années. Zheng Chenggong (郑成功, Zhèng Chénggōng) chasse les Hollandais de Taïwan en 1662. Les Qing prennent l’île en 1683. La conquête a duré près de quarante ans.
 
@@ -45,7 +45,7 @@ L’empire dépasse alors de loin le territoire des derniers Ming. La Chine actu
 
 Vers 1650, après les guerres et les épidémies, l’empire compte environ 140 millions d’habitants. Il passe les 300 millions à la fin du XVIIIᵉ siècle et atteint 430 à 450 millions vers 1850. À cette date, plus d’un être humain sur trois vit en Chine.
 
-Pourquoi ? La paix, d’abord. De nouvelles terres, aussi. Et un impôt plus léger : en 1712, l’empereur Kangxi bloque l’impôt sur les personnes ; ensuite, on le fond dans l’impôt sur la terre (摊丁入亩, tān dīng rù mǔ). Les familles n’ont plus de raison de cacher leurs fils. Une partie de la hausse vient donc aussi d’un meilleur comptage.
+Pourquoi ? La paix, d’abord. De nouvelles terres, aussi. Et un impôt plus léger. En 1712, l’empereur Kangxi fixe une fois pour toutes le total de l’impôt sur les personnes : un fils de plus ne le fait plus monter. Ensuite, on fond cet impôt dans l’impôt sur la terre (摊丁入亩, tān dīng rù mǔ). Les familles n’ont plus de raison de cacher leurs fils. La hausse est bien réelle, mais une partie vient aussi d’un meilleur comptage.
 
 On cite souvent le maïs (玉米, yùmǐ) et la patate douce (番薯, fānshǔ), venus d’Amérique. Ils poussent sur les pentes où le riz ne pousse pas. Mais des recherches chinoises récentes montrent que leur grand rôle vient surtout plus tard, après le milieu du XIXᵉ siècle. Ils nourrissent la foule plus qu’ils ne la créent.
 
@@ -53,13 +53,13 @@ Des familles pauvres montent défricher : ce sont les « gens des cabanes » (�
 
 ### Écran 1.5 — Des livres copiés, des livres brûlés
 
-Les empereurs mandchous se veulent aussi des lettrés chinois. Sous Kangxi paraît un dictionnaire de plus de 47 000 caractères, le 康熙字典 (Kāngxī zìdiǎn, 1716). Il reprend un classement en 214 clés, inventé un siècle plus tôt sous les Ming, et le rend célèbre.
+Les empereurs mandchous se veulent aussi des lettrés chinois. Sous Kangxi paraît un dictionnaire de plus de 47 000 caractères, le 康熙字典 (Kāngxī zìdiǎn, 1716). Il reprend un classement en 214 clés (部首, bùshǒu), inventé un siècle plus tôt sous les Ming, et le rend célèbre.
 
 En 1772, Qianlong lance une immense collecte de livres. Elle devient les *Quatre Trésors* (四库全书, Sìkù quánshū) : environ 3 500 ouvrages, recopiés à la main par des milliers de copistes.
 
 La même collecte sert à chercher les textes jugés hostiles aux Mandchous. Des milliers de titres sont interdits, détruits ou retouchés. Une allusion peut coûter la vie à un auteur et à ses proches : c’est la « prison des mots » (文字狱, wénzìyù). Les historiens discutent du sens de l’ensemble : outil de censure avant tout, ou grand chantier savant où des lettrés han ont trouvé leur place ? Les deux ont existé ensemble.
 
-Loin de la cour, les romans circulent. Au milieu du XVIIIᵉ siècle, Cao Xueqin (曹雪芹, Cáo Xuěqín), d’une famille de serviteurs des bannières ruinée, écrit *Le Rêve dans le pavillon rouge* (红楼梦, Hónglóu mèng) : une grande maison qui se défait, vue surtout à travers des jeunes filles. Beaucoup de Chinois le tiennent pour le plus beau roman de leur langue.
+Loin de la cour, les romans circulent. Au milieu du XVIIIᵉ siècle, Cao Xueqin (曹雪芹, Cáo Xuěqín), d’une famille ruinée de serviteurs des bannières (包衣, bāoyī), écrit *Le Rêve dans le pavillon rouge* (红楼梦, Hónglóu mèng) : une grande maison qui se défait, vue surtout à travers des jeunes filles. Beaucoup de Chinois le tiennent pour le plus beau roman de leur langue.
 
 ## Partie 2 — L’opium, la guerre, les départs
 
