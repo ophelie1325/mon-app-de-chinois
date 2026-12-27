@@ -289,7 +289,7 @@ Retour : C’est l’une des clés du présent : beaucoup de questions actuelles
 Figure : 1.4 barres
 
 - [x] En 1850, l’empire compte environ trois fois plus d’habitants qu’en 1650. (H1)
-- [ ] Il explique pourquoi elle augmente. (H2) — Il donne des nombres, pas des causes.
+- [ ] Il explique pourquoi la population augmente. (H2) — Il donne des nombres, pas des causes.
 - [x] La hausse continue après 1800. (H1)
 - [ ] Il montre combien de gens échappaient au comptage. (H3) — Il donne le nombre d’habitants comptés, pas ceux qui étaient cachés.
 - [ ] La population augmente au même rythme partout dans l’empire. (H1) — Il donne un total, sans distinguer les régions.
@@ -403,7 +403,7 @@ Retour : Les mêmes caisses de livres servent à conserver et à surveiller. Le 
 4. ✗ Une seconde collecte vise ensuite les textes hostiles. (L3)
 5. Des milliers de titres sont interdits, détruits ou retouchés. (L3)
 - [x] La même collecte sert à recopier et à chercher ces textes.
-- [ ] Ces textes ont déjà été cherchés plus tôt, sous Kangxi.
+- [ ] La seconde collecte a lieu avant la première, sous Kangxi.
 - [ ] Cette seconde collecte vise les romans, pas les textes hostiles.
 
 Retour : Copier et brûler ne sont pas deux politiques séparées. Pour censurer des livres, il faut d’abord les rassembler.
