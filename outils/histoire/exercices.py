@@ -27,6 +27,11 @@ FONDS = {
  'nordest': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [218, 34, 104, 104], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
    'Monts du Grand Khingan': (252.1, 64.8, -2, -7, 'middle', 14), 'Monts Changbai': (293.9, 102.2, 0, 9, 'middle', 14), 'Fleuve Amour': (278.8, 47.8, 0, -4, 'middle'),
    'Pékin': (238, 126.8, 0, 7, 'middle'), 'Passe de Shanhai': (255.2, 123.8, 4, 1, 'start')}},
+ 'crises': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [142, 106, 156, 150], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
+   'Guangxi': (203, 241.3, -13, 2, 'end', 10), 'Nankin': (257.9, 179.4, 0, 9, 'middle'), 'Shanxi': (218.1, 145.5, -13, 2, 'end', 10), 'Shandong': (251.2, 150.5, 13, 5, 'start', 10), 'Sichuan': (172, 194.2, 0, 21, 'middle', 13),
+   'Taïwan': (279.7, 234.3, 0, 10, 'middle'), 'Canton': (231.5, 244.1, 4, 1, 'start'), 'Pékin': (238, 126.8, 0, -5, 'middle')}},
+ 'guerre1894': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [204, 104, 130, 144], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
+   'Séoul': (295.7, 133.5, 0, -5, 'middle'), 'Port-Arthur': (264.1, 130.7, 0, -4, 'middle'), 'Weihaiwei': (270.3, 139, 0, 8, 'middle'), 'Taïwan': (279.7, 234.3, -5, 2, 'end'), 'Shanghai': (274.1, 182.7, 4, 1, 'start'), 'Pékin': (238, 126.8, 0, -5, 'middle')}},
 }
 PT = r'\(([A-Z]\d(?:, [A-Z]\d)*)\)'
 typo = lambda t: insec(nbsp(t.strip()))
@@ -173,7 +178,8 @@ def lire(cle):
     # --- pinyin
     for hz, py in re.findall(r'([\u4e00-\u9fff]+)(?:,| \() ?([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü’A-ZĀÁǍÀĒÉĚÈ ]+)\)', t):
         att = ''.join(v[0] for v in pinyin(hz, style=Style.TONE)); lu = py.replace(' ', '').replace('’', '').lower()
-        lex = M['mots'].get(hz, ['', '', '', ''])[0].replace(' ', '').replace('’', '').lower()
+        demi = {h: [p] for k, v in M['mots'].items() if '，' in k for h, p in zip(k.split('，'), re.split('[,，]', v[0]))}  # moitiés d’une formule du lexique
+        lex = M['mots'].get(hz, demi.get(hz, ['', '', '', '']))[0].replace(' ', '').replace('’', '').lower()
         if lu not in (att, lex): KO.append(f'pinyin à juger : {hz} {py} (attendu {att})')
     seuls = set(re.findall(r'[\u4e00-\u9fff]+(?![\u4e00-\u9fff]*(?:, | \())', t))
     if seuls: KO.append('chinois sans pinyin : ' + ' '.join(sorted(seuls)))
