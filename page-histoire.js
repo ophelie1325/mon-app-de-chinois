@@ -176,7 +176,7 @@ function hsBloc(b,k){
   if(b.k==='p')return `<p>${b.h}</p>`;
   if(b.k==='cit')return `<blockquote class="hs-cit">${b.h}</blockquote>`;
   if(b.k==='ul')return `<ul class="hs-ul">${b.li.map(x=>`<li>${x}</li>`).join('')}</ul>`;
-  if(b.k==='enc')return `<section class="hs-enc e-${b.e}"><h2>${HS_ICO[b.e]}${esc(b.t)}</h2><p>${b.h}</p></section>`;
+  if(b.k==='enc')return `<section class="hs-enc e-${b.e}"><h2>${HS_ICO[b.e]}${esc(b.t)}</h2>${b.h?`<p>${b.h}</p>`:''}${b.li?`<ul class="hs-ul">${b.li.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</section>`;
   if(b.k==='car')return `<section class="hs-car"><div><button class="hs-car-c" lang="zh" onclick="hsMot('${b.c}')">${b.c}</button><div><b>${pinyin(b.py)}</b><span>${esc(b.sens)}</span></div></div>
     ${b.comp.length?`<div class="hs-comp">${b.comp.map(c=>`<span><b lang="zh">${c[0]}</b><i>${esc(c[2])}</i><small>${esc(c[3])}</small></span>`).join('')}</div>`:''}<p>${b.h}</p>${b.auj?`<p class="hs-auj"><b>Aujourd’hui</b> ${b.auj}</p>`:''}</section>`;
   if(b.k==='fig')return hsFig(b.f,k);

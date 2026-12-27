@@ -47,6 +47,7 @@ BYSA2 = ('CC BY-SA 2.0', 'https://creativecommons.org/licenses/by-sa/2.0/deed.fr
 BYSA25 = ('CC BY-SA 2.5', 'https://creativecommons.org/licenses/by-sa/2.5/deed.fr')
 BY2 = ('CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/deed.fr')
 BY4 = ('CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/deed.fr')
+BYSA3DE = ('CC BY-SA 3.0 DE', 'https://creativecommons.org/licenses/by-sa/3.0/de/deed.fr')
 DP = ('domaine public', '')
 def commons(auteur, coupe=False): return ('Photo ' + auteur + ', ' if auteur else '') + 'Wikimedia Commons' + (' (recadrée)' if coupe else '')
 def oeuvre(fichier, alt, legende, credit, lien, licence=CC0):
@@ -55,3 +56,9 @@ def oeuvre(fichier, alt, legende, credit, lien, licence=CC0):
     return [fichier, w, h, alt, legende, credit, lien, *licence]
 def photo(t, *oe): return {'type': 'photo', 't': t, 'l': list(oe)}
 WM = 'https://commons.wikimedia.org/wiki/File:'
+
+# République et révolution (1911-1978) : lieux et tracés schématiques, voir cartes/republique.py.
+RP = _l('republique.json'); PL['pts'].update({k: v for k, v in RP['pP'].items() if k not in PL['pts']})
+def lieua(cle, nom, dx, dy, a='start', hz=None, txt=None, genre=None):
+    """Un point du fond « asie »."""
+    return [*RP['pA'][cle], nom, dx, dy, a] + ([hz, txt] + ([genre] if genre else []) if hz else [])

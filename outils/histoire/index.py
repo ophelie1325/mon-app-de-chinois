@@ -20,7 +20,7 @@ FA = [
  ['Cultures et médias', '文', [['informer', 'S’informer'], ['cuisine', 'La cuisine'], ['oeuvres', 'Les grandes œuvres']]],
  ['Et aussi', '望', [['taiwan', 'Taïwan'], ['futur', 'Le futur']]],
 ]
-SCEAU = {'origines': '源', 'shang': '鼎', 'combattants': '战', 'han': '汉', 'troisroyaumes': '魏', 'tang': '唐', 'song': '宋', 'yuan': '元', 'ming': '明', 'qing': '清'}
+SCEAU = {'origines': '源', 'shang': '鼎', 'combattants': '战', 'han': '汉', 'troisroyaumes': '魏', 'tang': '唐', 'song': '宋', 'yuan': '元', 'ming': '明', 'qing': '清', 'republique': '民', 'guerre': '抗', 'mao': '毛'}
 nb = lambda t: t.replace('av. J.-C.', 'av.\u00a0J.\u2011C.').replace(' ?', '\u00a0?')
 P = {}
 for f in sorted(glob.glob(os.path.join(R, 'outils/histoire/resumes/*.json'))):

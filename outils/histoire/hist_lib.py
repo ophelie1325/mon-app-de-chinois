@@ -22,6 +22,7 @@ ENC = {'Un débat chinois.': 'debat', 'Comment le raconter ?': 'debat', 'Des Chi
        'Une dynastie « faible » ?': 'debat', 'Attention aux raccourcis.': 'retenir', 'Une leçon plus utile.': 'retenir',
        'Pourquoi Pékin ?': 'retenir', 'Mais attention au mot « système ».': 'juste', 'Les lettrés, « neuvièmes » ?': 'debat', '« Paix mongole » ?': 'juste', 'Le Tibet.': 'debat',
        'Une expression à la mode.': 'juste', 'Que faire des voisins ?': 'debat', 'Le mot.': 'juste', 'Paisible ?': 'debat', 'Deux regards.': 'debat', 'Le climat n’a pas renversé les Ming tout seul.': 'retenir',
+       'Un désordre fertile.': 'retenir', 'Un regard à corriger.': 'retenir', 'Qui a résisté ?': 'debat', 'Deux noms, deux lectures.': 'juste', 'À retenir.': 'retenir', 'Un piège à éviter.': 'retenir',
        'La règle.': 'regle', 'La pratique.': 'prat', 'Ce qu’on ne sait pas.': 'sait'}
 
 def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
@@ -81,7 +82,7 @@ class Module:
         # une date par paragraphe ressort, et les grandeurs chiffrées
         avant, n_av = re.subn(r'(?<![\d\u00a0-])(\d{2,4}(?:(?:-| à | et )\d{2,4})?\u00a0av\.\u00a0J\.\u2011C\.)', r'<b class="hs-dt">\1</b>', t.replace(' av.\u00a0J', '\u00a0av.\u00a0J'), count=1)
         if n_av: t = avant
-        else: t = re.sub(r'(?<![\d\u00a0-])((?:1er |\d{1,2} )?(?:janvier |février |mars |avril |mai |juin |juillet |août |septembre |octobre |novembre |décembre )?(?:1[5-9]|20)\d\d(?:-1[5-9]\d\d)?)(?![\d\u00a0-])', r'<b class="hs-dt">\1</b>', t, count=1)
+        else: t = re.sub(r'(?<![\d\u00a0-])((?:1er |1ᵉʳ |\d{1,2} )?(?:janvier |février |mars |avril |mai |juin |juillet |août |septembre |octobre |novembre |décembre )?(?:1[5-9]|20)\d\d(?:-1[5-9]\d\d)?)(?![\d\u00a0-])', r'<b class="hs-dt">\1</b>', t, count=1)
         t = re.sub(r'(?<![\w>])(\d[\d\u00a0,]*(?:\u00a0(?:millions?|caisses|tonnes|taels|voix|morts))+)', r'<b class="hs-nb">\1</b>', t)
         while '\x03' in t: t = re.sub('\x03(\\d+)\x04', lambda m: T[int(m[1])], t)
         if '*' in t: ko(f'{num} : astérisque resté — {t[:60]}')
@@ -97,7 +98,9 @@ class Module:
             m = re.match(rf'^\*\*([{HAN}]) \(([{PY}]+)\)(?:, (.+?))?\.\*\* (.+)$', par.split('\n')[0])
             if m:
                 s.mot(m[1], m[2], '', num); L = par.split('\n')
-                out.append({'k': 'car', 'c': m[1], 'py': m[2], 'sens': m[3] or '', 'h': s.ligne(m[4], num), 'auj': s.ligne(re.sub(r'^Aujourd’hui(?: :|,) ', '', L[1]), num) if len(L) > 1 else ''}); continue
+                out.append({'k': 'car', 'c': m[1], 'py': m[2], 'sens': m[3] or '', 'h': s.ligne(m[4], num), 'auj': s.ligne(re.sub(r'^Aujourd’hui(?: :|,) ', '', L[1]), num) if len(L) > 1 else ''})
+                if len(L) > 1 and not L[1].startswith('Aujourd’hui'): out[-1]['h'] += '<br>' + out[-1]['auj']; out[-1]['auj'] = ''
+                continue
             if par.startswith('> '):
                 out.append({'k': 'cit', 'h': s.ligne(par[2:], num)}); continue
             if par.startswith('- '):
@@ -105,7 +108,13 @@ class Module:
                 lab = [re.match(r'^\*\*(.+?)\*\* : (.+)$', x) for x in its]
                 if all(lab) and all(re.match(r'^1[5-9]\d\d|^20\d\d', m[1]) for m in lab):
                     out.append({'k': 'fig', 'f': {'type': 'frise', 'nu': 1, 'pts': [[nbsp(m[1]), s.ligne(m[2][0].upper() + m[2][1:], num)] for m in lab]}}); continue
-                out.append({'k': 'ul', 'li': [s.ligne(x, num) for x in its]}); continue
+                li = [s.ligne(x, num) for x in its]
+                # une liste annoncée par un encadré (« … : ») reste dans l’encadré
+                if out and out[-1]['k'] == 'enc' and re.sub('<[^>]+>', '', out[-1]['h']).endswith('\u00a0:'): out[-1]['li'] = li; continue
+                out.append({'k': 'ul', 'li': li}); continue
+            m = re.match(r'^\*\*(.+?)\*\*\n- ', par)
+            if m and m[1] in ENC:   # titre d’encadré suivi directement d’une liste
+                out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(m[1].rstrip('.').strip()), 'h': '', 'li': [s.ligne(x[2:], num) for x in par.split('\n')[1:]]}); continue
             m = re.match(r'^\*\*(.+?)\*\* (.+)$', par, re.S)
             if m and m[1] in ENC:
                 out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(m[1].rstrip('.').strip()), 'h': s.ligne(m[2], num)}); continue
@@ -154,6 +163,7 @@ class Module:
         try:
             from pypinyin import pinyin, Style, load_phrases_dict
             load_phrases_dict({'秦桧': [['qín'], ['huì']]})   # erreur de pypinyin (guì) : le nom se lit huì, voir le Xiandai Hanyu cidian
+            load_phrases_dict({'困难': [['kùn'], ['nan']]})   # 难 au ton neutre dans ce mot : Xiandai Hanyu cidian, kùn·nan
             n = lambda x: re.sub(r'[\s’\-,，]', '', x).lower()
             for h, (py, *_) in list(s.lex.items()):
                 o = pinyin(h.replace('，', ''), style=Style.TONE, heteronym=True); q = n(py)
