@@ -1,0 +1,76 @@
+{
+ "titre": "Le futur",
+ "sous": "La Chine d’ici 2049 : objectifs, difficultés, questions ouvertes",
+ "parties": [
+  {
+   "t": "Ce qui est annoncé, ce que l’on attend",
+   "min": 2,
+   "ecrans": [
+    [
+     "1.1",
+     "Deux fois cent ans"
+    ],
+    [
+     "1.2",
+     "Qu’attendent les gens ?"
+    ]
+   ]
+  },
+  {
+   "t": "Les grandes difficultés",
+   "min": 3,
+   "ecrans": [
+    [
+     "2.1",
+     "Vieillir ensemble"
+    ],
+    [
+     "2.2",
+     "Le climat qui vient"
+    ],
+    [
+     "2.3",
+     "L’eau, la terre, l’argent"
+    ]
+   ]
+  },
+  {
+   "t": "Le monde de demain, vu de Chine",
+   "min": 3,
+   "ecrans": [
+    [
+     "3.1",
+     "Deux pôles, plusieurs, aucun ?"
+    ],
+    [
+     "3.2",
+     "« Pic » ou « siècle chinois » ?"
+    ],
+    [
+     "3.3",
+     "Trois questions que des Chinois se posent"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 1,
+   "ecrans": [
+    [
+     "4.1",
+     "Mots de demain"
+    ]
+   ]
+  },
+  {
+   "t": "Pour finir le cours",
+   "min": 1,
+   "ecrans": [
+    [
+     "5.1",
+     "Se méfier de l’éternel"
+    ]
+   ]
+  }
+ ]
+}
