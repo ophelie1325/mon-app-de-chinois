@@ -1,0 +1,88 @@
+{
+ "titre": "Communisme",
+ "sous": "D’où il vient, comment il fonctionne, ce que des Chinois en disent",
+ "parties": [
+  {
+   "t": "Une idée voyage",
+   "min": 3,
+   "ecrans": [
+    [
+     "1.1",
+     "Marx en quelques phrases"
+    ],
+    [
+     "1.2",
+     "Avant le Parti : anarchistes et féministes"
+    ],
+    [
+     "1.3",
+     "Comment être moderne sans être colonisé ?"
+    ]
+   ]
+  },
+  {
+   "t": "Un communisme de villages",
+   "min": 3,
+   "ecrans": [
+    [
+     "2.1",
+     "Pourquoi des paysans ont-ils suivi ?"
+    ],
+    [
+     "2.2",
+     "Mao, Yan’an et la ligne de masse"
+    ],
+    [
+     "2.3",
+     "La Grande Unité"
+    ]
+   ]
+  },
+  {
+   "t": "Le Parti aujourd’hui",
+   "min": 5,
+   "ecrans": [
+    [
+     "3.1",
+     "Cent un millions de personnes"
+    ],
+    [
+     "3.2",
+     "Qui décide ?"
+    ],
+    [
+     "3.3",
+     "Communistes contre communistes"
+    ],
+    [
+     "3.4",
+     "Alors, communiste ou capitaliste ?"
+    ]
+   ]
+  },
+  {
+   "t": "La langue, affaire de révolution",
+   "min": 2,
+   "ecrans": [
+    [
+     "4.1",
+     "Simplifier, unir, épeler"
+    ],
+    [
+     "4.2",
+     "Mots de camarades"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "5.1",
+     "Parler de communisme sans se crier dessus"
+    ]
+   ]
+  }
+ ]
+}

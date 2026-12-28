@@ -27,6 +27,8 @@ ENC = {'Un débat chinois.': 'debat', 'Comment le raconter ?': 'debat', 'Des Chi
        'Assainir ou écarter des rivaux ?': 'debat', 'Discuter.': 'debat', 'Un « piège de la dette » ?': 'debat', 'Comment en parle-t-on ?': 'retenir',
        'Ce qu’il faut savoir.': 'retenir', 'Ce que disent des critiques, en Chine même.': 'debat', 'Et les Chinois ?': 'debat', 'Une ville divisée.': 'debat', 'Trois voix.': 'debat',
        'Ce qui est établi.': 'retenir', 'Ce qui est disputé.': 'sait', 'Ce que répond Pékin.': 'debat', 'Quelques questions utiles.': 'retenir', 'Attention au portrait unique.': 'retenir', 'Et le climat ?': 'sait', 'Une question de regard.': 'debat', 'Le nœud.': 'retenir', 'D’où vient la question ?': 'retenir',
+       'Attention au raccourci.': 'retenir', 'Le mot « cadre ».': 'juste', 'Mots à manier avec soin.': 'juste', 'Ce que dit le Parti.': 'debat', 'Ce que disent d’autres.': 'debat', 'Un modèle ?': 'debat', 'Est-ce la simplification qui a appris à lire aux gens ?': 'debat', 'On peut tenir plusieurs choses ensemble.': 'retenir', 'Une dernière remarque.': 'retenir',
+       'Un cas à part ?': 'retenir', 'Qui est responsable ?': 'debat', 'Le dollar est-il fini ?': 'debat', 'Ce que l’on sait.': 'retenir', 'Ce que l’on ne sait pas.': 'sait', 'Trois réflexes à garder.': 'retenir',
        'La règle.': 'regle', 'La pratique.': 'prat', 'Ce qu’on ne sait pas.': 'sait'}
 
 def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
@@ -79,6 +81,7 @@ class Module:
         # (汉字, pinyin, suite)
         def b(m): return '(' + garde(s.mot(m[1], m[2], m[3] or '', num)) + ')'
         t = re.sub(rf'\(([{HAN}]+), ([{PY}]+?)(, [^)]*)?\)', b, t)
+        t = re.sub(rf'\(([{HAN}]+，[{HAN}]+), ([{PY},]+)\)', lambda m: '(' + garde(s.mot(m[1], m[2], '', num)) + ')', t)   # dicton en deux membres
         t = re.sub(rf'[{HAN}]+', lambda m: garde(s.mot(m[0], None, '', num)), t)
         t = nbsp(t)
         t = re.sub(r'\*\*([^*]*)\*([^*]+)\*\*\*', r'<strong>\1<em>\2</em></strong>', t)
@@ -108,18 +111,21 @@ class Module:
                 continue
             if par.startswith('> '):
                 out.append({'k': 'cit', 'h': s.ligne(par[2:], num)}); continue
-            if par.startswith('- '):
-                its = [x[2:] for x in par.split('\n')]
+            if par.startswith('- ') or par.startswith('1. '):
+                its = [re.sub(r'^(?:-|\d\.) ', '', x) for x in par.split('\n')]
                 lab = [re.match(r'^\*\*(.+?)\*\* : (.+)$', x) for x in its]
                 if all(lab) and all(re.match(r'^1[5-9]\d\d|^20\d\d', m[1]) for m in lab):
                     out.append({'k': 'fig', 'f': {'type': 'frise', 'nu': 1, 'pts': [[nbsp(m[1]), s.ligne(m[2][0].upper() + m[2][1:], num)] for m in lab]}}); continue
                 li = [s.ligne(x, num) for x in its]
                 # une liste annoncée par un encadré (« … : ») reste dans l’encadré
-                if out and out[-1]['k'] == 'enc' and re.sub('<[^>]+>', '', out[-1]['h']).endswith('\u00a0:'): out[-1]['li'] = li; continue
+                if out and out[-1]['k'] == 'enc' and 'li' not in out[-1] and (not out[-1]['h'] or re.sub('<[^>]+>', '', out[-1]['h']).endswith('\u00a0:')): out[-1]['li'] = li; continue
                 out.append({'k': 'ul', 'li': li}); continue
             m = re.match(r'^\*\*(.+?)\*\*\n- ', par)
             if m and m[1] in ENC:   # titre d’encadré suivi directement d’une liste
                 out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(m[1].rstrip('.').strip()), 'h': '', 'li': [s.ligne(x[2:], num) for x in par.split('\n')[1:]]}); continue
+            m = re.match(r'^\*\*([^*]+)\*\*$', par)
+            if m and m[1] in ENC:   # titre d’encadré seul, liste au paragraphe suivant
+                out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(m[1].rstrip('.').strip()), 'h': ''}); continue
             m = re.match(r'^\*\*(.+?)\*\* (.+)$', par, re.S)
             if m and m[1] in ENC:
                 out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(m[1].rstrip('.').strip()), 'h': s.ligne(m[2], num)}); continue
@@ -169,6 +175,7 @@ class Module:
             from pypinyin import pinyin, Style, load_phrases_dict
             load_phrases_dict({'秦桧': [['qín'], ['huì']]})   # erreur de pypinyin (guì) : le nom se lit huì, voir le Xiandai Hanyu cidian
             load_phrases_dict({'困难': [['kùn'], ['nan']]})   # 难 au ton neutre dans ce mot : Xiandai Hanyu cidian, kùn·nan
+            load_phrases_dict({'为人民服务': [['wèi'], ['rén'], ['mín'], ['fú'], ['wù']]})   # erreur de pypinyin (wéi) : 为 « pour » se lit wèi, Xiandai Hanyu cidian
             n = lambda x: re.sub(r'[\s’\-,，]', '', x).lower()
             for h, (py, *_) in list(s.lex.items()):
                 o = pinyin(h.replace('，', ''), style=Style.TONE, heteronym=True); q = n(py)

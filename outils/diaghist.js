@@ -74,7 +74,10 @@ const compte=(h,re)=>(h.match(re)||[]).length;
       ev(`S.fav=[];ctx.i=0;render();hsMot(${JSON.stringify(m)});hsGarde(${JSON.stringify(m)});hsGarde(${JSON.stringify(m)});hsFerme()`);
       ok(ev('S.fav.length')===1&&ev('S.fav[0].hz')===m&&ev('normState(JSON.parse(JSON.stringify(S))).fav.length')===1,id+' : mot gardé');
       const E=JSON.parse(ev('JSON.stringify(S)'));E.hist[id]={i:4,lus:{},fini:0};
-      const b=await monter(tab,E);ok(b.w.eval(`hsEtat('${id}')`)==='cours'&&propre(b.w,id+' reprise').includes('Reprendre'),id+' : reprise');
+      const b=await monter(tab,E);
+      /* Un module de Société se reprend depuis son plan ; un module d’Histoire, dès la page d’entrée. */
+      if(b.w.eval(`hsEpoque('${id}')<0`))b.w.eval(`HSUI.onglet='s';HSUI.selS='${id}';`+(tab?'render()':`go('plan',{m:'${id}'})`));
+      ok(b.w.eval(`hsEtat('${id}')`)==='cours'&&propre(b.w,id+' reprise').includes('Reprendre'),id+' : reprise');
       b.w.eval(`S.hist='abîmé';normState(S);render()`);propre(b.w,id+' état abîmé');b.w.close();
     }
     ok(!err.length,T+' : erreurs JS — '+err.slice(0,3).join(' | '));w.close();
