@@ -40,7 +40,7 @@ def proj(p,b):
     return lambda c:[((x-b[0])*k,(b[3]-y)*k) for x,y in (T.transform(*q[:2]) for q in c)]
 AS=proj('+proj=aea +lat_1=25 +lat_2=47 +lat_0=36 +lon_0=105',(-2900000,-2150000,2900000,2550000))   # fond « asie »
 OC=lambda c:[((x-33)*358/94,(42-y)*358/94) for x,y in c]                                           # fond « ocean »
-J['pA']=pt(AS,dict(pekin=(116.4,39.9),wuhan=(114.29,30.58),shenzhen=(114.06,22.56),zhuhai=(113.55,22.29),shanghai=(121.47,31.23),shenyang=(123.43,41.8),liaoyang=(123.18,41.27),daqing=(125.1,46.6),harbin=(126.63,45.75),sichuan=(103.5,31.0),lhassa=(91.13,29.65),shibadong=(109.47,28.4),liangjiahe=(110.0,36.88),canton=(113.26,23.13)))
+J['pA']=pt(AS,dict(pekin=(116.4,39.9),wuhan=(114.29,30.58),shenzhen=(114.06,22.56),zhuhai=(113.55,22.29),shanghai=(121.47,31.23),shenyang=(123.43,41.8),liaoyang=(123.18,41.27),daqing=(125.1,46.6),harbin=(126.63,45.75),sichuan=(103.5,31.0),lhassa=(91.13,29.65),shibadong=(109.47,28.4),liangjiahe=(110.0,36.88),canton=(113.26,23.13),urumqi=(87.62,43.82),kunming=(102.83,24.88),hangzhou=(120.15,30.27),taipei=(121.56,25.04)))
 PLA=proj('+proj=aea +lat_1=25 +lat_2=47 +lat_0=34 +lon_0=111',(-1250000,-1200000,1250000,1050000))  # fond « plaine »
 J['pP']=pt(PLA,dict(xiaogang=(117.77,32.83)))
 J['pO']=pt(OC,dict(pekin=(116.4,39.9),hambantota=(81.1,6.12),gwadar=(62.33,25.12),malaisie=(102.0,4.0),venise=(12.3,45.4)))

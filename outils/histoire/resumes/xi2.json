@@ -1,0 +1,76 @@
+{
+ "titre": "De 2017 à 2021",
+ "sous": "Quatre années de crises, vues par ceux qui les ont vécues",
+ "parties": [
+  {
+   "t": "Pouvoir et rivalité",
+   "min": 3,
+   "ecrans": [
+    [
+     "1.1",
+     "2018 : la règle des deux mandats"
+    ],
+    [
+     "1.2",
+     "Droits de douane et puces"
+    ],
+    [
+     "1.3",
+     "Les « loups guerriers »"
+    ]
+   ]
+  },
+  {
+   "t": "Hong Kong et le Xinjiang",
+   "min": 4,
+   "ecrans": [
+    [
+     "2.1",
+     "Hong Kong, 2019"
+    ],
+    [
+     "2.2",
+     "Hong Kong, après 2020"
+    ],
+    [
+     "2.3",
+     "Le Xinjiang, 2009-2021"
+    ]
+   ]
+  },
+  {
+   "t": "La pandémie",
+   "min": 2,
+   "ecrans": [
+    [
+     "3.1",
+     "Wuhan, 76 jours"
+    ],
+    [
+     "3.2",
+     "Zéro Covid : protégés et contrôlés"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 1,
+   "ecrans": [
+    [
+     "4.1",
+     "S’enrouler, s’allonger"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "5.1",
+     "Écouter plusieurs voix"
+    ]
+   ]
+  }
+ ]
+}
