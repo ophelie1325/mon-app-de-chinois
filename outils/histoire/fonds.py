@@ -62,3 +62,14 @@ RP = _l('republique.json'); PL['pts'].update({k: v for k, v in RP['pP'].items() 
 def lieua(cle, nom, dx, dy, a='start', hz=None, txt=None, genre=None):
     """Un point du fond « asie »."""
     return [*RP['pA'][cle], nom, dx, dy, a] + ([hz, txt] + ([genre] if genre else []) if hz else [])
+
+# La Chine d’aujourd’hui (depuis 1978) : voir cartes/aujourdhui.py.
+AJ = _l('aujourdhui.json'); PL['pts'].update({k: v for k, v in AJ['pP'].items() if k not in PL['pts']}); RP['pA'].update({k: v for k, v in AJ['pA'].items() if k not in RP['pA']})
+BYSA3NL = ('CC BY-SA 3.0 NL', 'https://creativecommons.org/licenses/by-sa/3.0/nl/deed.nl')
+def fond_aj(cle, t, villes, n='', noms=()):
+    """« delta » : la côte du Guangdong. « nordest ». « mer » : la mer de Chine méridionale, sans aucune limite en mer."""
+    O = AJ[cle]
+    return {'type': 'carte', 't': t, 'img': 'img/histoire/' + {'delta': 'delta.webp', 'nordest': 'nord-est.webp', 'mer': 'mer-du-sud.webp'}[cle], 'vb': O['vb'], 'cote': O['land'], 'eau': '', 'noms': [list(x) for x in noms], 'villes': villes, 'aide': 'Les lieux entourés se touchent.', 'n': (n + ' ' + NE.replace(', côtes et fleuves', ' et côtes')).strip()}
+def lieuj(fond, cle, nom, dx, dy, a='start', hz=None, txt=None):
+    """Un point des fonds « delta », « nordest » et « mer »."""
+    return [*AJ[fond]['pts'][cle], nom, dx, dy, a] + ([hz, txt] if hz else [])

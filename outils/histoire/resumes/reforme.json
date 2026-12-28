@@ -1,0 +1,92 @@
+{
+ "titre": "Réforme et ouverture",
+ "sous": "Une société transformée : ce qu’elle a gagné, qui a payé",
+ "parties": [
+  {
+   "t": "Les années 1980 : essayer",
+   "min": 4,
+   "ecrans": [
+    [
+     "1.1",
+     "Décembre 1978"
+    ],
+    [
+     "1.2",
+     "Les champs, famille par famille"
+    ],
+    [
+     "1.3",
+     "Shenzhen et ceux qui la construisent"
+    ],
+    [
+     "1.4",
+     "La fièvre culturelle"
+    ]
+   ]
+  },
+  {
+   "t": "1989 et le tournant",
+   "min": 5,
+   "ecrans": [
+    [
+     "2.1",
+     "Le printemps 1989"
+    ],
+    [
+     "2.2",
+     "La nuit du 3 au 4 juin"
+    ],
+    [
+     "2.3",
+     "1992 : le Sud, encore"
+    ],
+    [
+     "2.4",
+     "Perdre son bol de riz en fer"
+    ]
+   ]
+  },
+  {
+   "t": "Les années 2000 : grandir vite",
+   "min": 4,
+   "ecrans": [
+    [
+     "3.1",
+     "Hong Kong et Macao"
+    ],
+    [
+     "3.2",
+     "L’usine du monde"
+    ],
+    [
+     "3.3",
+     "La décennie Hu‑Wen : réparer"
+    ],
+    [
+     "3.4",
+     "2008"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 1,
+   "ecrans": [
+    [
+     "4.1",
+     "Les mots d’une époque"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "5.1",
+     "Comparer avec quoi ?"
+    ]
+   ]
+  }
+ ]
+}

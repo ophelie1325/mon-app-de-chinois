@@ -23,6 +23,8 @@ ENC = {'Un débat chinois.': 'debat', 'Comment le raconter ?': 'debat', 'Des Chi
        'Pourquoi Pékin ?': 'retenir', 'Mais attention au mot « système ».': 'juste', 'Les lettrés, « neuvièmes » ?': 'debat', '« Paix mongole » ?': 'juste', 'Le Tibet.': 'debat',
        'Une expression à la mode.': 'juste', 'Que faire des voisins ?': 'debat', 'Le mot.': 'juste', 'Paisible ?': 'debat', 'Deux regards.': 'debat', 'Le climat n’a pas renversé les Ming tout seul.': 'retenir',
        'Un désordre fertile.': 'retenir', 'Un regard à corriger.': 'retenir', 'Qui a résisté ?': 'debat', 'Deux noms, deux lectures.': 'juste', 'À retenir.': 'retenir', 'Un piège à éviter.': 'retenir',
+       '« Il est glorieux de s’enrichir » ?': 'juste', 'Se juger soi-même.': 'debat', 'Que voulaient-ils ?': 'debat', 'Un « pacte » ?': 'debat', 'Les questions restent ouvertes.': 'debat', 'Pour comprendre une conversation.': 'retenir',
+       'Assainir ou écarter des rivaux ?': 'debat', 'Discuter.': 'debat', 'Un « piège de la dette » ?': 'debat', 'Comment en parle-t-on ?': 'retenir',
        'La règle.': 'regle', 'La pratique.': 'prat', 'Ce qu’on ne sait pas.': 'sait'}
 
 def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
