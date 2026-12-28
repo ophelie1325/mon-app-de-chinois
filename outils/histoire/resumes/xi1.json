@@ -1,0 +1,66 @@
+{
+ "titre": "De 2012 à 2017",
+ "sous": "Téléphone, pauvreté, corruption, routes et mers",
+ "parties": [
+  {
+   "t": "Dans le pays",
+   "min": 4,
+   "ecrans": [
+    [
+     "1.1",
+     "Le « rêve chinois »"
+    ],
+    [
+     "1.2",
+     "Tigres et mouches"
+    ],
+    [
+     "1.3",
+     "Le téléphone change la vie"
+    ],
+    [
+     "1.4",
+     "Les derniers villages pauvres"
+    ]
+   ]
+  },
+  {
+   "t": "Avec le monde",
+   "min": 3,
+   "ecrans": [
+    [
+     "2.1",
+     "Rester discret, ou non"
+    ],
+    [
+     "2.2",
+     "Les nouvelles routes de la soie"
+    ],
+    [
+     "2.3",
+     "Une mer, six pays"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 1,
+   "ecrans": [
+    [
+     "3.1",
+     "Mots d’en haut, mots d’en bas"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "4.1",
+     "Ce que ces années ont laissé"
+    ]
+   ]
+  }
+ ]
+}
