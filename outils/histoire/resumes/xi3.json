@@ -1,0 +1,80 @@
+{
+ "titre": "De 2021 à 2026",
+ "sous": "Logement, jeunesse, voitures électriques, Taïwan, IA",
+ "parties": [
+  {
+   "t": "Une société qui ralentit",
+   "min": 5,
+   "ecrans": [
+    [
+     "1.1",
+     "La fin du zéro Covid"
+    ],
+    [
+     "1.2",
+     "L’appartement, trésor et piège"
+    ],
+    [
+     "1.3",
+     "Être jeune"
+    ],
+    [
+     "1.4",
+     "La population baisse"
+    ],
+    [
+     "1.5",
+     "Prospérité commune et pouvoir"
+    ]
+   ]
+  },
+  {
+   "t": "De nouveaux moteurs",
+   "min": 2,
+   "ecrans": [
+    [
+     "2.1",
+     "Voitures, batteries, soleil"
+    ],
+    [
+     "2.2",
+     "L’IA et le plan"
+    ]
+   ]
+  },
+  {
+   "t": "Le monde",
+   "min": 2,
+   "ecrans": [
+    [
+     "3.1",
+     "Washington, et les autres"
+    ],
+    [
+     "3.2",
+     "Taïwan : trois voix"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 1,
+   "ecrans": [
+    [
+     "4.1",
+     "Mots d’aujourd’hui"
+    ]
+   ]
+  },
+  {
+   "t": "Clé de lecture du présent",
+   "min": 1,
+   "ecrans": [
+    [
+     "5.1",
+     "Quatre questions, pas de prophétie"
+    ]
+   ]
+  }
+ ]
+}
