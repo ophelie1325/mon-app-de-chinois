@@ -741,8 +741,9 @@ const LXZH_G=['一','二','三','四','五','六','七','八','九','十','十�
 function leconsDeFiche(g){
   const N=(window.PARCOURS&&PARCOURS.niveaux)||{},out=[];
   for(const k in N)N[k].forEach(l=>{if((l.gids||[]).indexOf(g.id)>=0||(l.gram||[]).some(x=>x.id===g.id))out.push(l);});
-  /* Fiche que le programme ne nomme pas : la leçon de ses thèmes, à son niveau. */
-  if(!out.length)(N[g.hsk]||[]).forEach(l=>{if((g.th||[]).indexOf(l.etape)>=0)out.push(l);});
+  /* Fiche que le programme ne nomme pas : la leçon de ses thèmes, à son niveau.
+     Le HSK 1 n’a pas de leçons : sa révision est intégrée aux leçons du HSK 2. */
+  if(!out.length)(N[g.hsk]||(g.hsk<2&&N[2])||[]).forEach(l=>{if((g.th||[]).indexOf(l.etape)>=0)out.push(l);});
   return out;
 }
 function etudieeDans(g){
