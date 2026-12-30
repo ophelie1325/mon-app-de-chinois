@@ -227,9 +227,17 @@ function speechNotice(){
    Tout passe par ici, y compris speak() : un seul chemin, donc un seul
    endroit où les défauts sont corrigés. */
 function speakSeq(items,opts){
-  if(!canSpeak())return;
-  unlockSpeech();
-  stopSpeech();
+  /* 7. La liste des voix peut rester vide alors que le téléphone sait lire
+     le chinois : on demande quand même la lecture, en zh-CN, et on ne
+     prévient que si rien n’est sorti. */
+  const aveugle=!canSpeak(true);
+  if(aveugle&&(typeof speechSynthesis==='undefined'||!speechSynthesis)){canSpeak();return;}
+  if(!aveugle)unlockSpeech();
+  /* 8. Sur Android, une demande faite juste après cancel() est avalée :
+     on n’annule que s’il y a quelque chose à annuler, puis on attend. */
+  let occupe=true;
+  try{occupe=!!(speechSynthesis.speaking||speechSynthesis.pending||speechSynthesis.paused);}catch(e){}
+  if(occupe)stopSpeech();else{SPEECH.speaking=false;stopBeat();clearGuard();}
   const my=++SPEECH.token,o=opts||{};
   const list=(items||[]).filter(it=>it&&String(it.hz||'').trim());
   if(!list.length)return;
@@ -254,8 +262,10 @@ function speakSeq(items,opts){
     if(v){u.voice=v;u.lang=v.lang;}else u.lang='zh-CN';
     u.rate=Math.min(2,Math.max(.5,(Number(S.settings.rate)||.85)*(Number(o.vitesse)||1)));
     u.pitch=Math.min(2,Math.max(0,pitch));
-    let done=false;
+    let done=false,parti=false;
+    u.onstart=()=>{parti=true;};
     const advance=()=>{
+      if(aveugle&&!parti&&!done&&my===SPEECH.token){done=true;stopSpeech();canSpeak();return;}
       if(done||my!==SPEECH.token)return;
       done=true;
       setTimeout(next,f.last?Math.max(0,Number(S.settings.pause)||0)*1000:0);
@@ -275,7 +285,7 @@ function speakSeq(items,opts){
     SPEECH.guard=setTimeout(watch,budget);
     try{speechSynthesis.speak(u);startBeat();}catch(e){advance();}
   };
-  next();
+  if(occupe)setTimeout(next,90);else next();
 }
 function speak(txt,who){speakSeq([{hz:txt,who:who}]);}
 function speaking(){return !!SPEECH.speaking;}
