@@ -35,7 +35,7 @@ body.hs .hr-z,body.hs .hr .hs-rond{color:#2C2723}
 .hr .enc{left:0}
 .hr .v .pt{top:21px;left:1px;width:11px;height:11px;background:#B8342E;border-radius:3px;transform:rotate(45deg);box-shadow:0 0 0 2px #F6EBD2}.hr .v .z{left:0;top:-1px;height:46px}
 .hr .sel .nm{color:#8E2622}
-.hr-por{display:block;border-radius:50%;background:#8E2622 url(img/histoire/frise/souverains.webp) no-repeat;box-shadow:0 0 0 2.5px #F6EBD2,0 0 0 4.5px #B07F12,0 5px 10px 1px rgba(70,40,5,.35)}
+.hr-por{display:block;border-radius:50%;background:#8E2622 url(img/histoire/frise/souverains.webp?v=2) no-repeat;box-shadow:0 0 0 2.5px #F6EBD2,0 0 0 4.5px #B07F12,0 5px 10px 1px rgba(70,40,5,.35)}
 .hr-por.sceau{background:#8E2622;color:#FFF0D6;display:grid;place-items:center;font-family:var(--han-serif);font-weight:700;font-size:20px;line-height:1.05}
 .hr .sel .hr-por{box-shadow:0 0 0 2.5px #F6EBD2,0 0 0 6px #B8342E,0 7px 14px 2px rgba(70,20,5,.45)}
 .hr canvas{left:0;bottom:11px;width:100%;height:33px;pointer-events:none}
