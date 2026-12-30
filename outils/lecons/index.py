@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""index.py — produit data-lecons.js (window.PARCOURS) : les 90 leçons du
+"""index.py — produit data-lecons.js (window.PARCOURS) : les leçons du
 parcours (HSK 2 à 6, une par case thème × niveau du programme), et, pour
 celles qui sont écrites, leur résumé (outils/lecons/resumes/<id>.json).
 
@@ -44,8 +44,9 @@ for lv in range(2, 7):
         out.append(x)
     niveaux[lv] = out
 
+NB = sum(len(v) for v in niveaux.values())
 js = ('/* data-lecons.js — produit par outils/lecons/index.py, ne pas modifier à la main.\n'
-      '   Les 90 leçons du parcours (HSK 2 à 6) et le résumé de celles qui sont écrites. */\n'
-      'window.PARCOURS=' + json.dumps({'niveaux': niveaux}, ensure_ascii=False, separators=(',', ':')) + ';\n')
+      '   Les %d leçons du parcours (HSK 2 à 6) et le résumé de celles qui sont écrites. */\n' % NB
+      + 'window.PARCOURS=' + json.dumps({'niveaux': niveaux}, ensure_ascii=False, separators=(',', ':')) + ';\n')
 open(os.path.join(RACINE, 'data-lecons.js'), 'w', encoding='utf-8').write(js)
 print('data-lecons.js :', sum(len(v) for v in niveaux.values()), 'leçons,', len(RES), 'écrite(s)')
