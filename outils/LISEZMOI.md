@@ -79,3 +79,11 @@ Décisions : `claude/histoire/exercices-decisions-maquette.md` (documents du pro
 - DOC avec une figure du cours : `Figure : 2.1 foule` (écran, type de figure). Fonds de carte sans noms : `FONDS` dans `exercices.py` ; tout nouveau lieu y est ajouté avec ses coordonnées calculées par la projection (`cartes/traces.py`), jamais à l’œil.
 - `page-histoire-exos.js` et `histoire-exos.css` (préfixe hx-) — le moteur. État : `S.histex`. Un point est acquis après deux formes différentes, puis une réussite un autre jour ; une erreur le remet à revoir ; seule la première réponse compte.
 - `diagexos.js` — `NODE_PATH=<jsdom> node outils/diagexos.js [clé]` : joue chaque question juste, fausse et « Je ne sais pas », téléphone et tablette. `histoire/vuesexos.py <dossier> <id>-<n>` : photographie chaque question dans Chrome ; les planches se regardent une par une. Zéro échec exigé pour les deux.
+
+### Histoire : cartes en grand (30 décembre 2026)
+
+Toute figure `carte` ou `glisse` a un bouton « Agrandir » (`hsZoom` dans `page-histoire.js`) : plein écran, deux doigts ou boutons + et −, bouton retour du téléphone pour fermer. Rien à faire dans les modules.
+
+Champ facultatif `det` d’une carte : `[[x, y, 'nom'], …]`. Ces petits noms n’apparaissent qu’en grand, à partir de 1,8 fois. Il sert à charger davantage une carte quand cela aide à comprendre, sans l’encombrer dans la page.
+
+`cartes/tibet_pays.*` : tracés, relief et maquette validée de la carte « Les deux Tibet » (Région autonome, trois pays, superposition), pour l’écran 1.1 du module `tibet1`.

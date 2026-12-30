@@ -203,7 +203,7 @@ const HS_ICO={debat:hsI('<path d="M4 5h11v8H9l-3 3v-3H4zM9 16h6l3 3v-3h2V9h-2"/>
 function hsFig(f,k){
   const cap=(f.n||f.lien)?`<figcaption>${esc(f.n||'')}${f.lien?` <a href="${f.lien[1]}" target="_blank" rel="noopener">${esc(f.lien[0])}</a>, <a href="${f.lien[3]}" target="_blank" rel="noopener">${esc(f.lien[2])}</a>.`:''}</figcaption>`:'';
   if(f.nu)return hsFigC(f,k);
-  return `<figure class="hs-fig"><div class="hs-fig-t">${esc(f.t)}</div>${hsFigC(f,k)}${cap}</figure>`;
+  return `<figure class="hs-fig"><div class="hs-fig-t">${esc(f.t)}${f.type==='carte'||f.type==='glisse'?`<button class="hs-rond hs-loupe" aria-label="Agrandir la carte" onclick="hsZoom(this)">${hsI('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>')}</button>`:''}</div>${hsFigC(f,k)}${cap}</figure>`;
 }
 function hsFigC(f,k){
   if(f.type==='frise')return `<ol class="hs-fr${f.nu?' nu':''}">${f.pts.map((p,j)=>`<li style="--d:${j*90}ms"><b>${esc(p[0])}</b><span>${f.nu?p[1]:esc(p[1])}</span></li>`).join('')}</ol>`;
@@ -221,15 +221,15 @@ function hsFigC(f,k){
 }
 function hsCarte(f,k){
   const z=f.z||1,v=f.vb.split(' '),g=f.type==='glisse',N=g?f.ans.length-1:0;
-  const nom=n=>`<text x="${n[1]}" y="${n[2]}" class="${n[0]==='e'?'eau':'lieu'}" style="font-size:${(n[0]==='e'?10.5:10)*z}px;stroke-width:${2.6*z}px" text-anchor="middle">${esc(n[3])}</text>`;
+  const nom=n=>`<text data-p="${n[1]} ${n[2]}" x="${n[1]}" y="${n[2]}" class="${n[0]==='e'?'eau':'lieu'}" style="font-size:${(n[0]==='e'?10.5:10)*z}px;stroke-width:${2.6*z}px" text-anchor="middle">${esc(n[3])}</text>`;
   const ville=(c,j)=>{
     const w=(c[2].length*6.6+6)*z; /* largeur approchée du nom : on peut aussi toucher le nom */
     const t=`<text x="${c[0]+c[3]}" y="${c[1]+c[4]}" class="ville" style="font-size:${11.5*z}px;stroke-width:${3*z}px" text-anchor="${c[5]}">${esc(c[2])}</text>`;
     const r=c[8]==='c'?`<rect x="${c[0]-2.4}" y="${c[1]-2.4}" width="4.8" height="4.8" class="cedee"/>`:`<circle cx="${c[0]}" cy="${c[1]}" r="${(c[6]||c[8]==='p'?4.2:3)*z}" class="${c[6]||c[8]==='p'?'vive':''}"/>`;
     /* Une ville ne réagit que si le cours en parle : elle porte alors un halo. */
-    return c[6]?`<g class="hs-ville" role="button" tabindex="0" aria-label="${esc(c[2])}" onclick="hsVille(${k},${j})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hsVille(${k},${j})}"><circle cx="${c[0]}" cy="${c[1]}" r="${8*z}" class="halo"/><circle cx="${c[0]}" cy="${c[1]}" r="${14*z}" class="cible"/><rect x="${c[5]==='end'?c[0]+c[3]-w:c[5]==='middle'?c[0]+c[3]-w/2:c[0]+c[3]}" y="${c[1]+c[4]-17*z}" width="${w}" height="${28*z}" class="cible"/>${r}${t}</g>`:r+t;};
+    return c[6]?`<g class="hs-ville" data-p="${c[0]} ${c[1]}" role="button" tabindex="0" aria-label="${esc(c[2])}" onclick="hsVille(${k},${j})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hsVille(${k},${j})}"><circle cx="${c[0]}" cy="${c[1]}" r="${8*z}" class="halo"/><circle cx="${c[0]}" cy="${c[1]}" r="${14*z}" class="cible"/><rect x="${c[5]==='end'?c[0]+c[3]-w:c[5]==='middle'?c[0]+c[3]-w/2:c[0]+c[3]}" y="${c[1]+c[4]-17*z}" width="${w}" height="${28*z}" class="cible"/>${r}${t}</g>`:`<g data-p="${c[0]} ${c[1]}">${r}${t}</g>`;};
   const terr=c=>`<g class="${c}"><path class="terr"/></g>`;
-  return `<div class="hs-carte" ${g?`id="hs-gl"`:''} style="aspect-ratio:${v[2]}/${v[3]}"><img src="${f.img}?v=${BUILD}" alt=""${f.im?` style="inset:auto;left:${(f.im[0]-v[0])/v[2]*100}%;top:${(f.im[1]-v[1])/v[3]*100}%;width:${f.im[2]/v[2]*100}%;height:${f.im[3]/v[3]*100}%;max-width:none"`:''}><svg viewBox="${f.vb}" role="group" aria-label="Carte : ${esc(f.t)}"><path d="${f.cote}" class="cote" style="stroke-width:${.6*z}px"/>${g?terr('a')+terr('b'):''}<path d="${f.eau}" class="fleuve" style="stroke-width:${1.5*z}px"/>${f.route?`<path d="${f.route}" class="route"/>`:''}${f.trait?`<path d="${f.trait}" class="trait"/>`:''}${f.noms.map(nom).join('')}${f.villes.map(ville).join('')}</svg>${g?'<output aria-live="polite"></output>':''}</div>
+  return `<div class="hs-carte" ${g?`id="hs-gl"`:''} style="aspect-ratio:${v[2]}/${v[3]}"><img src="${f.img}?v=${BUILD}" alt=""${f.im?` style="inset:auto;left:${(f.im[0]-v[0])/v[2]*100}%;top:${(f.im[1]-v[1])/v[3]*100}%;width:${f.im[2]/v[2]*100}%;height:${f.im[3]/v[3]*100}%;max-width:none"`:''}><svg viewBox="${f.vb}" role="group" aria-label="Carte : ${esc(f.t)}"><path d="${f.cote}" class="cote" style="stroke-width:${.6*z}px"/>${g?terr('a')+terr('b'):''}<path d="${f.eau}" class="fleuve" style="stroke-width:${1.5*z}px"/>${f.route?`<path d="${f.route}" class="route"/>`:''}${f.trait?`<path d="${f.trait}" class="trait"/>`:''}${(f.det||[]).map(n=>`<text data-p="${n[0]} ${n[1]}" x="${n[0]}" y="${n[1]}" class="detail" style="font-size:${7.5*z}px;stroke-width:${2*z}px" text-anchor="middle">${esc(n[2])}</text>`).join('')}${f.noms.map(nom).join('')}${f.villes.map(ville).join('')}</svg>${g?'<output aria-live="polite"></output>':''}</div>
   ${f.villes.some(c=>c[6])?`<p class="hs-aide">${esc(f.aide||'Les villes entourées se touchent.')}</p>`:''}
   ${g?`<div class="hs-gliss"><input type="range" min="0" max="${N*100}" step="1" value="${N*100}" aria-label="Date de la carte" oninput="hsGl(+this.value)" onchange="hsGlCale()" onkeydown="hsGlTouche(event)"><div>${f.ans.map((a,j)=>`<button onclick="hsGlVa(${j})">${a}</button>`).join('')}</div><p></p><button class="hs-b2" onclick="hsGlJoue()">${hsI('<path d="M8 5l11 7-11 7z"/>')}${esc(f.jouer||'Voir l’empire grandir')}</button></div>`:''}`;
 }
@@ -243,7 +243,7 @@ function hsGlPose(p){
   const f=hsGlFig(),el=document.getElementById('hs-gl');if(!f||!el){hsGlStop();return;}
   const N=f.ans.length-1;HS_GLP=p=Math.max(0,Math.min(N*100,p));
   const k=Math.min(N,Math.floor(p/100)),x=(p-100*k)/100,d=Math.round(p/100);
-  const A=el.querySelector('.a'),B=el.querySelector('.b'),C=el.parentNode.querySelector('.hs-gliss');
+  const A=el.querySelector('.a'),B=el.querySelector('.b'),C=document.querySelector('.hs-gliss');
   if(A.dataset.k!==String(k)){A.dataset.k=k;A.firstChild.setAttribute('d',f.tr[k]);B.firstChild.setAttribute('d',f.tr[Math.min(N,k+1)]);}
   A.style.opacity=x<.5?1:2-2*x;B.style.opacity=x<.5?2*x:1;if(k===N)B.style.opacity=0;
   const i=C.querySelector('input');if(+i.value!==p)i.value=p;i.setAttribute('aria-valuetext',f.ans[d]);
@@ -297,12 +297,63 @@ function hsGarde(hz){
   toast('Au carnet — révisable dès maintenant.');
 }
 
+/* ---- La carte en grand ----
+   La vraie carte passe dans une page qui couvre l’écran, avec son curseur,
+   puis reprend sa place. Le zoom change sa largeur, jamais une image
+   étirée : les traits et les noms restent nets, et le défilement du
+   téléphone sert à se déplacer. Au-delà de 1,8 fois, les petits noms de
+   la carte (champ det) apparaissent. */
+let HS_Z=null;
+function hsZoom(b){
+  const F=b.closest('.hs-fig'),C=F&&F.querySelector('.hs-carte');if(!C||HS_Z)return;
+  hsGlStop();
+  const G=F.querySelector('.hs-gliss'),d=document.createElement('div'),t=F.querySelector('.hs-fig-t').firstChild.textContent,r=C.style.aspectRatio.split('/').map(Number);
+  d.className='hs-zoom';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label',t);
+  d.innerHTML=`<div class="hz-t"><b>${esc(t)}</b><button class="hs-rond" aria-label="Fermer la carte" onclick="hsDezoom()">${ico('close')}</button></div><div class="hz-s"></div><div class="hz-b"><button class="hs-rond" aria-label="Réduire" onclick="hsZ(1/1.5)">${hsI('<path d="M5 12h14"/>')}</button><button class="hs-rond" aria-label="Agrandir" onclick="hsZ(1.5)">${hsI('<path d="M5 12h14M12 5v14"/>')}</button></div>`;
+  const s=d.querySelector('.hz-s'),mC=document.createComment(''),mG=document.createComment('');
+  C.before(mC);if(G)G.before(mG);document.body.appendChild(d);s.appendChild(C);if(G)d.appendChild(G);
+  HS_Z={d,s,C,G,mC,mG,b,k:1,q:(r[0]/r[1])||1.3,p:null};
+  document.body.classList.add('hs-grand');history.pushState({hsZoom:1},'');hsZPose(1);
+  s.addEventListener('touchstart',e=>{if(e.touches.length===2)HS_Z.p=[hsEcart(e),HS_Z.k];},{passive:true});
+  s.addEventListener('touchmove',e=>{if(e.touches.length!==2||!HS_Z.p)return;e.preventDefault();
+    const a=e.touches[0],c=e.touches[1];hsZPose(HS_Z.p[1]*hsEcart(e)/HS_Z.p[0],(a.clientX+c.clientX)/2,(a.clientY+c.clientY)/2);},{passive:false});
+  s.addEventListener('touchend',e=>{if(e.touches.length<2&&HS_Z)HS_Z.p=null;},{passive:true});
+  s.addEventListener('wheel',e=>{if(!e.ctrlKey)return;e.preventDefault();hsZPose(HS_Z.k*Math.exp(-e.deltaY/200),e.clientX,e.clientY);},{passive:false});
+  d.querySelector('.hs-rond').focus({preventScroll:true});
+}
+function hsEcart(e){const a=e.touches[0],b=e.touches[1];return Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)||1;}
+function hsZ(f){if(HS_Z)hsZPose(HS_Z.k*f);}
+/* Les noms, les points et les traits grossissent moins vite que la carte. */
+function hsZTaille(C,k){
+  const m=Math.pow(k,-.55);
+  C.querySelectorAll('[data-p]').forEach(e=>{const [x,y]=e.dataset.p.split(' ');if(k===1)e.removeAttribute('transform');else e.setAttribute('transform',`translate(${x} ${y}) scale(${m.toFixed(3)}) translate(${-x} ${-y})`);});
+  C.querySelectorAll('svg>path,svg>g>.terr').forEach(e=>{if(!e.dataset.s)e.dataset.s=parseFloat(getComputedStyle(e).strokeWidth)||1;e.style.strokeWidth=(e.dataset.s*m).toFixed(2)+'px';});
+}
+/* x, y : le point de l’écran qui ne doit pas bouger ; à défaut, le centre. */
+function hsZPose(k,x,y){
+  const Z=HS_Z;if(!Z)return;const s=Z.s,R=s.getBoundingClientRect();
+  if(x===undefined){x=R.left+R.width/2;y=R.top+R.height/2;}
+  const a=Z.C.getBoundingClientRect(),u=a.width?(x-a.left)/a.width:.5,v=a.height?(y-a.top)/a.height:.5;
+  Z.k=Math.max(1,Math.min(8,k));
+  Z.C.style.width=Math.round(Math.min(R.width,R.height*Z.q)*Z.k)+'px';Z.C.classList.toggle('pres',Z.k>=1.8);hsZTaille(Z.C,Z.k);
+  const n=Z.C.getBoundingClientRect();s.scrollLeft+=n.left+u*n.width-x;s.scrollTop+=n.top+v*n.height-y;
+  const B=Z.d.querySelectorAll('.hz-b button');B[0].disabled=Z.k<=1;B[1].disabled=Z.k>=8;
+}
+function hsDezoom(){if(HS_Z&&history.state&&history.state.hsZoom)history.back();else hsRange();}
+function hsRange(){
+  const Z=HS_Z;if(!Z)return;HS_Z=null;hsFerme();hsGlStop();
+  hsZTaille(Z.C,1);Z.C.style.width='';Z.C.classList.remove('pres');Z.mC.replaceWith(Z.C);if(Z.G)Z.mG.replaceWith(Z.G);
+  Z.d.remove();document.body.classList.remove('hs-grand');if(Z.b.isConnected)Z.b.focus({preventScroll:true});
+}
+window.addEventListener('popstate',hsRange);
+window.addEventListener('resize',()=>{if(HS_Z)hsZPose(HS_Z.k);});
+
 /* ---- Après chaque dessin ---- */
 let HS_T=null;
 function hsMonte(){
   if(!document.getElementById('hs-decor')){const d=document.createElement('div');d.id='hs-decor';d.innerHTML=HS_DEFS;document.body.insertBefore(d,document.body.firstChild);}
   if(view!=='lire'){document.body.classList.remove('hs-lit');hsFerme();}
-  hsGlStop();
+  hsRange();hsGlStop();
   const f=hsGlFig();if(f)hsGlPose((f.ans.length-1)*100);
   /* Glisser de droite à gauche pour changer d’écran, sauf sur le curseur. */
   const a=document.getElementById('hs-art');
@@ -313,4 +364,4 @@ function hsMonte(){
       if(x<0&&ctx.i<hsPlat(hsMod()).length)hsVa(1);else if(x>0)hsVa(-1);},{passive:true});
   }
 }
-document.addEventListener('keydown',e=>{if(e.key==='Escape')hsFerme();});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(document.getElementById('hs-voile'))hsFerme();else hsDezoom();});

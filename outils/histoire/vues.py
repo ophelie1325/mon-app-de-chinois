@@ -11,7 +11,7 @@ out, mods = sys.argv[1], sys.argv[2:]; os.makedirs(out, exist_ok=True); KO = []
 JS = """()=>{const K=[];if(document.documentElement.scrollWidth>innerWidth)K.push('débordement en largeur');
 for(const b of document.querySelectorAll('.hs-rond')){const c=getComputedStyle(b.querySelector('svg')).stroke.match(/\\d+/g);if(c&&+c[0]>150)K.push('bouton rond illisible');}
 document.querySelectorAll('.hs-carte').forEach(C=>{const i=C.querySelector('img');if(!i.naturalWidth)K.push('image absente');const Z=C.getBoundingClientRect();
- const T=[...C.querySelectorAll('text')].map(t=>[t.textContent,t.getBoundingClientRect()]);
+ const T=[...C.querySelectorAll('text:not(.detail)')].map(t=>[t.textContent,t.getBoundingClientRect()]);
  T.forEach(([n,r],a)=>{if(r.left<Z.left-1||r.right>Z.right+1||r.top<Z.top-1||r.bottom>Z.bottom+1)K.push('nom hors carte : '+n);
   T.slice(a+1).forEach(([m,s])=>{const x=Math.min(r.right,s.right)-Math.max(r.left,s.left),y=Math.min(r.bottom,s.bottom)-Math.max(r.top,s.top);if(x>2&&y>4)K.push('noms qui se chevauchent : '+n+' / '+m);});
   C.querySelectorAll('circle:not(.cible):not(.halo)').forEach(c=>{const s=c.getBoundingClientRect(),x=s.left+s.width/2,y=s.top+s.height/2;if(x>r.left+2&&x<r.right-2&&y>r.top+3&&y<r.bottom-3)K.push('point caché par un nom : '+n);});});});return K}"""

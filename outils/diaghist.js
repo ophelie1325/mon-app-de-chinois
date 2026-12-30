@@ -57,6 +57,8 @@ const compte=(h,re)=>(h.match(re)||[]).length;
       for(let i=0;i<L.length;i++){
         const ou=`${T} ${id} ${L[i].id}`;h=propre(w,ou);ok(ev('ctx.i')===i,ou+' : mauvais écran');
         const nf=L[i].blocs.filter(b=>b.k==='fig').length;ok(compte(h,/class="hs-fig"/g)+compte(h,/hs-fr nu/g)===nf,ou+' : figures manquantes');
+        {const G=[...D.querySelectorAll('.hs-loupe')];ok(G.length===compte(h,/class="hs-carte"/g),ou+' : une carte sans bouton pour l’agrandir');
+          G.forEach(b=>{const net=()=>D.getElementById('app').innerHTML.replace(/ (style|class|data-s)="[^"]*"/g,''),av=net();b.click();ok(!!D.querySelector('.hs-zoom .hz-s .hs-carte'),ou+' : la carte ne s’agrandit pas');ev('hsZ(1.5);hsZ(1.5)');ok(!!D.querySelector('.hs-carte.pres'),ou+' : zoom sans effet');ev('hsRange()');ok(!D.querySelector('.hs-zoom')&&net()===av&&!D.querySelector('.hs-carte [transform]'),ou+' : la carte ne reprend pas sa place');});}
         ok(compte(h,/class="hs-enc/g)===L[i].blocs.filter(b=>b.k==='enc').length,ou+' : encadrés manquants');
         [...D.querySelectorAll('.hs-mot,.hs-car-c')].forEach(b=>{const hz=b.textContent;vus.add(hz);b.click();const v=D.getElementById('hs-voile');ok(v&&v.querySelector('.h span').textContent===hz,ou+' : feuille de '+hz);
           ok(v&&v.querySelector('.py').textContent.replace(/\s/g,'')===M.mots[hz][3].replace(/\s/g,''),ou+' : pinyin de '+hz);
