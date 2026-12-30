@@ -69,15 +69,17 @@ function hsReprendre(){
 }
 function hsFrise(){
   const E=HC().epoques;
-  const barre=HS_TAB?'':`<nav class="hs-barre" aria-label="Aller à une époque"><div>
-    ${E.map((e,i)=>`<span class="hs-seg${i?'':' un'}${i===E.length-1?' der':''}" aria-hidden="true" style="left:${i?i*16.667-6:0}%;width:${16.667+(i?6:0)+(i<5?6:0)}%">${hsMat(e.m)}</span>`).join('')}
-    <div class="hs-seg-b">${E.map((e,i)=>`<button class="hs-t-${e.m}" aria-label="${esc(e.n)}" aria-pressed="${HSUI.ep===i}" onclick="hsEp(${i},1)"><span>${e.r}</span></button>`).join('')}</div></div></nav>`;
-  return barre+E.map((e,i)=>{const o=HSUI.ep===i;
+  return hsToile()+E.map((e,i)=>{const o=HSUI.ep===i;
     return `<section class="hs-ep hs-t-${e.m}"><button class="hs-ep-b" aria-expanded="${o}" onclick="hsEp(${i})">${hsMat(e.m)}<span class="hs-ep-z" lang="zh" aria-hidden="true">${e.z}</span><span class="hs-ep-t"><b>${esc(e.n)}</b><small>${esc(e.d)}</small></span></button>
     ${o?`<div class="hs-mods">${e.mods.map(m=>hsCarteMod(m)).join('')}</div>`:''}</section>`;}).join('');
 }
-function hsEp(i,force){HSUI.ep=(HSUI.ep===i&&!force)?-1:i;render();
-  if(force){const el=document.querySelectorAll('.hs-ep')[i];if(el&&el.scrollIntoView)el.scrollIntoView({block:'nearest',behavior:'smooth'});}}
+function hsEp(i){HSUI.ep=HSUI.ep===i?-1:i;render();}
+/* La peinture qui ouvre le rouleau du temps (page-frise.js). */
+function hsToile(){
+  const id=hsCourant(),im=[['ding',2,40,84,84,'sepia(.2) brightness(1.5)'],['sogdien-chameau',22,34,120,80,'sepia(.3) brightness(1.4)'],['cite-interdite-ming',52,14,74,112,'brightness(1.75)'],['shenzhen-2021',69,46,110,76,'sepia(.3) brightness(1.15)']],
+    seg=[['encre',3,22,'−2000'],['or',27,19,'−221'],['encre',47.5,17,'581'],['rouge',66,16,'1368'],['encre',83.5,13.5,'1911']];
+  return `<button class="hs-toile hs-soie" onclick="hsRouleau()" aria-label="Toute l’histoire : ouvrir la grande frise"><span class="hs-monts"></span>${im.map(x=>`<img src="img/histoire/frise/${x[0]}.webp?v=${BUILD}" alt="" style="left:${x[1]}%;top:${x[2]}px;width:${x[3]}px;height:${x[4]}px;filter:${x[5]}">`).join('')}${seg.map(x=>`<span class="enc ${x[0]}" style="left:${x[1]}%;width:${x[2]}%"></span><span class="dt" style="left:${x[1]}%">${x[3]}</span>`).join('')}<b class="hs-halo">Toute l’histoire</b>${id?`<em>${esc(hsPret(id).titre)}</em>`:''}</button>`;
+}
 function hsCarteMod(m){
   const s=hsEtat(m[0]),h=hsProg(m[0]);
   const sous=s==='cours'?'En cours\u00a0: '+(hsEcrans(m[0])[h.i]||['',''])[1]:HS_ETAT[s];
@@ -135,6 +137,24 @@ function hsCharge(id){
   return new Promise((ok,ko)=>{const s=document.createElement('script');s.src='histoire/'+id+'.js?v='+BUILD;
     s.onload=()=>ok();s.onerror=()=>{s.remove();ko(new Error('chargement'));};document.head.appendChild(s);});
 }
+/* La frise et les fiches : données d’abord, puis la page du rouleau à la demande. */
+let HS_FRP=null;
+function hsScript(src){return new Promise((ok,ko)=>{const s=document.createElement('script');s.src=src+'?v='+BUILD;s.onload=()=>ok();s.onerror=()=>{s.remove();ko(new Error('chargement'));};document.head.appendChild(s);});}
+function hsFrDonnees(){
+  if(window.FRISE)return Promise.resolve();
+  if(!HS_FRP)HS_FRP=hsScript('data-frise.js').then(()=>{HC().epoques.length&&hsFrCss();}).catch(e=>{HS_FRP=null;throw e;});
+  return HS_FRP;
+}
+let HS_FRC=null;
+function hsFrCss(){if(HS_FRC)return HS_FRC;const l=document.createElement('link');l.id='hs-fr-css';l.rel='stylesheet';l.href='frise.css?v='+BUILD;document.head.appendChild(l);
+  HS_FRC=new Promise(ok=>{l.onload=l.onerror=()=>ok();setTimeout(ok,4000);});return HS_FRC;}
+function hsRouleau(sel){
+  hsFermeFiche();
+  Promise.all([hsFrDonnees().then(()=>hsFrCss()),typeof vHsRouleau==='function'?0:hsScript('page-frise.js')]).then(()=>{
+    if(sel!==undefined){const x=window.FRISE.S[sel];HRS.m='s';HRS.s=sel;HRS.e=-1;HRS.z=0;const e=HR_ERES.findIndex(q=>q[2].some(y=>y[0]===x[0]));if(e>=0)HRS.act[e]=x[0];}
+    go('rouleau');if(sel!==undefined&&HR)HR.choisir(sel);
+  }).catch(()=>toast('Frise non chargée : vérifiez la connexion.'));
+}
 function hsLire(id,i){
   hsCharge(id).then(()=>go('lire',{m:id,i:i||0})).catch(()=>toast('Module non chargé : vérifiez la connexion.'));
 }
@@ -147,9 +167,10 @@ function hsMod(){return (window.HISTMODS||{})[ctx.m];}
 function hsPlat(M){return [].concat(...M.parties.map((P,k)=>P.ecrans.map(e=>({e,P,k}))));}
 function hsLTete(M,i,n,sous){
   const m=hsMatiere(ctx.m),p=hsPret(ctx.m),a=100*(i+1+(ctx.x?.5:0))/(n+1);
-  return `<header class="hs-ltete hs-t-${m}">${hsMat(m)}<span class="hs-fil" lang="zh" aria-hidden="true" style="right:6px;top:-8px;font-size:96px">${p.zh}</span>
+  const ru=hsRuban();
+  return `${ru?'<div class="hs-haut">':''}<header class="hs-ltete hs-t-${m}">${hsMat(m)}<span class="hs-fil" lang="zh" aria-hidden="true" style="right:6px;top:-8px;font-size:96px">${p.zh}</span>
       <div><button class="hs-rond" aria-label="Fermer" onclick="back()">${ico('close')}</button><div class="hs-lt"><b>${esc(M.titre)}</b><small>${esc(sous)}</small></div></div>
-      <div class="hs-av" role="progressbar" aria-label="Avancée dans le module" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(a)}"><i style="width:${a}%"></i></div></header>`;
+      <div class="hs-av" role="progressbar" aria-label="Avancée dans le module" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(a)}"><i style="width:${a}%"></i></div></header>${ru?ru+'</div>':''}`;
 }
 function vHsLire(){
   document.body.classList.add('hs','hs-lit');
@@ -182,8 +203,15 @@ function hsVa(d){
   /* La page de questions vient après son écran, à l’aller comme au retour. */
   if(d>0?z<P(i):z>0)ctx.x=z+d;
   else{ctx.i=i+d;ctx.x=d>0?0:P(i-1);}
-  NAVDIR=d>0?'in-r':'in-l';render();scrollTo(0,0);
+  hsTourne(d);
 }
+/* Avec la petite frise, l’en-tête reste en place : seul le texte tourne. */
+function hsTourne(d){
+  hsFermeFiche();const av=!!document.getElementById('hs-ru');
+  if(!av||!hsRubanD()){NAVDIR=d>0?'in-r':'in-l';render();scrollTo(0,0);return;}
+  HS_TOURNE=d>0?'va-r':'va-l';render();scrollTo(0,0);
+}
+let HS_TOURNE='';
 function hsBloc(b,k){
   if(b.k==='p')return `<p>${b.h}</p>`;
   if(b.k==='cit')return `<blockquote class="hs-cit">${b.h}</blockquote>`;
@@ -286,7 +314,7 @@ function hsFeuille(hz,texte,titre){
 }
 let HS_FOCUS=null;
 function hsFerme(){const d=document.getElementById('hs-voile');if(!d)return;d.remove();if(HS_FOCUS&&HS_FOCUS.focus)HS_FOCUS.focus({preventScroll:true});HS_FOCUS=null;}
-function hsMot(hz){hsFeuille(hz);}
+function hsMot(hz){if(hsFiDe(hz))hsFiche(hz);else hsFeuille(hz);}
 function hsVille(k,j){const x=hsPlat(hsMod())[ctx.i],c=x.e.blocs[k].f.villes[j];hsFeuille(c[6],c[7],c[2]);}
 function favMemeHz(hz){return (S.fav||[]).some(f=>f.hz===hz);}
 /* Même forme que les mots gardés depuis le Traducteur. */
@@ -348,20 +376,165 @@ function hsRange(){
 window.addEventListener('popstate',hsRange);
 window.addEventListener('resize',()=>{if(HS_Z)hsZPose(HS_Z.k);});
 
+/* ---- La petite frise ----
+   Une bande par partie : un trait de pinceau par écran daté (champ per du
+   catalogue). Elle reste en place quand on change d’écran : l’ancien trait
+   passe au gris, le nouveau au rouge, et la bande se recentre. */
+const HS_RU={cle:'',p:0,on:0,open:false,el:null,an:0};
+function hsRubanD(){
+  const p=hsPret(ctx.m),per=p&&p.per;if(!per)return null;
+  let n=0;const k=p.parties.findIndex(P=>{const o=ctx.i>=n&&ctx.i<n+P.ecrans.length;if(!o)n+=P.ecrans.length;return o;});if(k<0)return null;
+  const L=p.parties[k].ecrans.map((e,j)=>({k:n+j,t:e[1].replace(/\s*\([^)]*\d{3,4}[^)]*\)$/,''),r:per[e[0]]})).filter(e=>e.r).map(e=>({k:e.k,t:e.t,a:e.r[0],b:e.r.length>1?e.r[1]:e.r[0]}));
+  return L.length<2?null:{cle:ctx.m+'/'+k,L,i:L.findIndex(e=>e.k===ctx.i)};
+}
+const hsAnn=y=>y<0?'−'+(-y):String(y);
+const hsDates=e=>hsAnn(e.a)+(e.b===e.a?'':' à '+hsAnn(e.b));
+function hsPas(px){return [1,2,5,10,20,50,100,200,500,1000,2000].find(p=>p*px>=62)||5000;}
+/* Place des traits : on étire l’échelle jusqu’à ce que deux lignes suffisent. */
+function hsRuPlan(L){
+  const A=Math.min(...L.map(e=>e.a)),Z=Math.max(...L.map(e=>e.b)),S=Math.max(1,Z-A);let px=560/S,R,m=[A,Z];
+  for(let essai=0;essai<9;essai++,px*=1.35){
+    const fin=[-1e9,-1e9];let ok=true;
+    R=L.slice().sort((x,y)=>x.a-y.a||x.b-y.b).map(e=>{const w=Math.max(26,(e.b-e.a)*px),c=((e.a+e.b)/2-A)*px,l=Math.max(w,e.a===e.b?38:84),x=c-l/2;
+      let r=fin[0]<=x?0:fin[1]<=x?1:-1;if(r<0){ok=false;r=fin[0]<=fin[1]?0:1;}fin[r]=x+l+6;return {e,w,c,r};});
+    if(ok)break;
+  }
+  return {A:m[0],Z:m[1],px,R};
+}
+function hsRuban(){
+  const D=hsRubanD();if(!D)return '';
+  const P=hsRuPlan(D.L),pas=hsPas(P.px),p2=pas/(pas>=10?10:pas>1?pas:1)||1,X=y=>(y-P.A)*P.px;let g='';
+  const d0=Math.floor((P.A-400/P.px)/pas)*pas,d1=P.Z+400/P.px;
+  for(let y=d0,n=0;y<=d1&&n<600;y+=p2,n++){const M=Math.round(y)%pas===0;if(!M&&p2*P.px<4)continue;g+=`<i class="k" style="left:${X(y).toFixed(1)}px;bottom:${M?21:23}px;width:${M?2:1}px;height:${M?8:5}px;opacity:${M?1:.4}"></i>`+(M?`<span class="dt" style="left:${X(y).toFixed(1)}px;bottom:9px;transform:translateX(-50%);font-size:12.5px">${hsAnn(y)}</span>`:'');}
+  return `<button class="hs-ru hs-soie" id="hs-ru" aria-expanded="${HS_RU.open}" aria-label="Frise de la partie : voir ce qui se passe en même temps" onclick="hsRuOuvre()"><span class="hs-monts"></span><span class="hs-ru-b">${g}${P.R.map(q=>`<span class="o" data-c="${q.c.toFixed(1)}" data-k="${q.e.k}" style="left:${(q.c-q.w/2).toFixed(1)}px;top:${12+q.r*32}px;width:${q.w.toFixed(1)}px"><span class="enc gris"></span><span class="enc rouge"></span>${q.w>88&&q.e.a!==q.e.b?`<span class="dt" style="left:0">${hsAnn(q.e.a)}</span><span class="dt" style="right:0">${hsAnn(q.e.b)}</span>`:`<span class="dt" style="left:50%;transform:translateX(-50%)">${hsDates(q.e)}</span>`}</span>`).join('')}</span></button>${HS_RU.open?hsRuPanneau(D):''}`;
+}
+function hsRuPanneau(D){
+  const W=Math.min(innerWidth,1180),m=26,A0=Math.min(...D.L.map(e=>e.a)),Z0=Math.max(...D.L.map(e=>e.b)),px0=(W-2*m)/Math.max(1,Z0-A0),pas=hsPas(px0),A=Math.floor(A0/pas)*pas,Z=Math.max(Math.ceil(Z0/pas)*pas,A+pas),f=(W-2*m)/(Z-A),X=y=>m+(y-A)*f,c=D.L[D.i];
+  let t='';for(let y=A;y<=Z;y+=pas)t+=`<i style="left:${X(y).toFixed(1)}px;width:2px;height:10px"></i><span class="dt" style="left:${X(y).toFixed(1)}px">${hsAnn(y)}</span>`;
+  const E=c?D.L.filter(e=>e!==c&&e.a<=c.b&&e.b>=c.a&&(e.a<c.b||e.a===e.b||c.a===c.b)&&(e.b>c.a||e.a===e.b||c.a===c.b)):[];
+  return `<div class="hs-ru-o hs-soie"><div class="hs-monts"></div><div class="hs-ru-h"><b>En même temps</b><button class="hs-rond" aria-label="Refermer la frise" onclick="hsRuOuvre()">${hsI('<path d="M6 15l6-6 6 6"/>')}</button></div>
+    <div class="hs-ru-g">${c?`<div class="hs-ru-c" style="left:${(X(c.a)-(c.a===c.b?4:0)).toFixed(1)}px;width:${Math.max(8,(c.b-c.a)*f).toFixed(1)}px"></div>`:''}${D.L.map(e=>{const w=Math.max(14,(e.b-e.a)*f),x=Math.min((X(e.a)+X(e.b))/2-w/2,W-w-4),dw=e.a===e.b?40:Math.max(w,92),l=Math.min(Math.max(x+w/2-dw/2,8),W-dw-8),b=`border-width:0 ${Math.round(Math.min(30,w*.35))}px 0 ${Math.round(Math.min(18,w*.3))}px`;
+      return `<button class="hs-ru-l" ${e===c?'aria-current="true"':''} onclick="hsRuSaute(${e.k})"><b class="hs-halo">${esc(e.t)}</b><span class="enc ${e===c?'rouge':'encre'}" style="left:${x.toFixed(1)}px;width:${w.toFixed(1)}px;${b}"></span><span class="dt hs-halo" style="left:${l.toFixed(1)}px;width:${dw.toFixed(1)}px;${w>=92&&e.a!==e.b?'':'justify-content:center'}">${w>=92&&e.a!==e.b?`<span>${hsAnn(e.a)}</span><span>${hsAnn(e.b)}</span>`:hsDates(e)}</span></button>`;}).join('')}
+    <div class="hs-ru-t">${t}</div></div>
+    ${c?`<p>${E.length?'Pendant ces années-là\u00a0: '+E.map(e=>esc(e.t)+' ('+hsDates(e)+')').join(', ')+'.':'Aucun autre écran de cette partie ne raconte ces années.'}</p>`:''}</div>`;
+}
+function hsRuOuvre(){HS_RU.open=!HS_RU.open;const y=scrollY;render();scrollTo(0,y);}
+function hsRuSaute(k){HS_RU.open=false;const d=k>=ctx.i?1:-1;if(k===ctx.i&&!ctx.x){render();return;}stopSpeech();ctx.i=k;ctx.x=0;hsTourne(d);}
+function hsRubanMonte(){
+  const R=HS_RU,D=view==='lire'?hsRubanD():null,el=document.getElementById('hs-ru');cancelAnimationFrame(R.an);
+  if(!D||!el){R.el=null;R.cle='';R.open=false;return;}
+  R.el=el;R.b=el.querySelector('.hs-ru-b');R.mo=el.querySelector('.hs-monts');
+  R.C=D.L.map(e=>{const o=R.b.querySelector(`[data-k="${e.k}"]`);return {x:+o.dataset.c,r:o.querySelector('.rouge')};});
+  R.i=D.i;if(R.cle!==D.cle){R.cle=D.cle;let v=D.i;if(v<0){v=D.L.findIndex(e=>e.k>ctx.i);if(v<0)v=D.L.length-1;}R.p=v;R.on=D.i<0?0:1;hsRuPose();return;}
+  hsRuPose();hsRuVa();
+}
+function hsRuPose(p){
+  const R=HS_RU,n=R.C.length-1,q=Math.max(-.15,Math.min(n+.15,p===undefined?R.p:p)),a=Math.max(0,Math.min(n,Math.floor(q))),b=Math.min(n,a+1),f=Math.max(-.15,Math.min(1.15,q-a)),x=R.C[a].x+((b>a?R.C[b].x:R.C[a].x+300)-R.C[a].x)*f;
+  R.b.style.transform=`translateX(${(R.el.offsetWidth/2-x).toFixed(1)}px)`;R.mo.style.backgroundPositionX=(-x*.5).toFixed(1)+'px';
+  R.C.forEach((c,i)=>{c.r.style.opacity=(R.on*Math.max(0,1-Math.abs(i-q))).toFixed(3);});
+}
+/* Si le pas suivant est une page de questions, on reste sur le même écran : la frise ne bouge pas. */
+function hsRuTire(d){if(!HS_RU.el)return;const x=hsPlat(hsMod())[ctx.i],z=ctx.x|0,meme=!d||!x||(d>0?z<hxPauses(ctx.m,x.e.id).length:z>0);hsRuPose(meme?undefined:HS_RU.p+Math.max(-1,Math.min(1,d*1.2)));}
+function hsRuVa(){
+  const R=HS_RU;if(!R.el)return;const p0=R.p,o0=R.on,p1=R.i<0?p0:R.i,o1=R.i<0?0:1,t0=performance.now(),D=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches?1:620;cancelAnimationFrame(R.an);
+  if(p0===p1&&o0===o1){hsRuPose();return;}
+  const f=t=>{if(!R.el||!R.el.isConnected)return;let q=Math.max(0,Math.min(1,(t-t0)/D));q=1-Math.pow(1-q,3);R.p=p0+(p1-p0)*q;R.on=o0+(o1-o0)*q;hsRuPose();if(t-t0<D)R.an=requestAnimationFrame(f);else{R.p=p1;R.on=o1;hsRuPose();}};R.an=requestAnimationFrame(f);
+}
+
+/* ---- Les fiches de personnes et de peuples ----
+   Un mot chinois du cours ouvre une fiche s’il est relié dans data-frise.js
+   (A) : à un souverain (numéro) ou à une fiche rédigée (« f » + numéro). Le
+   nom en français, juste avant la parenthèse, est souligné au pinceau. */
+function hsFiDe(hz){const F=window.FRISE,a=F&&F.A[hz];return a===undefined||a===null||a===false?null:typeof a==='number'?{s:F.S[a],k:a}:{f:F.F[+a.slice(1)]};}
+function hsNoms(){
+  if(!window.FRISE){const m=ctx.m,i=ctx.i;hsFrDonnees().then(()=>{if(view==='lire'&&ctx.m===m&&ctx.i===i&&!ctx.x)hsNoms();}).catch(()=>{});return;}
+  document.querySelectorAll('#hs-art .hs-mot').forEach(b=>{
+    const hz=b.textContent,x=hsFiDe(hz),np=b.closest('.hs-np');if(!x||!np)return;
+    const p=np.previousSibling;if(!p||!/^[(（]/.test(np.textContent))return;
+    const cl=x.f&&x.f.ty==='peu'?'hs-peu':'hs-per',tr=`<span class="enc ${cl==='hs-peu'?'jade':'rouge'}"></span>`;
+    const bt=t=>{const e=document.createElement('button');e.className=cl;e.innerHTML=esc(t)+tr;e.setAttribute('aria-label',t+', ouvrir la fiche');e.onclick=()=>hsFiche(hz);return e;};
+    if(p.nodeType===3){const m=p.data.match(/(?<![\p{L}’'-])(?:(?:Les|Des|Le|La|Un|Une|En|Chez) )?(\p{Lu}[\p{L}’'\-]*(?:[ \u00a0]\p{Lu}[\p{L}’'\-]*)*)(\s*)$/u);if(!m||m[1].length<2||/^(Le|La|Les|Un|Une|En|Il|Elle)$/.test(m[1]))return;
+      p.data=p.data.slice(0,p.data.length-m[1].length-m[2].length);np.before(bt(m[1]),document.createTextNode(m[2]||' '));}
+    else if(p.nodeType===1&&/^(B|STRONG)$/.test(p.tagName)&&p.textContent.length<40)p.replaceWith(bt(p.textContent));
+    else if(p.nodeType===1)return;
+  });
+  /* Un nom en gras est suivi d’une espace : le texte entre les deux est vide. */
+  document.querySelectorAll('#hs-art .hs-np').forEach(np=>{const b=np.querySelector('.hs-mot'),t=np.previousSibling,g=t&&t.nodeType===3&&!t.data.trim()&&t.previousSibling;if(!b||!g||g.nodeType!==1||!/^(B|STRONG)$/.test(g.tagName)||g.className||!/^[(（]/.test(np.textContent))return;
+    const hz=b.textContent,x=hsFiDe(hz);if(!x)return;const e=document.createElement('button'),peu=x.f&&x.f.ty==='peu';e.className=peu?'hs-peu':'hs-per';e.innerHTML=esc(g.textContent)+`<span class="enc ${peu?'jade':'rouge'}"></span>`;e.setAttribute('aria-label',g.textContent+', ouvrir la fiche');e.onclick=()=>hsFiche(hz);g.replaceWith(e);});
+}
+const hsArticle=t=>`<small class="hs-cred"><a href="https://en.wikipedia.org/wiki/${encodeURIComponent(t.replace(/ /g,'_'))}" target="_blank" rel="noopener">Vérifier\u00a0: Wikipédia, en anglais</a></small>`;
+function hsCredit(c){return `<small class="hs-cred"><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(c[0].replace(/ /g,'_'))}" target="_blank" rel="noopener">Image\u00a0: Wikimedia Commons</a>${c[2]?', '+esc(c[2]):''}, ${c[1]?`<a href="https://creativecommons.org/licenses/by-sa/${(c[1].match(/[\d.]+/)||['4.0'])[0]}/" target="_blank" rel="noopener">${esc(c[1])}</a> (recadrée)`:'domaine public'}</small>`;}
+/* Une vie, ou un règne, avec son époque : les souverains au-dessus, les événements en bande. */
+function hsVie(o){
+  const F=window.FRISE,m=Math.max(3,(o.b-o.a)*.1),A=o.a-m,Z=o.b+m,X=y=>100*(y-A)/(Z-A),n=v=>v.toFixed(2)+'%',L=Math.min(innerWidth,460)-52;
+  const R=F.S.map((s,k)=>[s,k]).filter(([s,k])=>k!==o.k&&s[5]<Z&&s[6]>A&&(o.g?s[0]===o.g:(!s[0]||['Wei','Sud','Song'].includes(s[0]))));
+  const reg=R.map(([s])=>{const l=Math.max(0,X(s[5])),r=Math.min(100,X(s[6])),w=(r-l)*L/100;return w<7?'':(w>s[2].length*8.4+4?`<b class="m hs-halo" style="left:${n((l+r)/2)};top:9px">${esc(s[2])}</b>`:'')+`<span class="enc gris" style="left:${n(l)};width:${n(r-l)};top:28px;height:11px;border-width:0 ${Math.round(Math.min(26,w*.35))}px 0 ${Math.round(Math.min(14,w*.3))}px"></span>`;}).join('');
+  let fin=-1;const ev=o.ev.map(i=>F.V[i]).sort((x,y)=>x[1]-y[1]).filter(v=>(v[2]===null?v[1]:v[2])>=o.a&&v[1]<=o.b).map(v=>{const a=Math.max(A,v[1]),b=Math.min(Z,v[2]===null?v[1]:v[2]),l=X(a),w=Math.max(1.2,X(b)-l),c=l+w/2,lw=100*Math.max(v[0].length*7.4,84)/L;let g=Math.max(0,Math.min(100-lw,c-lw/2));const txt=g>=fin;if(txt)fin=g+lw+2;
+    return `<i class="bande" style="left:${n(l)};width:${n(w)}"></i>`+(txt?`<span class="ev hs-halo" style="left:${n(g)};width:${n(lw)};text-align:${c<lw/2?'left':c>100-lw/2?'right':'center'}">${esc(v[0])}<span class="dt">${hsDates({a:v[1],b:v[2]===null?v[1]:v[2]})}</span></span>`:'');}).join('');
+  return `<section><h3>${o.t} et son époque</h3><div class="hs-vie hs-soie"><div class="hs-monts"></div><div>${reg}${ev}<b class="hs-halo" style="left:${n(X(o.a))};top:51px;font-size:15px;color:#8E2622">${o.t}</b><span class="enc rouge" style="left:${n(X(o.a))};width:${n(X(o.b)-X(o.a))};top:68px;height:19px"></span><span class="dt hs-halo" style="left:${n(X(o.a))};top:91px">${hsAnn(o.a)}</span><span class="dt hs-halo d" style="left:${n(X(o.b))};top:91px">${hsAnn(o.b)}</span></div></div></section>`;
+}
+/* « Lín Zéxú » : on colle les syllabes d’un nom, mais chacune garde la couleur de son ton. */
+function hsCoupe(m){if(!m)return [];for(let n=Math.min(6,m.length);n>0;n--){const a=m.slice(0,n);if(SYL.has(pyBare(a))&&toneOf(a)){const r=hsCoupe(m.slice(n));if(r)return [a,...r];}}return null;}
+const hsMots=py=>py.split(' ').map(m=>[].concat(...m.split('’').map(q=>hsCoupe(q)||[q])));
+function hsSyl(py){return [].concat(...hsMots(py)).join(' ');}
+function hsPy(py){return py.split(' ').map(m=>m.split('’').map(q=>(hsCoupe(q)||[q]).map(x=>pinyin(x)).join('')).join('’')).join(' ');}
+const HS_FI={h:.56};
+function hsFiche(hz){
+  const x=hsFiDe(hz);if(!x)return;const F=window.FRISE,s=x.s,f=x.f;hsFerme();
+  const ev=s?F.V.map((v,i)=>[v,i]).filter(([v])=>v[3]<3&&v[1]<=s[6]&&(v[2]===null?v[1]:v[2])>=s[5]).sort((p,q)=>p[0][3]-q[0][3]).slice(0,2).map(q=>q[1]):f.ev;
+  const m=s?s[9]:f.m,ici=m&&m[0]===ctx.m&&m[1]===ctx.i,p=m&&hsPret(m[0]),e=p&&hsEcrans(m[0])[m[1]];
+  const im=s?hsPorF(x.k):f.im==='carte'||!f.im?`<span lang="zh">${f.z}</span>`:`<img src="img/histoire/${/^p-/.test(f.im)?'frise':'oeuvres'}/${f.im}.webp?v=${BUILD}" alt="">`;
+  const cr=s?hsArticle(s[10])+(F.C[s[7]]&&F.C[s[7]][0]?hsCredit(F.C[s[7]]):''):f.cr?hsCredit([f.cr,'','']):'',nom=s?s[2]:f.n,z=s?s[3]:f.z,py=s?s[4]:f.p;
+  const vie=s?hsVie({a:s[5],b:s[6],k:x.k,g:s[0],ev,t:'Son règne'}):f.a!==null&&f.b!==null?hsVie({a:f.a,b:f.b,g:f.g,ev,t:'Sa vie'}):'';
+  const carte=f&&f.im==='carte'?`<section><h3>Où ils vivent</h3><div class="hs-fi-m"><img src="img/histoire/nord-est.webp?v=${BUILD}" alt="Carte en relief du Nord-Est">${[['Grand Khingan',30,20],['Monts Changbai',74,60],['Pékin',14,84],['Les Jurchens',52,44,1]].map(q=>`<span class="${q[3]?'v':''}" style="left:${q[1]}%;top:${q[2]}%">${q[0]}</span>`).join('')}</div></section>`:'';
+  const c=`<div class="hs-fi-t"><div class="hs-fi-i${f&&f.ty==='peu'?' peu':''}${!s&&z.length>3?' l':''}">${im}</div><div><b>${esc(nom)}</b><span class="z" lang="zh">${esc(z)}</span> <i>${hsPy(py)}</i><p>${s?`${esc(s[1])}, ${hsDates({a:s[5],b:s[6]})}`:f.u}</p></div></div>
+    ${carte}${f&&f.noms.length?`<section><h3>Un peuple, trois noms</h3><div class="hs-fi-n">${f.noms.map(q=>`<div><span lang="zh">${q[0]}</span><div><b>${esc(q[2])}</b> ${hsPy(q[1])}<br>${esc(q[3])}</div></div>`).join('')}</div></section>`:''}${vie}
+    <section><h3>À savoir</h3>${s?`<div style="line-height:1.5">${esc(s[8])}</div>`:`<ul>${f.f.map(q=>`<li>${q}</li>`).join('')}</ul>`}</section>
+    ${f&&f.o?`<div class="hs-fi-o"><b class="h">Ce qu’on en dit</b><div>${f.o}</div></div>`:''}
+    <div class="hs-fi-b"><button onclick="speak('${z}')">${ico('sound')}Écouter</button>${s?`<button onclick="hsRouleau(${x.k})">Voir sur la grande frise</button>`:''}${e&&!ici?`<button onclick="hsFermeFiche();hsLire('${m[0]}',${m[1]})">Lire\u00a0: ${esc(e[1])}</button>`:''}</div>${cr}`;
+  let d=document.getElementById('hs-fiche');const neuf=!d;
+  if(neuf){d=document.createElement('section');d.id='hs-fiche';d.className='hs-fiche';d.setAttribute('role','dialog');HS_FOCUS=document.activeElement;}
+  d.setAttribute('aria-label','Fiche\u00a0: '+nom);
+  d.innerHTML=`<div class="hs-fi-p" role="slider" tabindex="0" aria-label="Hauteur de la fiche" aria-valuemin="30" aria-valuemax="92" aria-valuenow="${Math.round(HS_FI.h*100)}"></div><button class="hs-rond" aria-label="Fermer la fiche" onclick="hsFermeFiche()">${ico('close')}</button><div class="hs-fi-c">${c}</div>`;
+  if(neuf)document.body.appendChild(d);hsFiH(HS_FI.h);hsFiPoignee(d);
+  const b=d.querySelector('.hs-rond');if(b.focus)b.focus({preventScroll:true});
+}
+function hsPorF(k){const F=window.FRISE,s=F.S[k],i=s[7];return i<0?`<span lang="zh">${s[3]}</span>`:`<span class="hr-por" style="background-size:${F.K*100}% ${F.L*100}%;background-position:${100*(i%F.K)/(F.K-1)}% ${100*Math.floor(i/F.K)/(F.L-1)}%"></span>`;}
+function hsFiH(h){const d=document.getElementById('hs-fiche');if(!d)return;HS_FI.h=Math.max(.3,Math.min(.92,h));d.style.transition='height .26s ease-out';d.style.height=Math.round(HS_FI.h*innerHeight)+'px';d.querySelector('.hs-fi-p').setAttribute('aria-valuenow',Math.round(HS_FI.h*100));
+  /* On peut toujours faire remonter la fin du cours au-dessus de la fiche. */
+  const a=document.getElementById('hs-art');if(a)a.style.paddingBottom=Math.round(HS_FI.h*innerHeight)+'px';}
+function hsFiPoignee(d){
+  const e=d.querySelector('.hs-fi-p');let y0=null,h0=0,m=0;
+  e.addEventListener('pointerdown',v=>{y0=v.clientY;h0=d.offsetHeight;m=0;d.style.transition='none';try{e.setPointerCapture(v.pointerId);}catch(_){}});
+  e.addEventListener('pointermove',v=>{if(y0===null)return;m=Math.max(m,Math.abs(v.clientY-y0));d.style.height=Math.max(60,Math.min(innerHeight*.92,h0-(v.clientY-y0)))+'px';});
+  const up=()=>{if(y0===null)return;y0=null;const h=d.offsetHeight/innerHeight;if(m<6){hsFiH(HS_FI.h>.7?.34:HS_FI.h>.45?.9:.56);return;}if(h<.2){hsFermeFiche();return;}hsFiH(h);};
+  e.addEventListener('pointerup',up);e.addEventListener('pointercancel',up);
+  e.addEventListener('keydown',v=>{const k={ArrowUp:.1,ArrowDown:-.1}[v.key];if(k){v.preventDefault();hsFiH(HS_FI.h+k);}});
+}
+function hsFermeFiche(){const d=document.getElementById('hs-fiche');if(!d)return;d.remove();const a=document.getElementById('hs-art');if(a)a.style.paddingBottom='';if(HS_FOCUS&&HS_FOCUS.isConnected&&HS_FOCUS.focus)HS_FOCUS.focus({preventScroll:true});HS_FOCUS=null;}
+
 /* ---- Après chaque dessin ---- */
 let HS_T=null;
 function hsMonte(){
   if(!document.getElementById('hs-decor')){const d=document.createElement('div');d.id='hs-decor';d.innerHTML=HS_DEFS;document.body.insertBefore(d,document.body.firstChild);}
-  if(view!=='lire'){document.body.classList.remove('hs-lit');hsFerme();}
+  if(view!=='lire'){document.body.classList.remove('hs-lit');hsFerme();hsFermeFiche();}
+  if(typeof hrMonte==='function')hrMonte();
+  hsRubanMonte();
+  if(view==='lire'&&!ctx.x)hsNoms();
   hsRange();hsGlStop();
   const f=hsGlFig();if(f)hsGlPose((f.ans.length-1)*100);
   /* Glisser de droite à gauche pour changer d’écran, sauf sur le curseur. */
   const a=document.getElementById('hs-art');
   if(a){
+    if(HS_TOURNE){a.classList.add(HS_TOURNE);HS_TOURNE='';}
     a.addEventListener('touchstart',e=>{HS_T=e.touches.length===1&&!e.target.closest('.hs-gliss')?[e.touches[0].clientX,e.touches[0].clientY]:null;},{passive:true});
-    a.addEventListener('touchend',e=>{if(!HS_T)return;const t=e.changedTouches[0],x=t.clientX-HS_T[0],y=t.clientY-HS_T[1];HS_T=null;
-      if(Math.abs(x)<70||Math.abs(x)<1.8*Math.abs(y))return;
+    /* Le doigt entraîne le texte et la petite frise. */
+    a.addEventListener('touchmove',e=>{if(!HS_T||!HS_RU.el||e.touches.length!==1)return;const x=e.touches[0].clientX-HS_T[0],y=e.touches[0].clientY-HS_T[1];if(Math.abs(x)<14||Math.abs(x)<1.8*Math.abs(y))return;
+      a.style.transform=`translateX(${x*.6}px)`;hsRuTire(-x/innerWidth);},{passive:true});
+    a.addEventListener('touchcancel',()=>{HS_T=null;a.style.transform='';hsRuTire(0);},{passive:true});
+    a.addEventListener('touchend',e=>{if(!HS_T)return;const t=e.changedTouches[0],x=t.clientX-HS_T[0],y=t.clientY-HS_T[1];HS_T=null;a.style.transform='';
+      if(Math.abs(x)<70||Math.abs(x)<1.8*Math.abs(y)||(x>0&&!ctx.i&&!ctx.x)){hsRuVa();return;}
       if(x<0&&ctx.i<hsPlat(hsMod()).length)hsVa(1);else if(x>0)hsVa(-1);},{passive:true});
   }
 }
-document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(document.getElementById('hs-voile'))hsFerme();else hsDezoom();});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(document.getElementById('hs-voile'))hsFerme();else if(document.getElementById('hs-fiche'))hsFermeFiche();else if(HS_RU.open)hsRuOuvre();else hsDezoom();});

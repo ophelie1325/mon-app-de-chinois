@@ -33,6 +33,12 @@ for f in sorted(glob.glob(os.path.join(R, 'histoire/exos/*.js'))):
         E = [e[0] for e in P[i]['parties'][int(n) - 1]['ecrans']]; Z = P[i].setdefault('pauses', {})
         for s in X['sujets']: assert s['e'] in E, (f, s['e']); Z.setdefault(s['e'], []).append([n, s['n']])
         if any(q['g'] in ('syn', 'fin') for q in X['q']): Z.setdefault(E[-1], []).append([n, 'bilan'])
+# Petite frise de la lecture : les années racontées par chaque écran, tirées de son texte (frise/periodes.json).
+for i, E in json.load(open(os.path.join(R, 'outils/histoire/frise/periodes.json'), encoding='utf-8')).items():
+    if i not in P: continue
+    I = {e[0] for p in P[i]['parties'] for e in p['ecrans']}
+    assert set(E) <= I and all(len(q) == 1 or q[0] < q[1] for q in E.values()), i
+    P[i]['per'] = E
 D = {'epoques': [{'n': n, 'd': nb(d), 'z': z, 'r': r, 'm': m, 'mods': [[a, b, nb(c)] for a, b, c in L]} for n, d, z, r, m, L in EP], 'familles': [{'n': n, 'z': z, 'mods': [[a, nb(b)] for a, b in L]} for n, z, L in FA], 'prets': P}
 ids = [m[0] for e in D['epoques'] + D['familles'] for m in e['mods']]
 assert len(ids) == len(set(ids)) == 43 and set(P) <= set(ids)

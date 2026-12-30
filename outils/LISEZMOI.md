@@ -69,6 +69,15 @@ Voir `outils/programme/LISEZMOI.md` : copie du tableau (`programme.json`), relec
 - `histoire/vues.py` — `python3 outils/histoire/vues.py <dossier> <id>…` : photographie chaque écran dans Chrome, téléphone et tablette, et échoue sur un débordement, une image absente, des noms de carte qui se chevauchent ou un bouton illisible. Les planches se regardent une par une.
 - `diaghist.js` — `NODE_PATH=<jsdom> node outils/diaghist.js` : zéro échec exigé.
 
+### Grande frise, petite frise et fiches (30 décembre 2026)
+Maquette validée par Ophélie : toile « Histoire et société », page « Frises et fiches » ; règles : section J de `exigences-ophelie-tous-modules.md`.
+- **Données**, une ligne chacune, colonnes décrites en tête de fichier : `histoire/frise/souverains.txt` (231), `evenements.txt` (87), `personnes.txt` (27 fiches de personnes et de peuples). Puis `python3 outils/histoire/frise/frise.py` produit `data-frise.js` et refuse : écran inconnu, pinyin faux, règnes qui se chevauchent dans un même État, apostrophe droite, image absente.
+- **Ajouter une fiche à une leçon** : une ligne dans `personnes.txt`, avec les caractères exactement comme dans le cours. Rien à changer dans le module : au chargement, `hsNoms()` souligne au pinceau le nom français placé juste avant la parenthèse, et le mot chinois ouvre la fiche. Mots supplémentaires : colonne « autres mots ». Portrait : `img/histoire/frise/p-….webp` (336 × 396) et son fichier Commons dans `portraits-personnes.json`. Faits tirés du cours ou sourcés.
+- **Un événement** n’entre dans la frise que s’il est raconté dans un module ; il renvoie à son écran.
+- **Petite frise** : `histoire/frise/periodes.json`, les années racontées par chaque écran, d’après son texte ; puis `index.py`. Un écran sans date n’y figure pas ; il faut deux écrans datés dans une partie. Si un module est réécrit ou ses écrans renumérotés, mettre à jour ce fichier et les colonnes « module écran ».
+- **États simultanés** (Trois Royaumes, Nord et Sud, Song et voisins) : colonne « groupe » des souverains et `HR_ERES` dans `page-frise.js`.
+- Code : `page-frise.js` et `frise.css` (chargés à la demande) ; petite frise et fiches à la fin de `page-histoire.js`. `diaghist.js` contrôle le tout.
+
 ## Exercices d’histoire (26 décembre 2026)
 Décisions : `claude/histoire/exercices-decisions-maquette.md` (documents du projet). Modèle : `histoire/exercices/qing-2.md`.
 - `histoire/exercices/<id>-<n° de partie>.md` — les exercices d’une partie, seul fichier à écrire et à corriger. `python3 outils/histoire/exercices.py <id>-<n>` contrôle tout et produit `histoire/exos/<id>-<n>.js` ; puis `python3 outils/histoire/index.py` fait apparaître le bouton dans le plan du module et place les pages de questions dans la lecture : chaque sujet juste après son écran (`écran 2.1` du titre), l’essentiel (Synthèse et Exercice final) après le dernier écran de la partie. Le champ `pauses` du catalogue le dit ; `hxPause` les affiche, jamais en bas du texte. **Le module du cours doit déjà être en ligne.**

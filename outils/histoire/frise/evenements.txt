@@ -1,0 +1,88 @@
+# titre|début|fin|importance (1 visible de loin)|module écran|image|texte
+Erlitou|-1750|-1530|2|shang 1.2||Un vaste palais et les premiers grands vases de bronze. Est-ce la capitale des Xia, la première dynastie de la tradition ? On en discute.
+Les os inscrits|-1250|-1046|1|shang 2.1|os-inscrit|Les rois Shang interrogent leurs ancêtres, et l’on grave les questions sur des os. Ce sont les plus anciens textes chinois connus.
+Le mandat du Ciel|-1046||1|shang 3.1||Les Zhou battent les Shang. Pour expliquer leur victoire, ils disent que le Ciel retire le pouvoir à un mauvais roi.
+La cour part vers l’est|-771||2|shang 3.3||Le roi des Zhou est tué. La cour s’installe à Luoyang, et les rois perdent peu à peu leur pouvoir.
+Confucius|-551|-479|1|combattants 3.1||Il enseigne à une époque où les seigneurs se font la guerre. Sa question : comment bien gouverner, et bien se conduire ?
+Les Royaumes combattants|-475|-221|1|combattants 2.1||Sept grands royaumes se font la guerre. Chacun réforme son armée, ses impôts et ses lois pour survivre.
+Les réformes de Shang Yang|-356|-350|3|combattants 3.3||À Qin, il récompense les paysans qui produisent et les soldats qui gagnent. Le royaume devient le plus fort de tous.
+Bataille de Changping|-260||3|combattants 2.2||Qin écrase son rival, Zhao. Plus rien ne peut vraiment l’empêcher de conquérir les autres royaumes.
+Un seul empire|-221||1|han 1.1|armee-terre-cuite|Le roi de Qin a vaincu les six autres royaumes. Il prend un nouveau titre, celui d’empereur.
+Les Qin s’effondrent|-209|-206|3|han 1.4||Des conscrits se révoltent, et tout le pays les suit. En trois ans, la première dynastie disparaît.
+Liu Bang face aux Xiongnu|-200||3|han 2.3||L’empereur est encerclé sept jours par les cavaliers de la steppe. Il achète alors la paix, avec de la soie et une princesse.
+Zhang Qian part vers l’ouest|-138|-125|2|han 2.4|zhang-qian|Il cherche des alliés contre les Xiongnu. Il n’en trouve pas, mais il revient avec la description de pays inconnus de la cour.
+Débat sur le sel et le fer|-81||3|han 2.2||Des lettrés demandent aux ministres : l’État doit-il faire du commerce ? Le débat a été mis par écrit.
+Le papier de Cai Lun|105||2|han 2.5||Un responsable des ateliers du palais présente un papier meilleur et moins cher que celui d’avant.
+Les Turbans jaunes|184||1|han 2.5||Un mouvement religieux qui soigne les malades se soulève. Les généraux qui l’écrasent se partagent ensuite l’empire.
+Les Falaises rouges|208||2|troisroyaumes 1.1||Une flotte en feu arrête le général Cao Cao, qui voulait prendre le Sud. Le pays restera donc divisé en trois.
+La guerre des princes|291|306|3|troisroyaumes 1.2||Les princes de la famille Jin s’entretuent. Le Nord, ruiné, n’est plus défendu.
+Le Nord bascule|311|316|1|troisroyaumes 1.2||Luoyang, puis Chang’an sont prises. La cour s’enfuit vers le Sud, et beaucoup d’habitants avec elle.
+Le Pavillon des orchidées|353||3|troisroyaumes 2.2||Un jour de printemps, Wang Xizhi réunit ses amis au bord d’un ruisseau. Il écrit ce jour-là un texte célèbre dans toute la Chine.
+Le moine Faxian part pour l’Inde|399||3|troisroyaumes 2.5||Il est déjà âgé et part à pied chercher des textes bouddhistes complets.
+Les bouddhas de Yungang|460|494|2|troisroyaumes 2.5|yungang-bouddha|Les Wei du Nord font tailler des statues géantes dans une falaise. Le bouddhisme est soutenu par les empereurs et suivi par le peuple.
+La cour change de langue|495||2|troisroyaumes 2.3||L’empereur Xiaowen, d’un peuple du Nord, impose à sa cour les habits, les noms et la langue des Han.
+Nord et Sud réunis|589||1|tang 1.1||Les Sui conquièrent le Sud. Le pays était divisé depuis presque trois siècles.
+Le Grand Canal|605|610|1|tang 1.2||Des canaux relient le Nord et le Sud. Le riz du Sud peut nourrir les capitales et les armées du Nord.
+Guerres de Corée des Sui|612|614|3|tang 1.3||L’empereur Yangdi attaque trois fois le Goguryeo et échoue. Ces guerres font tomber sa dynastie.
+Les Tang vers l’ouest|630|640|2|tang 2.2|sogdien-chameau|Ils battent les Turcs de l’Est, puis prennent des oasis sur la route de l’Asie centrale.
+Bataille de Talas|751||3|tang 2.3||Une armée des Tang est battue par une armée arabe. On a longtemps dit que le papier était parti de là : c’est une légende.
+La révolte d’An Lushan|755|763|1|tang 3.1||Un général de la frontière se retourne contre l’empereur. La guerre dure huit ans, et les Tang ne s’en remettent jamais vraiment.
+Les monastères fermés|845||2|tang 3.3||L’État manque d’argent. Il ferme des milliers de monastères bouddhistes pour prendre leurs terres et leur bronze.
+Le livre de Dunhuang|868||3|tang 2.4||C’est l’un des plus anciens livres imprimés et datés du monde. On l’a retrouvé dans une grotte murée.
+La révolte de Huang Chao|874|884|2|tang 3.3||Un marchand de sel qui avait raté les examens prend la capitale. Les Tang tombent vingt-trois ans plus tard.
+La paix de Chanyuan|1005||1|song 1.2||Les Song paient chaque année les Liao en soie et en argent. La guerre s’arrête pour plus d’un siècle.
+Les billets de l’État|1024||2|song 2.3||Les marchands du Sichuan utilisaient des reçus à la place des lourdes pièces de fer. L’État reprend l’idée.
+Les caractères mobiles|1040||2|song 2.2||Vers cette date, Bi Sheng fabrique des caractères en terre cuite, que l’on peut réutiliser pour imprimer.
+Les Nouvelles Lois|1069|1085|2|song 1.3||Le ministre Wang Anshi veut que l’État prête aux paysans et réorganise l’impôt. Le pays se divise.
+Kaifeng tombe|1127||1|song 1.5|qingming-pont|Les Jin prennent la capitale des Song et emmènent l’empereur. La cour se replie dans le Sud.
+Yue Fei est mis à mort|1142||2|song 3.2||Ce général voulait reprendre le Nord. La cour, elle, voulait la paix.
+Gengis Khan|1206||1|yuan 1.1||Temüjin réunit les peuples de la steppe et prend le nom de Gengis Khan. Les conquêtes commencent.
+Le siège de Xiangyang|1268|1273|2|yuan 1.1||Cette ville protège le Sud. Elle résiste cinq ans aux Mongols, puis elle tombe.
+Les Song disparaissent|1279||1|yuan 1.1|kubilai-chasse|La dernière flotte des Song est vaincue en mer. Pour la première fois, toute la Chine est gouvernée par des Mongols.
+Les examens reviennent|1313||3|song 3.1||Les Yuan rétablissent les examens. Le programme suit la pensée de Zhu Xi, et il durera jusqu’en 1905.
+Le fleuve Jaune déborde|1344|1351|2|yuan 2.4||Le fleuve change de cours. En 1351, on réunit 150 000 hommes pour le ramener dans son lit, et la révolte éclate.
+Les voyages de Zheng He|1405|1433|1|ming 2.1|bateau-tresor|Sept expéditions vont jusqu’en Afrique de l’Est, avec plus de 27 000 hommes à chaque fois.
+Pékin devient la capitale|1421||1|ming 1.2|cite-interdite-ming|L’empereur Yongle quitte Nankin et s’installe dans la Cité interdite.
+Un empereur capturé|1449||2|ming 1.3||L’empereur part combattre les Mongols et se fait prendre. Ensuite, on préfère construire des murs.
+La mer s’ouvre à nouveau|1567||2|ming 2.2||L’État autorise des marchands chinois à partir sur les mers. L’argent d’Amérique arrive alors en Chine.
+Paix avec les Mongols|1571||3|ming 1.3|muraille-jinshanling|La paix est signée avec Altan Khan, et des marchés aux chevaux ouvrent à la frontière.
+La guerre en Corée|1592|1598|2|ming 3.1||Le Japon envahit la Corée. Les Ming envoient des armées pour la défendre, ce qui coûte très cher.
+La grande sécheresse|1627|1644|2|ming 3.1||Le nord et le centre du pays ont faim, mais les impôts augmentent. Les révoltes commencent.
+1644 : trois pouvoirs|1644||1|qing 1.2|palais-colline|Li Zicheng prend Pékin, le dernier empereur Ming se donne la mort, puis les Mandchous prennent la ville.
+Taïwan est prise|1683||3|qing 1.2||L’île était tenue par des fidèles des Ming. La cour des Qing la rattache à l’empire.
+La conquête du Xinjiang|1755|1759|2|qing 1.3||Les Qing écrasent les Dzoungars, un peuple mongol de l’Ouest, puis prennent les oasis du Sud.
+Macartney à Pékin|1793||2|qing 2.1|qianlong-1793|Le Royaume-Uni demande plus de commerce. L’empereur Qianlong refuse.
+La guerre de l’opium|1839|1842|1|qing 2.2|humen|La Chine détruit l’opium des marchands britanniques. Londres envoie sa flotte et gagne.
+Les Taiping|1851|1864|1|qing 3.1|reprise-nankin|Une immense révolte fonde son propre État dans le Sud. La guerre fait des millions de morts.
+Seconde guerre de l’opium|1856|1860|2|qing 2.3||Les Britanniques et les Français entrent dans Pékin et brûlent l’ancien Palais d’été.
+La grande faim du Nord|1876|1879|2|qing 3.2|famine-1878|La pluie manque pendant trois ans, et les caisses de l’État sont vides.
+La défaite face au Japon|1894|1895|1|qing 3.3|dingyuan|La Chine perd sa flotte moderne, et le Japon prend Taïwan.
+Les Cent Jours|1898||2|qing 3.5|kang|L’empereur Guangxu veut changer l’État très vite. Cixi l’arrête au bout d’une centaine de jours.
+Les Boxers|1899|1901|1|qing 3.4|legation|Des villageois attaquent les missionnaires, puis les étrangers. Huit armées prennent Pékin.
+Fin des examens impériaux|1905||3|song 3.1||Depuis treize siècles, on devenait fonctionnaire en passant ces examens. Ils sont supprimés.
+La révolution de 1911|1911||1|republique 1.1||Des soldats se soulèvent à Wuchang. Les provinces quittent l’empire l’une après l’autre.
+Les chefs militaires|1916|1928|2|republique 1.2||L’État central ne commande plus. Chaque chef militaire tient sa région et lève ses impôts.
+Le 4 mai|1919||1|republique 2.1|4-mai-tiananmen|Des étudiants manifestent à Pékin contre le traité de Versailles, qui donne au Japon des droits sur le Shandong.
+Naissance du Parti communiste|1921||2|republique 3.1||Treize hommes se réunissent en secret à Shanghai.
+La Longue Marche|1934|1935|1|republique 3.3||Encerclée, l’Armée rouge s’enfuit à pied. Environ 86 000 personnes partent du Jiangxi, et très peu arrivent.
+Le Japon prend la Mandchourie|1931||2|guerre 1.1||Des officiers japonais font sauter leur propre voie ferrée et accusent les Chinois.
+La guerre contre le Japon|1937|1945|1|guerre 1.2||Le Japon attaque toute la Chine. À Nankin, son armée massacre des civils et des prisonniers.
+La guerre civile|1946|1949|1|guerre 2.1||Nationalistes et communistes se battent pour le pouvoir. Les communistes gagnent.
+La République populaire|1949||1|guerre 2.2|tiananmen-1949|Mao proclame le nouveau régime à Pékin. Le gouvernement nationaliste se replie à Taïwan.
+La guerre de Corée|1950|1953|2|mao 1.2||Des « volontaires » chinois se battent contre l’armée des États-Unis. La guerre s’arrête là où elle avait commencé.
+Le Grand Bond|1958|1960|1|mao 2.1||Mao veut rattraper les pays riches en quelques années. On fond de l’acier dans les villages.
+La grande famine|1959|1961|1|mao 2.2||Les récoltes sont mauvaises, les chiffres sont faux et l’État continue de prendre le grain. Des millions de gens meurent.
+La Révolution culturelle|1966|1976|1|mao 4.1||Mao lance les jeunes contre les cadres et les professeurs. Dix ans de violences.
+La mort de Mao|1976||2|mao 4.3||La même année : un tremblement de terre, la mort de Mao, puis l’arrestation de ses proches.
+Réforme et ouverture|1978||1|reforme 1.1||Le Parti choisit l’économie. Les paysans retrouvent des champs, et des entreprises étrangères arrivent.
+Les zones spéciales|1980||2|reforme 1.3|shenzhen-2021|Quatre villes du Sud, dont Shenzhen, s’ouvrent aux entreprises étrangères.
+Tian’anmen|1989||1|reforme 2.1||Des étudiants, puis des habitants demandent des réformes. L’armée tire dans la nuit du 3 au 4 juin.
+Le voyage dans le Sud|1992||3|reforme 2.3||Deng Xiaoping, 87 ans, relance les réformes, que l’on avait ralenties après 1989.
+Hong Kong revient|1997||2|reforme 3.1||Colonie britannique, la ville redevient chinoise le 1er juillet.
+La Chine entre à l’OMC|2001||2|reforme 3.2||Elle vend désormais beaucoup plus facilement au monde entier.
+2008 : le séisme et les Jeux|2008||1|reforme 3.4|ouverture-2008|En mai, un tremblement de terre au Sichuan. En août, les Jeux olympiques à Pékin.
+Les nouvelles routes de la soie|2013||2|xi1 2.2||La Chine propose de construire des ports, des routes et des trains dans d’autres pays.
+Fin des deux mandats|2018||3|xi2 1.1||La Constitution ne limite plus le président à deux mandats.
+Hong Kong manifeste|2019||2|xi2 2.1||Des foules immenses refusent une loi qui permettrait d’envoyer des suspects en Chine continentale.
+Covid et zéro Covid|2020|2022|1|xi2 3.1||Wuhan est fermée 76 jours. Le pays vit ensuite avec des tests et des confinements.
+La population baisse|2022||3|xi3 1.4||Pour la première fois depuis la grande famine, il y a plus de morts que de naissances.

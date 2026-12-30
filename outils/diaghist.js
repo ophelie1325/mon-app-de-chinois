@@ -40,7 +40,7 @@ const compte=(h,re)=>(h.match(re)||[]).length;
     let h=propre(w,T+' entrée');
     ok(!/class="hs-ep-b" aria-expanded="true"/.test(h)&&!/class="hs-t-\w+"[^>]*aria-pressed="true"/.test(h)&&!h.includes('hs-mods'),T+' : une époque est déjà ouverte à l’arrivée');
     ok(H.epoques.length===6&&compte(h,/class="hs-ep /g)===6,T+' : six époques');
-    ok(tab||compte(h,/hs-seg[ "]/g)===6,T+' : barre des époques');
+    ok(compte(h,/class="hs-toile/g)===1,T+' : la peinture qui ouvre la grande frise');
     H.epoques.forEach((e,i)=>{ev(`HSUI.ep=${i};render()`);const x=propre(w,T+' époque '+e.n);ok(e.mods.every(m=>x.includes(ev(`esc(${JSON.stringify(m[1])})`))),T+' '+e.n+' : module absent');
       ok(e.mods.every(m=>H.prets[m[0]]||!x.includes(`hsOuvre('${m[0]}')`)),T+' '+e.n+' : module non codé cliquable');});
     ev(`hsOnglet('s')`);H.familles.forEach((f,i)=>{ev(`HSUI.fa=${i};render()`);const x=propre(w,T+' famille '+f.n);ok(f.mods.every(m=>x.includes(ev(`esc(${JSON.stringify(m[1])})`))),T+' '+f.n+' : module absent');});
@@ -88,6 +88,21 @@ const compte=(h,re)=>(h.match(re)||[]).length;
       ok(b.w.eval(`hsEtat('${id}')`)==='cours'&&propre(b.w,id+' reprise').includes('Reprendre'),id+' : reprise');
       b.w.eval(`S.hist='abîmé';normState(S);render()`);propre(b.w,id+' état abîmé');b.w.close();
     }
+    /* La petite frise : au bon endroit, avec les bonnes dates ; ouverte, elle liste les écrans datés. */
+    for(const id of Object.keys(H.prets)){const per=H.prets[id].per;if(!per)continue;let n0=0;
+      H.prets[id].parties.forEach(P=>{const L=P.ecrans.filter(e=>per[e[0]]);P.ecrans.forEach((e,j)=>{ev(`HS_RU.cle='';HS_RU.open=${j===0};go('lire',{m:'${id}',i:${n0+j}})`);const r=D.getElementById('hs-ru'),ou=T+' '+id+' '+e[0]+' : petite frise';
+        ok(!!r===(L.length>1),ou);if(!r)return;ok(r.querySelectorAll('.o').length===L.length,ou+' traits');const c=r.querySelector(`[data-k="${n0+j}"]`);ok(!!c===!!per[e[0]],ou+' écran courant');if(c)ok(+c.querySelector('.rouge').style.opacity>0.9,ou+' trait rouge');
+        if(j===0)ok(D.querySelectorAll('.hs-ru-l').length===L.length,ou+' ouverte');propre(w,ou);});n0+=P.ecrans.length;});ev('HS_RU.open=false');}
+    /* La grande frise : chaque souverain, chaque événement, chaque État ; puis toutes les fiches. */
+    ['data-frise.js','page-frise.js'].forEach(f=>{const x=D.createElement('script');x.textContent=lit(f);D.head.appendChild(x);});ev(`HSUI.onglet='h';view='home';ctx={};go('rouleau')`);propre(w,T+' rouleau');ok(ev('!!HR'),T+' : rouleau non monté');
+    const F=ev('FRISE');
+    F.S.forEach((s,k)=>{ev(`HR.choisir(${k})`);const p=D.querySelector('.hr-p').textContent;ok(p.includes(s[2])&&p.includes(s[8])&&(!s[9]||p.includes('Voir dans le cours')),T+' souverain '+s[2]);const c=ev(`pinyinCheck(${JSON.stringify(s[3])},${JSON.stringify(ev(`hsSyl(${JSON.stringify(s[4])})`))},true)`);ok(c.ok,'pinyin '+s[3]+' '+s[4]+' : '+c.why);});
+    ev(`HR.mode('e')`);F.V.forEach((v,k)=>{ev(`HR.evt(${k})`);ok(D.querySelector('.hr-p').textContent.includes(v[4])&&D.querySelector('.hr-p').textContent.includes('Voir dans le cours'),T+' événement '+v[0]);});
+    {const vus=new Set();for(let z=.86;z<=40;z*=1.05){ev(`HR.z=${z};HR.zl=0;HR.range()`);ev('HR.N.v.filter(o=>o.l>=0).map(o=>o.k)').forEach(k=>vus.add(k));}ok(vus.size===F.V.length,T+' : un événement ne s’affiche à aucun zoom');}
+    ev('HR.ferme();back()');ok(!D.body.classList.contains('hs-rl')&&!ev('HR'),T+' : sortie du rouleau');
+    for(const hz of Object.keys(F.A)){ev(`hsFiche(${JSON.stringify(hz)})`);const f=D.getElementById('hs-fiche');ok(f&&f.textContent.length>120&&!/undefined|NaN|null/.test(f.innerHTML),T+' fiche '+hz);}
+    F.F.forEach(f=>{const c=ev(`pinyinCheck(${JSON.stringify(f.z)},hsSyl(${JSON.stringify(f.p)}),true)`);ok(c.ok,'pinyin fiche '+f.z+' '+f.p+' : '+c.why);});
+    ev('hsFermeFiche()');ok(!D.getElementById('hs-fiche'),T+' : la fiche ne se ferme pas');
     ok(!err.length,T+' : erreurs JS — '+err.slice(0,3).join(' | '));w.close();
   }
   console.log(`diaghist.js — ${n} contrôles. Échecs : ${echecs.length}`);[...new Set(echecs)].slice(0,30).forEach(e=>console.log(' ✗ '+e));process.exit(echecs.length?1:0);
