@@ -178,6 +178,7 @@ class Module:
             load_phrases_dict({'秦桧': [['qín'], ['huì']]})   # erreur de pypinyin (guì) : le nom se lit huì, voir le Xiandai Hanyu cidian
             load_phrases_dict({'困难': [['kùn'], ['nan']]})   # 难 au ton neutre dans ce mot : Xiandai Hanyu cidian, kùn·nan
             load_phrases_dict({'精神': [['jīng'], ['shen']], '知道': [['zhī'], ['dao']], '味道': [['wèi'], ['dao']]})   # ton neutre à l’oral : Xiandai Hanyu cidian, jīng·shen (énergie), zhī·dào, wèi·dào
+            load_phrases_dict({'嫁妆': [['jià'], ['zhuang']], '铁姑娘': [['tiě'], ['gū'], ['niang']], '好东西': [['hǎo'], ['dōng'], ['xi']], '妻子': [['qī'], ['zi']], '太太': [['tài'], ['tai']], '爱人': [['ài'], ['ren']], '我爱人': [['wǒ'], ['ài'], ['ren']], '老婆': [['lǎo'], ['po']]})   # tons neutres du Xiandai Hanyu cidian
             load_phrases_dict({'为人民服务': [['wèi'], ['rén'], ['mín'], ['fú'], ['wù']]})   # erreur de pypinyin (wéi) : 为 « pour » se lit wèi, Xiandai Hanyu cidian
             n = lambda x: re.sub(r'[\s’\-,，]', '', x).lower()
             for h, (py, *_) in list(s.lex.items()):

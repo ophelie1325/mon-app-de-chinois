@@ -1,0 +1,100 @@
+{
+ "titre": "Femmes",
+ "sous": "Travailler, écrire, gouverner, se battre",
+ "parties": [
+  {
+   "t": "Une histoire à raconter autrement",
+   "min": 3,
+   "ecrans": [
+    [
+     "1.1",
+     "« Avant, toutes victimes » ?"
+    ],
+    [
+     "1.2",
+     "Un matriarcat ? Ce que disent les tombes"
+    ],
+    [
+     "1.3",
+     "« L’homme laboure, la femme tisse »"
+    ]
+   ]
+  },
+  {
+   "t": "Des Tang aux Qing",
+   "min": 5,
+   "ecrans": [
+    [
+     "2.1",
+     "Wu Zetian et les autres"
+    ],
+    [
+     "2.2",
+     "Se marier"
+    ],
+    [
+     "2.3",
+     "Les pieds bandés"
+    ],
+    [
+     "2.4",
+     "Celles qui écrivent"
+    ]
+   ]
+  },
+  {
+   "t": "Le temps des révolutions",
+   "min": 4,
+   "ecrans": [
+    [
+     "3.1",
+     "« Elles »"
+    ],
+    [
+     "3.2",
+     "Un salaire à soi"
+    ],
+    [
+     "3.3",
+     "La guerre"
+    ],
+    [
+     "3.4",
+     "La moitié du ciel (1949-1976)"
+    ]
+   ]
+  },
+  {
+   "t": "De 1980 à aujourd’hui",
+   "min": 4,
+   "ecrans": [
+    [
+     "4.1",
+     "Un seul enfant"
+    ],
+    [
+     "4.2",
+     "Quitter le village"
+    ],
+    [
+     "4.3",
+     "Loi et parole"
+    ]
+   ]
+  },
+  {
+   "t": "Langue et présent",
+   "min": 2,
+   "ecrans": [
+    [
+     "5.1",
+     "La clé 女"
+    ],
+    [
+     "5.2",
+     "Clé de lecture : où en est-on ?"
+    ]
+   ]
+  }
+ ]
+}
