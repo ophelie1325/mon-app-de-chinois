@@ -1,0 +1,92 @@
+{
+ "titre": "Religions",
+ "sous": "Ce que les gens font, ce que l’on croit, ce que l’État en dit",
+ "parties": [
+  {
+   "t": "Poser la question autrement",
+   "min": 2,
+   "ecrans": [
+    [
+     "1.1",
+     "Les Chinois sont-ils religieux ?"
+    ],
+    [
+     "1.2",
+     "L’encens, les tombes et le dieu du Foyer"
+    ]
+   ]
+  },
+  {
+   "t": "Les commencements",
+   "min": 3,
+   "ecrans": [
+    [
+     "2.1",
+     "Jade, os et ancêtres"
+    ],
+    [
+     "2.2",
+     "Confucius : une morale, des rites"
+    ],
+    [
+     "2.3",
+     "Le dao : des livres et des prêtres"
+    ]
+   ]
+  },
+  {
+   "t": "Venus d’ailleurs, devenus d’ici",
+   "min": 5,
+   "ecrans": [
+    [
+     "3.1",
+     "Le bouddhisme : une longue traduction"
+    ],
+    [
+     "3.2",
+     "Guanyin, la Terre pure et le Chan"
+    ],
+    [
+     "3.3",
+     "Trois enseignements, une même table"
+    ],
+    [
+     "3.4",
+     "L’islam et les autres"
+    ],
+    [
+     "3.5",
+     "Le christianisme et les canons"
+    ]
+   ]
+  },
+  {
+   "t": "L’État et les dieux",
+   "min": 3,
+   "ecrans": [
+    [
+     "4.1",
+     "« Détruire les temples, bâtir des écoles »"
+    ],
+    [
+     "4.2",
+     "De Mao aux files d’attente du temple"
+    ],
+    [
+     "4.3",
+     "Ce qui est permis, ce qui ne l’est pas"
+    ]
+   ]
+  },
+  {
+   "t": "Point langue",
+   "min": 1,
+   "ecrans": [
+    [
+     "5.1",
+     "Quatre caractères et des mots de tous les jours"
+    ]
+   ]
+  }
+ ]
+}

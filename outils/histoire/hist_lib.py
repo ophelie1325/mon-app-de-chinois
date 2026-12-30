@@ -29,6 +29,8 @@ ENC = {'Un débat chinois.': 'debat', 'Comment le raconter ?': 'debat', 'Des Chi
        'Ce qui est établi.': 'retenir', 'Ce qui est disputé.': 'sait', 'Ce que répond Pékin.': 'debat', 'Quelques questions utiles.': 'retenir', 'Attention au portrait unique.': 'retenir', 'Et le climat ?': 'sait', 'Une question de regard.': 'debat', 'Le nœud.': 'retenir', 'D’où vient la question ?': 'retenir',
        'Attention au raccourci.': 'retenir', 'Le mot « cadre ».': 'juste', 'Mots à manier avec soin.': 'juste', 'Ce que dit le Parti.': 'debat', 'Ce que disent d’autres.': 'debat', 'Un modèle ?': 'debat', 'Est-ce la simplification qui a appris à lire aux gens ?': 'debat', 'On peut tenir plusieurs choses ensemble.': 'retenir', 'Une dernière remarque.': 'retenir',
        'Un cas à part ?': 'retenir', 'Qui est responsable ?': 'debat', 'Le dollar est-il fini ?': 'debat', 'Ce que l’on sait.': 'retenir', 'Ce que l’on ne sait pas.': 'sait', 'Trois réflexes à garder.': 'retenir',
+       'Un roi chaman ?': 'debat', 'Religion ou non ?': 'debat', '« Belle philosophie » contre « superstition » ?': 'debat', 'Pourquoi cela nous étonne-t-il ?': 'retenir', 'Selon qui l’on est, tout change.': 'prat',
+       'Une comparaison, pour commencer.': 'retenir', 'Les Tang, un âge d’or ?': 'debat', 'Un mot nouveau.': 'juste', 'Comment dire « ma femme » ?': 'juste', 'Des désaccords, en Chine.': 'debat', 'Pour vos conversations.': 'retenir',
        'La règle.': 'regle', 'La pratique.': 'prat', 'Ce qu’on ne sait pas.': 'sait'}
 
 def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
@@ -175,6 +177,7 @@ class Module:
             from pypinyin import pinyin, Style, load_phrases_dict
             load_phrases_dict({'秦桧': [['qín'], ['huì']]})   # erreur de pypinyin (guì) : le nom se lit huì, voir le Xiandai Hanyu cidian
             load_phrases_dict({'困难': [['kùn'], ['nan']]})   # 难 au ton neutre dans ce mot : Xiandai Hanyu cidian, kùn·nan
+            load_phrases_dict({'精神': [['jīng'], ['shen']], '知道': [['zhī'], ['dao']], '味道': [['wèi'], ['dao']]})   # ton neutre à l’oral : Xiandai Hanyu cidian, jīng·shen (énergie), zhī·dào, wèi·dào
             load_phrases_dict({'为人民服务': [['wèi'], ['rén'], ['mín'], ['fú'], ['wù']]})   # erreur de pypinyin (wéi) : 为 « pour » se lit wèi, Xiandai Hanyu cidian
             n = lambda x: re.sub(r'[\s’\-,，]', '', x).lower()
             for h, (py, *_) in list(s.lex.items()):

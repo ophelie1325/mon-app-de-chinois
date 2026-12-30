@@ -73,3 +73,6 @@ def fond_aj(cle, t, villes, n='', noms=()):
 def lieuj(fond, cle, nom, dx, dy, a='start', hz=None, txt=None):
     """Un point des fonds « delta », « nordest » et « mer »."""
     return [*AJ[fond]['pts'][cle], nom, dx, dy, a] + ([hz, txt] if hz else [])
+
+# Modules de Société (Religions, Femmes) : lieux seulement, voir cartes/societe.py.
+SO = _l('societe.json'); PL['pts'].update({k: v for k, v in SO['pP'].items() if k not in PL['pts']}); RP['pA'].update({k: v for k, v in SO['pA'].items() if k not in RP['pA']})
