@@ -63,7 +63,7 @@ if pb: sys.exit('\n'.join(pb))
 CP = json.load(open(os.path.join(I, 'portraits-personnes.json'), encoding='utf-8'))
 for f in F:
     f['cr'] = CP.get(f['im'], '')
-    if f['im'] and f['im'] != 'carte' and not os.path.exists(os.path.join(R, 'img/histoire/frise', f['im'] + '.webp')) and not os.path.exists(os.path.join(R, 'img/histoire/oeuvres', f['im'] + '.webp')): sys.exit('image ' + f['im'])
+    if f['im'] and not f['im'].startswith('carte') and not os.path.exists(os.path.join(R, 'img/histoire/frise', f['im'] + '.webp')) and not os.path.exists(os.path.join(R, 'img/histoire/oeuvres', f['im'] + '.webp')): sys.exit('image ' + f['im'])
 O = {'D': D, 'S': S, 'V': V, 'F': F, 'A': A, 'C': C, 'K': PO['colonnes'], 'L': -(-len(CLE) // PO['colonnes'])}
 open(os.path.join(R, 'data-frise.js'), 'w', encoding='utf-8').write('/* Produit par outils/histoire/frise/frise.py : ne pas modifier à la main. */\nwindow.FRISE=' + json.dumps(O, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print(len(S), 'souverains,', len(V), 'événements,', len(F), 'fiches,', len(A), 'mots reliés')

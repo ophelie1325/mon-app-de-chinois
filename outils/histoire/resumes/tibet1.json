@@ -1,0 +1,122 @@
+{
+ "titre": "Le Tibet jusqu’en 1950",
+ "sous": "Un empire, des monastères, les royaumes de l’Est, la société et les voisins",
+ "parties": [
+  {
+   "t": "Origines et peuples",
+   "min": 6,
+   "ecrans": [
+    [
+     "1.0",
+     "Avant de commencer"
+    ],
+    [
+     "1.1",
+     "De quel Tibet parle-t-on ?"
+    ],
+    [
+     "1.2",
+     "Vivre à 4 000 mètres"
+    ],
+    [
+     "1.3",
+     "Ce qu’il faut retenir de cette partie"
+    ]
+   ]
+  },
+  {
+   "t": "Royaumes et États",
+   "min": 15,
+   "ecrans": [
+    [
+     "2.0",
+     "Avant de commencer"
+    ],
+    [
+     "2.1",
+     "Un empire (VIIᵉ-IXᵉ siècle)"
+    ],
+    [
+     "2.2",
+     "Des monastères au pouvoir (842-1642)"
+    ],
+    [
+     "2.3",
+     "Le gouvernement des dalaï-lamas (1642-1912)"
+    ],
+    [
+     "2.4",
+     "Le Kham et l’Amdo : l’autre moitié du Tibet"
+    ],
+    [
+     "2.5",
+     "Ce qu’il faut retenir de cette partie"
+    ]
+   ]
+  },
+  {
+   "t": "Société et religion",
+   "min": 14,
+   "ecrans": [
+    [
+     "3.0",
+     "Avant de commencer"
+    ],
+    [
+     "3.1",
+     "Ce que l’on croit, ce que l’on fait"
+    ],
+    [
+     "3.2",
+     "Un monastère et un héros : Samye et Gesar"
+    ],
+    [
+     "3.3",
+     "Les femmes, la famille, les mariages"
+    ],
+    [
+     "3.4",
+     "À qui est la terre ?"
+    ],
+    [
+     "3.5",
+     "Que vaut le « 95 % » ?"
+    ],
+    [
+     "3.6",
+     "Punitions, crânes et statues : que prouvent-ils ?"
+    ],
+    [
+     "3.7",
+     "Ce qu’il faut retenir de cette partie"
+    ]
+   ]
+  },
+  {
+   "t": "Les voisins et le monde",
+   "min": 9,
+   "ecrans": [
+    [
+     "4.0",
+     "Avant de commencer"
+    ],
+    [
+     "4.1",
+     "Un carrefour de l’Himalaya"
+    ],
+    [
+     "4.2",
+     "1912-1950 : un pays indépendant ?"
+    ],
+    [
+     "4.3",
+     "Réformer ou non ? (1913-1947)"
+    ],
+    [
+     "4.4",
+     "Ce qu’il faut retenir de cette partie"
+    ]
+   ]
+  }
+ ]
+}

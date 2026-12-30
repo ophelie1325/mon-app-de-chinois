@@ -1,0 +1,103 @@
+# Sources par passage : voir sources/qing.txt pour le mode d’emploi.
+@1.1
+Le Tibet de l’administration. | Livres blancs de l’État chinois/1
+ul après Le Tibet des | Le Kham et l’Amdo/1,2,3,4
+ul après Et donc, qu’est-ce | Recensement de 2020
+Qui d’autre vit | Les Han dans les régions tibétaines
+Alors, qu’est-ce | Langues tibétaines
+@1.2
+Les premiers | Premiers habitants du plateau/1
+Quand s’est-on | Premiers habitants du plateau/1,2
+Comment le corps | Premiers habitants du plateau/3
+ul après Et comment se | L’orge et le yak/1
+Le paysan a donc | L’orge et le yak/2
+@2.1
+Comment naît | Empire tibétain/1
+Songtsen Gampo | Empire tibétain/1
+Que fait la Chine | Empire tibétain/1
+Que montre ce | Empire tibétain/1
+L’alliance ne | Empire tibétain/1
+Au siècle suivant, | Empire tibétain/1
+Pourquoi finit-on | Empire tibétain/1
+Comment l’empire | Empire tibétain/1,2
+@2.2
+Comment un monastère | Histoire du Tibet
+Mais aucune école | Les Mongols et les Sakya/1,2
+Godan cherche | Les Mongols et les Sakya/1,2,3,4
+Qu’est-ce que | Histoire du Tibet ; Les Mongols et les Sakya/1,2
+ul après Pourquoi les | Les Mongols et les Sakya/1,2
+En 1354, un seigneur | Histoire du Tibet
+Et la Chine, | Les Mongols et les Sakya/1,2 ; Le Tibet et les Ming
+@2.3
+D’abord, un titre. | Le titre de dalaï-lama
+Altan Khan lui | Le titre de dalaï-lama
+Ensuite, un gouvernement. | Histoire du Tibet ; Le Tibet sous les Qing/2,3
+Pourquoi les | Le Tibet sous les Qing/1,3
+Or les Dzoungars | Le Tibet sous les Qing/1
+ul après Comment passent-ils | Le Tibet sous les Qing/1
+ul après Que change le | Le Tibet sous les Qing/1
+Pourquoi un tirage | Succession du dalaï-lama/1
+Alors, qui commandait | Le Tibet sous les Qing/1
+@2.4
+À l’est, il n’y | Le Kham au début du XXᵉ siècle/1 ; Le Kham et l’Amdo/1,2,3
+Un exemple de royaume | Derge
+Un exemple de chef | Le Kham et l’Amdo/1,2
+Le premier vient | Le Kham et l’Amdo/3
+Le second vient | Le Kham au début du XXᵉ siècle/1,2,3 ; Le Tibet sous les Qing/1
+@3.1
+Deux religions | Histoire du Tibet
+Le mot juste | Le mot « lamaïsme »
+Cette religion | Livres blancs de l’État chinois/1
+Une fête : le | Le Shoton
+Un adieu : donner | Funérailles et objets en os/1,2
+@3.2
+Samye (桑耶寺), | Samye et le débat/1,2,3
+ul après De quel pays | Samye et le débat/1,2,3,4,5
+Gesar (格萨尔王), | Gesar/1,2
+Il n’existe pas | Gesar/1,2
+@3.3
+ul après Une femme, plusieurs | Le mariage entre frères/1,2
+Et les autres | Le mariage entre frères/1
+ul après Les femmes avaient-elles | Le mariage entre frères/1 ; L’ancienne société/3
+Une femme pouvait-elle | Les Dorje Phagmo
+Que devient cette | Le mariage entre frères/3,4
+@3.4
+ul après Trois propriétaires. | Livres blancs de l’État chinois/2 ; L’ancienne société/3
+Que doit le paysan | L’ancienne société/1,3
+Tous ne vivent | L’ancienne société/1,2
+Alors, faut-il | L’ancienne société/1,2
+Pourquoi ce mot | Réponse du gouvernement en exil
+@3.5
+2. Sur quelle | Livres blancs de l’État chinois/2
+3. Qu’est-ce | L’ancienne société/3
+4. Qu’est-ce | Livres blancs de l’État chinois/2
+5. À qui sert | L’ancienne société/1
+@3.6
+Première preuve | L’ancienne société/1
+ul après Première preuve | L’ancienne société/3
+Un cas daté montre | L’ancienne société/1,3
+Deuxième preuve | Funérailles et objets en os/1,2,3
+Troisième preuve | « La colère des serfs »
+@4.1
+À l’est, on échange. | Le thé
+À l’ouest, on | Guerre des Dogras
+Au sud, on se | Guerre avec le Népal/1,2,3
+Et l’empereur, | Guerre des Dogras ; Guerre avec le Népal/1,2
+ul après Un voisin plus | L’armée britannique en 1904
+Lhassa refuse | L’armée britannique en 1904
+ul après Que veulent les | L’armée britannique en 1904
+@4.2
+Les Britanniques | Le treizième dalaï-lama
+Tout bascule | Le treizième dalaï-lama ; Le Tibet sous les Qing/1 ; Le Tibet de 1912 à 1951
+ul après Ce qui fait penser | Le Tibet de 1912 à 1951
+ul après Ce qui manque | Le Tibet de 1912 à 1951
+Et Londres, qui | Simla ; Le Tibet de 1912 à 1951
+Et à l’est ? | Le Tibet de 1912 à 1951
+Alors, indépendant | Débat sur la souveraineté
+@4.3
+ul après Un dalaï-lama | Le treizième dalaï-lama
+Premier obstacle | Le treizième dalaï-lama ; Les panchen-lamas/1
+Deuxième obstacle | Le treizième dalaï-lama
+Troisième obstacle | Reting
+Deux enfants | Succession du dalaï-lama/2 ; Les panchen-lamas/2
+ul après 1947 : la rupture. | Reting

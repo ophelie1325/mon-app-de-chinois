@@ -33,7 +33,11 @@ ENC = {'Un débat chinois.': 'debat', 'Comment le raconter ?': 'debat', 'Des Chi
        'Une comparaison, pour commencer.': 'retenir', 'Les Tang, un âge d’or ?': 'debat', 'Un mot nouveau.': 'juste', 'Comment dire « ma femme » ?': 'juste', 'Des désaccords, en Chine.': 'debat', 'Pour vos conversations.': 'retenir',
        'La règle.': 'regle', 'La pratique.': 'prat', 'Ce qu’on ne sait pas.': 'sait',
        'Que sait-on de ces massacres ?': 'sait', 'Alors, « unification » ou « conquête » ?': 'debat', 'Attention à deux pièges.': 'retenir', 'Lequel des deux compte le plus ?': 'debat', 'L’opium est-il le seul coupable ?': 'debat',
-       'Un héros et un traître ?': 'debat', 'Une guerre de civilisations, ou une guerre d’intérêts ?': 'debat', 'Un débat chinois : patriotes ou foule xénophobe ?': 'debat', 'Alors, pourquoi trente ans d’efforts n’ont-ils pas suffi ?': 'debat'}
+       'Un héros et un traître ?': 'debat', 'Une guerre de civilisations, ou une guerre d’intérêts ?': 'debat', 'Un débat chinois : patriotes ou foule xénophobe ?': 'debat', 'Alors, pourquoi trente ans d’efforts n’ont-ils pas suffi ?': 'debat',
+       'À retenir : il y a deux « Tibet », celui de l’administration et celui des Tibétains.': 'retenir', 'Quand s’est-on installé pour de bon ?': 'debat', 'Et la Chine, dans tout cela ?': 'debat', 'Alors, qui commandait ?': 'debat',
+       'Alors, faut-il dire « serf » ?': 'debat', 'Conclusion de l’enquête.': 'retenir', 'Ce que l’on peut dire.': 'retenir', 'Des enfants ont-ils donc été sacrifiés ?': 'sait', 'Alors, indépendant ou non ?': 'debat'}
+# Encadrés qui gardent la liste qui les suit, même sans « : ».
+AVEC_LISTE = {'Quand s’est-on installé pour de bon ?', 'Et la Chine, dans tout cela ?', 'Alors, qui commandait ?', 'Alors, faut-il dire « serf » ?'}
 
 def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 def nbsp(t):
@@ -45,8 +49,8 @@ def nbsp(t):
 def insec(t): return t if t.startswith('http') else re.sub(r'(?<=\d)-(?=\d)', '\u2011', t)   # 770-476 ne se coupe pas
 
 class Module:
-    def __init__(s, id, md, lexique, montre=(), titre=None, sous=None, ordre=False):
-        s.id, s.lex, s.montre, s.vus = id, lexique, set(montre), set(); s.ordre = ordre
+    def __init__(s, id, md, lexique, montre=(), titre=None, sous=None, ordre=False, fiches=None):
+        s.id, s.lex, s.montre, s.vus = id, lexique, set(montre), set(); s.ordre = ordre; s.fiches = fiches or {}   # fiches : « <u>nom</u> » dans le texte -> clé de la fiche dans data-frise.js
         t = open(os.path.join(RACINE, 'outils/histoire/textes', md), encoding='utf-8').read()
         t, _, s.src = t.partition('\n### Sources principales')
         t = t.split('\n---')[0]
@@ -77,6 +81,10 @@ class Module:
         if "'" in t: ko(f'{num} : apostrophe droite — {t[:50]}')
         t = esc(t); T = []
         def garde(x): T.append(x); return f'\x03{len(T)-1}\x04'
+        def fi(m):
+            if m[1] not in s.fiches: ko(f'{num} : pas de fiche pour « {m[1]} »'); return m[1]
+            return garde(f'<span class="hs-fi" data-f="{s.fiches[m[1]]}">{nbsp(m[1])}</span>')
+        t = re.sub(r'&lt;u&gt;(.+?)&lt;/u&gt;', fi, t)
         # 汉字 (pinyin, suite)
         def a(m):
             if '，' in m[1]: return garde(s.mot(m[1], m[3] + (m[4] or ''), '', num)) + (m[2] or '')
@@ -101,6 +109,7 @@ class Module:
         # les mots deviennent des boutons
         t = re.sub('\\(\x01[^\x02]{1,9}\x02(?:\\)[,.;]?)?', lambda m: f'<span class="hs-np">{m[0]}</span>', t)
         t = re.sub('(\x01[^\x02]{1,9}\x02)([,.;])', r'<span class="hs-np">\1\2</span>', t)   # la ponctuation reste avec le mot
+        t = re.sub(r'(<span class="hs-fi"[^>]*>[^<]*</span>)([,.;])', r'<span class="hs-np">\1\2</span>', t)   # pas de virgule seule au début d’une ligne
         return re.sub('\x01(.+?)\x02', lambda m: f'<button class="hs-mot" lang="zh" onclick="hsMot(\'{m[1]}\')">{m[1]}</button>', t)
 
     def blocs(s, num, b):
@@ -129,7 +138,7 @@ class Module:
                 li = [s.ligne(x, num) for x in its]
                 # une liste annoncée par un encadré (« … : ») reste dans l’encadré
                 nb = {'nb': 1} if s.ordre and par.startswith('1. ') else {}   # numérotée : l’ordre compte
-                if out and out[-1]['k'] == 'enc' and 'li' not in out[-1] and (not out[-1]['h'] or re.sub('<[^>]+>', '', out[-1]['h']).endswith('\u00a0:')): out[-1].update(li=li, **nb); continue
+                if out and out[-1]['k'] == 'enc' and 'li' not in out[-1] and (not out[-1]['h'] or re.sub('<[^>]+>', '', out[-1]['h']).endswith('\u00a0:') or out[-1]['t'].replace('\u00a0', ' ') in AVEC_LISTE): out[-1].update(li=li, **nb); continue
                 out.append({'k': 'ul', 'li': li, **nb}); continue
             m = re.match(r'^\*\*(.+?)\*\*\n- ', par)
             if m and m[1] in ENC:   # titre d’encadré suivi directement d’une liste
@@ -146,7 +155,7 @@ class Module:
     @staticmethod
     def typo(f):
         def g(v): return insec(nbsp(v)) if isinstance(v, str) else [g(x) for x in v] if isinstance(v, list) else v
-        return {k: v if k in ('type', 'img', 'vb', 'cote', 'eau', 'route', 'trait', 'tr', 'lien', 'zones') else g(v) for k, v in f.items()}
+        return {k: v if k in ('type', 'img', 'vb', 'cote', 'eau', 'route', 'trait', 'tr', 'lien', 'zones', 'svg', 'z', 'bord', 'prov', 'claim') else g(v) for k, v in f.items()}
 
     def poser(s, num, apres, *figs):
         """Glisse des figures après le bloc n° apres (0 = après le premier)."""

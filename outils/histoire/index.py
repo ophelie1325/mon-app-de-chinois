@@ -15,12 +15,12 @@ FA = [
  ['L’État et le droit', '国', [['institutions', 'Institutions'], ['habitants', 'Habitants et administrations'], ['justice', 'La justice'], ['communisme', 'Communisme']]],
  ['Grandir et se soigner', '学', [['ecole', 'L’école'], ['gaokao', 'Gaokao et université'], ['sante', 'La santé'], ['droits', 'Droits sociaux et impôts']]],
  ['Travailler et se loger', '家', [['loger', 'Se loger'], ['travailler', 'Travailler'], ['argent', 'L’argent et le téléphone']]],
- ['La famille et les gens', '人', [['famille', 'La famille et la loi'], ['femmes', 'Femmes'], ['minorites1', 'Minorités, première partie'], ['minorites2', 'Minorités, deuxième partie'], ['religions', 'Religions'], ['provinces', 'D’où viens-tu ?']]],
+ ['La famille et les gens', '人', [['famille', 'La famille et la loi'], ['femmes', 'Femmes'], ['minorites1', 'Minorités, première partie'], ['minorites2', 'Minorités, deuxième partie'], ['tibet1', 'Le Tibet jusqu’en 1950'], ['tibet2', 'Le Tibet depuis 1950'], ['religions', 'Religions'], ['provinces', 'D’où viens-tu ?']]],
  ['Le territoire', '地', [['geographie', 'La géographie'], ['campagne', 'Vivre à la campagne'], ['environnement', 'L’environnement'], ['transports', 'Les transports']]],
  ['Cultures et médias', '文', [['informer', 'S’informer'], ['cuisine', 'La cuisine'], ['oeuvres', 'Les grandes œuvres']]],
  ['Et aussi', '望', [['taiwan', 'Taïwan'], ['futur', 'Le futur']]],
 ]
-SCEAU = {'origines': '源', 'shang': '鼎', 'combattants': '战', 'han': '汉', 'troisroyaumes': '魏', 'tang': '唐', 'song': '宋', 'yuan': '元', 'ming': '明', 'qing': '清', 'republique': '民', 'guerre': '抗', 'mao': '毛', 'reforme': '改', 'xi1': '梦', 'xi2': '疫', 'xi3': '卷', 'communisme': '党', 'futur': '望', 'religions': '神', 'femmes': '女'}
+SCEAU = {'origines': '源', 'shang': '鼎', 'combattants': '战', 'han': '汉', 'troisroyaumes': '魏', 'tang': '唐', 'song': '宋', 'yuan': '元', 'ming': '明', 'qing': '清', 'republique': '民', 'guerre': '抗', 'mao': '毛', 'reforme': '改', 'xi1': '梦', 'xi2': '疫', 'xi3': '卷', 'communisme': '党', 'futur': '望', 'religions': '神', 'femmes': '女', 'tibet1': '藏'}
 nb = lambda t: t.replace('av. J.-C.', 'av.\u00a0J.\u2011C.').replace(' ?', '\u00a0?')
 P = {}
 for f in sorted(glob.glob(os.path.join(R, 'outils/histoire/resumes/*.json'))):
@@ -41,6 +41,6 @@ for i, E in json.load(open(os.path.join(R, 'outils/histoire/frise/periodes.json'
     P[i]['per'] = E
 D = {'epoques': [{'n': n, 'd': nb(d), 'z': z, 'r': r, 'm': m, 'mods': [[a, b, nb(c)] for a, b, c in L]} for n, d, z, r, m, L in EP], 'familles': [{'n': n, 'z': z, 'mods': [[a, nb(b)] for a, b in L]} for n, z, L in FA], 'prets': P}
 ids = [m[0] for e in D['epoques'] + D['familles'] for m in e['mods']]
-assert len(ids) == len(set(ids)) == 43 and set(P) <= set(ids)
+assert len(ids) == len(set(ids)) == 45 and set(P) <= set(ids)
 open(os.path.join(R, 'data-histoire.js'), 'w', encoding='utf-8').write('/* Produit par outils/histoire/index.py : ne pas modifier à la main. */\nwindow.HISTOIRE=' + json.dumps(D, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print(len(ids), 'modules,', len(P), 'codé(s)')

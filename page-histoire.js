@@ -247,10 +247,11 @@ const HS_ICO={debat:hsI('<path d="M4 5h11v8H9l-3 3v-3H4zM9 16h6l3 3v-3h2V9h-2"/>
   sait:hsI('<path d="M8.5 9a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1-1.5 2.3M12 18.5v.1"/>'),retenir:hsI('<path d="M7 3h10v18l-5-4-5 4z"/>')};
 
 /* ---- Les figures ---- */
+const HS_CARTES=['carte','glisse','tibets'];
 function hsFig(f,k){
   const cap=(f.n||f.lien)?`<figcaption>${esc(f.n||'')}${f.lien?` <a href="${f.lien[1]}" target="_blank" rel="noopener">${esc(f.lien[0])}</a>, <a href="${f.lien[3]}" target="_blank" rel="noopener">${esc(f.lien[2])}</a>.`:''}</figcaption>`:'';
   if(f.nu)return hsFigC(f,k);
-  return `<figure class="hs-fig"><div class="hs-fig-t">${esc(f.t)}${f.type==='carte'||f.type==='glisse'?`<button class="hs-rond hs-loupe" aria-label="Agrandir la carte" onclick="hsZoom(this)">${hsI('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>')}</button>`:''}</div>${hsFigC(f,k)}${cap}</figure>`;
+  return `<figure class="hs-fig"><div class="hs-fig-t">${esc(f.t)}${HS_CARTES.includes(f.type)?`<button class="hs-rond hs-loupe" aria-label="Agrandir la carte" onclick="hsZoom(this)">${hsI('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>')}</button>`:''}</div>${hsFigC(f,k)}${cap}</figure>`;
 }
 function hsFigC(f,k){
   if(f.type==='frise')return `<ol class="hs-fr${f.nu?' nu':''}">${f.pts.map((p,j)=>`<li style="--d:${j*90}ms"><b>${esc(p[0])}</b><span>${f.nu?p[1]:esc(p[1])}</span></li>`).join('')}</ol>`;
@@ -269,8 +270,32 @@ function hsFigC(f,k){
   if(f.type==='formes')return `<div class="hs-fm">${f.l.map(x=>`<div><b lang="zh">${x[0]}</b><span>${esc(x[1])}</span></div>`).join('')}</div>`;
   /* Deux colonnes comparées, question par question. */
   if(f.type==='compare')return `<div class="hs-co"><b>${esc(f.c[0])}</b><b>${esc(f.c[1])}</b>${f.l.map(x=>`<i>${esc(x[0])}</i><span>${esc(x[1])}</span><span>${esc(x[2])}</span>`).join('')}</div>`;
+  /* Un dessin fait pour le cours (plan, ferme…) : svg écrit par le script du module, jamais par une page du web. */
+  if(f.type==='dessin')return `<div class="hs-dessin" role="img" aria-label="${esc(f.alt)}">${f.svg}</div>`;
+  if(f.type==='tibets')return hsTibets(f);
   if(f.type==='carte'||f.type==='glisse')return hsCarte(f,k);
   return '';
+}
+/* ---- « Les deux Tibet » : une carte, trois boutons ----
+   Région autonome, trois pays, les deux superposés ; on touche une zone
+   pour lire son nom. Maquette validée le 30 décembre 2026. En grand, les
+   noms des préfectures apparaissent quand on s’approche. */
+function hsTibets(f){
+  return `<div class="hs-tb-o" role="group" aria-label="Choisir la carte">${f.b.map((b,i)=>`<button aria-pressed="${!i}" onclick="hsTb(${i})">${esc(b)}</button>`).join('')}</div>
+  <div class="hs-carte hs-tb" data-v="0" style="aspect-ratio:${f.vb.split(' ')[2]}/${f.vb.split(' ')[3]}"><img src="${f.img}?v=${BUILD}" alt=""><svg viewBox="${f.vb}" role="group" aria-label="Carte\u00a0: ${esc(f.t)}"><defs><pattern id="hs-hach" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V9" stroke="#6E6458" stroke-width="2.5"/></pattern></defs><path class="fond" d="${f.bord}"/><g>${f.z.map((z,i)=>`<path class="zn ${z[4]}" d="${z[5]}" tabindex="0" role="button" aria-label="${esc(z[1])}" onclick="hsTbZ(${i})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hsTbZ(${i})}"/>`).join('')}</g><g class="pvs">${f.prov.map(d=>`<path d="${d}"/>`).join('')}</g><path class="rev" d="${f.claim}"/><path class="bord" d="${f.bord}"/>${f.z.filter(z=>z[1]!=='Lhassa').map(z=>`<text class="detail" data-p="${z[6]} ${z[7]}" x="${z[6]}" y="${z[7]}" text-anchor="middle">${esc(z[1])}</text>`).join('')}<g class="nms">${hsTbNoms(f,0)}</g></svg></div>
+  <p class="hs-tb-n" aria-live="polite">Touchez une zone de la carte pour lire son nom.</p><div class="hs-tb-l">${f.l[0]}</div>`;
+}
+const hsTbNoms=(f,v)=>f.noms.filter(n=>n[0].includes(String(v))).map(n=>`${n[1]==='v'?`<circle data-p="${n[2]} ${n[3]}" cx="${n[2]}" cy="${n[3]}" r="6"/>`:''}<text data-p="${n[2]} ${n[3]}" class="${n[1]}" x="${n[2]+(n[5]||0)}" y="${n[3]+(n[6]||0)}" text-anchor="${n[7]||'middle'}">${esc(n[4])}</text>`).join('');
+function hsTbFig(){const M=hsMod(),x=M&&view==='lire'&&hsPlat(M)[ctx.i],b=x&&x.e.blocs.find(b=>b.k==='fig'&&b.f.type==='tibets');return b?b.f:null;}
+function hsTb(v){
+  const f=hsTbFig(),C=document.querySelector('.hs-tb');if(!f||!C)return;C.dataset.v=v;
+  document.querySelectorAll('.hs-tb-o button').forEach((b,i)=>b.setAttribute('aria-pressed',i===v));
+  C.querySelector('.nms').innerHTML=hsTbNoms(f,v);document.querySelector('.hs-tb-l').innerHTML=f.l[v];if(HS_Z)hsZTaille(C,HS_Z.k);
+}
+function hsTbZ(i){
+  const f=hsTbFig(),z=f&&f.z[i];if(!z)return;
+  document.querySelectorAll('.hs-tb .zn').forEach((p,j)=>p.classList.toggle('sel',+i===j));
+  document.querySelector('.hs-tb-n').innerHTML=`<b>${esc(z[1])}</b> (<span lang="zh">${z[0]}</span>, ${esc(z[2])})\u00a0: ${esc(f.ou[z[3]])}. Pays tibétain\u00a0: ${esc(f.pays[z[4]])}.`;
 }
 function hsCarte(f,k){
   const z=f.z||1,v=f.vb.split(' '),g=f.type==='glisse',N=g?f.ans.length-1:0;
@@ -282,7 +307,7 @@ function hsCarte(f,k){
     /* Une ville ne réagit que si le cours en parle : elle porte alors un halo. */
     return c[6]?`<g class="hs-ville" data-p="${c[0]} ${c[1]}" role="button" tabindex="0" aria-label="${esc(c[2])}" onclick="hsVille(${k},${j})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hsVille(${k},${j})}"><circle cx="${c[0]}" cy="${c[1]}" r="${8*z}" class="halo"/><circle cx="${c[0]}" cy="${c[1]}" r="${14*z}" class="cible"/><rect x="${c[5]==='end'?c[0]+c[3]-w:c[5]==='middle'?c[0]+c[3]-w/2:c[0]+c[3]}" y="${c[1]+c[4]-17*z}" width="${w}" height="${28*z}" class="cible"/>${r}${t}</g>`:`<g data-p="${c[0]} ${c[1]}">${r}${t}</g>`;};
   const terr=c=>`<g class="${c}"><path class="terr"/></g>`;
-  return `<div class="hs-carte" ${g?`id="hs-gl"`:''} style="aspect-ratio:${v[2]}/${v[3]}"><img src="${f.img}?v=${BUILD}" alt=""${f.im?` style="inset:auto;left:${(f.im[0]-v[0])/v[2]*100}%;top:${(f.im[1]-v[1])/v[3]*100}%;width:${f.im[2]/v[2]*100}%;height:${f.im[3]/v[3]*100}%;max-width:none"`:''}><svg viewBox="${f.vb}" role="group" aria-label="Carte : ${esc(f.t)}">${(f.zones||[]).map(q=>`<path d="${q[1]}" class="zone z-${q[0]}"/>`).join('')}<path d="${f.cote}" class="cote" style="stroke-width:${.6*z}px"/>${g?terr('a')+terr('b'):''}<path d="${f.eau}" class="fleuve" style="stroke-width:${1.5*z}px"/>${f.route?`<path d="${f.route}" class="route"/>`:''}${f.trait?`<path d="${f.trait}" class="trait"/>`:''}${(f.det||[]).map(n=>`<text data-p="${n[0]} ${n[1]}" x="${n[0]}" y="${n[1]}" class="detail" style="font-size:${7.5*z}px;stroke-width:${2*z}px" text-anchor="middle">${esc(n[2])}</text>`).join('')}${f.noms.map(nom).join('')}${f.villes.map(ville).join('')}</svg>${g?'<output aria-live="polite"></output>':''}</div>
+  return `<div class="hs-carte" ${g?`id="hs-gl"`:''} style="aspect-ratio:${v[2]}/${v[3]}"><img src="${f.img}?v=${BUILD}" alt=""${f.im?` style="inset:auto;left:${(f.im[0]-v[0])/v[2]*100}%;top:${(f.im[1]-v[1])/v[3]*100}%;width:${f.im[2]/v[2]*100}%;height:${f.im[3]/v[3]*100}%;max-width:none"`:''}><svg viewBox="${f.vb}" role="group" aria-label="Carte : ${esc(f.t)}">${(f.zones||[]).map(q=>`<path d="${q[1]}" class="zone z-${q[0]}"/>`).join('')}<path d="${f.cote}" class="cote" style="stroke-width:${.6*z}px"/>${g?terr('a')+terr('b'):''}<path d="${f.eau}" class="fleuve" style="stroke-width:${1.5*z}px"/>${f.route?`<path d="${f.route}" class="route"/>`:''}${f.trait?`<path d="${f.trait}" class="trait"/>`:''}${(f.det||[]).map(n=>`<text data-p="${n[0]} ${n[1]}" x="${n[0]}" y="${n[1]}" class="detail" style="font-size:${7.5*z}px;stroke-width:${2*z}px" text-anchor="middle">${esc(n[2])}</text>`).join('')}${f.noms.map(nom).join('')}${f.villes.map(ville).join('')}</svg>${g?`<output aria-live="polite"${f.haut?' class="haut"':''}></output>`:''}</div>
   ${f.cle?`<p class="hs-cle">${f.cle.map(q=>`<span><i class="z-${q[0]}"></i>${esc(q[1])}</span>`).join('')}</p>`:''}
   ${f.villes.some(c=>c[6])?`<p class="hs-aide">${esc(f.aide||'Les villes entourées se touchent.')}</p>`:''}
   ${g?`<div class="hs-gliss"><input type="range" min="0" max="${N*100}" step="1" value="${N*100}" aria-label="Date de la carte" oninput="hsGl(+this.value)" onchange="hsGlCale()" onkeydown="hsGlTouche(event)"><div${f.ans.some(a=>/ /.test(a))?' class="mois"':''}>${f.ans.map((a,j)=>`<button onclick="hsGlVa(${j})">${a}</button>`).join('')}</div><p></p><button class="hs-b2" onclick="hsGlJoue()">${hsI('<path d="M8 5l11 7-11 7z"/>')}${esc(f.jouer||'Voir l’empire grandir')}</button></div>`:''}`;
@@ -361,12 +386,12 @@ let HS_Z=null;
 function hsZoom(b){
   const F=b.closest('.hs-fig'),C=F&&F.querySelector('.hs-carte');if(!C||HS_Z)return;
   hsGlStop();
-  const G=F.querySelector('.hs-gliss'),d=document.createElement('div'),t=F.querySelector('.hs-fig-t').firstChild.textContent,r=C.style.aspectRatio.split('/').map(Number);
+  const G=[...F.querySelectorAll('.hs-gliss,.hs-tb-o,.hs-tb-n')].map(e=>[e,document.createComment('')]),d=document.createElement('div'),t=F.querySelector('.hs-fig-t').firstChild.textContent,r=C.style.aspectRatio.split('/').map(Number);
   d.className='hs-zoom';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label',t);
   d.innerHTML=`<div class="hz-t"><b>${esc(t)}</b><button class="hs-rond" aria-label="Fermer la carte" onclick="hsDezoom()">${ico('close')}</button></div><div class="hz-s"></div><div class="hz-b"><button class="hs-rond" aria-label="Réduire" onclick="hsZ(1/1.5)">${hsI('<path d="M5 12h14"/>')}</button><button class="hs-rond" aria-label="Agrandir" onclick="hsZ(1.5)">${hsI('<path d="M5 12h14M12 5v14"/>')}</button></div>`;
-  const s=d.querySelector('.hz-s'),mC=document.createComment(''),mG=document.createComment('');
-  C.before(mC);if(G)G.before(mG);document.body.appendChild(d);s.appendChild(C);if(G)d.appendChild(G);
-  HS_Z={d,s,C,G,mC,mG,b,k:1,q:(r[0]/r[1])||1.3,p:null};
+  const s=d.querySelector('.hz-s'),mC=document.createComment('');
+  C.before(mC);G.forEach(([e,m])=>e.before(m));document.body.appendChild(d);s.appendChild(C);G.forEach(([e])=>d.appendChild(e));
+  HS_Z={d,s,C,G,mC,b,k:1,q:(r[0]/r[1])||1.3,p:null};
   document.body.classList.add('hs-grand');history.pushState({hsZoom:1},'');hsZPose(1);
   s.addEventListener('touchstart',e=>{if(e.touches.length===2)HS_Z.p=[hsEcart(e),HS_Z.k];},{passive:true});
   s.addEventListener('touchmove',e=>{if(e.touches.length!==2||!HS_Z.p)return;e.preventDefault();
@@ -396,7 +421,7 @@ function hsZPose(k,x,y){
 function hsDezoom(){if(HS_Z&&history.state&&history.state.hsZoom)history.back();else hsRange();}
 function hsRange(){
   const Z=HS_Z;if(!Z)return;HS_Z=null;hsFerme();hsGlStop();
-  hsZTaille(Z.C,1);Z.C.style.width='';Z.C.classList.remove('pres');Z.mC.replaceWith(Z.C);if(Z.G)Z.mG.replaceWith(Z.G);
+  hsZTaille(Z.C,1);Z.C.style.width='';Z.C.classList.remove('pres');Z.mC.replaceWith(Z.C);Z.G.forEach(([e,m])=>m.replaceWith(e));
   Z.d.remove();document.body.classList.remove('hs-grand');if(Z.b.isConnected)Z.b.focus({preventScroll:true});
 }
 window.addEventListener('popstate',hsRange);
@@ -487,6 +512,8 @@ function hsNoms(){
   /* Un nom en gras est suivi d’une espace : le texte entre les deux est vide. */
   document.querySelectorAll('#hs-art .hs-np').forEach(np=>{const b=np.querySelector('.hs-mot'),t=np.previousSibling,g=t&&t.nodeType===3&&!t.data.trim()&&t.previousSibling;if(!b||!g||g.nodeType!==1||!/^(B|STRONG)$/.test(g.tagName)||g.className||!/^[(（]/.test(np.textContent))return;
     const hz=b.textContent,x=hsFiDe(hz);if(!x)return;const e=document.createElement('button'),peu=x.f&&x.f.ty==='peu';e.className=peu?'hs-peu':'hs-per';e.innerHTML=esc(g.textContent)+`<span class="enc ${peu?'jade':'rouge'}"></span>`;e.setAttribute('aria-label',g.textContent+', ouvrir la fiche');e.onclick=()=>hsFiche(hz);g.replaceWith(e);});
+  /* Un nom sans mot chinois à côté : le texte du module dit lui-même quelle fiche il ouvre. */
+  document.querySelectorAll('#hs-art .hs-fi').forEach(g=>{const k=g.dataset.f,x=hsFiDe(k);if(!x)return;const e=document.createElement('button'),peu=x.f&&x.f.ty==='peu';e.className=(peu?'hs-peu':'hs-per')+(g.textContent.length>14?' long':'');e.innerHTML=esc(g.textContent)+`<span class="enc ${peu?'jade':'rouge'}"></span>`;e.setAttribute('aria-label',g.textContent+', ouvrir la fiche');e.onclick=()=>hsFiche(k);g.replaceWith(e);});
 }
 const hsArticle=t=>`<small class="hs-cred"><a href="https://en.wikipedia.org/wiki/${encodeURIComponent(t.replace(/ /g,'_'))}" target="_blank" rel="noopener">Vérifier\u00a0: Wikipédia, en anglais</a></small>`;
 function hsCredit(c){return `<small class="hs-cred"><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(c[0].replace(/ /g,'_'))}" target="_blank" rel="noopener">Image\u00a0: Wikimedia Commons</a>${c[2]?', '+esc(c[2]):''}, ${c[1]?`<a href="https://creativecommons.org/licenses/by-sa/${(c[1].match(/[\d.]+/)||['4.0'])[0]}/" target="_blank" rel="noopener">${esc(c[1])}</a> (recadrée)`:'domaine public'}</small>`;}
@@ -500,24 +527,28 @@ function hsVie(o){
   return `<section><h3>${o.t} et son époque</h3><div class="hs-vie hs-soie"><div class="hs-monts"></div><div>${reg}${ev}<b class="hs-halo" style="left:${n(X(o.a))};top:51px;font-size:15px;color:#8E2622">${o.t}</b><span class="enc rouge" style="left:${n(X(o.a))};width:${n(X(o.b)-X(o.a))};top:68px;height:19px"></span><span class="dt hs-halo" style="left:${n(X(o.a))};top:91px">${hsAnn(o.a)}</span><span class="dt hs-halo d" style="left:${n(X(o.b))};top:91px">${hsAnn(o.b)}</span></div></div></section>`;
 }
 /* « Lín Zéxú » : on colle les syllabes d’un nom, mais chacune garde la couleur de son ton. */
-function hsCoupe(m){if(!m)return [];for(let n=Math.min(6,m.length);n>0;n--){const a=m.slice(0,n);if(SYL.has(pyBare(a))&&toneOf(a)){const r=hsCoupe(m.slice(n));if(r)return [a,...r];}}return null;}
+function hsCoupe(m,neutre){if(!m)return [];for(let n=Math.min(6,m.length);n>0;n--){const a=m.slice(0,n);if(SYL.has(pyBare(a))&&(toneOf(a)||neutre===2)){const r=hsCoupe(m.slice(n),neutre&&2);if(r)return [a,...r];}}return neutre?null:hsCoupe(m,1);} /* deuxième essai : un ton neutre après la première syllabe (Lǎma) */
 const hsMots=py=>py.split(' ').map(m=>[].concat(...m.split('’').map(q=>hsCoupe(q)||[q])));
 function hsSyl(py){return [].concat(...hsMots(py)).join(' ');}
 function hsPy(py){return py.split(' ').map(m=>m.split('’').map(q=>(hsCoupe(q)||[q]).map(x=>pinyin(x)).join('')).join('’')).join(' ');}
 const HS_FI={h:.56};
+/* Fiche d’un peuple : où il vit. [fond, description, noms posés en % ; 1 : le peuple lui-même]. */
+const HS_FIC={carte:['nord-est','Carte en relief du Nord-Est',[['Grand Khingan',30,20],['Monts Changbai',74,60],['Pékin',14,84],['Les Jurchens',52,44,1]]],
+  'carte-tibet':['tibet-voisins','Carte en relief du plateau tibétain',[['Himalaya',36,82],['Lhassa',55,66],['Sichuan',89,70],['Les Tibétains',56,40,1]]],
+  'carte-dogras':['tibet-voisins','Carte en relief de l’Himalaya et du plateau tibétain',[['Ladakh',22,27],['Plateau tibétain',58,42],['Népal',40,82],['Les Dogras',17,52,1]]]};
 function hsFiche(hz){
   const x=hsFiDe(hz);if(!x)return;const F=window.FRISE,s=x.s,f=x.f;hsFerme();
   const ev=s?F.V.map((v,i)=>[v,i]).filter(([v])=>v[3]<3&&v[1]<=s[6]&&(v[2]===null?v[1]:v[2])>=s[5]).sort((p,q)=>p[0][3]-q[0][3]).slice(0,2).map(q=>q[1]):f.ev;
   const m=s?s[9]:f.m,ici=m&&m[0]===ctx.m&&m[1]===ctx.i,p=m&&hsPret(m[0]),e=p&&hsEcrans(m[0])[m[1]];
-  const im=s?hsPorF(x.k):f.im==='carte'||!f.im?`<span lang="zh">${f.z}</span>`:`<img src="img/histoire/${/^p-/.test(f.im)?'frise':'oeuvres'}/${f.im}.webp?v=${BUILD}" alt="">`;
-  const cr=s?hsArticle(s[10])+(F.C[s[7]]&&F.C[s[7]][0]?hsCredit(F.C[s[7]]):''):f.cr?hsCredit([f.cr,'','']):'',nom=s?s[2]:f.n,z=s?s[3]:f.z,py=s?s[4]:f.p;
+  const im=s?hsPorF(x.k):/^carte/.test(f.im)||!f.im?(f.z?`<span lang="zh">${f.z}</span>`:`<span class="let">${esc(f.n[0])}</span>`):`<img src="img/histoire/${/^p-/.test(f.im)?'frise':'oeuvres'}/${f.im}.webp?v=${BUILD}" alt="">`;
+  const cr=s?hsArticle(s[10])+(F.C[s[7]]&&F.C[s[7]][0]?hsCredit(F.C[s[7]]):''):f.cr?hsCredit(Array.isArray(f.cr)?f.cr:[f.cr,'','']):'',nom=s?s[2]:f.n,z=s?s[3]:f.z,py=s?s[4]:f.p;
   const vie=s?hsVie({a:s[5],b:s[6],k:x.k,g:s[0],ev,t:'Son règne'}):f.a!==null&&f.b!==null?hsVie({a:f.a,b:f.b,g:f.g,ev,t:'Sa vie'}):'';
-  const carte=f&&f.im==='carte'?`<section><h3>Où ils vivent</h3><div class="hs-fi-m"><img src="img/histoire/nord-est.webp?v=${BUILD}" alt="Carte en relief du Nord-Est">${[['Grand Khingan',30,20],['Monts Changbai',74,60],['Pékin',14,84],['Les Jurchens',52,44,1]].map(q=>`<span class="${q[3]?'v':''}" style="left:${q[1]}%;top:${q[2]}%">${q[0]}</span>`).join('')}</div></section>`:'';
-  const c=`<div class="hs-fi-t"><div class="hs-fi-i${f&&f.ty==='peu'?' peu':''}${!s&&z.length>3?' l':''}">${im}</div><div><b>${esc(nom)}</b><span class="z" lang="zh">${esc(z)}</span> <i>${hsPy(py)}</i><p>${s?`${esc(s[1])}, ${hsDates({a:s[5],b:s[6]})}`:f.u}</p></div></div>
+  const ca=f&&HS_FIC[f.im],carte=ca?`<section><h3>Où ils vivent</h3><div class="hs-fi-m"><img src="img/histoire/${ca[0]}.webp?v=${BUILD}" alt="${ca[1]}">${ca[2].map(q=>`<span class="${q[3]?'v':''}" style="left:${q[1]}%;top:${q[2]}%">${q[0]}</span>`).join('')}</div></section>`:'';
+  const c=`<div class="hs-fi-t"><div class="hs-fi-i${f&&f.ty==='peu'?' peu':''}${!s&&z.length>3?' l':''}">${im}</div><div><b>${esc(nom)}</b>${z?`<span class="z" lang="zh">${esc(z)}</span> <i>${hsPy(py)}</i>`:''}<p>${s?`${esc(s[1])}, ${hsDates({a:s[5],b:s[6]})}`:f.u}</p></div></div>
     ${carte}${f&&f.noms.length?`<section><h3>Un peuple, trois noms</h3><div class="hs-fi-n">${f.noms.map(q=>`<div><span lang="zh">${q[0]}</span><div><b>${esc(q[2])}</b> ${hsPy(q[1])}<br>${esc(q[3])}</div></div>`).join('')}</div></section>`:''}${vie}
     <section><h3>À savoir</h3>${s?`<div style="line-height:1.5">${esc(s[8])}</div>`:`<ul>${f.f.map(q=>`<li>${q}</li>`).join('')}</ul>`}</section>
     ${f&&f.o?`<div class="hs-fi-o"><b class="h">Ce qu’on en dit</b><div>${f.o}</div></div>`:''}
-    <div class="hs-fi-b"><button onclick="speak('${z}')">${ico('sound')}Écouter</button>${s?`<button onclick="hsRouleau(${x.k})">Voir sur la grande frise</button>`:''}${e&&!ici?`<button onclick="hsFermeFiche();hsLire('${m[0]}',${m[1]})">Lire\u00a0: ${esc(e[1])}</button>`:''}</div>${cr}`;
+    <div class="hs-fi-b">${z?`<button onclick="speak('${z}')">${ico('sound')}Écouter</button>`:''}${s?`<button onclick="hsRouleau(${x.k})">Voir sur la grande frise</button>`:''}${e&&!ici?`<button onclick="hsFermeFiche();hsLire('${m[0]}',${m[1]})">Lire\u00a0: ${esc(e[1])}</button>`:''}</div>${cr}`;
   let d=document.getElementById('hs-fiche');const neuf=!d;
   if(neuf){d=document.createElement('section');d.id='hs-fiche';d.className='hs-fiche';d.setAttribute('role','dialog');HS_FOCUS=document.activeElement;}
   d.setAttribute('aria-label','Fiche\u00a0: '+nom);

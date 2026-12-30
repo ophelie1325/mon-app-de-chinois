@@ -57,7 +57,7 @@ const compte=(h,re)=>(h.match(re)||[]).length;
       for(let i=0;i<L.length;i++){
         const ou=`${T} ${id} ${L[i].id}`;h=propre(w,ou);ok(ev('ctx.i')===i,ou+' : mauvais écran');
         const nf=L[i].blocs.filter(b=>b.k==='fig').length;ok(compte(h,/class="hs-fig"/g)+compte(h,/hs-fr nu/g)===nf,ou+' : figures manquantes');
-        {const G=[...D.querySelectorAll('.hs-loupe')];ok(G.length===compte(h,/class="hs-carte"/g),ou+' : une carte sans bouton pour l’agrandir');
+        {const G=[...D.querySelectorAll('.hs-loupe')];ok(G.length===compte(h,/class="hs-carte[" ]/g),ou+' : une carte sans bouton pour l’agrandir');
           G.forEach(b=>{const net=()=>D.getElementById('app').innerHTML.replace(/ (style|class|data-s)="[^"]*"/g,''),av=net();b.click();ok(!!D.querySelector('.hs-zoom .hz-s .hs-carte'),ou+' : la carte ne s’agrandit pas');ev('hsZ(1.5);hsZ(1.5)');ok(!!D.querySelector('.hs-carte.pres'),ou+' : zoom sans effet');ev('hsRange()');ok(!D.querySelector('.hs-zoom')&&net()===av&&!D.querySelector('.hs-carte [transform]'),ou+' : la carte ne reprend pas sa place');});}
         ok(compte(h,/class="hs-enc/g)===L[i].blocs.filter(b=>b.k==='enc').length,ou+' : encadrés manquants');
         [...D.querySelectorAll('.hs-mot,.hs-car-c')].forEach(b=>{const hz=b.textContent;vus.add(hz);b.click();const v=D.getElementById('hs-voile');ok(v&&v.querySelector('.h span').textContent===hz,ou+' : feuille de '+hz);
@@ -69,6 +69,9 @@ const compte=(h,re)=>(h.match(re)||[]).length;
           S.forEach((b,j)=>{b.click();const v=D.getElementById('hs-voile'),n=parPassage?q[j].s.reduce((a,[t,x])=>a+(x.length||M.sources[t][1].length),0):M.sources.reduce((a,s)=>a+s[1].length,0);
             ok(v&&v.querySelectorAll('.hs-src a').length===n&&n>0&&[...v.querySelectorAll('.hs-src a')].every(l=>/^https:/.test(l.href)&&l.textContent.trim().length>3),ou+' : feuille des sources '+j);
             const t=v&&v.querySelector('.hs-tout');if(t){t.click();ok(D.querySelectorAll('#hs-voile .hs-src li').length===M.sources.length,ou+' : toutes les sources');}ev('hsFerme()');});}
+        /* « Les deux Tibet » : trois vues, chaque zone dit son nom. */
+        {const t=ev('hsTbFig()');if(t){[1,2,0].forEach(v=>{ev(`hsTb(${v})`);ok(D.querySelector('.hs-tb').dataset.v===String(v)&&D.querySelectorAll('.hs-tb-o [aria-pressed="true"]').length===1&&D.querySelectorAll('.hs-tb .nms text').length>3,ou+' : vue '+v);});
+          t.z.forEach((z,j)=>{ev(`hsTbZ(${j})`);ok(D.querySelector('.hs-tb-n').textContent.includes(z[0])&&!/undefined/.test(D.querySelector('.hs-tb-n').textContent)&&D.querySelectorAll('.hs-tb .sel').length===1,ou+' : zone '+z[1]);const c=ev(`pinyinCheck(${JSON.stringify(z[0])},hsSyl(${JSON.stringify(z[2])}),true)`);ok(c.ok,'pinyin zone '+z[0]+' '+z[2]+' : '+c.why);});}}
         const g=ev('hsGlFig()');
         if(g){ok(g.tr.length===g.ans.length&&g.leg.length===g.ans.length&&g.tr.every(t=>/^M[ML Z0-9.\-]+$/.test(t)),ou+' : tracés');
           g.ans.forEach((a,j)=>{ev(`hsGlVa(${j})`);ok(D.querySelector('.hs-carte output').textContent===String(a)&&D.querySelector('.hs-gliss p').textContent===g.leg[j],ou+' : date '+a);});
@@ -101,12 +104,13 @@ const compte=(h,re)=>(h.match(re)||[]).length;
     /* La grande frise : chaque souverain, chaque événement, chaque État ; puis toutes les fiches. */
     ['data-frise.js','page-frise.js'].forEach(f=>{const x=D.createElement('script');x.textContent=lit(f);D.head.appendChild(x);});ev(`HSUI.onglet='h';view='home';ctx={};go('rouleau')`);propre(w,T+' rouleau');ok(ev('!!HR'),T+' : rouleau non monté');
     const F=ev('FRISE');
+    for(const id of Object.keys(H.prets)){const x=ev(`JSON.stringify(HISTMODS['${id}'])`);for(const m of x.matchAll(/data-f=\\"([^"\\]+)\\"/g))ok(F.A[m[1]]!==undefined,id+' : fiche absente — '+m[1]);}
     F.S.forEach((s,k)=>{ev(`HR.choisir(${k})`);const p=D.querySelector('.hr-p').textContent;ok(p.includes(s[2])&&p.includes(s[8])&&(!s[9]||p.includes('Voir dans le cours')),T+' souverain '+s[2]);const c=ev(`pinyinCheck(${JSON.stringify(s[3])},${JSON.stringify(ev(`hsSyl(${JSON.stringify(s[4])})`))},true)`);ok(c.ok,'pinyin '+s[3]+' '+s[4]+' : '+c.why);});
     ev(`HR.mode('e')`);F.V.forEach((v,k)=>{ev(`HR.evt(${k})`);ok(D.querySelector('.hr-p').textContent.includes(v[4])&&D.querySelector('.hr-p').textContent.includes('Voir dans le cours'),T+' événement '+v[0]);});
     {const vus=new Set();for(let z=.86;z<=40;z*=1.05){ev(`HR.z=${z};HR.zl=0;HR.range()`);ev('HR.N.v.filter(o=>o.l>=0).map(o=>o.k)').forEach(k=>vus.add(k));}ok(vus.size===F.V.length,T+' : un événement ne s’affiche à aucun zoom');}
     ev('HR.ferme();back()');ok(!D.body.classList.contains('hs-rl')&&!ev('HR'),T+' : sortie du rouleau');
     for(const hz of Object.keys(F.A)){ev(`hsFiche(${JSON.stringify(hz)})`);const f=D.getElementById('hs-fiche');ok(f&&f.textContent.length>120&&!/undefined|NaN|null/.test(f.innerHTML),T+' fiche '+hz);}
-    F.F.forEach(f=>{const c=ev(`pinyinCheck(${JSON.stringify(f.z)},hsSyl(${JSON.stringify(f.p)}),true)`);ok(c.ok,'pinyin fiche '+f.z+' '+f.p+' : '+c.why);});
+    F.F.forEach(f=>{if(!f.z)return;const c=ev(`pinyinCheck(${JSON.stringify(f.z)},hsSyl(${JSON.stringify(f.p)}),true)`);ok(c.ok,'pinyin fiche '+f.z+' '+f.p+' : '+c.why);});
     ev('hsFermeFiche()');ok(!D.getElementById('hs-fiche'),T+' : la fiche ne se ferme pas');
     ok(!err.length,T+' : erreurs JS — '+err.slice(0,3).join(' | '));w.close();
   }

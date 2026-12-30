@@ -321,3 +321,23 @@ body.hs .hs-per,body.hs .hs-peu{position:relative;display:inline;padding:0;font:
 .hs-vie .ev{top:129px;font-size:14px;line-height:1.2;font-weight:700;white-space:nowrap}.hs-vie .ev .dt{display:block;margin-top:3px}
 .hs-fi-m{position:relative;height:210px;overflow:hidden;border-radius:16px}.hs-fi-m img{position:absolute;left:0;top:-14px;width:100%;height:auto;min-height:230px;object-fit:cover}.hs-fi-m span{position:absolute;transform:translate(-50%,-50%);background:rgba(255,253,248,.9);border-radius:8px;padding:2px 8px;font-size:14px;font-weight:700;white-space:nowrap}.hs-fi-m span.v{background:#8E2622;color:#fff}
 @media (min-width:900px){.hs-fiche{left:auto;right:24px;width:460px}.hs-lire2>div:last-child{top:90px}.hs-haut~.hs-art .hs-lire2>div:last-child{top:214px}body.hs .hs-toile{margin-bottom:0}}
+/* Date d’une carte qui glisse, en haut quand le bas est pris par des noms. */
+.hs-carte output.haut{top:10px;bottom:auto}
+/* « Les deux Tibet » (maquette validée le 30 décembre 2026) et dessins du cours. */
+.hs-tb-o{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:0 12px 12px;padding:4px;background:#EEE4D6;border-radius:16px}
+body.hs .hs-tb-o button{min-height:52px;padding:4px;border-radius:13px;font-size:15px;font-weight:700;line-height:1.2;text-align:center;color:#5B534C}body.hs .hs-tb-o button[aria-pressed=true]{background:#AE2119;color:#fff}
+.hs-tb text{font-size:25px;fill:#2C2723;stroke:#FFFDF8;stroke-opacity:1;stroke-width:6px;pointer-events:none}.hs-tb text.v{font-size:23px}.hs-tb text.pv{font-size:22px;font-weight:600;fill:#5B534C}.hs-tb text.gd{font-size:31px}.hs-tb text.rg{fill:#AE2119;font-size:28px}.hs-tb text.detail{font-size:16px;stroke-width:4px}
+.hs-tb circle{stroke:#fff;stroke-width:2;pointer-events:none}
+.hs-tb .zn{stroke:#fff;stroke-width:1.5;cursor:pointer;fill-opacity:0;transition:fill-opacity .35s}.hs-tb .U{fill:#D99A1E}.hs-tb .K{fill:#3F7F5F}.hs-tb .A{fill:#3B6EA5}.hs-tb .zn.sel{stroke:#2C2723;stroke-width:5}
+.hs-tb[data-v="1"] .zn,.hs-tb[data-v="2"] .zn{fill-opacity:.62}
+.hs-tb .fond{fill:#AE2119;fill-opacity:.5;transition:opacity .35s}.hs-tb .bord{fill:none;stroke:#AE2119;stroke-width:6;stroke-linejoin:round;pointer-events:none;transition:opacity .35s}
+.hs-tb[data-v="1"] .bord,.hs-tb[data-v="1"] .fond,.hs-tb[data-v="2"] .fond{opacity:0}
+.hs-tb .pvs{opacity:0;transition:opacity .35s;pointer-events:none}.hs-tb .pvs path{fill:none;stroke:#2C2723;stroke-width:2.4;stroke-dasharray:8 6}.hs-tb[data-v="2"] .pvs{opacity:1}
+.hs-tb .rev{fill:url(#hs-hach);stroke:#6E6458;stroke-width:1.5;stroke-dasharray:4 4;pointer-events:none}
+.hs-art .hs-tb-n,.hs-zoom .hs-tb-n{min-height:3.2em;margin:12px 12px 10px;padding:10px 14px;background:#FFFDF8;border:1px solid var(--line2);border-radius:14px;font-size:16px;line-height:1.45}
+.hs-tb-l{min-height:7em;margin:0 14px;font-size:16px;line-height:1.5}.hs-art .hs-tb-l p{margin:0 0 8px;font-size:16px}.hs-tb-l i{display:inline-block;width:14px;height:14px;border-radius:4px;margin:0 6px 0 0;vertical-align:-1px}.hs-tb-l span{margin-right:14px;white-space:nowrap}
+.hs-zoom .hs-tb-o{margin:8px 12px 0}
+.hs-dessin{padding:0 10px}.hs-dessin svg{display:block;width:100%;height:auto}.hs-dessin text{font-family:var(--ui);font-weight:600;font-size:14px;fill:#2C2723}.hs-dessin .f{font-weight:700;font-size:15px}
+body.hs .hs-per.long,body.hs .hs-peu.long{white-space:normal}
+@media (prefers-reduced-motion:reduce){.hs-tb *{transition:none!important}}
+.hs-fi-c>*{flex-shrink:0}.hs-fi-i .let{font-family:var(--ui);font-size:44px;font-weight:700;color:#F6E3B4}

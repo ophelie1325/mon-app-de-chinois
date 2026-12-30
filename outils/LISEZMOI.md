@@ -101,3 +101,10 @@ Toute figure `carte` ou `glisse` a un bouton « Agrandir » (`hsZoom` dans `page
 Champ facultatif `det` d’une carte : `[[x, y, 'nom'], …]`. Ces petits noms n’apparaissent qu’en grand, à partir de 1,8 fois. Il sert à charger davantage une carte quand cela aide à comprendre, sans l’encombrer dans la page.
 
 `cartes/tibet_pays.*` : tracés, relief et maquette validée de la carte « Les deux Tibet » (Région autonome, trois pays, superposition), pour l’écran 1.1 du module `tibet1`.
+
+### Module Tibet 1 (30 décembre 2026)
+- `histoire/tibet1.py` : premier module de Société réécrit, avec sources par passage et fiches. `Module(…, fiches={nom: clé})` : dans le texte, `<u>nom</u>` ouvre la fiche dont la clé (caractères chinois, ou « autres mots » s’il n’y en a pas) est dans `frise/personnes.txt`. Un nom souligné sans fiche bloque l’émission ; `diaghist.js` contrôle le reste.
+- Fiche sans caractères chinois : colonnes 3 et 4 vides, le nom en colonne « autres mots » (chercheurs, noms tibétains dont la transcription n’est pas sûre). `portraits-personnes.json` accepte `[fichier, licence CC BY-SA, auteur]`. Image `carte-tibet` ou `carte-dogras` : une carte en relief, noms posés dans `HS_FIC` (`page-histoire.js`).
+- Figures nouvelles : `tibets` (« Les deux Tibet », trois boutons, maquette validée, noms des préfectures en grand) et `dessin` (`svg` écrit dans le script, `alt` obligatoire). `haut: 1` sur une carte qui glisse : la date se place en haut.
+- `AVEC_LISTE` dans `hist_lib.py` : encadrés qui gardent la liste qui les suit.
+- `cartes/tibet.py` et `tibet.json` : fond `tibet-voisins` (du Jammu au Sichuan), étapes de 1717 à 1793, voisins, Empire tibétain (contours de `dynasties.json`, à six dates : 626, 634, 662, 751, 763, 822). Fond `tibet-pays` : `cartes/tibet_pays.*`. Tous deux serviront aux exercices et à `tibet2`.
