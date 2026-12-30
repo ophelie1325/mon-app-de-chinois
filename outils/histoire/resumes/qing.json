@@ -102,8 +102,12 @@
   },
   {
    "t": "Point langue",
-   "min": 3,
+   "min": 8,
    "ecrans": [
+    [
+     "4.0",
+     "Avant de commencer"
+    ],
     [
      "4.1",
      "Des mots qui font l’aller-retour"
@@ -111,16 +115,28 @@
     [
      "4.2",
      "Trois caractères"
+    ],
+    [
+     "4.3",
+     "Ce qu’il faut retenir de la partie 4"
     ]
    ]
   },
   {
    "t": "Clé de lecture du présent",
-   "min": 2,
+   "min": 5,
    "ecrans": [
+    [
+     "5.0",
+     "Avant de commencer"
+    ],
     [
      "5.1",
      "La mémoire du « siècle d’humiliation »"
+    ],
+    [
+     "5.2",
+     "Ce qu’il faut retenir de la partie 5, et du module"
     ]
    ]
   }

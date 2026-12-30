@@ -1,0 +1,139 @@
+# Sources par passage : « @écran », puis « premiers mots du bloc | thème de la liste “Sources principales” ; thème/2,3 (seulement ces liens) ».
+# Une source n’est mise que si elle parle vraiment du passage. Une transition, une question ou un bilan n’en a pas.
+# « ul après … » : la liste qui suit le bloc commençant par ces mots.
+@1.1
+Un peuple voisin des Ming. | Les noms Mandchou et Qing
+Le peuple qui y vit | Les noms Mandchou et Qing
+ul après Comment ce peuple devient-il | Bannières en 1648/2 ; Les noms Mandchou et Qing/2
+Du peuple à la dynastie. | Les noms Mandchou et Qing/1
+Mais ils sont très peu nombreux. | Bannières en 1648/1 ; Population/1
+Seuls, ils n’ont aucune chance. | Bannières en 1648/1
+@1.2
+Qui fait tomber les Ming ? | Chute des Ming/1,2
+Au début de 1644, | Chute des Ming/2,3
+Alors, comment les Mandchous | Chute des Ming/1,2
+Il choisit les Mandchous. | Chute des Ming/1,2
+Prendre Pékin ne suffit pas. | Jiangyin et prudence
+Pourquoi s’occuper d’une coiffure ? | Jiangyin et prudence
+Que sait-on de ces massacres ? | Jiangyin et prudence
+ul après Pourquoi la conquête dure-t-elle | Chute des Ming/4
+@1.3
+Pourquoi aller si loin ? | Dzoungars/1,2
+ul après Pourquoi aller si loin ? | Extension de l’empire ; Dzoungars
+Conquérir : ce que cela a coûté. | Dzoungars/1
+ul après Tenir : comment garder | Gouverner des peuples différents
+L’empereur change aussi de visage. | Gouverner des peuples différents/1
+Est-ce que cela a marché ? | Extension de l’empire/1
+Alors, « unification » ou « conquête » ? | Extension de l’empire/2
+@1.4
+Pendant que les armées | Population/1
+ul après Pourquoi une telle hausse ? | Population/2
+Attention à deux pièges | Population/2,3
+Où vivre, quand les plaines | Population/4
+Ainsi, ceux d’en haut | Population/4
+@1.5
+Puis, en 1772, | Quatre Trésors
+Second visage : | Quatre Trésors
+Lequel des deux compte le plus ? | Quatre Trésors
+Et loin de la cour ? | Le Rêve dans le pavillon rouge
+@2.0
+En 1793, | Lettre de Qianlong/1 ; Yuanmingyuan/1
+@2.1
+Tout commence par un commerce | Opium/1
+Le problème des Britanniques : | Opium/1
+ul après Première solution : | Lettre de Qianlong/1
+Qianlong refuse tout, | Lettre de Qianlong/1
+Seconde solution : | Opium/1,2
+Le trafic grandit, | Opium/1,2
+ul après Pourquoi ce trafic touche-t-il | Opium/1
+L’opium est-il le seul coupable ? | Opium/3
+L’État peut-il réagir ? | Lotus blanc
+L’empereur doit donc choisir : | Lettre de Qianlong/2 ; Opium/1
+@2.2
+1839 : | Lin Zexu/1,2
+Pourquoi Londres répond-il | La guerre de 1840/1
+Cependant, tous les Britanniques | Vote de 1840
+La flotte arrive | La guerre de 1840/1
+1840‑1841 : | Lin Zexu/3,4,5
+ul après Mais, en janvier 1841, | Lin Zexu/5 ; Mao Haijian/1 ; La guerre de 1840/1
+1842 : | La guerre de 1840/1,3
+Un héros et un traître ? | Mao Haijian
+Une guerre de civilisations, | Mao Haijian/2
+@2.3
+ul après 1842 : | Traités/1 ; La guerre de 1840/3
+Comparez avec 1793 : | La guerre de 1840/2 ; Lettre de Qianlong/1
+ul après 1843‑1844 : | Traités/2
+1856 : | Seconde guerre de l’opium/1
+La France les rejoint, | Seconde guerre de l’opium/1,3
+ul après 1858 : les traités | Seconde guerre de l’opium/1,2
+Quelques mois plus tard, | Traités/3
+1858 aussi : | La Russie en 1858/1,3
+1859‑1860 : | Seconde guerre de l’opium/1
+ul après Octobre 1860 : | Yuanmingyuan/1,3
+Le négociateur français, | Yuanmingyuan/2
+ul après 1860 : la convention | Traités/4 ; La Russie en 1858/2
+@2.4
+Cuba : un contrat | Cuba
+Que fait l’État chinois ? | Cuba
+La Californie : | Le chemin de fer/1
+La ligne est finie en 1869. | Le chemin de fer/2,3
+@3.1
+La première grande révolte | Taiping/5
+C’est là que prêche | Taiping/6
+En janvier 1851, | Taiping/1
+ul après Que promettent-ils ? | Taiping/2,5
+Que font-ils vraiment ? | Taiping/2,3,7
+ul après Pourquoi les Qing gagnent-ils | Taiping/4
+En 1864, | Taiping/4
+Combien de morts ? | Taiping/1
+Un débat chinois | Taiping/1,2
+@3.2
+Que se passe-t-il ? | Famine de 1876
+ul après Pourquoi tant de morts ? | Famine de 1876/1
+Quelque chose de nouveau | Famine de 1876/1
+À retenir | Famine de 1876/1
+@3.3
+Pourquoi la Corée ? | 1894-1895/4
+L’étincelle. | 1894-1895/4,5
+ul après Neuf mois de guerre. | 1894-1895
+ul après Le traité de Shimonoseki | Traité de Shimonoseki/1,2
+Quelques jours plus tard, | Traité de Shimonoseki/3
+Taïwan, en revanche, | Traité de Shimonoseki/4
+Alors, pourquoi trente ans | Traité de Shimonoseki/5
+@3.4
+Que se passe-t-il après 1895 ? | Débuts des Boxers/1,2
+ul après Pourquoi la colère | Débuts des Boxers/1,2
+Alors, des villageois | Débuts des Boxers/1,2
+Contre qui se battent-ils ? | Débuts des Boxers/1,2
+ul après Juin 1900 : | Boxers/1 ; Débuts des Boxers/2
+Août 1900 : | Boxers/1
+Le siège est fini, | Boxers/2
+ul après Le protocole de 1901 | Débuts des Boxers/3 ; Boxers/3
+Un débat chinois : | Boxers/4,5,6
+@3.5
+ul après 1898 : les Cent Jours | Cent Jours
+Mais il va très vite, | Cent Jours/1
+1901 : Cixi réforme | Réformes de Cixi/1
+1905 : la fin | Fin des examens/1,3
+ul après Pourquoi les abolir ? | Fin des examens/1,2
+1908 : un vide | 1908 et la régence/1
+1909‑1911 : | Réformes de Cixi/1
+Le même mois, | Réformes de Cixi/2 ; 1908 et la régence/2
+Or, en mai 1911, | Réformes de Cixi/2 ; 1908 et la régence/2
+Un geste le montre. | La natte coupée
+@4.1
+Les vainqueurs avaient | Le mandchou et son écriture/1,2
+Mais ils finissent par | Le mandchou et son écriture/3
+Une langue très proche | Les Sibe
+ul après On raconte souvent | Mots venus du Japon
+ul après Voici trois exemples. | Mots venus du Japon/1 ; Le livre de 1864
+@4.2
+Les mots voyagent, | Caractères/1
+旗 | Trois caractères/2,4
+禁 | Trois caractères/1
+国 | Trois caractères/3 ; Le caractère 囯 ; Caractères/2
+@5.1
+1915 : | Vingt et une demandes/1,2 ; Honte nationale/1
+Années 1990 : | Vingt et une demandes/3 ; Musées et lieux
+ul après À quoi sert-elle | Honte nationale/2 ; Vingt et une demandes/3
+Des Chinois en débattent | Le débat de 2006

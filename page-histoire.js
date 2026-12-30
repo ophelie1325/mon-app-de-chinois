@@ -186,9 +186,11 @@ function vHsLire(){
   const corps=!x?hsFin(M):deux
     ?`<div class="hs-lire2"><div>${B.filter(b=>b[0].k!=='fig').map(b=>b[1]).join('')}</div><div>${B.filter(b=>b[0].k==='fig').map(b=>b[1]).join('')}</div></div>`
     :B.map(b=>b[1]).join('');
+  /* Module sans sources par passage : un seul bouton, en bas de l’écran. */
+  const bas=x&&M.sources.length&&!L.some(q=>q.e.blocs.some(b=>b.s))?`<button class="hs-so mot bas" onclick="hsSources()">${HS_LIVRE}<span>Sources du module</span></button>`:'';
   return `${hsLTete(M,i,n,x?x.P.t:'Sources')}
     <article class="hs-art" id="hs-art"><span class="hs-fil" lang="zh" aria-hidden="true" style="right:-26px;top:20px;font-size:190px">${x?x.e.fil:'源'}</span>
-      <h1><span class="ink">${esc(x?x.e.t:'Sources du module')}${encre()}</span></h1>${corps}</article>
+      <h1><span class="ink">${esc(x?x.e.t:'Sources du module')}${encre()}</span></h1>${corps}${bas}</article>
     <nav class="hs-bas deux" aria-label="Changer d’écran"><button class="hs-prec" aria-label="Écran précédent" ${i?'':'disabled'} onclick="hsVa(-1)">${ico('back')}</button><button class="hs-b1" onclick="hsVa(1)">${i<n-1||H.length?'Continuer':i===n-1?'Terminer le module':'Revenir au plan'}</button></nav>`;
 }
 function hsVa(d){
@@ -213,14 +215,29 @@ function hsTourne(d){
 }
 let HS_TOURNE='';
 /* Une liste ; numérotée (nb) quand l’ordre compte. */
-function hsListe(b){const e=b.nb?'ol':'ul';return `<${e} class="hs-ul">${b.li.map(x=>`<li>${x}</li>`).join('')}</${e}>`;}
+function hsListe(b,fin){const e=b.nb?'ol':'ul',n=b.li.length-1;return `<${e} class="hs-ul">${b.li.map((x,i)=>`<li>${hsColle(x,i===n?fin:'')}</li>`).join('')}</${e}>`;}
+/* Le bouton « Sources » d’un passage : le mot sur le premier de l’écran, le livre seul ensuite. */
+const HS_LIVRE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-2-1.7-5-2-8-1.7v12.5c3-.3 6 0 8 1.7 2-1.7 5-2 8-1.7V5.3c-3-.3-6 0-8 1.7zM12 7v12.5"/></svg>';
+function hsSo(k){const x=hsPlat(hsMod())[ctx.i],un=x.e.blocs.findIndex(b=>b.s)===k;return `<button class="hs-so${un?' mot':''}" aria-label="Sources de ce passage" onclick="hsSources(${k})">${HS_LIVRE}${un?'<span>Sources</span>':''}</button>`;}
+/* Le bouton reste collé au dernier mot : jamais seul au début d’une ligne. */
+function hsColle(h,so){return so?h.replace(/([^\s<>]*)$/,(m)=>`<span class="hs-np">${m}${so}</span>`):h;}
+function hsLiens(L){return `<ul class="hs-src">${L.map(s=>`<li><b>${esc(s[0])}</b>${s[1].map(u=>`<a href="${esc(u[1])}" target="_blank" rel="noopener">${esc(u[0]?u[0]+' — '+hsSite(u[1]):hsSite(u[1]))}</a>`).join('')}</li>`).join('')}</ul>`;}
+/* k : le rang du passage ; sans rang, toutes les sources du module. */
+function hsSources(k){
+  const M=hsMod();if(!M)return;const b=k===undefined?null:hsPlat(M)[ctx.i].e.blocs[k],
+    L=b?b.s.map(([i,n])=>[M.sources[i][0],n.length?n.map(j=>M.sources[i][1][j]):M.sources[i][1]]):M.sources;
+  hsFerme();const d=document.createElement('div'),t=b?'Sources de ce passage':'Sources du module';d.className='hs-voile';d.id='hs-voile';d.onclick=e=>{if(e.target===d)hsFerme();};
+  d.innerHTML=`<section class="hs-feuille hs-fso" role="dialog" aria-modal="true" aria-label="${t}"><div class="h"><b>${t}</b><button class="hs-rond" aria-label="Fermer" onclick="hsFerme()">${ico('close')}</button></div>${hsLiens(L)}${b?`<button class="hs-tout" onclick="hsSources()">Toutes les sources du module</button>`:''}</section>`;
+  const f=HS_FOCUS||document.activeElement;document.body.appendChild(d);HS_FOCUS=f;const c=d.querySelector('.hs-rond');if(c.focus)c.focus({preventScroll:true});
+}
 function hsBloc(b,k){
-  if(b.k==='p')return `<p>${b.h}</p>`;
+  const so=b.s?hsSo(k):'';
+  if(b.k==='p')return `<p>${hsColle(b.h,so)}</p>`;
   if(b.k==='cit')return `<blockquote class="hs-cit">${b.h}</blockquote>`;
-  if(b.k==='ul')return hsListe(b);
-  if(b.k==='enc')return `<section class="hs-enc e-${b.e}"><h2>${HS_ICO[b.e]}${esc(b.t)}</h2>${b.h?`<p>${b.h}</p>`:''}${b.li?hsListe(b):''}</section>`;
+  if(b.k==='ul')return hsListe(b,so);
+  if(b.k==='enc')return `<section class="hs-enc e-${b.e}"><h2>${HS_ICO[b.e]}${esc(b.t)}</h2>${b.h?`<p>${hsColle(b.h,b.li?'':so)}</p>`:''}${b.li?hsListe(b,so):''}</section>`;
   if(b.k==='car')return `<section class="hs-car"><div><button class="hs-car-c" lang="zh" onclick="hsMot('${b.c}')">${b.c}</button><div><b>${pinyin(b.py)}</b><span>${esc(b.sens)}</span></div></div>
-    ${b.comp.length?`<div class="hs-comp">${b.comp.map(c=>`<span><b lang="zh">${c[0]}</b><i>${esc(c[2])}</i><small>${esc(c[3])}</small></span>`).join('')}</div>`:''}<p>${b.h}</p>${b.auj?`<p class="hs-auj"><b>Aujourd’hui</b> ${b.auj}</p>`:''}</section>`;
+    ${b.comp.length?`<div class="hs-comp">${b.comp.map(c=>`<span><b lang="zh">${c[0]}</b><i>${esc(c[2])}</i><small>${esc(c[3])}</small></span>`).join('')}</div>`:''}<p>${b.h}${b.auj?'':so}</p>${b.ol?`<ol class="hs-ul">${b.ol}</ol>`:''}${b.auj?`<p class="hs-auj"><b>Aujourd’hui</b> ${b.auj}${so}</p>`:''}</section>`;
   if(b.k==='fig')return hsFig(b.f,k);
   return '';
 }
@@ -248,6 +265,8 @@ function hsFigC(f,k){
   if(f.type==='durees')return `<div class="hs-du">${f.l.map((x,j)=>`<div><span><b>${esc(x[0])}</b><i>${esc(x[1])}</i></span><u><s style="margin-left:${100*(x[2]-f.de)/(f.a-f.de)}%;width:${100*(x[3]-x[2])/(f.a-f.de)}%;--d:${j*160}ms"></s></u></div>`).join('')}<p aria-hidden="true"><span>${esc(f.bornes[0])}</span><span>${esc(f.bornes[1])}</span></p></div>`;
   /* Deux histoires en même temps, année par année ; une ligne sans colonne les réunit. */
   if(f.type==='voies')return `<div class="hs-vo"><b>${esc(f.c[0])}</b><b>${esc(f.c[1])}</b>${f.l.map((x,j)=>`<div class="${x[2]===2?'tous':x[2]?'d':'g'}" style="--d:${j*110}ms"><i>${esc(x[0])}</i><span>${esc(x[1])}</span></div>`).join('')}</div>`;
+  /* Les formes d’un caractère, dans l’ordre du temps. */
+  if(f.type==='formes')return `<div class="hs-fm">${f.l.map(x=>`<div><b lang="zh">${x[0]}</b><span>${esc(x[1])}</span></div>`).join('')}</div>`;
   /* Deux colonnes comparées, question par question. */
   if(f.type==='compare')return `<div class="hs-co"><b>${esc(f.c[0])}</b><b>${esc(f.c[1])}</b>${f.l.map(x=>`<i>${esc(x[0])}</i><span>${esc(x[1])}</span><span>${esc(x[2])}</span>`).join('')}</div>`;
   if(f.type==='carte'||f.type==='glisse')return hsCarte(f,k);
@@ -302,7 +321,7 @@ function hsSite(u){const h=(u.match(/^https?:\/\/([^/]+)/)||[])[1]||u;return HS_
 function hsFin(M){
   const lu=hsProg(ctx.m).fini;
   return `${lu?`<div class="hs-fin">${banban('saut','hs-saut',1)}<p>Module lu.${(S.fav||[]).some(f=>f.src==='histoire')?' Les mots que vous avez gardés vous attendent dans le Vocabulaire.':''}</p></div>`:''}${hxModule(M.id)}
-    <ul class="hs-src">${M.sources.map(s=>`<li><b>${esc(s[0])}</b>${s[1].map(u=>`<a href="${esc(u[1])}" target="_blank" rel="noopener">${esc(u[0]?u[0]+' — '+hsSite(u[1]):hsSite(u[1]))}</a>`).join('')}</li>`).join('')}</ul>`;
+    ${hsLiens(M.sources)}`;
 }
 
 /* ---- La feuille : un mot, ou une ville ---- */

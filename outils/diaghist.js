@@ -64,6 +64,11 @@ const compte=(h,re)=>(h.match(re)||[]).length;
           ok(v&&v.querySelector('.py').textContent.replace(/\s/g,'')===M.mots[hz][3].replace(/\s/g,''),ou+' : pinyin de '+hz);
           ok(v&&!!v.querySelector('.hs-b1')===(M.mots[hz][2]==='m'),ou+' : bouton Garder de '+hz);ev('hsFerme()');});
         [...D.querySelectorAll('.hs-ville')].forEach(g=>{g.dispatchEvent(new w.MouseEvent('click',{bubbles:true}));const v=D.getElementById('hs-voile');ok(v&&v.querySelector('p').textContent.length>25,ou+' : ville '+g.getAttribute('aria-label'));ev('hsFerme()');});
+        /* Sources : un bouton par passage relié, ou un seul en bas de l’écran si le module n’en a pas encore. */
+        {const parPassage=L.some(e=>e.blocs.some(b=>b.s)),S=[...D.querySelectorAll('.hs-so')],q=L[i].blocs.filter(b=>b.s);ok(S.length===(parPassage?q.length:1),ou+' : boutons Sources');
+          S.forEach((b,j)=>{b.click();const v=D.getElementById('hs-voile'),n=parPassage?q[j].s.reduce((a,[t,x])=>a+(x.length||M.sources[t][1].length),0):M.sources.reduce((a,s)=>a+s[1].length,0);
+            ok(v&&v.querySelectorAll('.hs-src a').length===n&&n>0&&[...v.querySelectorAll('.hs-src a')].every(l=>/^https:/.test(l.href)&&l.textContent.trim().length>3),ou+' : feuille des sources '+j);
+            const t=v&&v.querySelector('.hs-tout');if(t){t.click();ok(D.querySelectorAll('#hs-voile .hs-src li').length===M.sources.length,ou+' : toutes les sources');}ev('hsFerme()');});}
         const g=ev('hsGlFig()');
         if(g){ok(g.tr.length===g.ans.length&&g.leg.length===g.ans.length&&g.tr.every(t=>/^M[ML Z0-9.\-]+$/.test(t)),ou+' : tracés');
           g.ans.forEach((a,j)=>{ev(`hsGlVa(${j})`);ok(D.querySelector('.hs-carte output').textContent===String(a)&&D.querySelector('.hs-gliss p').textContent===g.leg[j],ou+' : date '+a);});

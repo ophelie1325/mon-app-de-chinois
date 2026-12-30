@@ -8,9 +8,9 @@ Modèle : court
 ### Sujet 1 — La mémoire du « siècle d’humiliation » (écran 5.1, 12 min)
 - K1 [fait] « Cent ans de honte nationale » : la période qui va de 1839 à 1949, de la guerre de l’opium à la République populaire. Les faits sont établis, et chaque élève chinois les apprend.
 - K2 [mécanisme] L’État entretient cette mémoire, surtout depuis les années 1990, après les manifestations de 1989 et leur répression. Mais il ne l’a pas inventée : dès 1915, après les « Vingt et une demandes » du Japon, des écoles et des associations la portent.
-- K3 [mécanisme] Aujourd’hui, elle accompagne un récit tourné vers l’avenir, le « renouveau national », et sert parfois à répondre à l’étranger.
+- K3 [mécanisme] Aujourd’hui, elle accompagne un récit tourné vers l’avenir, le « renouveau national », et sert parfois à répondre à l’étranger, comme en août 2022, face au G7.
 - K4 [mécanisme] Pékin relie la cession de Taïwan, en 1895, à l’objectif de réunification. Beaucoup de Taïwanais ne partagent pas ce récit. L’île a été japonaise de 1895 à 1945 et a son propre gouvernement depuis 1949.
-- K5 [débat] Enseigner aussi les responsabilités de la cour des Qing ? Des historiens chinois le demandent, d’autres craignent qu’on oublie qui a envahi qui.
+- K5 [débat] Enseigner aussi les erreurs de la cour des Qing ? En 2006, Yuan Weishi le demande ; Zhang Haipeng lui répond que le fil de cette histoire, c’est la résistance. Chacun craint un oubli : les fautes de la cour, ou qui a envahi qui.
 
 ## Sujet 1
 
@@ -98,3 +98,29 @@ Retour : Dans le discours officiel, rappeler l’humiliation sert à dire que le
 - [x] On peut comprendre cette mémoire et regarder à quoi elle sert. (K3, K5)
 
 Retour : Avant de juger une réaction, savoir de quoi on se souvient, et qui était là.
+
+### Q8 · CLASSER · À quoi sert le rappel de l’humiliation dans chacune de ces situations ? Les phrases sont imaginées.
+
+A : Annoncer l’avenir
+
+B : Répondre à l’étranger
+
+C : Parler de Taïwan
+
+- [A] « Le pays a été humilié ; il redevient fort. » (K3)
+- [B] « Ces ministres se croient encore en 1900. » (K3)
+- [C] « L’île a été perdue en 1895 ; elle doit revenir. » (K4)
+- [A] « Cette fois, le renouveau est en marche. » (K3)
+- [B] « Le temps où l’on nous dictait nos décisions est fini. » (K3)
+
+Retour : Le même souvenir sert à plusieurs choses. Le repérer aide à comprendre un discours, sans obliger à l’approuver.
+
+### Q9 · PLUS · Que défend l’historien Yuan Weishi, en 2006 ?
+
+- [x] Les manuels doivent aussi montrer les erreurs de la cour. (K5)
+- [ ] L’incendie du Yuanmingyuan était justifié. (K5) — Il dit au contraire que c’est un crime.
+- [x] L’école doit apprendre à réfléchir, même sur les fautes de son pays. (K5)
+- [ ] Il ne faut plus enseigner cette période. (K5) — Il veut qu’on l’enseigne autrement.
+- [x] En déclarant la guerre en 1900, Cixi a aggravé la crise. (K5)
+
+Retour : Zhang Haipeng lui répond que le fil de cette histoire, c’est la résistance. Les deux veulent qu’on s’en souvienne.

@@ -503,44 +503,145 @@ Vous pouvez maintenant vérifier ce que vous avez retenu.
 
 ## Partie 4 — Point langue
 
+### Écran 4.0 — Avant de commencer
+
+La partie 3 s’est arrêtée en 1911, quand la dynastie vacille. Son histoire politique se termine là. Mais un empire laisse aussi des traces dans la langue, et ces traces, vous pouvez les entendre et les lire aujourd’hui.
+
+**La question de cette partie : que reste-t-il des Qing dans le chinois que vous apprenez ?**
+
+**D’abord**, les mots : la langue des Mandchous s’est presque perdue, alors que des mots nouveaux sont entrés en chinois.
+
+**Ensuite**, trois caractères que le module vous a fait croiser : la bannière, l’interdit, le pays.
+
 ### Écran 4.1 — Des mots qui font l’aller-retour
 
-**Un empire à plusieurs langues.** Le mandchou est une langue toungouse, sans parenté avec le chinois. Son écriture, créée en 1599, vient de l’écriture mongole, elle-même issue de l’écriture ouïghoure. Au palais, beaucoup d’enseignes et de stèles sont bilingues ; certaines ont quatre langues, avec le mongol et le tibétain. Très peu nombreux face aux Han, les Mandchous ont peu à peu adopté le chinois, dès le XVIIIᵉ siècle. Aujourd’hui, leur langue n’a presque plus de locuteurs de naissance. Une langue très proche, le sibe (锡伯, Xībó), se parle encore au Xinjiang, chez les descendants d’une garnison envoyée au XVIIIᵉ siècle.
+Commençons par une question que la partie 1 a laissée ouverte. Les Mandchous ont gouverné la Chine pendant plus de deux siècles et demi. Alors, pourquoi parle-t-on chinois à Pékin, et non mandchou ?
 
-**Nommer le monde nouveau.** À la fin du XIXᵉ siècle, il faut des mots pour « société » ou « économie ». On raconte souvent que la Chine les a tous pris au Japon. C’est plus intéressant que ça : beaucoup sont de vieux mots chinois, auxquels le Japon donne un sens nouveau, et qui reviennent changés. Pourquoi le Japon ? Après 1868, il traduit en masse des livres occidentaux. Après la défaite de 1895, les étudiants chinois partis là-bas rapportent ces mots.
+**Les vainqueurs avaient leur propre langue.** Le mandchou fait partie des langues toungouses, une famille du nord-est de l’Asie, sans parenté avec le chinois. En 1599, Nurhaci (努尔哈赤, Nǔ’ěrhāchì), le chef qui a créé les bannières, fait mettre au point une écriture pour cette langue. Elle est tirée de l’écriture mongole, elle-même issue de l’écriture ouïghoure.
 
-- **经济** (jīngjì) : d’abord « gouverner et aider le peuple », puis « économie ».
-- **社会** (shèhuì) : d’abord une réunion autour de l’autel du dieu du sol, puis « société ».
-- **民主** (mínzhǔ) : dans les textes anciens, « le maître du peuple », donc le souverain ! Il désigne un régime politique occidental dès 1864, dans un livre traduit en Chine même. Ce mot-là n’a donc pas attendu le Japon.
+**Une fois à Pékin, ils la gardent, au moins sur les murs.** En effet, l’empereur règne sur plusieurs peuples et s’adresse à chacun, comme vous l’avez vu dans la partie 1. C’est pourquoi beaucoup d’enseignes et de stèles du palais sont bilingues ; certaines ont même quatre langues, avec le mongol et le tibétain.
 
-**Un mot du quotidien : 洋** (yáng), « l’océan », puis « venu d’outre-mer ». L’oignon est 洋葱 (yángcōng), la « ciboule d’outre-mer ». 洋气 (yángqì) veut dire « chic », et son contraire 土气 (tǔqì), « plouc » : un rapport de force resté dans la langue.
+**Mais ils finissent par parler chinois.** Pourquoi ? Parce qu’ils sont très peu nombreux et qu’ils vivent au milieu des Han. Dès le XVIIIᵉ siècle, le mandchou recule donc parmi eux. Aujourd’hui, il n’a presque plus de locuteurs de naissance.
 
-**Une phrase à dire.** « En 1905, les examens impériaux ont été supprimés » : 一九零五年 (yī jiǔ líng wǔ nián), 科举取消了 (kējǔ qǔxiāo le). L’année se lit chiffre par chiffre. Le verbe 取消 (qǔxiāo), « annuler, supprimer », sert tous les jours : on l’emploie aussi pour un rendez-vous.
+**Une langue très proche a pourtant survécu, loin de Pékin.** En 1764, juste après la conquête du Xinjiang, la cour doit garder ce territoire. Elle y envoie des Sibe (锡伯, Xībó), un peuple du Nord-Est : plus de mille soldats partent avec leurs familles, pour une marche de plus d’un an. Ils ne reviendront pas. Leurs descendants parlent encore le sibe. Ainsi, c’est à l’autre bout de l’empire que l’on entend ce qui ressemble le plus au mandchou.
+
+**Pendant que le mandchou recule, le chinois, lui, doit s’agrandir.** À la fin du XIXᵉ siècle, après les défaites racontées dans les parties 2 et 3, des lettrés veulent comprendre les pays qui ont battu la Chine. Or il faut des mots pour des idées comme « société » ou « économie ». D’où viennent-ils ?
+
+On raconte souvent que la Chine les a tous pris au Japon. C’est en partie vrai, mais le trajet est plus long :
+
+1. **Au départ, de vieux mots chinois.** Le Japon lit les textes chinois depuis des siècles, et il en connaît les mots.
+2. **Au Japon, un sens nouveau.** Après 1868, le Japon traduit en masse des livres occidentaux. Pour nommer les idées nouvelles, ses traducteurs reprennent ces vieux mots et leur donnent un autre sens.
+3. **Le retour en Chine.** Après la défaite de 1895, des étudiants chinois partent au Japon. Ils y apprennent ces mots, puis les rapportent.
+
+Voici trois exemples. Les deux premiers ont fait ce voyage, le troisième non :
+
+- **经济** (jīngjì) voulait dire « gouverner et aider le peuple ». Il veut dire maintenant « économie ».
+- **社会** (shèhuì) désignait une réunion autour de l’autel du dieu du sol. Il veut dire maintenant « société ».
+- **民主** (mínzhǔ) voulait dire « le maître du peuple », donc le souverain ! Il veut dire maintenant « démocratie ». Mais ce mot n’a pas attendu le Japon : dès 1864, il désigne un régime politique occidental dans un livre de droit international traduit en Chine même.
+
+**Les étrangers ont aussi laissé leur trace dans un mot du quotidien : 洋** (yáng). Il veut dire « l’océan ». Comme les Occidentaux arrivent par la mer, il prend aussi le sens de « venu d’outre-mer ». On le retrouve dans des mots très courants :
+
+- **洋葱** (yángcōng), l’oignon : mot à mot, la « ciboule d’outre-mer » ;
+- **洋气** (yángqì), « chic » : ce qui a l’air de venir de l’étranger ;
+- **土气** (tǔqì), « plouc » : le contraire, ce qui a l’air de sortir de la terre du village.
+
+Ce qui vient d’ailleurs est élégant, ce qui vient d’ici est grossier : ces deux derniers mots gardent la trace d’une époque où l’étranger paraissait supérieur.
+
+**Une phrase à dire.** Dans la partie 3, vous avez vu la fin des examens impériaux. En chinois, cela se dit simplement :
+
+« En 1905, les examens impériaux ont été supprimés » : 一九零五年 (yī jiǔ líng wǔ nián), 科举取消了 (kējǔ qǔxiāo le).
+
+L’année se lit chiffre par chiffre. Le verbe 取消 (qǔxiāo) veut dire « annuler, supprimer ». Il sert tous les jours : on l’emploie aussi pour un rendez-vous.
 
 ### Écran 4.2 — Trois caractères
 
-**旗 (qí), la bannière.** Caractère phono-sémantique : 㫃 (yǎn), un drapeau au vent, donne le sens ; 其 (qí) donne le son. Le *Shuowen*, dictionnaire des Han, y voit le drapeau sous lequel les soldats se retrouvent. Le 旗袍 (qípáo) moderne naît dans les années 1920. Deux explications : il viendrait de la robe des femmes des bannières, d’où son nom, ou de la longue robe des hommes, que des femmes adoptent pour affirmer l’égalité.
-Aujourd’hui : 国旗 (guóqí), drapeau national.
+Les mots voyagent, et les caractères aussi ont une histoire. En voici trois que ce module vous a fait croiser. Pour chacun, cherchez deux choses : quelle partie donne le sens, et quelle partie donne le son. Quand un caractère est fait ainsi, on dit qu’il est **phono-sémantique**. C’est le cas d’environ huit caractères sur dix.
 
-**禁 (jìn), interdire.** Phono-sémantique : 示 (shì), l’autel, donne le sens ; 林 (lín) donne le son. Le *Shuowen* parle d’un interdit lié au faste et au néfaste. L’image d’un « bois sacré » est une interprétation souvent proposée, pas une certitude. Sous les Qing, interdire l’opium se dit 禁烟 (jìnyān) ; aujourd’hui, ce mot veut dire « interdiction de fumer ». La Cité interdite est 紫禁城 (Zǐjìnchéng).
+**旗 (qí), la bannière.** C’est le mot des Huit Bannières, l’organisation qui a permis aux Mandchous de conquérir la Chine. 㫃 (yǎn), un drapeau au vent, donne le sens ; 其 (qí) donne le son. Le *Shuowen*, un dictionnaire de l’époque des Han, y voit le drapeau sous lequel les soldats se retrouvent.
+On retrouve ce caractère dans 旗袍 (qípáo), la robe chinoise ajustée. Elle naît sous cette forme dans les années 1920, donc après la chute des Qing. Alors, pourquoi ce nom ? Il y a deux explications : elle viendrait de la robe des femmes des bannières ; ou bien de la longue robe des hommes, que des femmes adoptent pour affirmer l’égalité.
+Aujourd’hui : 国旗 (guóqí), le drapeau national.
+
+**禁 (jìn), interdire.** C’est le mot de la lutte contre l’opium. 示 (shì), l’autel, donne le sens ; 林 (lín), proche de *jìn*, donne le son. Pourquoi un autel ? Parce que le *Shuowen* parle d’un interdit lié à ce qui porte bonheur ou malheur. Comme 林 veut dire « forêt », on y voit parfois l’image d’un « bois sacré ». C’est une interprétation, pas une certitude.
+Sous les Qing, 禁烟 (jìnyān) veut dire « interdire l’opium ». Aujourd’hui, on lit ces deux mêmes caractères sur les murs, mais ils veulent dire « interdiction de fumer » : 烟 (yān) désigne la fumée, et donc aussi bien l’opium que le tabac. Autre exemple : la Cité interdite s’appelle 紫禁城 (Zǐjìnchéng).
 Aujourd’hui : 禁止 (jìnzhǐ), interdire.
 
-**国 (guó), le pays.** Forme traditionnelle : 國, une enceinte 囗 autour de 或. À l’origine, 或 suffisait pour dire « territoire » ; on a ajouté l’enceinte plus tard. Pour 或, l’explication habituelle voit une arme 戈 qui garde un lieu ; d’autres paléographes y voient 戈 avec un élément qui donne le son. La forme 国, avec le jade 玉, est une ancienne forme courante, devenue officielle avec la simplification. Les Taiping, eux, écrivaient 囯, avec le roi 王.
-Aujourd’hui : 国家 (guójiā), le pays, l’État. Le mot est déjà dans les textes de l’Antiquité ; il prend au XIXᵉ siècle le sens d’État-nation.
+**国 (guó), le pays.** Celui-ci n’est pas construit de la même façon, et il s’est écrit de plusieurs manières :
+1. **或.** Au départ, ce caractère suffit pour dire « territoire ». On y voit d’habitude une arme, 戈, qui garde un lieu. D’autres spécialistes pensent que l’un des éléments donne le son.
+2. **國.** Ensuite, on ajoute une enceinte, 囗, autour de 或. C’est la forme traditionnelle, encore utilisée à Taïwan et à Hong Kong.
+3. **囯.** Les Taiping mettent le roi, 王, au centre de l’enceinte. On l’explique ainsi : leur chef, Hong Xiuquan, porte le titre de « Roi céleste ».
+4. **国.** Aujourd’hui, il y a le jade, 玉, à l’intérieur. Cette forme est ancienne, mais elle devient officielle en Chine en 1956, avec la simplification des caractères.
+Aujourd’hui : 国家 (guójiā), le pays, l’État. Le mot existe depuis l’Antiquité. Mais au XIXᵉ siècle, il prend un sens nouveau, celui d’État-nation, c’est-à-dire d’un État qui se confond avec un peuple. Comme pour « société » et « économie », le mot est vieux et l’idée est neuve.
+
+### Écran 4.3 — Ce qu’il faut retenir de la partie 4
+
+**La question était : que reste-t-il des Qing dans le chinois d’aujourd’hui ?**
+
+1. **Peu de mandchou.** Trop peu nombreux au milieu des Han, les vainqueurs ont fini par parler la langue des vaincus.
+2. **Des mots modernes.** Beaucoup de vieux mots chinois ont pris un sens nouveau au Japon, puis sont revenus. Mais pas tous.
+3. **Des traces de l’époque.** 洋 rappelle les étrangers, 禁烟 l’opium, 旗袍 les bannières.
+
+**La conséquence :** la langue garde le souvenir de cette époque, même quand on ne le remarque pas. Mais il existe aussi une mémoire voulue, que l’on enseigne et que l’on commémore. C’est la partie 5.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu.
 
 ## Partie 5 — Clé de lecture du présent
 
+### Écran 5.0 — Avant de commencer
+
+Vous connaissez maintenant les faits : l’opium, les traités, le Yuanmingyuan, la guerre contre le Japon, les Boxers. Ils ont plus d’un siècle. Pourtant, des responsables chinois en parlent encore, parfois à propos de l’actualité.
+
+**La question de cette partie : pourquoi cette histoire compte-t-elle autant dans la Chine d’aujourd’hui ?**
+
+**D’abord**, d’où vient cette mémoire, et qui l’entretient.
+
+**Ensuite**, à quoi elle sert aujourd’hui.
+
+**Enfin**, ce que des Chinois eux-mêmes en discutent.
+
 ### Écran 5.1 — La mémoire du « siècle d’humiliation »
 
-En Chine, on appelle 百年国耻 (bǎinián guóchǐ), « cent ans de honte nationale », la période qui va de 1839 à 1949, de la guerre de l’opium à la fondation de la République populaire. Les faits sont là : vous venez d’en lire une partie. Chaque élève chinois les apprend.
+Cette mémoire a un nom : 百年国耻 (bǎinián guóchǐ), « cent ans de honte nationale ». En français, on dit souvent le « siècle d’humiliation ». Il commence en 1839, avec l’opium, et finit en 1949, avec la fondation de la République populaire. Une grande partie de ces cent ans se passe donc sous les Qing. La suite, jusqu’à la guerre contre le Japon, est dans les modules suivants.
 
-**Qui entretient cette mémoire ?** L’État, surtout depuis l’« éducation patriotique » des années 1990. Elle est lancée après les manifestations de 1989 et leur répression : le Parti juge que la jeunesse connaît mal cette histoire. Mais l’État n’a pas inventé cette mémoire. Dès 1915, après un ultimatum du Japon, qui veut imposer à la Chine ses « Vingt et une demandes », des écoles et des associations font du 9 mai un jour de la honte nationale. Sous la République, le calendrier a compté jusqu’à 26 dates de ce genre.
+Pour comprendre, il faut séparer deux choses : **ce qui s’est passé**, et **ce que l’on fait de ce souvenir**. Les faits sont établis, et chaque élève chinois les apprend. Voyons maintenant le souvenir.
 
-**À quoi sert-elle aujourd’hui ?** Dans le discours officiel, elle accompagne un récit tourné vers l’avenir, le « renouveau national » (民族复兴, mínzú fùxīng). Il arrive qu’un porte-parole y fasse une allusion directe : en août 2022, celle du ministère des Affaires étrangères a dit que les ministres du G7 semblaient se croire encore au temps de l’alliance des huit nations. C’est la coalition des huit armées de 1900. Taïwan tient une place à part dans cette mémoire : Pékin relie sa cession de 1895 à l’objectif de réunification, un récit que beaucoup de Taïwanais ne partagent pas. L’île a été japonaise de 1895 à 1945, et elle a son propre gouvernement depuis 1949.
+**1915 : une mémoire qui naît dans la société.** Les Qing sont tombés depuis trois ans. La jeune République est faible, et le Japon en profite : il présente à la Chine « Vingt et une demandes », qui lui donneraient de grands pouvoirs dans le pays. Puis il lance un ultimatum. Le gouvernement chinois cède le 9 mai. Des écoles et des associations font alors de cette date un jour de la honte nationale. Ensuite, d’autres dates s’ajoutent : le calendrier de la République en a compté jusqu’à 26.
 
-**Des Chinois en débattent.** Des historiens demandent qu’on enseigne aussi les responsabilités de la cour des Qing, sans excuser les agresseurs. D’autres craignent qu’à trop insister sur ces fautes, on oublie qui a envahi qui.
+**Années 1990 : l’État en fait un programme.** En 1989, de grandes manifestations ont lieu à Pékin et dans d’autres villes, et l’armée les réprime. Après cela, le Parti communiste juge que la jeunesse connaît mal l’histoire des agressions étrangères. C’est pourquoi il lance l’« éducation patriotique », à l’école, dans les musées et dans des lieux de mémoire. L’État n’a donc pas inventé cette mémoire, mais il lui a donné une place beaucoup plus grande.
 
-**Vu d’Europe**, on entend parfois que la Chine est « susceptible ». Avant de le dire, il est utile de savoir de quoi elle se souvient, et qui était là.
+**À quoi sert-elle aujourd’hui ?** On la rencontre dans trois situations :
+
+1. **Pour parler de l’avenir.** Le discours officiel annonce le « renouveau national » (民族复兴, mínzú fùxīng). L’idée est simple : la Chine a été forte, puis humiliée, et elle redevient forte. Dans ce récit, le « siècle d’humiliation » est ce dont il faut sortir pour toujours.
+2. **Pour répondre à l’étranger.** En août 2022, le G7, un groupe de sept pays riches, critique les menaces de la Chine contre Taïwan. Une porte-parole du ministère chinois des Affaires étrangères répond que ces pays semblent se croire encore au temps de l’alliance des huit nations. Vous connaissez cette alliance : ce sont les huit armées entrées dans Pékin en 1900. En Chine, où l’on apprend cette histoire à l’école, l’allusion se comprend tout de suite.
+3. **Pour parler de Taïwan.** En 1895, les Qing ont dû céder l’île au Japon. Pékin relie cette perte à son objectif de réunification. Mais beaucoup de Taïwanais ne partagent pas ce récit. En effet, leur histoire a suivi un autre chemin : l’île a été japonaise de 1895 à 1945, et elle a son propre gouvernement depuis 1949.
+
+**Des Chinois en débattent.** Que faut-il enseigner sur cette période ? En 2006, deux historiens se sont répondu dans le même journal :
+
+- **Yuan Weishi** (袁伟时, Yuán Wěishí), que vous avez rencontré avec les Boxers, demande qu’on enseigne aussi les erreurs de la cour. D’après lui, elle a aggravé les crises, par exemple en 1900, quand Cixi a déclaré la guerre aux puissances. Il dit pourtant que l’incendie du Yuanmingyuan est un crime. Pour lui, l’école doit apprendre à réfléchir, même sur ses propres fautes.
+- **Zhang Haipeng** (张海鹏, Zhāng Hǎipéng) lui répond que le fil de cette histoire, c’est la résistance aux puissances étrangères et à l’ordre ancien.
+
+Pourquoi cela divise-t-il ? Parce que chacun craint un oubli. Les uns craignent qu’on oublie les fautes de la Chine ; les autres, qu’à trop en parler, on oublie qui a envahi qui.
+
+**Et vu d’Europe ?** On entend parfois que la Chine est « susceptible » quand on la critique. Or des armées européennes étaient à Canton, au Yuanmingyuan et à Pékin. Connaître ces faits n’oblige pas à approuver tout ce que dit le gouvernement chinois. Mais cela permet de comprendre à quoi il fait allusion, et pourquoi cette allusion touche beaucoup de Chinois.
+
+### Écran 5.2 — Ce qu’il faut retenir de la partie 5, et du module
+
+**La question était : pourquoi cette histoire compte-t-elle autant aujourd’hui ?**
+
+1. **Parce que les faits sont graves**, et qu’ils sont établis.
+2. **Parce que la société s’en est souvenue très tôt**, dès 1915.
+3. **Parce que l’État s’en sert** depuis les années 1990, pour parler de l’avenir, de l’étranger et de Taïwan.
+
+**Et pour tout le module ?** Voici le fil, de 1644 à 1911 :
+
+1. **Un empire conquis par un petit peuple.** Les Mandchous prennent la Chine, puis la gouvernent en s’adaptant à chaque peuple.
+2. **Un empire plus grand et plus peuplé que jamais, mais fragile.** Il manque de terre et d’argent.
+3. **Des assauts venus de l’extérieur.** Avec l’opium et les guerres, la Chine perd des ports, des terres et le contrôle de ses taxes.
+4. **Des crises venues de l’intérieur.** Les révoltes et la famine épuisent l’État.
+5. **Des réformes trop tardives.** Elles forment les gens qui vont renverser la dynastie.
+
+Dedans et dehors, les crises se nourrissent l’une l’autre : c’est la leçon du module. La suite commence à Wuchang, en octobre 1911, dans le module suivant.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu, partie par partie, puis sur tout le module.
 
 ---
 
@@ -579,7 +680,14 @@ En Chine, on appelle 百年国耻 (bǎinián guóchǐ), « cent ans de honte nat
 - Fin des examens : https://chiculture.org.hk/en/node/1789 ; étudiants au Japon : https://www.aisixiang.com/data/45070.html ; derniers examens dans les cellules, en 1902 : https://cudl.lib.cam.ac.uk/view/PR-FH-00311-00473-00003
 - 1908 et la régence : https://uw.manifoldapp.org/read/6dc24326-22ee-4cdc-9f66-52376c2d4f10/section/e0df5a08-0e1e-4585-b094-97e98ab25043 ; premiers chemins de fer : https://en.wikipedia.org/wiki/Railway_Protection_Movement
 - La natte coupée : https://www.theworldofchinese.com/2019/07/hairy-history/ ; https://chinadigitaltimes.net/chinese/?p=178171
-- Mots venus du Japon : https://era.library.ualberta.ca/items/7a720afb-3af4-4105-9762-a99b2f61180a ; après 1895 : https://releve.erudit.org/fr/revues/meta/2016-v61-meta02902/1038685ar.pdf ; recul du mandchou : https://wikipedia.com/wiki/ISO_639:mnc
-- Langue : https://www.cuhk.edu.hk/ics/21c/media/articles/c056-199910047.pdf (民主) ; https://www.zdic.net/hans/禁 ; https://www.zdic.net/hans/旗 ; https://en.wiktionary.org/wiki/國 ; https://core.ac.uk/download/110065422.pdf (qipao)
-- Vingt et une demandes : https://chiculture.org.hk/en/photo-story/1562 ; « éducation patriotique » : https://www.almendron.com/tribuna/wp-content/uploads/2019/05/isq-zheng-wang-12-08.pdf
+- Mots venus du Japon : https://era.library.ualberta.ca/items/7a720afb-3af4-4105-9762-a99b2f61180a ; après 1895 : https://releve.erudit.org/fr/revues/meta/2016-v61-meta02902/1038685ar.pdf
+- Le mandchou et son écriture : https://artsandculture.google.com/asset/archives-in-old-manchu-anonymous/NAGtb7YJVSkFHg (musée du Palais, Taipei) ; https://journal.fi/store/article/view/45161/11433 (article scientifique, en anglais) ; recul du mandchou : https://languagelog.ldc.upenn.edu/nll/?p=34726
+- Les Sibe : https://languagelog.ldc.upenn.edu/nll/?p=34726 (leur langue) ; https://www.orientalstudies.ru/eng/images/pdf/WMO_9_1_2019_05_zhuangsheng.pdf (le départ de 1764) ; https://www.pressreader.com/china/china-daily-hong-kong/20130815/281629597913057 (la marche)
+- Le livre de 1864, traduit à Pékin : https://ira.lib.polyu.edu.hk/handle/10397/84076 ; le mot 民主 : https://www.cuhk.edu.hk/ics/21c/media/articles/c056-199910047.pdf
+- Le caractère 囯 des Taiping : https://www.legends.com.tw/2025/05/16/taiping-heavenly-kingdom-shengbao-type-vi-forgery-%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9C%8B-%E8%81%96%E5%AF%B6-%E7%AC%AC%E5%85%AD%E9%A1%9E%E4%BB%BF%E8%A3%BD%E5%93%81/ (site de collectionneurs de monnaies)
+- Caractères : https://omniglot.com/language/articles/chinesemyths.htm (huit sur dix) ; simplification de 1956 : https://www.ourchinastory.com/en/13952/China%20promulgated
+- Trois caractères : https://www.zdic.net/hans/禁 ; https://www.zdic.net/hans/旗 ; https://en.wiktionary.org/wiki/國 ; https://core.ac.uk/download/110065422.pdf (qipao)
+- Vingt et une demandes : https://chiculture.org.hk/en/photo-story/1562 ; l’accord du 9 mai : https://e-ir.info/?p=14775 ; « éducation patriotique » : https://www.almendron.com/tribuna/wp-content/uploads/2019/05/isq-zheng-wang-12-08.pdf
+- Musées et lieux de l’« éducation patriotique » : https://hasp.ub.uni-heidelberg.de/catalog/view/1743/3097/132839
+- Le débat de 2006 : https://www.aisixiang.com/data/848.html (Yuan Weishi) ; https://www.aisixiang.com/data/9363.html (sa réponse à Zhang Haipeng)
 - Honte nationale : https://www.aisixiang.com/data/100335.html ; G7 et huit nations : https://www.mfa.gov.cn/web/fyrbt_673021/202208/t20220804_10734474.shtml

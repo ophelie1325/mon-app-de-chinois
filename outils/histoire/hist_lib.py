@@ -110,6 +110,12 @@ class Module:
             m = re.match(rf'^\*\*([{HAN}]) \(([{PY}]+)\)(?:, (.+?))?\.\*\* (.+)$', par.split('\n')[0])
             if m:
                 s.mot(m[1], m[2], '', num); L = par.split('\n')
+                if len(L) > 2:   # plusieurs paragraphes, ou une liste numérotée, avant « Aujourd’hui »
+                    h, ol = s.ligne(m[4], num), []
+                    for x in L[1:-1]:
+                        if re.match(r'\d\. ', x): ol.append('<li>' + s.ligne(x[3:], num) + '</li>')
+                        else: h += '</p><p>' + s.ligne(x, num)
+                    out.append({'k': 'car', 'c': m[1], 'py': m[2], 'sens': m[3] or '', 'h': h, 'auj': s.ligne(re.sub(r'^Aujourd’hui(?: :|,) ', '', L[-1]), num), **({'ol': ''.join(ol)} if ol else {})}); continue
                 out.append({'k': 'car', 'c': m[1], 'py': m[2], 'sens': m[3] or '', 'h': s.ligne(m[4], num), 'auj': s.ligne(re.sub(r'^Aujourd’hui(?: :|,) ', '', L[1]), num) if len(L) > 1 else ''})
                 if len(L) > 1 and not L[1].startswith('Aujourd’hui'): out[-1]['h'] += '<br>' + out[-1]['auj']; out[-1]['auj'] = ''
                 continue
@@ -148,7 +154,7 @@ class Module:
             for e in P['ecrans']:
                 if e['id'] == num:
                     if isinstance(apres, str):   # les premiers mots d’un bloc : la figure le suit, même si le texte bouge
-                        nu = lambda b: re.sub('<[^>]+>|[\x01\x02]', '', b.get('t', '') + ' ' + b.get('h', '') + ' '.join(b.get('li', []))).replace('\u00a0', ' ').strip()
+                        nu = lambda b: re.sub('<[^>]+>|[\x01\x02]', '', b['c'] if b['k'] == 'car' else b.get('t', '') + ' ' + b.get('h', '') + ' '.join(b.get('li', []))).replace('\u00a0', ' ').strip()
                         k = [i for i, b in enumerate(e['blocs']) if nu(b).startswith(apres)]
                         if len(k) != 1: ko(f'{num} : {len(k)} bloc commence par « {apres} »'); return
                         apres = k[0]
@@ -170,6 +176,34 @@ class Module:
                 u.append([nbsp(nom[:1].upper() + nom[1:]), m[2]])
             out.append([nbsp(titre or ''), u])
         return out
+
+    def sourcer(s, fichier):
+        """Relie chaque passage à ses sources : b['s'] = [[rang du thème, rangs des liens (vide = tous)]…]."""
+        S = s.sources(); vus = set(); e = None
+        nu = lambda b: re.sub('<[^>]+>|[\x01\x02]', '', b['c'] if b['k'] == 'car' else b.get('t', '') + ' ' + b.get('h', '') + ' '.join(b.get('li', []))).replace('\u00a0', ' ').strip()
+        for l in open(os.path.join(RACINE, 'outils/histoire/sources', fichier), encoding='utf-8'):
+            l = l.strip()
+            if not l or l[0] == '#': continue
+            if l[0] == '@':
+                e = [x for P in s.parties for x in P['ecrans'] if x['id'] == l[1:]]
+                if not e: ko('sources : écran ' + l); return
+                e = e[0]; continue
+            debut, refs = [x.strip() for x in l.split(' | ')]; suite = debut.startswith('ul après '); debut = debut.replace('ul après ', '')
+            k = [i for i, b in enumerate(e['blocs']) if nu(b).startswith(debut)]
+            if len(k) != 1: ko(f"sources {e['id']} : {len(k)} bloc commence par « {debut} »"); continue
+            b = e['blocs'][k[0] + suite] if k[0] + suite < len(e['blocs']) else {}
+            if suite and b.get('k') != 'ul': ko(f"sources {e['id']} : pas de liste après « {debut} »"); continue
+            if b['k'] == 'p' and re.sub('<[^>]+>', '', b['h']).endswith(':'): ko(f"sources {e['id']} : « {debut} » annonce une liste, mettre « ul après »")
+            if 's' in b: ko(f"sources {e['id']} : « {debut} » deux fois")
+            b['s'] = []
+            for ref in refs.split(' ; '):
+                nom, _, n = ref.partition('/'); q = [i for i, x in enumerate(S) if x[0].replace('\u00a0', ' ').startswith(nom)]
+                n = [int(x) - 1 for x in n.split(',')] if n else []
+                if len(q) != 1 or any(x >= len(S[q[0]][1]) for x in n): ko(f"sources {e['id']} : « {ref} » ({len(q)} thème)"); continue
+                b['s'].append([q[0], n]); vus |= {(q[0], x) for x in (n or range(len(S[q[0]][1])))}
+        for i, x in enumerate(S):
+            for j, u in enumerate(x[1]):
+                if (i, j) not in vus: ko(f'source jamais reliée à un passage : {x[0]} / {j + 1}')
 
     def emettre(s, figs_mots=()):
         for h in list(s.lex):

@@ -89,7 +89,7 @@ LEX = {
 '马关条约': ('Mǎguān tiáoyuē', 'Le traité de Shimonoseki, en 1895.', 'n'),
 '义和团': ('Yìhétuán', 'Les « milices de la justice et de la concorde », dites Boxers.', 'n'),
 '慈禧': ('Cíxǐ', 'Cixi, impératrice douairière.', 'n'),
-'袁伟时': ('Yuán Wěishí', 'Yuan Weishi, historien chinois.', 'n'),
+
 '光绪': ('Guāngxù', 'L’empereur Guangxu.', 'n'),
 '戊戌变法': ('Wùxū biànfǎ', 'Les réformes des Cent Jours, en 1898.', 'n'),
 '谭嗣同': ('Tán Sìtóng', 'Tan Sitong, réformateur exécuté en 1898.', 'n'),
@@ -106,6 +106,8 @@ LEX = {
 '国': ('guó', 'Le pays, l’État.', 'n'), '國': ('guó', 'Forme traditionnelle de 国.', 'n'), '囗': ('wéi', 'L’enceinte, un caractère employé seulement comme élément.', 'n'),
 '或': ('huò', 'À l’origine « territoire » ; aujourd’hui « ou, peut-être ».', 'n'), '戈': ('gē', 'Une hallebarde, une arme ancienne.', 'n'),
 '玉': ('yù', 'jade', 'm'), '囯': ('guó', 'Autre forme de 国, avec le roi 王. Les Taiping l’employaient.', 'n'), '王': ('wáng', 'roi', 'm'),
+'烟': ('yān', 'fumée ; tabac, cigarette', 'm'), '锡伯': ('Xībó', 'Les Sibe, un peuple du Nord-Est.', 'n'),
+'袁伟时': ('Yuán Wěishí', 'Yuan Weishi, historien chinois. En janvier 2006, son article critique les manuels scolaires.', 'n'), '张海鹏': ('Zhāng Hǎipéng', 'Zhang Haipeng, historien chinois. En 2006, il répond à Yuan Weishi.', 'n'),
 '国家': ('guójiā', 'pays, État', 'm'),
 '百年国耻': ('bǎinián guóchǐ', '« Cent ans de honte nationale », de 1839 à 1949.', 'n'),
 '民族复兴': ('mínzú fùxīng', 'Le « renouveau national ».', 'n'),
@@ -225,15 +227,20 @@ M.poser('3.5', '1905 : la fin des examens', photo('Un lieu d’examen, à Canton
 M.poser('3.5', 'les officiers de l’armée', {'type': 'frise', 't': 'Treize ans de réformes', 'pts': [['Été 1898', 'Les Cent Jours.'], ['21 septembre 1898', 'Cixi reprend le pouvoir.'], ['1901', 'Elle lance à son tour les « nouvelles politiques ».'], ['Septembre 1905', 'Les examens impériaux sont abolis.'], ['1909', 'Des assemblées sont élues dans les provinces.'], ['Mai 1911', 'La cour prend les chemins de fer. Le Sichuan se révolte.'], ['Octobre 1911', 'Wuchang : la dynastie va tomber.']]})
 
 # ---- Parties 4 et 5
-M.poser('4.1', 0, photo('Deux langues sur la même enseigne', oeuvre('enseigne', 'Panneau bleu à cadre rouge : à gauche trois caractères chinois, à droite des lettres mandchoues, écrites de haut en bas.', 'Une porte de la Cité interdite : le chinois à gauche, le mandchou à droite.', commons('', True), WM + 'Publicdomainpictures-plaque-19570.jpg')))
-M.poser('4.2', 2, photo('Le « pays » des Taiping', oeuvre('monnaie-taiping', 'Les deux faces d’une pièce ronde à trou carré, avec deux caractères sur chaque face.', 'Une pièce des Taiping. À gauche, en bas, le caractère s’écrit avec le roi au centre.', commons('Gohyuloong'), WM + 'Tian_Guo_Tong_Bao.jpg', BYSA)))
-M.poser('5.1', 1, {'type': 'frise', 't': 'Une mémoire qui se construit', 'pts': [['1839', 'Début de la période.'], ['1915', 'Des écoles et des associations font du 9 mai un jour de la honte nationale.'], ['1949', 'Fin de la période.'], ['Années 1990', 'L’« éducation patriotique » s’appuie sur elle.'], ['Août 2022', 'Une porte-parole y fait allusion à propos du G7.']]})
+M.poser('4.1', 'Une fois à Pékin', photo('Deux langues sur la même enseigne', oeuvre('enseigne', 'Panneau bleu à cadre rouge : à gauche trois caractères chinois, à droite des lettres mandchoues, écrites de haut en bas.', 'Une porte de la Cité interdite : le chinois à gauche, le mandchou à droite.', commons('', True), WM + 'Publicdomainpictures-plaque-19570.jpg')))
+M.poser('4.1', 'Une langue très proche', asie('1764 : la longue marche des Sibe', '34 40 270 130', 0.75, [[271.5, 108.4, 'Shenyang', 0, 15, 'middle'], [238, 126.8, 'Pékin', -5, 4, 'end'], [63, 89.5, 'Vallée de l’Ili', 4, 17, 'middle', '锡伯', 'Dans l’ouest du Xinjiang. Les descendants des soldats sibe y vivent encore, et une partie d’entre eux parlent le sibe.']],
+  [['l', 170, 92, 'Mongolie'], ['l', 96, 122, 'Xinjiang']], 'Trajet schématique, par la Mongolie.', route='M271.5 108.4L252 88L232.6 75.8L188.3 72L141.9 72L106.9 74L82 82L63 89.5'))
+M.poser('4.1', 'Au départ, de vieux mots', {'type': 'chaine', 't': 'L’aller-retour d’un mot : jīngjì', 'l': ['En Chine, au départ : « gouverner et aider le peuple »', 'Au Japon, après 1868 : « économie »', 'De retour en Chine, après 1895 : « économie »']})
+M.poser('4.2', '国', {'type': 'formes', 't': 'Quatre façons d’écrire « pays »', 'l': [['或', 'Au départ'], ['國', 'Taïwan, Hong Kong'], ['囯', 'Chez les Taiping'], ['国', 'Aujourd’hui']]},
+  photo('Le « pays » des Taiping', oeuvre('monnaie-taiping', 'Les deux faces d’une pièce ronde à trou carré, avec deux caractères sur chaque face.', 'Une pièce des Taiping. À gauche, en bas, le caractère s’écrit avec le roi au centre.', commons('Gohyuloong'), WM + 'Tian_Guo_Tong_Bao.jpg', BYSA)))
+M.poser('5.1', 'Années 1990', {'type': 'frise', 't': 'Une mémoire qui se construit', 'pts': [['1839', 'Début de la période.'], ['1915', 'Des écoles et des associations font du 9 mai un jour de la honte nationale.'], ['1949', 'Fin de la période.'], ['Années 1990', 'L’« éducation patriotique » s’appuie sur elle.'], ['Août 2022', 'Une porte-parole y fait allusion à propos du G7.']]})
 COMP = {'旗': [['㫃', 'yǎn', 'le sens', 'un drapeau au vent'], ['其', 'qí', 'le son', 'qí']], '禁': [['示', 'shì', 'le sens', 'l’autel'], ['林', 'lín', 'le son', 'lín, proche de jìn']], '国': [['囗', '', 'le sens', 'une enceinte'], ['玉', 'yù', 'la forme', 'le jade']]}
 for P in M.parties:
     for e in P['ecrans']:
         for b in e['blocs']:
             if b['k'] == 'car': b['comp'] = COMP[b['c']]
-FIL = {'1.0': '问', '1.6': '记', '2.0': '问', '2.5': '记', '3.0': '问', '3.6': '记', '1.1': '旗', '1.2': '征', '1.3': '统', '1.4': '山', '1.5': '书', '2.1': '茶', '2.2': '烟', '2.3': '约', '2.4': '海', '3.1': '乱', '3.2': '荒', '3.3': '船', '3.4': '拳', '3.5': '变', '4.1': '洋', '4.2': '字', '5.1': '忆'}
+FIL = {'1.0': '问', '1.6': '记', '2.0': '问', '2.5': '记', '3.0': '问', '3.6': '记', '1.1': '旗', '1.2': '征', '1.3': '统', '1.4': '山', '1.5': '书', '2.1': '茶', '2.2': '烟', '2.3': '约', '2.4': '海', '3.1': '乱', '3.2': '荒', '3.3': '船', '3.4': '拳', '3.5': '变', '4.0': '问', '4.3': '记', '5.0': '问', '5.2': '记', '4.1': '洋', '4.2': '字', '5.1': '忆'}
 for P in M.parties:
     for e in P['ecrans']: e['fil'] = FIL[e['id']]
+M.sourcer('qing.txt')
 M.emettre(figs_mots=('北京', '拉萨', '台湾', '香港', '广西', '南京', '山西', '山东', '汉城', '威海卫'))

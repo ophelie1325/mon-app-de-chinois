@@ -6,16 +6,16 @@ Modèle : court
 ## Ce qu’il faut avoir compris
 
 ### Sujet 1 — Des mots qui font l’aller-retour (écran 4.1, 10 min)
-- M1 [fait] Le mandchou est une langue toungouse, sans parenté avec le chinois. Son écriture vient de l’écriture mongole, elle-même issue de l’écriture ouïghoure.
-- M2 [fait] Très peu nombreux, les Mandchous adoptent peu à peu le chinois, dès le XVIIIᵉ siècle. Le mandchou n’a presque plus de locuteurs de naissance. Le sibe, très proche, se parle encore au Xinjiang, chez les descendants d’une garnison.
+- M1 [fait] Le mandchou est une langue toungouse, sans parenté avec le chinois. En 1599, Nurhaci lui fait donner une écriture. Elle vient de l’écriture mongole, elle-même issue de l’écriture ouïghoure.
+- M2 [fait] Très peu nombreux, les Mandchous adoptent peu à peu le chinois, dès le XVIIIᵉ siècle. Le mandchou n’a presque plus de locuteurs de naissance. Le sibe, très proche, se parle encore au Xinjiang, chez les descendants d’une garnison envoyée en 1764.
 - M3 [mécanisme] De vieux mots chinois reçoivent au Japon un sens nouveau et reviennent changés : « économie », « société ». Le Japon traduit en masse après 1868 ; des étudiants chinois rapportent les mots après 1895.
-- M4 [limite] Tous les mots modernes ne viennent pas du Japon : « démocratie », d’abord « le maître du peuple », désigne un régime politique dès 1864, dans un livre traduit en Chine.
+- M4 [limite] Tous les mots modernes ne viennent pas du Japon : « démocratie », d’abord « le maître du peuple », désigne un régime politique dès 1864, dans un livre de droit international traduit en Chine.
 - M5 [mécanisme] 洋 (yáng), l’océan, veut ensuite dire « venu d’outre-mer ». « Chic » contre « plouc » : un rapport de force resté dans la langue.
 - M6 [fait] Dire que les examens ont été supprimés : 科举取消了 (kējǔ qǔxiāo le). 取消 (qǔxiāo) veut dire « annuler, supprimer » ; une année se lit chiffre par chiffre.
 
 ### Sujet 2 — Trois caractères (écran 4.2, 6 min)
 - N1 [mécanisme] Dans un caractère phono-sémantique, un élément donne le sens, un autre donne le son : la bannière, interdire.
-- N2 [fait] Le pays s’est écrit de plusieurs façons. La forme actuelle, avec le jade, est ancienne ; elle est devenue officielle avec la simplification. Les Taiping y mettaient le roi.
+- N2 [fait] Le pays s’est écrit de plusieurs façons. La forme actuelle, avec le jade, est ancienne ; elle est devenue officielle en 1956, avec la simplification. Les Taiping y mettaient le roi.
 - N3 [limite] Certaines origines sont des explications proposées, pas des certitudes : le « bois sacré », la robe qipao, l’arme qui garde un lieu.
 - N4 [fait] 禁烟 (jìnyān) : interdire l’opium sous les Qing, interdiction de fumer aujourd’hui.
 
@@ -32,18 +32,7 @@ Modèle : court
 
 Retour : Très peu nombreux face aux Han, les vainqueurs ont fini par parler la langue des vaincus.
 
-### Q2 · CHAINE · D’une écriture d’Asie centrale à une langue parlée aujourd’hui : remettez les étapes dans l’ordre.
-
-1. L’écriture ouïghoure donne naissance à l’écriture mongole. (M1)
-2. L’écriture mongole sert à créer celle du mandchou. (M1)
-3. Au XVIIIᵉ siècle, une garnison sibe part pour le Xinjiang. (M2)
-4. Ses descendants parlent encore une langue proche du mandchou. (M2)
-- intrus : L’écriture chinoise donne naissance à l’écriture mandchoue. (M1) — Elle vient de l’écriture mongole.
-- intrus : Au palais, les enseignes en chinois disparaissent. (M1) — Beaucoup sont restées bilingues.
-
-Retour : Le mandchou s’est presque éteint. C’est loin du palais, au Xinjiang, qu’une langue très proche se parle encore.
-
-### Q3 · RELIER · Que voulaient dire ces mots autrefois ?
+### Q2 · RELIER · Que voulaient dire ces mots autrefois ?
 
 - 经济 (jīngjì), « économie » → gouverner et aider le peuple (M3)
 - 社会 (shèhuì), « société » → une réunion autour de l’autel du dieu du sol (M3)
@@ -54,7 +43,7 @@ Retour : Le mandchou s’est presque éteint. C’est loin du palais, au Xinjian
 
 Retour : Pour 民主 (mínzhǔ), le retournement est complet : d’un souverain, « le maître du peuple », à un régime politique occidental.
 
-### Q4 · ERREUR · Une étape de ce récit est fausse. Laquelle ?
+### Q3 · ERREUR · Une étape de ce récit est fausse. Laquelle ?
 
 1. Au XIXᵉ siècle, il faut des mots pour des idées nouvelles. (M3)
 2. Après 1868, le Japon traduit en masse des livres occidentaux. (M3)
@@ -67,7 +56,7 @@ Retour : Pour 民主 (mínzhǔ), le retournement est complet : d’un souverain,
 
 Retour : « Tout vient du Japon » est un raccourci. Il faut regarder l’histoire de chaque mot.
 
-### Q5 · PLUS · 洋气 (yángqì), « chic », et 土气 (tǔqì), « plouc » : que racontent ces deux mots ?
+### Q4 · PLUS · 洋气 (yángqì), « chic », et 土气 (tǔqì), « plouc » : que racontent ces deux mots ?
 
 - [x] Ce qui venait d’outre-mer a longtemps paru plus élégant. (M5)
 - [ ] 洋气 (yángqì) désigne d’abord les gens de la côte. (M5) — Le mot veut dire « chic » : 洋 (yáng), « venu d’outre-mer ».
@@ -77,7 +66,7 @@ Retour : « Tout vient du Japon » est un raccourci. Il faut regarder l’histoi
 
 Retour : 洋葱 (yángcōng), l’oignon, est la « ciboule d’outre-mer ».
 
-### Q6 · CHAINE · Dites en chinois : « En 1905, les examens impériaux ont été supprimés. » Commencez par l’année.
+### Q5 · CHAINE · Dites en chinois : « En 1905, les examens impériaux ont été supprimés. » Commencez par l’année.
 
 1. 一九零五年 (yī jiǔ líng wǔ nián) (M6)
 2. 科举 (kējǔ) (M6)
@@ -88,6 +77,17 @@ Retour : 洋葱 (yángcōng), l’oignon, est la « ciboule d’outre-mer ».
 
 Retour : 取消 (qǔxiāo) sert tous les jours, par exemple pour annuler un rendez-vous.
 
+### Q6 · CHAINE · De l’écriture ouïghoure à une langue qu’on entend encore : remettez les étapes dans l’ordre.
+
+1. L’écriture ouïghoure donne naissance à l’écriture mongole. (M1)
+2. En 1599, Nurhaci fait tirer de l’écriture mongole celle du mandchou. (M1)
+3. À Pékin, les Mandchous vivent au milieu des Han et prennent peu à peu leur langue. (M2)
+4. Aujourd’hui, le mandchou n’a presque plus de locuteurs, mais le sibe se parle encore au Xinjiang. (M2)
+- intrus : L’écriture chinoise donne naissance à l’écriture mandchoue. (M1) — Elle vient de l’écriture mongole.
+- intrus : En 1764, les Mandchous de Pékin partent tous pour le Xinjiang. (M2) — Ce sont des soldats sibe, venus du Nord-Est, avec leurs familles.
+
+Retour : Au Xinjiang, les Sibe sont restés longtemps entre eux : c’est là que survit la langue la plus proche du mandchou.
+
 ## Sujet 2
 
 ### Q7 · RELIER · Que fait chaque élément dans son caractère ?
@@ -96,7 +96,7 @@ Retour : 取消 (qǔxiāo) sert tous les jours, par exemple pour annuler un rend
 - 林 (lín), dans 禁 (jìn) → il donne un son proche (N1)
 - 示 (shì), dans 禁 (jìn) → il donne le sens : l’autel (N1)
 - 囗 (wéi), dans 国 (guó) → il entoure le territoire (N2)
-- 王 (wáng), dans 囯 (guó) → il met un roi au centre, chez les Taiping (N2)
+- 王 (wáng), dans 囯 (guó) → il met au centre le « Roi céleste » des Taiping (N2)
 - en trop : il prouve qu’un bois sacré est à l’origine du mot (N3)
 - en trop : il met un jade au centre, chez les Taiping (N2)
 
