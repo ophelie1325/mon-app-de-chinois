@@ -1,35 +1,40 @@
 # Les Qing, partie 2 : L’opium, la guerre, les départs — exercices
 
-Texte de référence : `textes/module-10-qing.md`, écrans 2.1 à 2.4. Rédaction validée par Ophélie le 26 décembre 2026. Format : `outils/LISEZMOI.md`, « Exercices d’histoire ».
+Texte de référence : `textes/module-10-qing.md`, écrans 2.1 à 2.4. Rédaction validée par Ophélie le 26 décembre 2026 ; adaptée au cours réécrit le 30 décembre 2026. Format : `outils/LISEZMOI.md`, « Exercices d’histoire ».
 
 ## Ce qu’il faut avoir compris
 
 ### Sujet 1 — Canton : du thé contre de l’opium (écran 2.1, 13 min)
 - C1 [fait] La Chine n’est pas fermée : elle commerce avec l’Asie du Sud-Est, les Russes, les Portugais ; à partir de 1757, les navires européens n’ont droit qu’à Canton, par une guilde.
-- C2 [fait] En 1793, Macartney demande d’autres ports, un représentant à Pékin et une île. Qianlong refuse tout.
+- C2 [fait] En 1793, Macartney demande d’autres ports, un représentant à Pékin et une île. Qianlong refuse tout : les règles sont les mêmes pour tous les étrangers.
 - C3 [mécanisme] L’Europe achète beaucoup et vend trop peu : elle paie en argent métal.
 - C4 [mécanisme] L’opium comble ce manque : produit au Bengale sous contrôle de la Compagnie, vendu aux enchères, passé en fraude par des marchands privés. Il est interdit depuis 1729. Des Américains en apportent aussi, de Turquie.
 - C5 [fait] Les entrées sont multipliées par dix : environ 4 000 caisses vers 1790, 40 000 vers 1839.
 - C6 [mécanisme] L’argent devient cher ; les paysans gagnent du cuivre, mais l’impôt se calcule en argent : il pèse plus lourd.
 - C7 [débat] La rareté de l’argent a plusieurs causes. Lin Man-houng insiste sur les guerres d’Amérique latine. Les trafiquants restent responsables.
 - C8 [limite] Personne n’a compté les fumeurs : les chiffres sont des estimations.
-- C9 [mécanisme] L’empire est fragilisé avant la guerre : la révolte du Lotus blanc (1796-1804) coûte jusqu’à 120 millions de taels, dont une partie est détournée ; les finances de l’État sont au plus mal.
+- C9 [mécanisme] L’empire est fragilisé avant la guerre : la révolte du Lotus blanc (1796-1804) coûte jusqu’à 120 millions de taels, et les caisses ne s’en remettent pas : à la fin des années 1830, elles sont encore au plus mal.
 
-### Sujet 2 — Une guerre pour l’opium (écran 2.2, 10 min)
+### Sujet 2 — Une guerre pour l’opium (écran 2.2, 15 min)
 - G1 [fait] En 1839, Lin Zexu se fait remettre plus de 20 000 caisses et les fait détruire en public à Humen.
 - G2 [fait] Londres choisit la guerre, mais ce choix est contesté sur place : 271 voix contre 262 en avril 1840.
 - G3 [mécanisme] Il s’agit d’abord d’intérêts ; le « choc des civilisations » explique mal cette guerre.
 - G4 [mécanisme] Le combat est très inégal : un vapeur à coque de fer remonte les fleuves et remorque les voiliers.
-- G5 [débat] Mao Haijian critique l’opposition entre un héros et un traître ; Luo Zhitian répond qu’il ne faut pas juger après coup.
+- G5 [débat] Mao Haijian critique l’opposition entre un héros et un traître : rien ne prouve que Qishan ait été acheté. Luo Zhitian répond qu’il ne faut pas juger les gens de 1840 après coup.
+- G6 [mécanisme] Charles Elliot livre l’opium au nom de son gouvernement, qui devrait rembourser : la perte de trafiquants devient une affaire d’État. Londres veut que la Chine paie.
+- G7 [fait] Lin Zexu est démis, puis exilé. Qishan le remplace et négocie en 1841. Elliot annonce la cession de Hong Kong ; l’empereur fait arrêter Qishan, Londres remplace Elliot.
+- G8 [mécanisme] L’empereur cède en 1842 quand les Britanniques prennent Zhenjiang, là où le Yangtze croise le Grand Canal, la route du grain vers Pékin.
 
-### Sujet 3 — Les traités inégaux (écran 2.3, 10 min)
+### Sujet 3 — Les traités inégaux (écran 2.3, 14 min)
 - T1 [fait] 1842, Nankin : Hong Kong cédée, cinq ports ouverts, une somme à payer.
 - T2 [mécanisme] 1843-1844 : des étrangers sont jugés par leurs propres consuls. La Chine perd un pouvoir sur son sol.
 - T3 [mécanisme] La clause de la nation la plus favorisée étend à chacun ce qu’obtient un autre.
 - T4 [fait] 1858, après une nouvelle guerre : autres ports, missionnaires libres de circuler, opium taxé.
 - T5 [fait] La Russie obtient la rive gauche de l’Amour (1858), puis l’est de l’Oussouri (1860). Kowloon est cédé en 1860.
-- T6 [fait] Octobre 1860 : le Yuanmingyuan est pillé par les Français et les Britanniques, puis brûlé par les troupes britanniques.
+- T6 [fait] Octobre 1860 : le Yuanmingyuan est pillé par les Français et les Britanniques, puis brûlé par les Britanniques, sur ordre d’Elgin. Les chefs français refusent de participer à l’incendie.
 - T7 [mécanisme] « Inégaux » : une seule partie décide.
+- T8 [mécanisme] En 1856, les Britanniques veulent vendre dans tout le pays et avoir un ambassadeur à Pékin. L’Arrow leur sert de prétexte ; la France les rejoint après l’exécution d’un missionnaire.
+- T9 [mécanisme] La cour a signé en 1858 sous la menace. Elle revient en arrière et repousse les Britanniques à Dagu en 1859 ; l’année suivante, une grande armée marche sur Pékin.
 
 ### Sujet 4 — Partir au loin (écran 2.4, 9 min)
 - D1 [fait] On part du Fujian et du Guangdong vers l’Asie du Sud-Est depuis des siècles.
@@ -49,9 +54,9 @@ Texte de référence : `textes/module-10-qing.md`, écrans 2.1 à 2.4. Rédactio
 
 - [x] La révolte du Lotus blanc coûte une fortune. (C9)
 - [ ] La Chine paie une indemnité aux Britanniques. (C9, T1) — C’est en 1842, par le traité de Nankin.
-- [x] Une partie de l’argent de cette guerre est détournée. (C9)
+- [x] Ses caisses ne se remettent pas de cette dépense. (C9)
 - [ ] Les Taiping ont déjà pris Nankin. (C9) — C’est en 1853, un demi-siècle plus tard.
-- [x] L’État aborde le XIXᵉ siècle avec des finances abîmées. (C9)
+- [x] L’État combat une révolte pendant huit ans. (C9)
 
 Retour : La guerre de l’opium frappe un État aux finances déjà abîmées.
 
@@ -189,7 +194,8 @@ Retour : On parle d’une dizaine de millions de fumeurs, dont peut-être 2 mill
 3. L’opium est détruit en public à Humen. (G1)
 4. Londres choisit la guerre. (G2)
 5. Une motion contre cette politique est repoussée de neuf voix. (G2)
-6. Le traité de Nankin cède Hong Kong. (T1)
+6. Les Britanniques prennent Zhenjiang, sur la route du grain. (G8)
+7. Le traité de Nankin cède Hong Kong. (T1)
 - intrus : L’empereur autorise l’opium pour éviter la guerre. (T4) — L’opium n’est taxé comme une marchandise qu’en 1858.
 - intrus : Le Parlement britannique vote l’arrêt de la guerre. (G2) — La motion est repoussée.
 
@@ -214,10 +220,10 @@ A : Un « choc des civilisations »
 B : Un conflit d’intérêts
 
 - [B] Le trafic d’opium rapporte beaucoup. (G3)
-- [A] La Chine serait enfermée dans son système de tribut. (G3)
+- [A] La Chine se croirait au-dessus des autres États. (G3)
 - [B] Les Qing signaient déjà des traités avec la Russie en 1689. (G3)
 - [B] La Grande-Bretagne refuse de traiter la Chine en égale. (G3)
-- [A] L’Europe serait attachée au droit entre États égaux. (G3)
+- [A] L’Europe demanderait seulement l’égalité entre États. (G3)
 - [B] Un État veut faire respecter sa loi contre un trafic. (G3)
 
 Retour : Les traités avec la Russie et l’égalité refusée affaiblissent la première explication, donc ils servent la seconde.
@@ -237,7 +243,7 @@ Retour : L’étape 4 aide à trouver : des traités imposés ne vont pas avec u
 
 ### Q16 · RELIER · Qui pourrait dire cela ? Les idées sont reformulées.
 
-- Mao Haijian, historien → « Un héros et un traître, cela console, mais cela explique mal la défaite. » (G5)
+- Mao Haijian, historien → « Accuser un traître rassure, mais cela évite la vraie question. » (G5)
 - Luo Zhitian, historien → « Les gens de 1840 ne connaissaient pas la suite. » (G5)
 - Gladstone, député en 1840 → « Mon pays mène une guerre injuste. » (G2)
 - Lin Man-houng, historienne → « Regardez aussi ce qui se passe en Amérique latine. » (C7)
@@ -275,6 +281,8 @@ Retour : L’opposition entre Lin Zexu et Qishan est le récit habituel, celui q
 - Un vapeur remorque les voiliers sur les fleuves → la guerre peut entrer dans le pays (G4)
 - Lin Zexu détruit l’opium devant tous → chaque écolier chinois connaît la scène (G1)
 - La motion est repoussée de neuf voix → le gouvernement peut continuer sa politique (G2)
+- Elliot livre l’opium au nom de son gouvernement → la perte devient une affaire d’État (G6)
+- Les Britanniques prennent Zhenjiang → la route du grain vers Pékin est menacée (G8)
 - en trop : les deux pays négocient d’égal à égal (T7)
 - en trop : la Compagnie renonce au thé (C3)
 
@@ -290,9 +298,69 @@ Retour : La scène de Humen porte un nom, 虎门销烟 (Hǔmén xiāoyān).
 
 Retour : L’un parle de l’explication, l’autre du jugement. Il n’y a pas de gagnant à désigner.
 
+### Q21 · ERREUR · Comment la perte de quelques trafiquants devient-elle une affaire d’État ? Une étape est fausse.
+
+1. Lin Zexu bloque les comptoirs étrangers de Canton. (G1, G6)
+2. ✗ Les marchands remettent l’opium en leur propre nom. (G6)
+3. Plus de 20 000 caisses sont détruites à Humen. (G1)
+4. Londres ne veut pas payer cette perte. (G6)
+5. Le gouvernement britannique veut que la Chine paie. (G6)
+- [x] Elliot le remet au nom du gouvernement et promet un remboursement.
+- [ ] Elliot refuse de le remettre et quitte Canton avec sa flotte.
+- [ ] Elliot le remet au nom de la Compagnie, qui promet de payer.
+
+Retour : Sans cette promesse d’Elliot, c’était l’affaire de quelques marchands. Avec elle, c’est celle d’un gouvernement.
+
+### Q22 · PLUS · Pourquoi Londres répond-il par la guerre, et pas seulement par une plainte ?
+
+- [x] Quelqu’un doit rembourser l’opium remis par Elliot. (G6)
+- [ ] La Chine a attaqué des ports britanniques. (G6) — L’opium a été détruit à Humen, en Chine.
+- [x] C’est l’occasion d’obtenir des ports et une île. (C2, G6)
+- [ ] Le Parlement est unanime contre Lin Zexu. (G2, G6) — La motion contre la guerre n’est repoussée que de neuf voix.
+- [x] Le gouvernement refuse de payer lui-même. (G6)
+
+Retour : En 1793, Macartney demandait. En 1840, on envoie une flotte.
+
+### Q23 · CLASSER · Lin Zexu, Qishan ou Charles Elliot ?
+
+A : Lin Zexu
+
+B : Qishan
+
+C : Charles Elliot
+
+- [A] Il exige que les marchands livrent leur opium. (G1)
+- [B] Il est envoyé pour calmer les Britanniques en discutant. (G7)
+- [C] Il annonce que Hong Kong est cédée. (G7)
+- [A] Il est démis, puis exilé au Xinjiang. (G7)
+- [B] Il est arrêté et ses biens sont saisis. (G7)
+- [C] Londres le remplace, car il a obtenu trop peu. (G7)
+
+Retour : L’accord de janvier 1841 fait trois mécontents : l’empereur, Londres et, pour finir, les deux négociateurs.
+
+### Q24 · PLUS · « Qishan a vendu Hong Kong. » D’après ce que dit Mao Haijian, que faut-il répondre ?
+
+- [x] Rien ne prouve qu’il ait été acheté. (G5, G7)
+- [ ] Il n’a jamais rencontré les Britanniques. (G7) — Il a négocié avec Charles Elliot.
+- [x] C’est Elliot qui a annoncé une cession. (G5, G7)
+- [ ] Il a refusé de négocier avec eux. (G7) — C’était sa mission.
+- [x] Accuser un seul homme évite de parler de tout l’empire. (G5)
+
+Retour : La question gênante est ailleurs : pourquoi l’empire entier était-il si mal préparé ?
+
+### Q25 · PLUS · Été 1842 : pourquoi l’empereur cède-t-il à ce moment-là ?
+
+- [x] Zhenjiang est tombée, là où le fleuve croise le Grand Canal. (G8)
+- [ ] Les Britanniques viennent de prendre Pékin. (G8) — Ils sont devant Nankin.
+- [x] Le grain du Sud monte vers Pékin par ce canal. (G8)
+- [ ] Qishan lui conseille de céder d’autres îles. (G7, G8) — Qishan a été arrêté l’année d’avant.
+- [x] Les navires ennemis sont devant une très grande ville du Yangtze. (G4, G8)
+
+Retour : Une capitale dépend de ce qu’on lui apporte à manger. C’est ce point que les Britanniques ont touché.
+
 ## Sujet 3
 
-### Q21 · CARTE · Sur la carte sans noms, touchez les cinq ports ouverts en 1842, puis l’île cédée.
+### Q26 · CARTE · Sur la carte sans noms, touchez les cinq ports ouverts en 1842, puis l’île cédée.
 
 Fond : ports
 
@@ -308,7 +376,7 @@ Fond : ports
 
 Retour : Les cinq ports suivent la côte, du sud vers le Yangtze. Nankin donne son nom au traité, mais n’est pas dans la liste.
 
-### Q22 · CLASSER · À quel moment chaque concession est-elle obtenue ?
+### Q27 · CLASSER · À quel moment chaque concession est-elle obtenue ?
 
 A : 1842
 
@@ -330,7 +398,7 @@ D : 1860
 
 Retour : D’abord les ports, puis la justice, puis la circulation dans le pays et de grands territoires au nord.
 
-### Q23 · ERREUR · Une étape de ce raisonnement est fausse. Laquelle ?
+### Q28 · ERREUR · Une étape de ce raisonnement est fausse. Laquelle ?
 
 1. En 1842, cinq ports s’ouvrent par le traité de Nankin. (T1)
 2. En 1843-1844, des étrangers obtiennent d’être jugés par leurs consuls. (T2)
@@ -343,7 +411,7 @@ Retour : D’abord les ports, puis la justice, puis la circulation dans le pays 
 
 Retour : Le nom trompe : « la plus favorisée » veut dire que personne ne peut être moins favorisé que les autres.
 
-### Q24 · PLUS · Un cas imaginé : en 1850, à Shanghai, un marchand britannique est accusé de vol. Que se passe-t-il d’après les traités ?
+### Q29 · PLUS · Un cas imaginé : en 1850, à Shanghai, un marchand britannique est accusé de vol. Que se passe-t-il d’après les traités ?
 
 - [x] Le consul britannique le juge. (T2)
 - [ ] Un juge chinois décide, puis le consul donne son avis. (T2) — Le consul juge lui-même.
@@ -353,7 +421,7 @@ Retour : Le nom trompe : « la plus favorisée » veut dire que personne ne peut
 
 Retour : C’est le 领事裁判权 (lǐngshì cáipànquán), le droit d’être jugé par son propre consul.
 
-### Q25 · CHAINE · Remettez ces événements dans l’ordre.
+### Q30 · CHAINE · Remettez ces événements dans l’ordre.
 
 1. L’opium est détruit à Humen. (G1)
 2. Cinq ports s’ouvrent aux étrangers. (T1)
@@ -366,7 +434,7 @@ Retour : C’est le 领事裁判权 (lǐngshì cáipànquán), le droit d’êtr
 
 Retour : En vingt ans, l’opium détruit devant tous devient un produit légal. C’est un bon résumé du rapport de force.
 
-### Q26 · CLASSER · 1858-1860 : qui fait quoi ?
+### Q31 · CLASSER · 1858-1860 : qui fait quoi ?
 
 A : Les Britanniques seulement
 
@@ -378,11 +446,13 @@ C : Les deux
 - [A] Leurs troupes brûlent le Yuanmingyuan. (T6)
 - [C] Leurs soldats pillent le Yuanmingyuan. (T6)
 - [B] Leurs chefs refusent de participer à l’incendie. (T6)
-- [A] Leur envoyé, lord Elgin, parle de représailles pour des prisonniers morts. (T6)
+- [A] Leur chef, lord Elgin, veut punir l’empereur lui-même. (T6)
+- [B] Un de leurs missionnaires a été exécuté au Guangxi. (T8)
+- [A] Leurs navires sont repoussés à Dagu, en 1859. (T9)
 
 Retour : Refuser l’incendie n’efface pas le pillage : les soldats français y avaient déjà pris part.
 
-### Q27 · PLUS · Les ruines du Yuanmingyuan ont été laissées telles quelles. Que peut-on en dire ?
+### Q32 · PLUS · Les ruines du Yuanmingyuan ont été laissées telles quelles. Que peut-on en dire ?
 
 - [x] Elles servent à se souvenir. (T6)
 - [ ] On ignore qui a mis le feu. (T6) — Lord Elgin l’a fait brûler par les troupes britanniques.
@@ -392,7 +462,7 @@ Retour : Refuser l’incendie n’efface pas le pillage : les soldats français 
 
 Retour : Un lieu de mémoire est un choix : on aurait pu reconstruire, on a gardé la trace.
 
-### Q28 · PLUS · À quoi voit-on que ces traités sont « inégaux » (不平等, bù píngděng) ?
+### Q33 · PLUS · À quoi voit-on que ces traités sont « inégaux » (不平等, bù píngděng) ?
 
 - [x] Une seule partie décide. (T7)
 - [ ] La Chine reçoit les mêmes droits en Europe. (T7) — Les concessions ne vont que dans un sens.
@@ -403,7 +473,7 @@ Retour : Un lieu de mémoire est un choix : on aurait pu reconstruire, on a gard
 
 Retour : Le premier point est la définition. Les trois autres sont ses effets : sur la justice, le commerce, le territoire.
 
-### Q29 · CARTE · Sur la carte sans noms, placez ces territoires perdus par les Qing.
+### Q34 · CARTE · Sur la carte sans noms, placez ces territoires perdus par les Qing.
 
 Fond : empire
 
@@ -416,9 +486,45 @@ Fond : empire
 
 Retour : Les Britanniques prennent un petit point sur la côte, utile au commerce. La Russie prend de vastes terres, avec un accès à la mer.
 
+### Q35 · CHAINE · De 1856 à 1860 : reconstituez l’enchaînement.
+
+1. Les Britanniques veulent un ambassadeur à Pékin ; la cour refuse. (T8)
+2. L’arrestation de l’équipage de l’Arrow leur sert de prétexte. (T8)
+3. La cour signe à Tianjin, sous la menace. (T4, T9)
+4. Une fois les armées parties, elle revient en arrière. (T9)
+5. Les forts de Dagu repoussent les navires britanniques. (T9)
+6. Une grande armée revient et marche sur Pékin. (T9)
+- intrus : La cour invite elle-même les ambassadeurs à s’installer. (T8, T9) — Elle ne veut pas d’ambassadeurs étrangers à Pékin.
+- intrus : Lin Zexu reprend le commandement à Canton. (G7, T8) — Il a été démis en 1840.
+
+Retour : La seconde guerre a deux temps, avec une paix fragile au milieu.
+
+### Q36 · PLUS · 1856 : quelle est la vraie raison de la nouvelle guerre, et quel est le prétexte ?
+
+- [x] La raison : vendre dans tout le pays. (T8)
+- [ ] La raison : faire interdire l’opium. (T4, T8) — Au contraire, il devient une marchandise taxée en 1858.
+- [x] Le prétexte : un petit bateau, l’Arrow. (T8)
+- [x] Pour la France, l’exécution d’un missionnaire. (T8)
+- [ ] Le prétexte : la destruction de l’opium à Humen. (G1, T8) — C’était en 1839, avant la première guerre.
+
+Retour : Un prétexte est un fait réel dont on se sert. Il n’explique pas à lui seul pourquoi on se bat.
+
+### Q37 · ERREUR · 1859-1860 : une étape de ce raisonnement est fausse. Laquelle ?
+
+1. En 1858, la cour signe pour éloigner les armées. (T9)
+2. Elle ne veut toujours pas d’ambassadeurs à Pékin. (T9)
+3. En 1859, les forts de Dagu tirent sur des navires britanniques. (T9)
+4. ✗ Cette victoire met fin à la guerre. (T9)
+5. En 1860, l’empereur Xianfeng s’enfuit vers le nord. (T9)
+- [x] Elle coûte cher : une armée bien plus grande revient.
+- [ ] Elle oblige les Français à changer de camp.
+- [ ] Elle oblige Londres à rendre l’île de Hong Kong.
+
+Retour : Une victoire peut préparer une défaite plus lourde.
+
 ## Sujet 4
 
-### Q30 · CLASSER · Après 1840, les départs augmentent. D’où vient chaque cause ?
+### Q38 · CLASSER · Après 1840, les départs augmentent. D’où vient chaque cause ?
 
 A : De Chine
 
@@ -436,7 +542,7 @@ C : Ce n’est pas une cause
 
 Retour : Il faut les deux côtés : des raisons de partir, et quelqu’un qui cherche des travailleurs.
 
-### Q31 · RELIER · Reliez chaque lieu à ce qui s’y passe.
+### Q39 · RELIER · Reliez chaque lieu à ce qui s’y passe.
 
 - L’Asie du Sud-Est → des Chinois du Sud s’y installent depuis des siècles (D1)
 - Cuba → des hommes trompés ou forcés y ont des contrats de huit ans (D3)
@@ -447,7 +553,7 @@ Retour : Il faut les deux côtés : des raisons de partir, et quelqu’un qui ch
 
 Retour : « Émigrer » recouvre des réalités très différentes : s’installer, être forcé, travailler, envoyer de l’argent.
 
-### Q32 · ERREUR · Une étape de ce récit est fausse. Laquelle ?
+### Q40 · ERREUR · Une étape de ce récit est fausse. Laquelle ?
 
 1. À partir de 1847, des travailleurs chinois partent pour Cuba. (D3)
 2. Ils signent des contrats de huit ans, trompés ou forcés. (D3)
@@ -460,7 +566,7 @@ Retour : « Émigrer » recouvre des réalités très différentes : s’install
 
 Retour : Le trafic s’arrête en 1874, l’année même de l’enquête.
 
-### Q33 · PLUS · Pourquoi les témoignages de 1874 sont-ils précieux pour un historien ?
+### Q41 · PLUS · Pourquoi les témoignages de 1874 sont-ils précieux pour un historien ?
 
 - [x] Les travailleurs y parlent eux-mêmes. (D4)
 - [ ] Ils ont été écrits par les planteurs. (D4) — Ce sont ceux des travailleurs.
@@ -471,7 +577,7 @@ Retour : Le trafic s’arrête en 1874, l’année même de l’enquête.
 
 Retour : Devant une source, trois questions : qui parle, quand, et à qui ? Ici, des témoins directs parlent à des envoyés de leur État.
 
-### Q34 · CHAINE · Des départs jusqu’à la révolution : remettez dans l’ordre.
+### Q42 · CHAINE · Des départs jusqu’à la révolution : remettez dans l’ordre.
 
 1. Guerres et manque de terres poussent des gens du Sud à partir. (D2)
 2. Des Chinois construisent une grande partie du chemin de fer en Californie. (D5)
@@ -482,7 +588,7 @@ Retour : Devant une source, trois questions : qui parle, quand, et à qui ? Ici,
 
 Retour : Ceux qui sont partis pèsent encore sur leur pays : leur argent compte en 1911.
 
-### Q35 · PLUS · Que peut-on dire de la loi américaine de 1882 ?
+### Q43 · PLUS · Que peut-on dire de la loi américaine de 1882 ?
 
 - [ ] Elle ferme l’entrée aux étrangers, d’où qu’ils viennent. (D5) — Elle ne vise que les Chinois.
 - [x] Elle nomme les Chinois. (D5)
@@ -493,7 +599,7 @@ Retour : Ceux qui sont partis pèsent encore sur leur pays : leur argent compte 
 
 Retour : Une loi qui vise un peuple par son nom, c’est une discrimination écrite dans le droit.
 
-### Q36 · PLUS · « Les Chinois n’ont commencé à émigrer qu’après 1840, chassés par la guerre. » Que faut-il corriger ?
+### Q44 · PLUS · « Les Chinois n’ont commencé à émigrer qu’après 1840, chassés par la guerre. » Que faut-il corriger ?
 
 - [x] Des gens du Sud partaient déjà depuis des siècles. (D1)
 - [ ] Les départs diminuent en réalité après 1840. (D2) — Ils changent d’échelle, vers le haut.
@@ -504,7 +610,7 @@ Retour : Une loi qui vise un peuple par son nom, c’est une discrimination écr
 
 Retour : La phrase contient deux erreurs : la date du début et la cause unique.
 
-### Q37 · PLUS · Un cas imaginé : un village du Guangdong en 1890, avec beaucoup d’émigrés. Qu’est-ce qui est vraisemblable ?
+### Q45 · PLUS · Un cas imaginé : un village du Guangdong en 1890, avec beaucoup d’émigrés. Qu’est-ce qui est vraisemblable ?
 
 - [x] Des familles y vivent de l’argent envoyé. (D6)
 - [ ] On y recrute encore des hommes sous contrat pour Cuba. (D4) — Ce trafic s’est arrêté en 1874.
@@ -516,7 +622,7 @@ Retour : Regarder un village aide à comprendre un phénomène mondial : qui par
 
 ## Synthèse (10 min)
 
-### Q38 · DATE · Sur une frise vide de 1720 à 1900, placez ces événements.
+### Q46 · DATE · Sur une frise vide de 1720 à 1900, placez ces événements.
 
 - Les navires européens sont limités à Canton → 1757 ± 8 (C1)
 - Qianlong refuse les demandes de Macartney → 1793 ± 6 (C2)
@@ -526,7 +632,7 @@ Retour : Regarder un village aide à comprendre un phénomène mondial : qui par
 
 Retour : L’important est de tomber dans la bonne période. La marge est plus large pour les dates anciennes.
 
-### Q39 · RELIER · Au bout de vingt ans, qui a obtenu quoi, ou perdu quoi ?
+### Q47 · RELIER · Au bout de vingt ans, qui a obtenu quoi, ou perdu quoi ?
 
 - Les Britanniques → Hong Kong, puis Kowloon (T1, T5)
 - La Russie → de vastes terres au nord-est (T5)
@@ -537,7 +643,7 @@ Retour : L’important est de tomber dans la bonne période. La marge est plus l
 
 Retour : Les Britanniques ont eux aussi leurs consuls juges, mais ce sont les seuls ici à recevoir Hong Kong. Shanghai s’ouvre, mais n’est pas cédée par ces traités.
 
-### Q40 · PLUS · Pourquoi cette période compte-t-elle encore en Chine ?
+### Q48 · PLUS · Pourquoi cette période compte-t-elle encore en Chine ?
 
 - [x] La scène de Humen est connue de chaque écolier. (G1)
 - [ ] Les historiens chinois s’accordent sur les raisons de la défaite. (G5) — Mao Haijian et Luo Zhitian en discutent.
@@ -547,7 +653,7 @@ Retour : Les Britanniques ont eux aussi leurs consuls juges, mais ce sont les se
 
 Retour : La partie 5 du module reprend cette mémoire, celle du « siècle d’humiliation ».
 
-### Q41 · ANNEE · C’était quand ? D’abord le siècle, puis la décennie, puis l’année si vous la savez.
+### Q49 · ANNEE · C’était quand ? D’abord le siècle, puis la décennie, puis l’année si vous la savez.
 
 - Canton devient le seul port ouvert aux navires européens. → 1757 (C1) — Repère : 85 ans avant le traité de Nankin.
 - Qianlong refuse les demandes de Macartney. → 1793 (C2) — Repère : 36 ans après 1757, et rien n’a changé pour les Européens.
@@ -560,7 +666,7 @@ Retour : La partie 5 du module reprend cette mémoire, celle du « siècle d’h
 
 Retour : Le siècle et la décennie suffisent : vous avez une idée juste de l’époque. L’année exacte est un plus.
 
-### Q42 · RELIER · Que nous apprend chaque chiffre ?
+### Q50 · RELIER · Que nous apprend chaque chiffre ?
 
 - 5 ports ouverts en 1842 → le commerce européen n’est plus limité à Canton (T1)
 - Jusqu’à 120 millions de taels contre le Lotus blanc → l’État est affaibli avant même la guerre de l’opium (C9)
@@ -573,21 +679,22 @@ Retour : Le siècle et la décennie suffisent : vous avez une idée juste de l�
 
 Retour : Un chiffre se retient mieux avec l’idée qu’il montre.
 
-### Q43 · RELIER · Qui a fait quoi ?
+### Q51 · RELIER · Qui a fait quoi ?
 
 - Lin Zexu → fait détruire l’opium en public (G1)
 - Qianlong → refuse d’ouvrir d’autres ports (C2)
 - Macartney → demande un représentant à Pékin (C2)
 - Gladstone → dénonce une guerre injuste (G2)
 - Lord Elgin → fait brûler le Yuanmingyuan (T6)
+- Qishan → négocie en 1841 et finit arrêté (G7)
 - en trop : signe le traité de Nankin au nom des Qing (T1)
 - en trop : dirige l’enquête à Cuba (D4)
 
-Retour : Cinq noms suffisent pour raconter la période. L’enquête à Cuba est dirigée par Chen Lanbin (陈兰彬, Chén Lánbīn).
+Retour : Six noms suffisent pour raconter la période. L’enquête à Cuba est dirigée par Chen Lanbin (陈兰彬, Chén Lánbīn).
 
 ## Exercice final (8 min)
 
-### Q44 · MENTALE · La carte mentale
+### Q52 · MENTALE · La carte mentale
 
 Centre : Guerre de l’opium | 1839-1842
 
@@ -612,7 +719,7 @@ D : Plus tard | 1843-1860
 
 Retour : Derrière le déclencheur, il y a un trafic qui rapporte.
 
-### Q45 · TROUS · La fiche de la leçon : complétez-la, puis gardez-la.
+### Q53 · TROUS · La fiche de la leçon : complétez-la, puis gardez-la.
 
 1. Le commerce. Vers 1800, une révolte a déjà coûté une fortune aux {caisses:C9} de l’État. L’Europe achète du {thé:C3} à la Chine, mais lui vend trop peu. Ses navires n’ont droit qu’à un port, {Canton:C1}. Elle paie donc en {argent métal:C3}. La Compagnie britannique trouve une solution : l’{opium:C4} du {Bengale:C4}, qui entre en fraude.
 2. La guerre. En {1839:G1}, {Lin Zexu:G1} fait détruire l’opium à Humen. Londres choisit la guerre, d’abord pour des {intérêts:G3}. Au Parlement, la motion contre cette politique est repoussée de {neuf:G2} voix.

@@ -1,6 +1,6 @@
 # Les Qing, partie 1 : Un empire de plusieurs peuples — exercices
 
-Texte de référence : `textes/module-10-qing.md`, écrans 1.1 à 1.5. Circuit complet (élève, professeur, relecteur) et mise en ligne validés par Ophélie le 27 décembre 2026. Format : `outils/LISEZMOI.md`, « Exercices d’histoire ».
+Texte de référence : `textes/module-10-qing.md`, écrans 1.1 à 1.5. Circuit complet (élève, professeur, relecteur) et mise en ligne validés par Ophélie le 27 décembre 2026. Adaptés au cours réécrit le 30 décembre 2026. Format : `outils/LISEZMOI.md`, « Exercices d’histoire ».
 
 ## Ce qu’il faut avoir compris
 
@@ -12,21 +12,25 @@ Texte de référence : `textes/module-10-qing.md`, écrans 1.1 à 1.5. Circuit c
 - A5 [mécanisme] Les conquérants sont très peu nombreux : 1,3 à 2,4 millions de personnes dans les bannières, face à plus de cent millions d’habitants.
 - A6 [fait] « Mandchourie » rappelle en Chine le Manzhouguo, l’État fantoche créé par le Japon en 1932 : on dit le Nord-Est.
 
-### Sujet 2 — 1644 : la conquête (écran 1.2, 9 min)
+### Sujet 2 — 1644 : la conquête (écran 1.2, 13 min)
 - B1 [fait] En avril 1644, ce sont les paysans révoltés de Li Zicheng qui prennent Pékin aux Ming. L’empereur Chongzhen se suicide.
 - B2 [mécanisme] Wu Sangui, général des Ming, s’allie aux Mandchous contre Li Zicheng. Vainqueurs, les Mandchous entrent dans Pékin en juin.
 - B3 [mécanisme] En 1645, la natte est imposée sous peine de mort. Pour les Han, toucher aux cheveux reçus de ses parents est un outrage : des villes se soulèvent, la répression est terrible.
 - B4 [limite] Les massacres sont racontés par des survivants et des fidèles des Ming ; les archives officielles se taisent sur Jiangyin. Huang Yi-long invite à la prudence sur les chiffres, sans nier les massacres.
 - B5 [fait] La conquête dure près de quarante ans : Zheng Chenggong chasse les Hollandais de Taïwan en 1662, les Qing prennent l’île en 1683.
+- B6 [mécanisme] La conquête est longue parce que le Sud résiste trois fois : des princes des Ming, puis trois seigneurs han, puis Taïwan.
+- B7 [mécanisme] Les Ming s’effondrent de l’intérieur : sécheresses, famines, impôts en hausse, puis des paysans révoltés qui prennent Pékin.
 
-### Sujet 3 — Conquérir, réunir (écran 1.3, 11 min)
-- E1 [fait] La Mongolie du Sud est ralliée en 1635-1636, avant la prise de Pékin ; celle du Nord en 1691, contre un rival mongol, les Zunghars.
-- E2 [fait] Au Tibet, une armée arrive en 1720, puis des représentants de l’empereur, les ambans, vers 1728.
-- E3 [fait] La Djoungarie et le bassin du Tarim sont conquis entre 1755 et 1759, puis appelés Xinjiang, « nouveau territoire ».
-- E4 [débat] La guerre détruit le peuple zunghar : variole, tués, fuite, d’après Wei Yuan. Plusieurs historiens parlent aujourd’hui de génocide.
+### Sujet 3 — Conquérir, réunir (écran 1.3, 15 min)
+- E1 [fait] La Mongolie du Sud est ralliée en 1635-1636, avant la prise de Pékin ; celle du Nord en 1691, contre un rival mongol, les Dzoungars.
+- E2 [fait] Au Tibet, occupé par les Dzoungars depuis 1717, une armée des Qing arrive en 1720, puis des représentants de l’empereur, les ambans, vers 1728.
+- E3 [fait] La Dzoungarie et le bassin du Tarim sont conquis entre 1755 et 1759, puis appelés Xinjiang, « nouveau territoire ».
+- E4 [débat] La guerre détruit le peuple dzoungar : variole, tués, fuite, d’après Wei Yuan. Plusieurs historiens parlent aujourd’hui de génocide.
 - E5 [mécanisme] L’empereur se présente autrement à chaque peuple : Fils du Ciel, grand khan ou souverain bouddhique.
 - E6 [débat] « Unification » ou « conquête » : pour Yao Dali, les deux mots décrivent le même événement. Les Mongols, les Tibétains et les Ouïghours ont leurs propres récits.
-- E7 [fait] L’empire dépasse de loin le territoire des derniers Ming. La Chine actuelle en a hérité une grande partie, mais pas tout.
+- E7 [fait] L’empire va bien au-delà de la Chine des Ming, à l’ouest et au nord. La Chine actuelle en a hérité une grande partie, mais pas tout : la Mongolie du Nord est un pays indépendant.
+- E8 [mécanisme] Les Qing vont si loin en grande partie à cause d’un rival, les Dzoungars, qui cherchent à réunir les Mongols.
+- E9 [mécanisme] Pour tenir des peuples différents, les Qing gouvernent avec ceux qui dirigent déjà : princes mongols, gouvernement tibétain, begs des oasis.
 
 ### Sujet 4 — Terres pleines, montagnes ouvertes (écran 1.4, 10 min)
 - H1 [fait] L’empire passe d’environ 140 millions d’habitants vers 1650 à 430 ou 450 millions vers 1850 : plus d’un être humain sur trois.
@@ -36,13 +40,14 @@ Texte de référence : `textes/module-10-qing.md`, écrans 1.1 à 1.5. Circuit c
 - H5 [mécanisme] Des familles pauvres défrichent les pentes. Sans arbres, la terre glisse, les rivières s’ensablent, les champs d’en bas sont recouverts.
 - H6 [mécanisme] Les interdictions restent sans grand effet. Le conflit oppose surtout les gens de la montagne et ceux de la plaine.
 
-### Sujet 5 — Des livres copiés, des livres brûlés (écran 1.5, 9 min)
+### Sujet 5 — Des livres copiés, des livres brûlés (écran 1.5, 11 min)
 - L1 [fait] Sous Kangxi paraît un dictionnaire de plus de 47 000 caractères. Son classement en 214 clés date des Ming : il le rend célèbre.
 - L2 [fait] En 1772, Qianlong lance une immense collecte. Elle devient les Quatre Trésors : environ 3 500 ouvrages, recopiés à la main.
 - L3 [mécanisme] La même collecte sert à chercher les textes jugés hostiles aux Mandchous : des milliers de titres sont interdits, détruits ou retouchés.
 - L4 [fait] Une allusion peut coûter la vie à un auteur et à ses proches : c’est la « prison des mots ».
 - L5 [débat] Outil de censure ou grand chantier savant ? Les historiens en discutent, et les deux ont existé ensemble.
 - L6 [fait] Au milieu du XVIIIᵉ siècle, loin de la cour, Cao Xueqin écrit Le Rêve dans le pavillon rouge. Sa famille, au service des bannières, est ruinée.
+- L7 [mécanisme] Les empereurs ont besoin des lettrés han pour administrer, et peur de ce qu’ils écrivent : ils protègent les livres et les surveillent.
 
 ## Sujet 1
 
@@ -138,7 +143,7 @@ Retour : On retient souvent 1644 comme début des Qing. C’est l’entrée dans
 
 ### Q8 · CHAINE · Comment les Mandchous arrivent-ils à Pékin ? Remettez les étapes dans l’ordre.
 
-1. Une armée de paysans révoltés entre dans Pékin. (B1)
+1. Une armée de paysans révoltés entre dans Pékin. (B1, B7)
 2. L’empereur Chongzhen se suicide. (B1)
 3. Wu Sangui s’allie aux Mandchous. (B2)
 4. Ensemble, ils battent Li Zicheng près de la passe de Shanhai. (B2)
@@ -161,7 +166,7 @@ Retour : Des partisans des Ming tiennent encore le Sud pendant des années. Taï
 
 ### Q10 · DOC · Document : une photo prise dans une rue de Hankou, en 1874. Que peut-on dire avec elle et avec le cours ?
 
-Figure : 1.2 photo
+Figure : 1.2 photo 2
 
 - [x] La contrainte de 1645 ne se voit pas sur l’image. (B3)
 - [ ] La natte est une vieille coutume des Han. (B3) — Elle leur a été imposée, sous peine de mort.
@@ -192,34 +197,74 @@ Retour : Ce n’est pas « pour des cheveux ». L’ordre touche à la famille, 
 
 Retour : Deux questions différentes : cela a-t-il eu lieu, et combien de morts ? La seconde peut rester ouverte sans effacer la première.
 
+### Q13 · CHAINE · Pourquoi les Ming tombent-ils ? Reconstituez l’enchaînement.
+
+1. Le nord de la Chine souffre de sécheresses et de famines. (B7)
+2. L’État, qui manque d’argent, augmente les impôts. (B7)
+3. Des paysans se révoltent et forment des bandes. (B7)
+4. Li Zicheng, chef de la plus puissante, fonde sa dynastie. (B1, B7)
+5. Son armée entre dans Pékin. (B1)
+- intrus : Les Mandchous paient les paysans pour qu’ils se révoltent. (B7) — Cette crise n’a rien à voir avec eux.
+- intrus : L’État baisse les impôts des régions affamées. (B7) — Il aide peu les affamés et augmente les impôts.
+
+Retour : La capitale des Ming tombe sans un seul soldat mandchou.
+
+### Q14 · PLUS · Wu Sangui, à la passe de Shanhai, est pris entre deux armées. Que savez-vous de son choix ?
+
+- [x] Li Zicheng tient déjà Pékin, derrière lui. (B1, B2)
+- [x] Les Mandchous attendent de l’autre côté de la passe. (B2)
+- [ ] L’empereur Chongzhen lui ordonne d’ouvrir la passe. (B1, B2) — L’empereur est mort quand Pékin est tombée.
+- [x] Des historiens pensent qu’il voulait se servir des Mandchous. (B2)
+- [ ] Il espère rendre les impôts plus légers aux paysans. (B2, B7) — Le cours ne lui prête pas ce but : il se bat contre les paysans révoltés.
+
+Retour : La légende parle d’une femme. Les historiens cherchent plutôt un calcul : battre un ennemi avec l’aide d’un autre.
+
+### Q15 · CLASSER · Trois résistances se suivent dans le Sud. Qui est qui ?
+
+A : Des princes des Ming
+
+B : Trois seigneurs han
+
+C : Zheng Chenggong et les siens
+
+- [A] Ils se replient jusqu’au Sud-Ouest. (B6)
+- [B] Ils avaient d’abord aidé les Qing. (B6)
+- [C] Ils tiennent une île prise aux Hollandais. (B5, B6)
+- [B] Kangxi veut leur reprendre leurs territoires. (B6)
+- [A] Le dernier d’entre eux est exécuté en 1662. (B6)
+- [B] Wu Sangui est l’un d’eux. (B2, B6)
+- [C] Ils sont vaincus en 1683. (B5, B6)
+
+Retour : Wu Sangui a ouvert la porte aux Qing en 1644 ; trente ans plus tard, il se révolte contre eux.
+
 ## Sujet 3
 
-### Q13 · CARTE · L’empire s’étend loin des plaines chinoises. Placez ces quatre régions sur la carte sans noms.
+### Q16 · CARTE · L’empire s’étend loin des plaines chinoises. Placez ces quatre régions sur la carte sans noms.
 
 Fond : quatre
 
 - Mongolie du Sud → ralliée avant 1644 (E1)
 - Mongolie du Nord → ralliée en 1691 (E1)
 - Tibet → une armée en 1720 (E2)
-- Djoungarie et Tarim → conquis entre 1755 et 1759 (E3)
+- Dzoungarie et Tarim → conquis entre 1755 et 1759 (E3)
 - piège : Nord-Est (A6)
 - piège : Taïwan (B5)
 - piège : Bas Yangtze (B3)
 
 Retour : Regardez la forme : ces quatre régions entourent la Chine des Ming, au nord et à l’ouest. L’empire grandit par la steppe, le désert et les hauts plateaux.
 
-### Q14 · RELIER · L’empire ne grandit pas partout de la même façon. Reliez chaque région à ce qui s’y passe.
+### Q17 · RELIER · L’empire ne grandit pas partout de la même façon. Reliez chaque région à ce qui s’y passe.
 
 - La Mongolie du Sud → se rallie avant même la prise de Pékin (E1)
-- La Mongolie du Nord → cherche une protection contre un rival (E1)
+- La Mongolie du Nord → cherche une protection contre un rival (E1, E8)
 - Le Tibet → reçoit une armée, puis des représentants de l’empereur (E2)
-- La Djoungarie → est conquise par une guerre qui détruit un peuple (E3, E4)
+- La Dzoungarie → est conquise par une guerre qui détruit un peuple (E3, E4)
 - en trop : est reprise aux Hollandais (B5)
-- en trop : devient une province dès la fin de la conquête (E3)
+- en trop : garde son propre État jusqu’en 1911 (E3)
 
-Retour : Ralliement, protection, présence militaire, guerre de destruction : un même empire, quatre histoires. 1884 est la date de la province du Xinjiang, pas celle de la conquête.
+Retour : Ralliement, protection, présence militaire, guerre de destruction : un même empire, quatre histoires.
 
-### Q15 · RELIER · Un seul empereur, plusieurs visages. Comment se présente-t-il à chaque peuple ?
+### Q18 · RELIER · Un seul empereur, plusieurs visages. Comment se présente-t-il à chaque peuple ?
 
 - Aux Han → en Fils du Ciel (E5)
 - Aux Mongols → en grand khan (E5)
@@ -229,7 +274,7 @@ Retour : Ralliement, protection, présence militaire, guerre de destruction : un
 
 Retour : Il parle à chacun dans un langage de pouvoir que ce peuple connaît déjà.
 
-### Q16 · DOC · Document : sur la carte du cours, le Tibet n’apparaît dans l’empire qu’à la date de 1800. Que faut-il en penser ?
+### Q19 · DOC · Document : sur la carte du cours, le Tibet n’apparaît dans l’empire qu’à la date de 1800. Que faut-il en penser ?
 
 - [x] La carte simplifie : une armée y est dès 1720. (E2)
 - [ ] Le Tibet a donc été conquis en 1800. (E2) — Les ambans sont à Lhassa depuis 1728 environ.
@@ -239,7 +284,7 @@ Retour : Il parle à chacun dans un langage de pouvoir que ce peuple connaît d�
 
 Retour : Une carte est faite à partir de choix. Quand elle ne dit pas la même chose qu’un texte, on cherche pourquoi.
 
-### Q17 · PLUS · L’historien Wei Yuan écrit au XIXᵉ siècle sur la fin des Zunghars. Que retenir de ce qu’il rapporte ?
+### Q20 · PLUS · L’historien Wei Yuan écrit au XIXᵉ siècle sur la fin des Dzoungars. Que retenir de ce qu’il rapporte ?
 
 - [x] Beaucoup sont morts de la variole. (E4)
 - [x] Beaucoup ont été tués. (E4)
@@ -248,9 +293,9 @@ Retour : Une carte est faite à partir de choix. Quand elle ne dit pas la même 
 - [ ] Il a compté lui-même, pendant la guerre. (E4) — La guerre a lieu vers 1755, il écrit au siècle suivant.
 - [ ] Il parle déjà de génocide. (E4) — Ce mot est employé par plusieurs historiens d’aujourd’hui.
 
-Retour : Plusieurs causes agissent ensemble, et le peuple zunghar a été détruit. C’est à partir de ces faits que des historiens parlent aujourd’hui de génocide.
+Retour : Plusieurs causes agissent ensemble, et le peuple dzoungar a été détruit. C’est à partir de ces faits que des historiens parlent aujourd’hui de génocide.
 
-### Q18 · PLUS · L’historien chinois Yao Dali écrit que l’histoire de la Chine n’a jamais été celle des seuls Han. Quels faits du cours vont dans son sens ?
+### Q21 · PLUS · L’historien chinois Yao Dali écrit que l’histoire de la Chine n’a jamais été celle des seuls Han. Quels faits du cours vont dans son sens ?
 
 - [x] Une dynastie mandchoue gouverne l’empire. (A3, E6)
 - [ ] La population triple en deux siècles. (H1) — Vrai, mais cela ne dit pas de quels peuples il s’agit.
@@ -261,30 +306,62 @@ Retour : Plusieurs causes agissent ensemble, et le peuple zunghar a été détru
 
 Retour : En Chine, on dit « unification », 统一 (tǒngyī) ; pour les vaincus, c’est une conquête. Pour Yao Dali, les deux mots décrivent le même événement.
 
-### Q19 · PLUS · Xinjiang (新疆, Xīnjiāng) veut dire « nouveau territoire ». Que nous apprend ce nom ?
+### Q22 · PLUS · Xinjiang (新疆, Xīnjiāng) veut dire « nouveau territoire ». Que nous apprend ce nom ?
 
 - [x] Il est donné après la conquête. (E3)
-- [ ] La région était vide avant l’arrivée des Qing. (E3, E4) — Des peuples y vivaient, dont les Zunghars en Djoungarie.
+- [ ] La région était vide avant l’arrivée des Qing. (E3, E4) — Des peuples y vivaient, dont les Dzoungars en Dzoungarie.
 - [x] La région est « nouvelle » du point de vue des Qing. (E3)
-- [ ] Les Ming y avaient déjà une province. (E3, E7) — L’empire des Qing dépasse de loin le territoire des derniers Ming.
+- [ ] Les Ming y avaient déjà une province. (E3, E7) — C’est au-delà de la Chine des Ming que les Qing s’étendent alors.
 - [x] Un nom de lieu peut garder la trace d’un point de vue. (E3)
 
 Retour : Pour ceux qui y vivaient, ce territoire n’avait rien de nouveau. Un nom dit souvent qui l’a choisi.
 
-### Q20 · PLUS · Que peut-on dire du territoire des Qing vers 1760 ?
+### Q23 · PLUS · Que peut-on dire du territoire des Qing vers 1760 ?
 
 - [x] La Chine actuelle en a hérité une grande partie. (E7)
 - [ ] La Chine actuelle a gardé les mêmes frontières. (E7) — Elle en a hérité une grande partie, mais pas tout.
 - [x] Le territoire des derniers Ming était bien plus petit. (E7)
 - [ ] La Mongolie du Nord n’en faisait pas encore partie. (E1) — Elle s’est placée sous son autorité en 1691.
 - [x] Le Tarim venait d’y entrer. (E3)
-- [ ] Le Xinjiang était déjà une province. (E3) — La province date de 1884.
+- [ ] Les Dzoungars y gardaient leur propre État. (E3) — Les Qing l’ont conquis entre 1755 et 1759.
 
 Retour : C’est l’une des clés du présent : beaucoup de questions actuelles partent de cet empire-là.
 
+### Q24 · PLUS · Pourquoi les Qing vont-ils si loin vers l’ouest et vers le nord ?
+
+- [x] Un rival, les Dzoungars, cherche à réunir les Mongols. (E8)
+- [ ] Ils cherchent des ports pour vendre du thé. (E8) — Ces régions sont loin de la mer.
+- [x] Celui qui réunit les Mongols peut menacer Pékin. (E8)
+- [ ] Les Ming y ont encore une armée. (B6, E8) — Les derniers princes des Ming étaient dans le Sud.
+- [x] Les Dzoungars avaient attaqué les Khalkhas, puis occupé le Tibet. (E1, E2, E8)
+
+Retour : À partir de 1691, on retrouve les Dzoungars à chaque étape : en Mongolie, au Tibet, puis chez eux.
+
+### Q25 · CHAINE · Suivez les Dzoungars : remettez les étapes dans l’ordre.
+
+1. Ils attaquent les Khalkhas, en Mongolie du Nord. (E1, E8)
+2. Les Khalkhas se placent sous l’autorité des Qing. (E1, E8)
+3. Ils occupent le Tibet. (E2, E8)
+4. Une armée des Qing les en chasse. (E2, E8)
+5. Les Qing conquièrent leur pays, la Dzoungarie. (E3, E8)
+- intrus : Ils prennent Pékin avec l’aide de Li Zicheng. (B1, E8) — Li Zicheng a pris Pékin en 1644, sans eux.
+- intrus : Leur chef devient empereur des Qing. (E8) — Leur peuple est détruit par la guerre et la variole.
+
+Retour : 1691, 1720, 1759 : trois dates, un même adversaire.
+
+### Q26 · RELIER · Tenir un si grand empire : avec qui les Qing gouvernent-ils ?
+
+- En Mongolie → des princes, à la tête de bannières, de père en fils (E9)
+- Au Tibet → un gouvernement tibétain, avec les ambans à ses côtés (E2, E9)
+- Dans les oasis du Xinjiang → des chefs musulmans locaux, les begs (E9)
+- en trop : des marchands choisis par l’État (E9)
+- en trop : trois seigneurs han venus du Sud (B6, E9)
+
+Retour : Une armée peut prendre un pays, elle ne suffit pas à le garder.
+
 ## Sujet 4
 
-### Q21 · DOC · Document : le graphique du cours. Que montre-t-il, et que ne montre-t-il pas ?
+### Q27 · DOC · Document : le graphique du cours. Que montre-t-il, et que ne montre-t-il pas ?
 
 Figure : 1.4 barres
 
@@ -296,7 +373,7 @@ Figure : 1.4 barres
 
 Retour : Vers 1850, plus d’un être humain sur trois vit en Chine. Reste à savoir pourquoi.
 
-### Q22 · CLASSER · Le nombre d’habitants augmente. Au XVIIIᵉ siècle, quel rôle joue chaque fait ?
+### Q28 · CLASSER · Le nombre d’habitants augmente. Au XVIIIᵉ siècle, quel rôle joue chaque fait ?
 
 A : Il y a vraiment plus de gens
 
@@ -312,7 +389,7 @@ C : Son grand rôle vient surtout après 1850
 
 Retour : Deux choses différentes font monter le chiffre : plus de gens, et des gens mieux comptés.
 
-### Q23 · CHAINE · Un cas imaginé : une famille avec trois fils. Comment l’impôt change-t-il le comptage ?
+### Q29 · CHAINE · Un cas imaginé : une famille avec trois fils. Comment l’impôt change-t-il le comptage ?
 
 1. L’impôt se paie pour chaque personne. (H3)
 2. La famille ne déclare qu’un fils sur trois. (H3)
@@ -325,18 +402,18 @@ Retour : Deux choses différentes font monter le chiffre : plus de gens, et des 
 
 Retour : C’est le 摊丁入亩 (tān dīng rù mǔ). Aucun enfant n’est né dans cette histoire, et pourtant le chiffre a monté.
 
-### Q24 · PLUS · « C’est grâce au maïs et à la patate douce que la population chinoise a explosé au XVIIIᵉ siècle. » Que répondre ?
+### Q30 · PLUS · « C’est grâce au maïs et à la patate douce que la population chinoise a explosé au XVIIIᵉ siècle. » Que répondre ?
 
 - [x] Leur grand rôle vient surtout après 1850. (H4)
 - [ ] Ils arrivent en Chine après 1850. (H4) — Ils y poussent déjà : c’est leur grand rôle qui vient plus tard.
 - [x] La paix et les nouvelles terres comptent d’abord. (H2)
 - [ ] Sur les pentes, le riz pousse mieux qu’eux. (H4) — C’est l’inverse : ils poussent là où le riz ne pousse pas.
 - [x] Une partie de la hausse vient d’un meilleur comptage. (H3)
-- [x] Ils nourrissent la foule plus qu’ils ne la créent. (H4)
+- [x] Quand leur grand rôle commence, la population a déjà triplé. (H4)
 
 Retour : L’explication par les plantes d’Amérique est très répandue. Des recherches chinoises récentes l’ont corrigée.
 
-### Q25 · CHAINE · Des arbres coupés aux champs perdus : reconstituez l’enchaînement.
+### Q31 · CHAINE · Des arbres coupés aux champs perdus : reconstituez l’enchaînement.
 
 1. Des familles pauvres montent défricher les pentes. (H5)
 2. Il n’y a plus d’arbres sur la montagne. (H5)
@@ -349,7 +426,7 @@ Retour : L’explication par les plantes d’Amérique est très répandue. Des 
 
 Retour : Celui qui coupe l’arbre et celui qui perd son champ ne sont pas les mêmes : voilà pourquoi il y a conflit.
 
-### Q26 · CLASSER · Huizhou, vers 1790. Un cas imaginé : qui pourrait dire cela ?
+### Q32 · CLASSER · Huizhou, vers 1790. Un cas imaginé : qui pourrait dire cela ?
 
 A : Une famille des cabanes, en montagne
 
@@ -367,7 +444,7 @@ Retour : Chacun défend de quoi vivre. À Huizhou, on expulse et on interdit plu
 
 ## Sujet 5
 
-### Q27 · CLASSER · Kangxi ou Qianlong ?
+### Q33 · CLASSER · Kangxi ou Qianlong ?
 
 A : Kangxi
 
@@ -384,7 +461,7 @@ C : Aucun des deux
 
 Retour : Les 214 clés datent des Ming : le dictionnaire les reprend et les rend célèbres. Kangxi règne d’abord ; la collecte de Qianlong commence soixante ans après la décision sur l’impôt.
 
-### Q28 · PLUS · Un cas imaginé : en 1775, un lettré envoie à la collecte les livres écrits par son père. Que peut-il se passer ?
+### Q34 · PLUS · Un cas imaginé : en 1775, un lettré envoie à la collecte les livres écrits par son père. Que peut-il se passer ?
 
 - [x] Ils sont recopiés à la main. (L2)
 - [x] Ils sont détruits. (L3)
@@ -395,9 +472,9 @@ Retour : Les 214 clés datent des Ming : le dictionnaire les reprend et les rend
 
 Retour : Les mêmes caisses de livres servent à conserver et à surveiller. Le lettré ne sait pas d’avance de quel côté tomberont les livres de son père.
 
-### Q29 · ERREUR · Une étape de ce raisonnement est fausse. Laquelle ?
+### Q35 · ERREUR · Une étape de ce raisonnement est fausse. Laquelle ?
 
-1. Les empereurs mandchous se veulent aussi des lettrés chinois. (L1, L2)
+1. Les empereurs ont besoin des lettrés han pour administrer le pays. (L7)
 2. Qianlong fait rassembler des livres dans tout l’empire. (L2)
 3. Environ 3 500 ouvrages sont recopiés. (L2)
 4. ✗ Une seconde collecte vise ensuite les textes hostiles. (L3)
@@ -408,7 +485,7 @@ Retour : Les mêmes caisses de livres servent à conserver et à surveiller. Le 
 
 Retour : Copier et brûler ne sont pas deux politiques séparées. Pour censurer des livres, il faut d’abord les rassembler.
 
-### Q30 · CLASSER · Les historiens discutent des Quatre Trésors. Quelle lecture chaque argument sert-il ?
+### Q36 · CLASSER · Les historiens discutent des Quatre Trésors. Quelle lecture chaque argument sert-il ?
 
 A : Un outil de censure
 
@@ -422,10 +499,11 @@ B : Un grand chantier savant
 
 Retour : Chaque lecture a de vrais arguments. Les deux ont existé ensemble : c’est ce qui rend l’affaire intéressante.
 
-### Q31 · RELIER · Reliez chaque élément à ce qu’il montre.
+### Q37 · RELIER · Reliez chaque élément à ce qu’il montre.
 
 - Le dictionnaire paru sous Kangxi → un empereur mandchou se veut lettré chinois (L1)
 - Les textes retouchés → la même collecte sert aussi à censurer (L3, L5)
+- Les lettrés han font tourner l’administration → les empereurs doivent se faire accepter d’eux (L7)
 - Le Rêve dans le pavillon rouge → une grande œuvre naît loin de la cour (L6)
 - Les proches punis avec l’auteur → écrire peut mettre toute une famille en danger (L4)
 - en trop : les empereurs mandchous se méfient de l’écriture chinoise (L1, L2)
@@ -433,7 +511,7 @@ Retour : Chaque lecture a de vrais arguments. Les deux ont existé ensemble : c�
 
 Retour : Admirer une culture et la surveiller : les deux se font en même temps.
 
-### Q32 · PLUS · Que savez-vous du roman de Cao Xueqin, 红楼梦 (Hónglóu mèng) ?
+### Q38 · PLUS · Que savez-vous du roman de Cao Xueqin, 红楼梦 (Hónglóu mèng) ?
 
 - [x] Il raconte une grande maison qui se défait. (L6)
 - [ ] Il est commandé par Qianlong pour la collecte. (L2, L6) — Il circule loin de la cour.
@@ -444,9 +522,19 @@ Retour : Admirer une culture et la surveiller : les deux se font en même temps.
 
 Retour : La bannière du premier écran revient ici : elle réunissait aussi des serviteurs.
 
+### Q39 · PLUS · Les empereurs mandchous protègent les livres et les surveillent. Comment comprendre ces deux visages ?
+
+- [x] Ils ont besoin des lettrés han pour administrer l’empire. (L7)
+- [x] Ces lettrés sont les héritiers des Ming : on se méfie de leurs écrits. (L7)
+- [ ] Ils veulent remplacer le chinois par le mandchou. (L7) — Ils font au contraire paraître un dictionnaire de caractères chinois.
+- [x] Se montrer lettrés les aide à être reconnus. (L1, L7)
+- [ ] Les deux visages se suivent : d’abord la censure, puis les livres. (L3, L7) — C’est la même collecte, au même moment.
+
+Retour : Besoin et peur en même temps : voilà ce qui explique à la fois le dictionnaire, les copistes et la « prison des mots ».
+
 ## Synthèse (12 min)
 
-### Q33 · DATE · Sur une frise vide de 1600 à 1800, placez ces événements.
+### Q40 · DATE · Sur une frise vide de 1600 à 1800, placez ces événements.
 
 - Les Mandchous entrent dans Pékin → 1644 ± 5 (B2)
 - Les Qing prennent Taïwan → 1683 ± 3 (B5)
@@ -456,7 +544,7 @@ Retour : La bannière du premier écran revient ici : elle réunissait aussi des
 
 Retour : Plus d’un siècle sépare la prise de Pékin et la grande collecte.
 
-### Q34 · ANNEE · C’était quand ? D’abord le siècle, puis la décennie, puis l’année si vous la savez.
+### Q41 · ANNEE · C’était quand ? D’abord le siècle, puis la décennie, puis l’année si vous la savez.
 
 - L’État prend le nom de Qing. → 1636 (A3) — Repère : huit ans avant l’entrée dans Pékin.
 - Les Mandchous entrent dans Pékin. → 1644 (B2) — Repère : deux mois après les paysans de Li Zicheng.
@@ -467,10 +555,10 @@ Retour : Plus d’un siècle sépare la prise de Pékin et la grande collecte.
 
 Retour : Le siècle et la décennie suffisent : vous avez une idée juste de l’époque. L’année exacte est un plus.
 
-### Q35 · RELIER · Que nous apprend chaque chiffre ?
+### Q42 · RELIER · Que nous apprend chaque chiffre ?
 
 - 1,3 à 2,4 millions de personnes face à plus de 100 millions → une petite minorité prend le pouvoir (A5)
-- Près de 40 ans de conquête → prendre la capitale ne suffit pas (B5)
+- Près de 40 ans de conquête → prendre la capitale ne suffit pas (B5, B6)
 - 3 fois plus d’habitants en deux siècles → il faut chercher plusieurs causes, pas une (H1, H2)
 - Plus d’un être humain sur trois vers 1850 → la Chine pèse très lourd dans le monde (H1)
 - 3 500 ouvrages recopiés → il faut des milliers de copistes (L2)
@@ -479,7 +567,7 @@ Retour : Le siècle et la décennie suffisent : vous avez une idée juste de l�
 
 Retour : Un chiffre se retient mieux avec l’idée qu’il montre.
 
-### Q36 · RELIER · Qui a fait quoi ?
+### Q43 · RELIER · Qui a fait quoi ?
 
 - Nurhaci → range les familles en bannières (A3)
 - Hong Taiji → choisit les noms Mandchou et Qing (A3)
@@ -491,18 +579,19 @@ Retour : Un chiffre se retient mieux avec l’idée qu’il montre.
 
 Retour : Les 214 clés viennent des Ming, et le Manzhouguo du Japon, en 1932.
 
-### Q37 · PLUS · Quelques millions de personnes dans les bannières, plus de cent millions d’habitants en face. D’après le cours, sur quoi les Qing s’appuient-ils ?
+### Q44 · PLUS · Quelques millions de personnes dans les bannières, plus de cent millions d’habitants en face. D’après le cours, sur quoi les Qing s’appuient-ils ?
 
 - [x] Des alliés mongols et han. (A4, A5, B2)
 - [x] Une organisation qui range des familles entières. (A2, A5)
 - [ ] L’armée de paysans de Li Zicheng. (B1, B2) — Ils l’ont combattue, avec Wu Sangui.
 - [x] Une façon de se présenter propre à chaque peuple. (E5)
+- [x] Ceux qui dirigent déjà sur place, comme les princes mongols. (E9)
 - [ ] Un nouvel impôt sur les personnes. (H3) — Au contraire, le total de cet impôt est fixé en 1712.
 - [x] La contrainte, comme avec la natte ou les livres interdits. (B3, L3)
 
 Retour : Le cours donne ces éléments un par un, sur cinq écrans. Les mettre ensemble, c’est commencer à expliquer comment une minorité gouverne.
 
-### Q38 · PLUS · Un site écrit : « Les Mandchous ont conquis la Chine tout seuls. » Quels faits le contredisent ?
+### Q45 · PLUS · Un site écrit : « Les Mandchous ont conquis la Chine tout seuls. » Quels faits le contredisent ?
 
 - [x] Il y a des bannières mongoles. (A4)
 - [ ] Les Mandchous s’appelaient d’abord Jurchens. (A3) — Vrai, mais un changement de nom n’ajoute personne.
@@ -515,7 +604,7 @@ Retour : Moins nombreux, ils gagnent aussi parce que d’autres sont avec eux. L
 
 ## Exercice final (8 min)
 
-### Q39 · MENTALE · La carte mentale
+### Q46 · MENTALE · La carte mentale
 
 Centre : L’empire des Qing | 1636-1850
 
@@ -530,6 +619,7 @@ D : Raconter | sources, débats
 - [A] Li Zicheng est battu près de la passe de Shanhai. (B2) — Passe de Shanhai | Les Mandchous et Wu Sangui l’emportent ensemble.
 - [A] Un général des Ming s’allie aux Mandchous. (B2) — Wu Sangui | Sans cette alliance, on comprend mal la prise de Pékin.
 - [A] La conquête s’étend jusqu’à Taïwan, puis vers l’ouest. (B5, E3) — Taïwan, puis Tarim | De 1644 à 1759, plus d’un siècle.
+- [A] Le Sud résiste trois fois avant de céder. (B6) — Trois résistances | Des princes des Ming, trois seigneurs han, puis Taïwan.
 - [B] Une coiffure est imposée sous peine de mort. (B3) — La natte | Un ordre de 1645, pour tous les hommes.
 - [B] L’empereur parle autrement à chaque peuple. (E5) — Trois visages | Fils du Ciel, grand khan, souverain bouddhique.
 - [B] Des textes jugés hostiles sont interdits. (L3, L5) — Livres interdits | La même collecte sert à recopier et à censurer.
@@ -537,15 +627,15 @@ D : Raconter | sources, débats
 - [C] Les pentes défrichées glissent sur les champs d’en bas. (H5, H6) — Pentes abîmées | Le conflit oppose la montagne et la plaine.
 - [D] On dit « unification » ou « conquête » pour le même événement. (E6) — Deux mots | C’est ce que rappelle l’historien Yao Dali.
 - [D] Les archives se taisent sur Jiangyin. (B4) — Un silence | Des survivants et des fidèles des Ming, eux, racontent.
-- [D] Plusieurs historiens parlent de génocide des Zunghars. (E4) — Les Zunghars | Un peuple détruit par la guerre, la variole et la fuite.
+- [D] Plusieurs historiens parlent de génocide des Dzoungars. (E4) — Les Dzoungars | Un peuple détruit par la guerre, la variole et la fuite.
 
 Retour : Prendre, gouverner, transformer, raconter : quatre questions à poser à n’importe quel empire.
 
-### Q40 · TROUS · La fiche de la leçon : complétez-la, puis gardez-la.
+### Q47 · TROUS · La fiche de la leçon : complétez-la, puis gardez-la.
 
 1. Les Mandchous. Ce peuple du {Nord-Est:A6} cultive la terre, chasse et élève des chevaux. Nurhaci range les familles en {bannières:A2}. Il y en a aussi de mongoles et de {han:A4}. En 1636, l’État prend le nom de {Qing:A3}.
 2. La conquête. En 1644, Pékin est d’abord prise par des {paysans:B1} révoltés. Le général {Wu Sangui:B2} s’allie alors aux Mandchous. En 1645, la {natte:B3} est imposée sous peine de mort. Des villes se soulèvent ; sur Jiangyin, les {archives:B4} officielles se taisent. {Taïwan:B5} n’est prise qu’en 1683.
-3. L’empire. La Mongolie se {rallie:E1}. Une armée entre au {Tibet:E2}. Une guerre détruit les {Zunghars:E4}. On parle d’{unification:E6} en Chine, de conquête chez les vaincus. L’empire dépasse de loin le territoire des derniers {Ming:E7}.
+3. L’empire. La Mongolie se {rallie:E1}. Une armée entre au {Tibet:E2}. Une guerre détruit les {Dzoungars:E4}. Sur place, les Qing gouvernent avec ceux qui {dirigent:E9} déjà. On parle d’{unification:E6} en Chine, de conquête chez les vaincus. L’empire va bien au-delà de la Chine des {Ming:E7}.
 4. La population. Elle {triple:H1} en deux siècles, d’abord grâce à la {paix:H2}. Les familles ne cachent plus leurs {fils:H3}, on compte donc mieux. Sur les pentes sans {arbres:H5}, la terre glisse et recouvre les champs d’en bas.
 5. Les livres. {Qianlong:L2} fait rassembler les livres de l’empire. Certains sont {recopiés:L2}, d’autres interdits ou {détruits:L3}. Une simple {allusion:L4} peut coûter la vie.
 - intrus : Ming, régiments, Sud

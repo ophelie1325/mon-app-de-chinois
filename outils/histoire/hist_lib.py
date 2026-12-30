@@ -31,7 +31,9 @@ ENC = {'Un débat chinois.': 'debat', 'Comment le raconter ?': 'debat', 'Des Chi
        'Un cas à part ?': 'retenir', 'Qui est responsable ?': 'debat', 'Le dollar est-il fini ?': 'debat', 'Ce que l’on sait.': 'retenir', 'Ce que l’on ne sait pas.': 'sait', 'Trois réflexes à garder.': 'retenir',
        'Un roi chaman ?': 'debat', 'Religion ou non ?': 'debat', '« Belle philosophie » contre « superstition » ?': 'debat', 'Pourquoi cela nous étonne-t-il ?': 'retenir', 'Selon qui l’on est, tout change.': 'prat',
        'Une comparaison, pour commencer.': 'retenir', 'Les Tang, un âge d’or ?': 'debat', 'Un mot nouveau.': 'juste', 'Comment dire « ma femme » ?': 'juste', 'Des désaccords, en Chine.': 'debat', 'Pour vos conversations.': 'retenir',
-       'La règle.': 'regle', 'La pratique.': 'prat', 'Ce qu’on ne sait pas.': 'sait'}
+       'La règle.': 'regle', 'La pratique.': 'prat', 'Ce qu’on ne sait pas.': 'sait',
+       'Que sait-on de ces massacres ?': 'sait', 'Alors, « unification » ou « conquête » ?': 'debat', 'Attention à deux pièges.': 'retenir', 'Lequel des deux compte le plus ?': 'debat', 'L’opium est-il le seul coupable ?': 'debat',
+       'Un héros et un traître ?': 'debat', 'Une guerre de civilisations, ou une guerre d’intérêts ?': 'debat', 'Un débat chinois : patriotes ou foule xénophobe ?': 'debat', 'Alors, pourquoi trente ans d’efforts n’ont-ils pas suffi ?': 'debat'}
 
 def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 def nbsp(t):
@@ -43,8 +45,8 @@ def nbsp(t):
 def insec(t): return t if t.startswith('http') else re.sub(r'(?<=\d)-(?=\d)', '\u2011', t)   # 770-476 ne se coupe pas
 
 class Module:
-    def __init__(s, id, md, lexique, montre=(), titre=None, sous=None):
-        s.id, s.lex, s.montre, s.vus = id, lexique, set(montre), set()
+    def __init__(s, id, md, lexique, montre=(), titre=None, sous=None, ordre=False):
+        s.id, s.lex, s.montre, s.vus = id, lexique, set(montre), set(); s.ordre = ordre
         t = open(os.path.join(RACINE, 'outils/histoire/textes', md), encoding='utf-8').read()
         t, _, s.src = t.partition('\n### Sources principales')
         t = t.split('\n---')[0]
@@ -120,8 +122,9 @@ class Module:
                     out.append({'k': 'fig', 'f': {'type': 'frise', 'nu': 1, 'pts': [[nbsp(m[1]), s.ligne(m[2][0].upper() + m[2][1:], num)] for m in lab]}}); continue
                 li = [s.ligne(x, num) for x in its]
                 # une liste annoncée par un encadré (« … : ») reste dans l’encadré
-                if out and out[-1]['k'] == 'enc' and 'li' not in out[-1] and (not out[-1]['h'] or re.sub('<[^>]+>', '', out[-1]['h']).endswith('\u00a0:')): out[-1]['li'] = li; continue
-                out.append({'k': 'ul', 'li': li}); continue
+                nb = {'nb': 1} if s.ordre and par.startswith('1. ') else {}   # numérotée : l’ordre compte
+                if out and out[-1]['k'] == 'enc' and 'li' not in out[-1] and (not out[-1]['h'] or re.sub('<[^>]+>', '', out[-1]['h']).endswith('\u00a0:')): out[-1].update(li=li, **nb); continue
+                out.append({'k': 'ul', 'li': li, **nb}); continue
             m = re.match(r'^\*\*(.+?)\*\*\n- ', par)
             if m and m[1] in ENC:   # titre d’encadré suivi directement d’une liste
                 out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(m[1].rstrip('.').strip()), 'h': '', 'li': [s.ligne(x[2:], num) for x in par.split('\n')[1:]]}); continue
@@ -137,13 +140,18 @@ class Module:
     @staticmethod
     def typo(f):
         def g(v): return insec(nbsp(v)) if isinstance(v, str) else [g(x) for x in v] if isinstance(v, list) else v
-        return {k: v if k in ('type', 'img', 'vb', 'cote', 'eau', 'route', 'trait', 'tr', 'lien') else g(v) for k, v in f.items()}
+        return {k: v if k in ('type', 'img', 'vb', 'cote', 'eau', 'route', 'trait', 'tr', 'lien', 'zones') else g(v) for k, v in f.items()}
 
     def poser(s, num, apres, *figs):
         """Glisse des figures après le bloc n° apres (0 = après le premier)."""
         for P in s.parties:
             for e in P['ecrans']:
                 if e['id'] == num:
+                    if isinstance(apres, str):   # les premiers mots d’un bloc : la figure le suit, même si le texte bouge
+                        nu = lambda b: re.sub('<[^>]+>|[\x01\x02]', '', b.get('t', '') + ' ' + b.get('h', '') + ' '.join(b.get('li', []))).replace('\u00a0', ' ').strip()
+                        k = [i for i, b in enumerate(e['blocs']) if nu(b).startswith(apres)]
+                        if len(k) != 1: ko(f'{num} : {len(k)} bloc commence par « {apres} »'); return
+                        apres = k[0]
                     if apres >= len(e['blocs']): ko(f'{num} : pas de bloc {apres}')
                     e['blocs'][apres].setdefault('_', []).extend(s.typo(f) for f in figs); return
         ko(f'écran {num} introuvable')

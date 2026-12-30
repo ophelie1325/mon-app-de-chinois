@@ -307,7 +307,7 @@ const hxSig=t=>`<span class="hx-sig">${t}</span>`;
 function hx_PLUS(){
   const q=HX.q,v=HX.v,f=HX.fini;
   let doc='';
-  if(q.fig){const x=hsPlat(hsMod()).find(z=>z.e.id===q.fig[0]).e.blocs.find(b=>b.k==='fig'&&b.f.type===q.fig[1]);doc=hsFig(x.f,0);}
+  if(q.fig){const x=hsPlat(hsMod()).find(z=>z.e.id===q.fig[0]).e.blocs.filter(b=>b.k==='fig'&&b.f.type===q.fig[1])[q.fig[2]||0];doc=hsFig(x.f,0);}
   return {pret:Object.keys(v.c).length>0,h:`${doc}<div class="hx-col">${HX.o.map(j=>{const o=q.o[j],c=!!v.c[j],bon=c===!!o[2];
     return `<button class="hx-opt hx-coche${f?o[2]?bon?' juste':' manque':c?' faux':' pale':c?' on':''}" data-c="o${j}" role="checkbox" aria-checked="${c}" ${f?'disabled':''} onclick="hxCoche(${j})"><i aria-hidden="true"></i><span>${hxN(o[0])}${f&&o[3]?`<small>${hxN(o[3])}</small>`:''}</span>${f?hxSig(o[2]?bon?'Juste':'À cocher':c?'Faux':''):''}</button>`;}).join('')}</div>`};
 }

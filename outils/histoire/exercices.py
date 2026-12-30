@@ -22,7 +22,7 @@ FONDS = {
    'Rive gauche de l’Amour': (281, 30, -16, -14, 'end', 14), 'Terres à l’est de l’Oussouri': (321, 67, 30, 31, 'end', 14), 'Île de Hong Kong': (237.8, 249.3, 9, 9, 'start'),
    'Taïwan': (279.6, 233.6, 10, 4, 'start'), 'Mongolie': (172, 80.9, 0, -20, 'middle', 14), 'île de Hainan': (210.8, 272, -10, 4, 'end')}},
  'quatre': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [0, 0, 358, 290], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
-   'Mongolie du Sud': (218.6, 105.6, 0, 27, 'middle', 12), 'Mongolie du Nord': (172, 77.5, 0, -18, 'middle', 14), 'Tibet': (86.9, 181.3, 0, 30, 'middle', 16), 'Djoungarie et Tarim': (73.2, 107.8, 0, 31, 'middle', 16),
+   'Mongolie du Sud': (218.6, 105.6, 0, 27, 'middle', 12), 'Mongolie du Nord': (172, 77.5, 0, -18, 'middle', 14), 'Tibet': (86.9, 181.3, 0, 30, 'middle', 16), 'Dzoungarie et Tarim': (73.2, 107.8, 0, 31, 'middle', 16),
    'Nord-Est': (279, 80.7, 0, -18, 'middle', 13), 'Taïwan': (279.6, 233.6, 10, 4, 'start'), 'Bas Yangtze': (265.2, 180.8, 0, 22, 'middle', 9)}},
  'nordest': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [218, 34, 104, 104], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
    'Monts du Grand Khingan': (252.1, 64.8, -2, -7, 'middle', 14), 'Monts Changbai': (293.9, 102.2, 0, 9, 'middle', 14), 'Fleuve Amour': (278.8, 47.8, 0, -4, 'middle'),
@@ -33,7 +33,7 @@ FONDS = {
  'guerre1894': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [204, 104, 130, 144], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
    'Séoul': (295.7, 133.5, 0, -5, 'middle'), 'Port-Arthur': (264.1, 130.7, 0, -4, 'middle'), 'Weihaiwei': (270.3, 139, 0, 8, 'middle'), 'Taïwan': (279.7, 234.3, -5, 2, 'end'), 'Shanghai': (274.1, 182.7, 4, 1, 'start'), 'Pékin': (238, 126.8, 0, -5, 'middle')}},
  'module': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [0, 0, 358, 290], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
-   'Djoungarie et Tarim': (73.2, 107.8, 0, 31, 'middle', 16), 'Terres à l’est de l’Oussouri': (321, 67, 30, 31, 'end', 14), 'Nankin': (257.9, 179.4, 9, 4, 'start'), 'Canton': (231.5, 244.1, 4, 18, 'middle'),
+   'Dzoungarie et Tarim': (73.2, 107.8, 0, 31, 'middle', 16), 'Terres à l’est de l’Oussouri': (321, 67, 30, 31, 'end', 14), 'Nankin': (257.9, 179.4, 9, 4, 'start'), 'Canton': (231.5, 244.1, 4, 18, 'middle'),
    'Taïwan': (279.7, 234.3, 10, 4, 'start'), 'Sichuan': (172, 194.2, 0, 27, 'middle', 13), 'Mongolie du Nord': (172, 77.5, 0, -18, 'middle', 14), 'Shandong': (251.2, 150.5, 15, 4, 'start', 10), 'Guangxi': (203, 241.3, -13, 2, 'end', 10)}},
 }
 PT = r'\(([A-Z]\d(?:, [A-Z]\d)*)\)'
@@ -94,10 +94,10 @@ def lire(cle):
                     k = sum(len(z[0]) for z in x) / len(x) / (sum(len(z[0]) for z in o) / len(o))
                     if not .6 < k < 1.5: e(f'longueurs déséquilibrées ({k:.2f})')
                 p = 2 ** len(q['o']) - 1
-                for l, m in prend(r'Figure : (\S+) (\S+)$'):
+                for l, m in prend(r'Figure : (\S+) (\S+)(?: (\d))?$'):   # « 1.2 photo 2 » : la deuxième photo de l’écran
                     F = [b['f'] for b in ecr.get(m[1], {'blocs': []})['blocs'] if b['k'] == 'fig' and b['f']['type'] == m[2]]
-                    if len(F) != 1: e('figure introuvable ou ambiguë : ' + l)
-                    else: q['fig'] = [m[1], m[2]]
+                    if not (len(F) == 1 and not m[3] or m[3] and 0 < int(m[3]) <= len(F)): e('figure introuvable ou ambiguë : ' + l)
+                    else: q['fig'] = [m[1], m[2]] + ([int(m[3]) - 1] if m[3] else [])
                 if f == 'DOC' and 'fig' not in q and 'Document' not in titre: e('DOC sans document')
             elif f in ('CLASSER', 'MENTALE'):
                 q['c'] = [typo(m[2]) if f == 'CLASSER' else [typo(z) for z in m[2].split(' | ')] for _, m in prend(r'([A-D]) : (.*)')]

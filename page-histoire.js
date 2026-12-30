@@ -212,11 +212,13 @@ function hsTourne(d){
   HS_TOURNE=d>0?'va-r':'va-l';render();scrollTo(0,0);
 }
 let HS_TOURNE='';
+/* Une liste ; numérotée (nb) quand l’ordre compte. */
+function hsListe(b){const e=b.nb?'ol':'ul';return `<${e} class="hs-ul">${b.li.map(x=>`<li>${x}</li>`).join('')}</${e}>`;}
 function hsBloc(b,k){
   if(b.k==='p')return `<p>${b.h}</p>`;
   if(b.k==='cit')return `<blockquote class="hs-cit">${b.h}</blockquote>`;
-  if(b.k==='ul')return `<ul class="hs-ul">${b.li.map(x=>`<li>${x}</li>`).join('')}</ul>`;
-  if(b.k==='enc')return `<section class="hs-enc e-${b.e}"><h2>${HS_ICO[b.e]}${esc(b.t)}</h2>${b.h?`<p>${b.h}</p>`:''}${b.li?`<ul class="hs-ul">${b.li.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</section>`;
+  if(b.k==='ul')return hsListe(b);
+  if(b.k==='enc')return `<section class="hs-enc e-${b.e}"><h2>${HS_ICO[b.e]}${esc(b.t)}</h2>${b.h?`<p>${b.h}</p>`:''}${b.li?hsListe(b):''}</section>`;
   if(b.k==='car')return `<section class="hs-car"><div><button class="hs-car-c" lang="zh" onclick="hsMot('${b.c}')">${b.c}</button><div><b>${pinyin(b.py)}</b><span>${esc(b.sens)}</span></div></div>
     ${b.comp.length?`<div class="hs-comp">${b.comp.map(c=>`<span><b lang="zh">${c[0]}</b><i>${esc(c[2])}</i><small>${esc(c[3])}</small></span>`).join('')}</div>`:''}<p>${b.h}</p>${b.auj?`<p class="hs-auj"><b>Aujourd’hui</b> ${b.auj}</p>`:''}</section>`;
   if(b.k==='fig')return hsFig(b.f,k);
@@ -236,7 +238,7 @@ function hsFig(f,k){
 function hsFigC(f,k){
   if(f.type==='frise')return `<ol class="hs-fr${f.nu?' nu':''}">${f.pts.map((p,j)=>`<li style="--d:${j*90}ms"><b>${esc(p[0])}</b><span>${f.nu?p[1]:esc(p[1])}</span></li>`).join('')}</ol>`;
   if(f.type==='barres')return `<div class="hs-ba">${f.l.map((x,j)=>`<div><span><b>${esc(x[0])}</b><i>${esc(x[1])}</i></span><u><s style="width:${Math.max(2,100*x[2]/f.max)}%;--d:${j*160}ms"></s></u></div>`).join('')}</div>`;
-  if(f.type==='foule')return `<div class="hs-fo${f.gros?' gros':''}">${f.l.map(x=>`<div><span><b>${esc(x[0])}</b><i>${esc(x[1])}</i></span><div aria-hidden="true">${Array.from({length:x[2]},(_,j)=>`<u class="${j<x[3]?'f':''}" style="--d:${Math.min(j*18,900)}ms"></u>`).join('')}</div></div>`).join('')}</div>`;
+  if(f.type==='foule')return `<div class="hs-fo${f.gros?' gros':''}${f.gens?' gens':''}">${f.l.map(x=>`<div><span><b>${esc(x[0])}</b><i>${esc(x[1])}</i></span><div aria-hidden="true">${Array.from({length:x[2]},(_,j)=>`<u class="${j<x[3]?'f':''}" style="--d:${Math.min(j*18,900)}ms"></u>`).join('')}</div></div>`).join('')}</div>`;
   if(f.type==='duo')return `<div class="hs-duo"><div style="grid-template-columns:${f.a[0]}fr ${f.b[0]}fr"><b>${f.a[0]}</b><b>${f.b[0]}</b></div><p><span>${esc(f.a[1])}</span><span>${esc(f.b[1])}</span></p></div>`;
   if(f.type==='chiffres')return `<div class="hs-ch">${f.l.map(x=>`<div><b>${esc(x[0]).replace(/ /g,'\u00a0')}</b><span>${esc(x[1])}</span></div>`).join('')}</div>`;
   if(f.type==='chaine')return `<ol class="hs-cn">${f.l.map((x,j)=>`<li style="--d:${j*260}ms">${esc(x)}</li>`).join('')}</ol>`;
@@ -244,6 +246,10 @@ function hsFigC(f,k){
   if(f.type==='photo')return `<div class="hs-ph n${f.l.length}">${f.l.map(x=>`<div><img src="img/histoire/oeuvres/${x[0]}.webp?v=${BUILD}" width="${x[1]}" height="${x[2]}" alt="${esc(x[3])}"><p>${esc(x[4])}</p><small><a href="${esc(x[6])}" target="_blank" rel="noopener">${esc(x[5])}</a>, ${x[8]?`<a href="${esc(x[8])}" target="_blank" rel="noopener">${esc(x[7])}</a>`:esc(x[7])}</small></div>`).join('')}</div>`;
   /* Durées : une barre par culture ou par personne, du début à la fin, sur la même échelle. */
   if(f.type==='durees')return `<div class="hs-du">${f.l.map((x,j)=>`<div><span><b>${esc(x[0])}</b><i>${esc(x[1])}</i></span><u><s style="margin-left:${100*(x[2]-f.de)/(f.a-f.de)}%;width:${100*(x[3]-x[2])/(f.a-f.de)}%;--d:${j*160}ms"></s></u></div>`).join('')}<p aria-hidden="true"><span>${esc(f.bornes[0])}</span><span>${esc(f.bornes[1])}</span></p></div>`;
+  /* Deux histoires en même temps, année par année ; une ligne sans colonne les réunit. */
+  if(f.type==='voies')return `<div class="hs-vo"><b>${esc(f.c[0])}</b><b>${esc(f.c[1])}</b>${f.l.map((x,j)=>`<div class="${x[2]===2?'tous':x[2]?'d':'g'}" style="--d:${j*110}ms"><i>${esc(x[0])}</i><span>${esc(x[1])}</span></div>`).join('')}</div>`;
+  /* Deux colonnes comparées, question par question. */
+  if(f.type==='compare')return `<div class="hs-co"><b>${esc(f.c[0])}</b><b>${esc(f.c[1])}</b>${f.l.map(x=>`<i>${esc(x[0])}</i><span>${esc(x[1])}</span><span>${esc(x[2])}</span>`).join('')}</div>`;
   if(f.type==='carte'||f.type==='glisse')return hsCarte(f,k);
   return '';
 }
@@ -257,9 +263,10 @@ function hsCarte(f,k){
     /* Une ville ne réagit que si le cours en parle : elle porte alors un halo. */
     return c[6]?`<g class="hs-ville" data-p="${c[0]} ${c[1]}" role="button" tabindex="0" aria-label="${esc(c[2])}" onclick="hsVille(${k},${j})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();hsVille(${k},${j})}"><circle cx="${c[0]}" cy="${c[1]}" r="${8*z}" class="halo"/><circle cx="${c[0]}" cy="${c[1]}" r="${14*z}" class="cible"/><rect x="${c[5]==='end'?c[0]+c[3]-w:c[5]==='middle'?c[0]+c[3]-w/2:c[0]+c[3]}" y="${c[1]+c[4]-17*z}" width="${w}" height="${28*z}" class="cible"/>${r}${t}</g>`:`<g data-p="${c[0]} ${c[1]}">${r}${t}</g>`;};
   const terr=c=>`<g class="${c}"><path class="terr"/></g>`;
-  return `<div class="hs-carte" ${g?`id="hs-gl"`:''} style="aspect-ratio:${v[2]}/${v[3]}"><img src="${f.img}?v=${BUILD}" alt=""${f.im?` style="inset:auto;left:${(f.im[0]-v[0])/v[2]*100}%;top:${(f.im[1]-v[1])/v[3]*100}%;width:${f.im[2]/v[2]*100}%;height:${f.im[3]/v[3]*100}%;max-width:none"`:''}><svg viewBox="${f.vb}" role="group" aria-label="Carte : ${esc(f.t)}"><path d="${f.cote}" class="cote" style="stroke-width:${.6*z}px"/>${g?terr('a')+terr('b'):''}<path d="${f.eau}" class="fleuve" style="stroke-width:${1.5*z}px"/>${f.route?`<path d="${f.route}" class="route"/>`:''}${f.trait?`<path d="${f.trait}" class="trait"/>`:''}${(f.det||[]).map(n=>`<text data-p="${n[0]} ${n[1]}" x="${n[0]}" y="${n[1]}" class="detail" style="font-size:${7.5*z}px;stroke-width:${2*z}px" text-anchor="middle">${esc(n[2])}</text>`).join('')}${f.noms.map(nom).join('')}${f.villes.map(ville).join('')}</svg>${g?'<output aria-live="polite"></output>':''}</div>
+  return `<div class="hs-carte" ${g?`id="hs-gl"`:''} style="aspect-ratio:${v[2]}/${v[3]}"><img src="${f.img}?v=${BUILD}" alt=""${f.im?` style="inset:auto;left:${(f.im[0]-v[0])/v[2]*100}%;top:${(f.im[1]-v[1])/v[3]*100}%;width:${f.im[2]/v[2]*100}%;height:${f.im[3]/v[3]*100}%;max-width:none"`:''}><svg viewBox="${f.vb}" role="group" aria-label="Carte : ${esc(f.t)}">${(f.zones||[]).map(q=>`<path d="${q[1]}" class="zone z-${q[0]}"/>`).join('')}<path d="${f.cote}" class="cote" style="stroke-width:${.6*z}px"/>${g?terr('a')+terr('b'):''}<path d="${f.eau}" class="fleuve" style="stroke-width:${1.5*z}px"/>${f.route?`<path d="${f.route}" class="route"/>`:''}${f.trait?`<path d="${f.trait}" class="trait"/>`:''}${(f.det||[]).map(n=>`<text data-p="${n[0]} ${n[1]}" x="${n[0]}" y="${n[1]}" class="detail" style="font-size:${7.5*z}px;stroke-width:${2*z}px" text-anchor="middle">${esc(n[2])}</text>`).join('')}${f.noms.map(nom).join('')}${f.villes.map(ville).join('')}</svg>${g?'<output aria-live="polite"></output>':''}</div>
+  ${f.cle?`<p class="hs-cle">${f.cle.map(q=>`<span><i class="z-${q[0]}"></i>${esc(q[1])}</span>`).join('')}</p>`:''}
   ${f.villes.some(c=>c[6])?`<p class="hs-aide">${esc(f.aide||'Les villes entourées se touchent.')}</p>`:''}
-  ${g?`<div class="hs-gliss"><input type="range" min="0" max="${N*100}" step="1" value="${N*100}" aria-label="Date de la carte" oninput="hsGl(+this.value)" onchange="hsGlCale()" onkeydown="hsGlTouche(event)"><div>${f.ans.map((a,j)=>`<button onclick="hsGlVa(${j})">${a}</button>`).join('')}</div><p></p><button class="hs-b2" onclick="hsGlJoue()">${hsI('<path d="M8 5l11 7-11 7z"/>')}${esc(f.jouer||'Voir l’empire grandir')}</button></div>`:''}`;
+  ${g?`<div class="hs-gliss"><input type="range" min="0" max="${N*100}" step="1" value="${N*100}" aria-label="Date de la carte" oninput="hsGl(+this.value)" onchange="hsGlCale()" onkeydown="hsGlTouche(event)"><div${f.ans.some(a=>/ /.test(a))?' class="mois"':''}>${f.ans.map((a,j)=>`<button onclick="hsGlVa(${j})">${a}</button>`).join('')}</div><p></p><button class="hs-b2" onclick="hsGlJoue()">${hsI('<path d="M8 5l11 7-11 7z"/>')}${esc(f.jouer||'Voir l’empire grandir')}</button></div>`:''}`;
 }
 /* La carte qui glisse : on ne connaît les contours qu’aux dates de la
    base ; entre deux, c’est un fondu, jamais un contour inventé. Tout se
@@ -453,7 +460,7 @@ function hsNoms(){
     const p=np.previousSibling;if(!p||!/^[(（]/.test(np.textContent))return;
     const cl=x.f&&x.f.ty==='peu'?'hs-peu':'hs-per',tr=`<span class="enc ${cl==='hs-peu'?'jade':'rouge'}"></span>`;
     const bt=t=>{const e=document.createElement('button');e.className=cl;e.innerHTML=esc(t)+tr;e.setAttribute('aria-label',t+', ouvrir la fiche');e.onclick=()=>hsFiche(hz);return e;};
-    if(p.nodeType===3){const m=p.data.match(/(?<![\p{L}’'-])(?:(?:Les|Des|Le|La|Un|Une|En|Chez) )?(\p{Lu}[\p{L}’'\-]*(?:[ \u00a0]\p{Lu}[\p{L}’'\-]*)*)(\s*)$/u);if(!m||m[1].length<2||/^(Le|La|Les|Un|Une|En|Il|Elle)$/.test(m[1]))return;
+    if(p.nodeType===3){const m=p.data.match(/(?<![\p{L}’'-])(?:(?:Les|Des|Le|La|Un|Une|En|Chez|Sous|[LD]’empereur|[LD]’impératrice) )?(\p{Lu}[\p{L}’'\-]*(?:[ \u00a0]\p{Lu}[\p{L}’'\-]*)*)(\s*)$/u);if(!m||m[1].length<2||/^(Le|La|Les|Un|Une|En|Il|Elle)$/.test(m[1]))return;
       p.data=p.data.slice(0,p.data.length-m[1].length-m[2].length);np.before(bt(m[1]),document.createTextNode(m[2]||' '));}
     else if(p.nodeType===1&&/^(B|STRONG)$/.test(p.tagName)&&p.textContent.length<40)p.replaceWith(bt(p.textContent));
     else if(p.nodeType===1)return;
@@ -529,7 +536,7 @@ function hsMonte(){
   hsRubanMonte();
   if(view==='lire'&&!ctx.x)hsNoms();
   hsRange();hsGlStop();
-  const f=hsGlFig();if(f)hsGlPose((f.ans.length-1)*100);
+  const f=hsGlFig();if(f)hsGlPose(f.debut?0:(f.ans.length-1)*100);
   /* Glisser de droite à gauche pour changer d’écran, sauf sur le curseur. */
   const a=document.getElementById('hs-art');
   if(a){

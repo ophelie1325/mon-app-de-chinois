@@ -17,7 +17,7 @@ Texte de référence : `textes/module-10-qing.md`, tous les écrans. Circuit : `
 - V4 [mécanisme] Une dynastie mandchoue règne sur une majorité de Han : la natte imposée en 1645, coupée par des jeunes vers 1911 ; des princes mandchous encore au gouvernement en 1911.
 
 ### Sujet 3 — Ce qui reste des Qing (écran 5.1, 8 min)
-- W1 [fait] La Chine actuelle a hérité d’une grande partie du territoire des Qing, mais pas de tout : des terres du Nord-Est sont passées à la Russie.
+- W1 [fait] La Chine actuelle a hérité d’une grande partie du territoire des Qing, mais pas de tout : des terres du Nord-Est sont passées à la Russie, et la Mongolie du Nord est un pays indépendant.
 - W2 [débat] « Unification » ou « conquête » : deux mots pour le même événement, selon qui raconte.
 - W3 [fait] Des traces : des mots, les ruines du Yuanmingyuan, la mémoire du « siècle d’humiliation ».
 
@@ -29,7 +29,7 @@ A : Une force
 
 B : Une fragilité
 
-- [A] Il dépasse de loin le territoire des derniers Ming. (U1)
+- [A] Il va bien au-delà de la Chine des Ming. (U1)
 - [B] Les pentes défrichées perdent leur terre. (U1)
 - [A] Il compte plus de 300 millions d’habitants. (U1)
 - [B] L’argent métal devient rare, et l’impôt pèse plus lourd. (U1, U3)
@@ -135,7 +135,7 @@ Retour : Raconter seulement l’agression, ou seulement les crises intérieures,
 
 ### Q8 · DOC · Document : un barbier dans une rue de Hankou, en 1874. Que raconte cette photo sur l’empire ?
 
-Figure : 1.2 photo
+Figure : 1.2 photo 2
 
 - [x] La coiffure imposée en 1645 est toujours portée. (V4)
 - [ ] La photo date des années de la conquête. (V4) — Elle est prise plus de deux siècles après.
@@ -164,7 +164,7 @@ Retour : Des gens très différents, chacun avec sa raison. La suite est dans le
 - « Une unification » → le mot employé en Chine (W2)
 - « Une conquête » → le mot des vaincus (W2)
 - « Les deux mots disent le même événement » → l’historien Yao Dali (W2)
-- « Un génocide », pour la Djoungarie → plusieurs historiens d’aujourd’hui (W2)
+- « Un génocide », pour la Dzoungarie → plusieurs historiens d’aujourd’hui (W2)
 - en trop : l’historien Mao Haijian (W2)
 - en trop : l’historienne Lin Man-houng (W2)
 
@@ -198,7 +198,7 @@ Retour : Un lieu, un vêtement, une expression : l’histoire se cache aussi dan
 
 Fond : module
 
-- Djoungarie et Tarim → conquis de 1755 à 1759 (W1)
+- Dzoungarie et Tarim → conquis de 1755 à 1759 (W1)
 - Canton → le thé et l’opium (U2)
 - Nankin → traité de 1842, puis capitale des Taiping (U2, V1)
 - Terres à l’est de l’Oussouri → cédées à la Russie en 1860 (W1)
@@ -264,11 +264,11 @@ A : Fait établi
 
 B : Question discutée
 
-- [A] Les Qing conquièrent la Djoungarie entre 1755 et 1759. (W1)
+- [A] Les Qing conquièrent la Dzoungarie entre 1755 et 1759. (W1)
 - [B] Cette expansion est une « unification ». (W2)
 - [A] Avant 1858, l’opium entre en Chine en fraude. (U2)
 - [B] L’opium est la grande cause du manque d’argent métal. (U1)
-- [B] La défaite de 1895 vient d’une modernisation trop technique. (U4)
+- [B] En 1895, la Chine perd car son gouvernement n’a pas changé. (U4)
 - [A] Des étrangers aident les Qing contre les Taiping. (V3)
 - [B] Les Boxers sont des patriotes. (V3)
 

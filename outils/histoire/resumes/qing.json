@@ -4,8 +4,12 @@
  "parties": [
   {
    "t": "Un empire de plusieurs peuples",
-   "min": 7,
+   "min": 15,
    "ecrans": [
+    [
+     "1.0",
+     "Avant de commencer"
+    ],
     [
      "1.1",
      "Qui sont les Mandchous ?"
@@ -16,7 +20,7 @@
     ],
     [
      "1.3",
-     "Conquérir, réunir : deux mots pour la même chose"
+     "Conquérir, puis tenir ensemble"
     ],
     [
      "1.4",
@@ -25,16 +29,24 @@
     [
      "1.5",
      "Des livres copiés, des livres brûlés"
+    ],
+    [
+     "1.6",
+     "Ce qu’il faut retenir de la partie 1"
     ]
    ]
   },
   {
    "t": "L’opium, la guerre, les départs",
-   "min": 6,
+   "min": 19,
    "ecrans": [
     [
+     "2.0",
+     "Avant de commencer"
+    ],
+    [
      "2.1",
-     "Canton : du thé contre de l’opium"
+     "Canton : du thé contre de l’opium (1757-1839)"
     ],
     [
      "2.2",
@@ -42,18 +54,26 @@
     ],
     [
      "2.3",
-     "Les traités inégaux"
+     "Les traités inégaux (1842-1860)"
     ],
     [
      "2.4",
-     "Partir au loin"
+     "Partir au loin (1847-1882)"
+    ],
+    [
+     "2.5",
+     "Ce qu’il faut retenir de la partie 2"
     ]
    ]
   },
   {
    "t": "Révoltes, famine, réformes",
-   "min": 7,
+   "min": 19,
    "ecrans": [
+    [
+     "3.0",
+     "Avant de commencer"
+    ],
     [
      "3.1",
      "Le Royaume céleste des Taiping (1851-1864)"
@@ -68,11 +88,15 @@
     ],
     [
      "3.4",
-     "Les Boxers et les huit armées (1899-1901)"
+     "Les Boxers et les huit armées (1897-1901)"
     ],
     [
      "3.5",
      "Réformer (1898-1911)"
+    ],
+    [
+     "3.6",
+     "Ce qu’il faut retenir de la partie 3"
     ]
    ]
   },
