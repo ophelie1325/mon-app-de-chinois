@@ -39,8 +39,33 @@ function propre(w,ou){
     ok(ev(`HISTOIRE.prets['${id}'].exos['${part}']`)===pts.length,T+' : catalogue à relancer (index.py)');
     /* Entrées */
     ev(`S.histex={};go('plan',{m:'${id}',o:${bloc}});ctx.o=${part?bloc:-1};render()`);ok(propre(w,T+' plan').includes(`hxOuvre('${k}')`),T+' : entrée absente du plan');
-    const der=ev(`${part?'':'hsPlat(HISTMODS[\''+id+'\']).length||'}hsPlat(HISTMODS['${id}']).map(x=>x.k).lastIndexOf(${part-1})`);ev(`go('lire',{m:'${id}',i:${der}})`);ok(propre(w,T+' fin de partie').includes(`hxOuvre('${k}')`),T+' : entrée absente en fin de partie');
-    ev(`ctx.i=${der-1};render()`);if(part)ok(!D.querySelector('.hx-fp')||ev(`hsPlat(hsMod())[${der-1}].k`)!==part-1,T+' : entrée hors de la fin de partie');
+    const der=ev(`${part?'':'hsPlat(HISTMODS[\''+id+'\']).length||'}hsPlat(HISTMODS['${id}']).map(x=>x.k).lastIndexOf(${part-1})`);ev(`go('lire',{m:'${id}',i:${der}})`);const fdp=propre(w,T+' fin de partie');if(!part)ok(fdp.includes(`hxOuvre('${k}')`),T+' : synthèse absente en fin de module');
+    /* Pages intercalées : chaque sujet juste après son écran, l’essentiel après le dernier ; rien en bas du texte. */
+    if(part){
+      const L=ev(`hsPlat(HISTMODS['${id}']).map(x=>[x.e.id,x.k])`),deb=L.findIndex(x=>x[1]===part-1),fin=der;
+      ok(!fdp.includes('hxOuvre'),T+' : exercices en bas du texte');
+      const pos=()=>ev('ctx.i+"."+(ctx.x|0)'),vu=[],che=[];
+      ev(`S.histex={};S.hist={};stack=[];view='plan';ctx={m:'${id}'};go('lire',{m:'${id}',i:${deb}})`);
+      let g=0;while(ev('view')==='lire'&&ev('ctx.i')<=fin&&g++<60){che.push(pos());const h0=propre(w,T+' lecture '+pos());
+        if(ev('ctx.x')){const P=ev(`hxPauses('${id}','${'${L}'}')`.replace('${L}',L[ev('ctx.i')][0]))[ev('ctx.x')-1];vu.push(P[1]);ok(P[0]===String(part)&&!!D.querySelector('.hx-pause')&&!D.querySelector('.hs-fig'),T+' : page de questions '+pos());
+          if(P[1]!=='bilan'){const s=X.sujets.find(z=>z.n===P[1]);ok(s.e===L[ev('ctx.i')][0]&&h0.includes(ev(`esc(${JSON.stringify(s.t)})`)),T+' : sujet mal placé '+s.t);}}
+        clic('.hs-bas button[onclick="hsVa(1)"]',T+' lecture');}
+      ok(JSON.stringify(vu)===JSON.stringify(X.sujets.map(s=>s.n).concat(court?[]:['bilan'])),T+' : pages intercalées '+vu);
+      ok(Object.keys(ev(`hsProg('${id}').lus`)).length===fin-deb+1,T+' : écrans lus');
+      const ret=[];g=0;while(g++<60){ev('hsVa(-1)');if(ev('ctx.i')<deb||(pos()===ret[ret.length-1]))break;ret.push(pos());if(pos()===deb+'.0')break;}
+      ok(ret.join()===che.slice().reverse().join(),T+' : retour en arrière '+ret+' / '+che);
+      /* Depuis la page : répondre, quitter, reprendre, finir, puis retrouver la lecture à l’écran suivant. */
+      const e1=L.findIndex(x=>x[0]===X.sujets[0].e);ev(`S.histex={};stack=[];view='plan';ctx={m:'${id}'};go('lire',{m:'${id}',i:${e1}});hsVa(1)`);
+      const nq=X.q.filter(q=>q.g==='s1').length;ok(propre(w,T+' page').includes(nq+' questions'),T+' : nombre de questions');
+      clic('.hx-bas .hs-b1',T+' commencer');ok(ev('view')==='hxo'&&ev('HXS.L.length')===nq,T+' : la page ne lance pas ses questions');
+      ev('hxVerif(1);hxSuite();back()');ok(pos()===e1+'.1'&&propre(w,T+' page reprise').includes('Reprendre'),T+' : quitter ramène à la page');clic('.hx-bas .hs-b1',T+' reprendre');ok(ev('HXS.i')===1,T+' : reprise depuis la page');
+      g=0;while(ev('view')==='hxo'&&g++<60)ev('hxVerif(1);hxSuite()');const hb=propre(w,T+' bilan de lecture');ok(hb.includes('Continuer la lecture')&&hb.includes('Relire l’écran')&&!hb.includes('Mes exercices'),T+' : bilan de lecture');
+      clic('.hx-bas .hs-b2',T+' relire');ok(ev('view')==='lire'&&pos()===e1+'.0'&&ev('stack.length')===1,T+' : relire l’écran');ev('hsVa(1)');ok(propre(w,T+' page faite').includes('Refaire'),T+' : page déjà faite');clic('.hx-bas .hs-b2',T+' refaire');ok(ev('view')==='hxo',T+' : refaire');
+      g=0;while(ev('view')==='hxo'&&g++<60)ev('hxVerif(1);hxSuite()');clic('.hx-bas .hs-b1',T+' continuer la lecture');ok(ev('view')==='lire'&&ev('stack.length')===1&&pos()!==e1+'.1',T+' : suite de la lecture '+pos());
+      if(!court){ev(`S.histex={};ctx={m:'${id}',i:${fin},x:2};render()`);let q=propre(w,T+' essentiel');ok(q.includes('Il s’ouvre quand')&&q.includes(`hxLance('${k}','syn')`),T+' : essentiel');
+        ev(`HISTEXOS['${k}'].sujets.forEach(s=>{hxE('${k}').fait[s.n]=1;});render();hxLance('${k}','syn');HXS.i=HXS.L.length-1;hxSuite()`);clic('.hx-bas .hs-b1',T+' final');ok(ev(`HXS.g`)==='fin',T+' : exercice final après l’essentiel');ev('HXS.i=HXS.L.length-1;hxSuite()');clic('.hx-bas .hs-b1',T+' fin de partie lue');ok(ev('view')==='lire'&&pos()===(fin+1)+'.0',T+' : partie suivante '+pos());}
+      ev(`delete HISTEXOS['${k}'];S.histex={};stack=[];view='plan';ctx={m:'${id}'};go('lire',{m:'${id}',i:${e1},x:1})`);ok(propre(w,T+' en chargement').includes('Les questions arrivent'),T+' : chargement');ev(`HXKO='${k}';render()`);ok(propre(w,T+' hors ligne').includes('Réessayer')&&!!D.querySelector('button[onclick="hsVa(1)"]'),T+' : hors ligne');ev(`HXKO=''`);ev(lit('histoire/exos/'+k+'.js'));
+    }
     ev(`go('hxh',{m:'${id}',k:'${k}'})`);let h=propre(w,T+' tableau de bord');ok(X.sujets.every(s=>h.includes(ev(`esc(${JSON.stringify(s.t)})`))),T+' : sujet absent');ok(court?!h.includes('Exercice final')&&!h.includes('Retenir l’essentiel'):h.includes('Il s’ouvre quand'),T+' : exercice final');
     X.sujets.forEach((s,i)=>{ev(`HXO=${i};render()`);propre(w,T+' sujet '+i);});
     /* Jouer une question. mode : juste, faux, nsp. */

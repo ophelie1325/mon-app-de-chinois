@@ -140,37 +140,49 @@ function hsLire(id,i){
 }
 
 /* ---- La lecture ----
-   Les écrans du module, puis un dernier écran avec ses sources. */
+   Les écrans du module, puis un dernier écran avec ses sources. Entre
+   deux écrans s’intercalent les pages de questions (hxPause) : ctx.x est
+   le rang de la page qui suit l’écran ctx.i, 0 pour l’écran lui-même. */
 function hsMod(){return (window.HISTMODS||{})[ctx.m];}
 function hsPlat(M){return [].concat(...M.parties.map((P,k)=>P.ecrans.map(e=>({e,P,k}))));}
+function hsLTete(M,i,n,sous){
+  const m=hsMatiere(ctx.m),p=hsPret(ctx.m),a=100*(i+1+(ctx.x?.5:0))/(n+1);
+  return `<header class="hs-ltete hs-t-${m}">${hsMat(m)}<span class="hs-fil" lang="zh" aria-hidden="true" style="right:6px;top:-8px;font-size:96px">${p.zh}</span>
+      <div><button class="hs-rond" aria-label="Fermer" onclick="back()">${ico('close')}</button><div class="hs-lt"><b>${esc(M.titre)}</b><small>${esc(sous)}</small></div></div>
+      <div class="hs-av" role="progressbar" aria-label="Avancée dans le module" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(a)}"><i style="width:${a}%"></i></div></header>`;
+}
 function vHsLire(){
   document.body.classList.add('hs','hs-lit');
   const M=hsMod();if(!M)return nothing('Ce module n’est pas chargé.');
-  const L=hsPlat(M),n=L.length,i=ctx.i=Math.min(Math.max(0,ctx.i|0),n),x=L[i],m=hsMatiere(ctx.m),p=hsPret(ctx.m);
+  const L=hsPlat(M),n=L.length,i=ctx.i=Math.min(Math.max(0,ctx.i|0),n),x=L[i],H=x?hxPauses(ctx.m,x.e.id):[];
+  ctx.x=Math.min(Math.max(0,ctx.x|0),H.length);
+  if(ctx.x)return hxPause(M,x,H[ctx.x-1],i,n,ctx.x===H.length);
+  /* Les questions qui suivent se chargent pendant la lecture. */
+  if(H.length)hxCharge(ctx.m+'-'+H[0][0]).catch(()=>{});
   if(x)hsNote(ctx.m,h=>{h.i=i;});
   const B=x?x.e.blocs.map((b,k)=>[b,hsBloc(b,k)]):[];
   const deux=HS_TAB&&B.some(b=>b[0].k==='fig')&&B.some(b=>b[0].k!=='fig');
   const corps=!x?hsFin(M):deux
     ?`<div class="hs-lire2"><div>${B.filter(b=>b[0].k!=='fig').map(b=>b[1]).join('')}</div><div>${B.filter(b=>b[0].k==='fig').map(b=>b[1]).join('')}</div></div>`
     :B.map(b=>b[1]).join('');
-  /* Dernier écran d’une partie : l’entrée vers ses exercices. */
-  const exos=x&&(i===n-1||L[i+1].k!==x.k)?hxFinPartie(ctx.m,x.k+1):'';
-  return `<header class="hs-ltete hs-t-${m}">${hsMat(m)}<span class="hs-fil" lang="zh" aria-hidden="true" style="right:6px;top:-8px;font-size:96px">${p.zh}</span>
-      <div><button class="hs-rond" aria-label="Fermer" onclick="back()">${ico('close')}</button><div class="hs-lt"><b>${esc(M.titre)}</b><small>${esc(x?x.P.t:'Sources')}</small></div></div>
-      <div class="hs-av" role="progressbar" aria-label="Avancée dans le module" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(100*(i+1)/(n+1))}"><i style="width:${100*(i+1)/(n+1)}%"></i></div></header>
+  return `${hsLTete(M,i,n,x?x.P.t:'Sources')}
     <article class="hs-art" id="hs-art"><span class="hs-fil" lang="zh" aria-hidden="true" style="right:-26px;top:20px;font-size:190px">${x?x.e.fil:'源'}</span>
-      <h1><span class="ink">${esc(x?x.e.t:'Sources du module')}${encre()}</span></h1>${corps}${exos}</article>
-    <nav class="hs-bas deux" aria-label="Changer d’écran"><button class="hs-prec" aria-label="Écran précédent" ${i?'':'disabled'} onclick="hsVa(-1)">${ico('back')}</button><button class="hs-b1" onclick="hsVa(1)">${i<n-1?'Continuer':i===n-1?'Terminer le module':'Revenir au plan'}</button></nav>`;
+      <h1><span class="ink">${esc(x?x.e.t:'Sources du module')}${encre()}</span></h1>${corps}</article>
+    <nav class="hs-bas deux" aria-label="Changer d’écran"><button class="hs-prec" aria-label="Écran précédent" ${i?'':'disabled'} onclick="hsVa(-1)">${ico('back')}</button><button class="hs-b1" onclick="hsVa(1)">${i<n-1||H.length?'Continuer':i===n-1?'Terminer le module':'Revenir au plan'}</button></nav>`;
 }
 function hsVa(d){
-  const M=hsMod(),L=hsPlat(M),i=ctx.i;
-  if(d>0&&i<L.length){
+  const M=hsMod(),L=hsPlat(M),i=ctx.i,z=ctx.x|0,P=j=>L[j]?hxPauses(ctx.m,L[j].e.id).length:0;
+  if(d>0&&i<L.length&&!z){
     hsNote(ctx.m,h=>{h.lus[L[i].e.id]=1;if(i===L.length-1&&!h.fini)h.fini=Date.now();if(i===L.length-1)h.i=0;});
     touchStreak();
   }
   if(d>0&&i>=L.length){back();return;}
-  if(i+d<0)return;
-  stopSpeech();ctx.i=i+d;NAVDIR=d>0?'in-r':'in-l';render();scrollTo(0,0);
+  if(d<0&&!i&&!z)return;
+  stopSpeech();
+  /* La page de questions vient après son écran, à l’aller comme au retour. */
+  if(d>0?z<P(i):z>0)ctx.x=z+d;
+  else{ctx.i=i+d;ctx.x=d>0?0:P(i-1);}
+  NAVDIR=d>0?'in-r':'in-l';render();scrollTo(0,0);
 }
 function hsBloc(b,k){
   if(b.k==='p')return `<p>${b.h}</p>`;

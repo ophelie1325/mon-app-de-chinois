@@ -27,7 +27,12 @@ for f in sorted(glob.glob(os.path.join(R, 'outils/histoire/resumes/*.json'))):
     i = os.path.basename(f)[:-5]; assert os.path.exists(os.path.join(R, 'histoire', i + '.js')); P[i] = dict(json.load(open(f, encoding='utf-8')), zh=SCEAU[i])
 # Exercices : par partie, le nombre de points du cours (outils/histoire/exercices.py).
 for f in sorted(glob.glob(os.path.join(R, 'histoire/exos/*.js'))):
-    i, n = os.path.basename(f)[:-3].rsplit('-', 1); x = open(f, encoding='utf-8').read(); P[i].setdefault('exos', {})[n] = len(json.loads(x[x.index(']=') + 2:x.rindex(';')])['pts'])
+    i, n = os.path.basename(f)[:-3].rsplit('-', 1); x = open(f, encoding='utf-8').read(); X = json.loads(x[x.index(']=') + 2:x.rindex(';')]); P[i].setdefault('exos', {})[n] = len(X['pts'])
+    # Pages de questions dans la lecture : après chaque écran, ses sujets ; après le dernier écran de la partie, l’essentiel.
+    if n != '0':
+        E = [e[0] for e in P[i]['parties'][int(n) - 1]['ecrans']]; Z = P[i].setdefault('pauses', {})
+        for s in X['sujets']: assert s['e'] in E, (f, s['e']); Z.setdefault(s['e'], []).append([n, s['n']])
+        if any(q['g'] in ('syn', 'fin') for q in X['q']): Z.setdefault(E[-1], []).append([n, 'bilan'])
 D = {'epoques': [{'n': n, 'd': nb(d), 'z': z, 'r': r, 'm': m, 'mods': [[a, b, nb(c)] for a, b, c in L]} for n, d, z, r, m, L in EP], 'familles': [{'n': n, 'z': z, 'mods': [[a, nb(b)] for a, b in L]} for n, z, L in FA], 'prets': P}
 ids = [m[0] for e in D['epoques'] + D['familles'] for m in e['mods']]
 assert len(ids) == len(set(ids)) == 43 and set(P) <= set(ids)

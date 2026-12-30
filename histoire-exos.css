@@ -155,3 +155,9 @@ body.hs .hx-bra .feu.ici{background:#FBE7AE;border-color:#7A520A}body.hs .hx-bra
   .hx-cm{margin:6px 24px 24px}.hx-gau h1{padding:16px 24px 6px;font-size:28px}
   body.hs .hx-bra .feu{font-size:17px;min-height:40px;padding:6px 14px}.hx-bra .bt{font-size:19px;padding:9px 16px}.hx-bra .bt small{font-size:15px}.hx-ctr{font-size:22px}.hx-bra .fl{gap:6px;padding:8px}.hx-dock .gr{font-size:22px}
 }
+/* Page de questions intercalée entre deux écrans du cours. */
+.hx-pause{display:flex;flex-direction:column;gap:14px}
+.hs-art.hx-pause p{margin:0;font-size:17px;line-height:1.5}
+.hx-pause .hs-bb3{position:static;display:block;align-self:center;margin:auto 0 0;width:150px;height:138px;object-fit:contain}
+.hx-pause+.hx-bas .hs-b2,.hx-pause+.hx-bas .hs-b1{flex:1 1 0;min-width:0}
+@media (min-width:900px){.hx-pause .hx-ligne,.hx-pause .hx-liste,.hx-pause .hx-pts{width:100%;max-width:760px;box-sizing:border-box}.hx-pause+.hx-bas .hs-prec{margin-right:auto}body.hs .hx-pause+.hx-bas .hs-b2,body.hs .hx-pause+.hx-bas .hs-b1{flex:none;min-width:200px}}

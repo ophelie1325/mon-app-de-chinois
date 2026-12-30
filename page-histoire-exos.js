@@ -71,16 +71,43 @@ function hxCharge(k){
 }
 function hxOuvre(k){hxCharge(k).then(()=>{HXO=-1;go('hxh',{m:k.replace(/-\d+$/,''),k});}).catch(()=>toast('Exercices non chargés : vérifiez la connexion.'));}
 
-/* ---- Entrées : le plan d’un module, la fin d’une partie, l’accueil ---- */
+/* ---- Entrées : le plan d’un module, la lecture, l’accueil ---- */
 function hxPlan(id,n){
   const k=hxCle(id,n);if(!k)return '';
   const N=hxNivCle(k,hsPret(id).exos[n]);
   return `<div class="hx-entree">${N.c==='faire'?'':`<span class="hx-niv">${hxAnneau(N)}<b style="color:${N.enc}">${N.t}</b></span>`}<button class="hs-b1" onclick="hxOuvre('${k}')">${N.c==='faire'?'Vérifier ce que j’ai compris':'Mes exercices'}</button></div>`;
 }
-function hxFinPartie(id,n){
-  const k=hxCle(id,n);if(!k)return '';
-  return `<section class="hx-carte hx-fp"><h2>Cette partie est lue</h2><p>Des exercices vérifient ce que vous avez compris et retenu, sujet par sujet. Vous pouvez les faire maintenant ou plus tard.</p><button class="hs-b1" onclick="hxOuvre('${k}')">Vérifier ce que j’ai compris</button></section>`;
+/* ---- Les pages de questions, intercalées dans la lecture ----
+   Demande d’Ophélie (28 et 30 décembre 2026) : après chaque écran, une
+   page pour vérifier la compréhension ; après le dernier de la partie,
+   une page pour l’essentiel. Jamais en bas du texte. Le catalogue dit où :
+   pauses = {écran:[[partie, sujet ou 'bilan']]}. */
+const hxPauses=(id,e)=>((hsPret(id)||{}).pauses||{})[e]||[];
+let HXKO='';
+function hxPauseCharge(k){HXKO='';hxCharge(k).then(()=>{if(view==='lire'&&ctx.x)render();}).catch(()=>{HXKO=k;if(view==='lire'&&ctx.x)render();});}
+function hxPause(M,x,[p,g],i,n,der){
+  const k=ctx.m+'-'+p,D=hxD(k),e=hxE(k),bilan=g==='bilan',s=D&&!bilan?D.sujets.find(z=>z.n===g):null;
+  let h,b1='',fait=false;
+  if(!D){
+    const ko=HXKO===k;if(!ko)hxPauseCharge(k);
+    h=ko?'<p>Ces questions ne se sont pas chargées. Vérifiez la connexion, ou continuez la lecture.</p>':'<p role="status">Les questions arrivent…</p>';
+    if(ko)b1=`<button class="hs-b1" onclick="hxPauseCharge('${k}');render()">Réessayer</button>`;
+  }else if(bilan){
+    fait=['syn','fin'].every(z=>e.fait[z]||!D.q.some(q=>q.g===z));
+    h=`<p>La partie «\u00a0${esc(x.P.t)}\u00a0» est lue. Qu’avez-vous compris et retenu de l’essentiel\u00a0?</p><div class="hx-liste">${hxBlocs(k)}</div>`;
+  }else{
+    const N=hxNiveau(s.pts.map(c=>hxStatut(e.p[c]))),q=D.q.filter(z=>z.g===g).length,enc=e.s&&e.s.g===g&&e.s.i>0;fait=!!e.fait[g];
+    h=`<p>${fait?'Vous avez déjà répondu aux questions sur cet écran.':enc?`Il vous reste ${e.s.L.length-e.s.i>1?(e.s.L.length-e.s.i)+' questions':'une question'} sur ce que vous venez de lire.`:`${q} questions sur ce que vous venez de lire. Environ ${s.min}\u00a0minutes.`}</p>
+      <section class="hx-carte hx-ligne">${hxAnneau(N)}<div><b>${esc(s.t)}</b><i style="color:${N.enc}">${N.t}</i></div></section>${fait?hxListePts(k,s.pts):''}`;
+    b1=`<button class="${fait?'hs-b2':'hs-b1'}" onclick="hxLance('${k}','${g}')">${enc?'Reprendre':fait?'Refaire':'Commencer'}</button>`;
+  }
+  const fin=der&&i===n-1,suite=`<button class="${fait?'hs-b1':'hs-b2'}" onclick="hsVa(1)">${fin?'Terminer le module':fait||bilan||!D?'Continuer':'Passer'}</button>`;
+  return `${hsLTete(M,i,n,x.P.t)}<article class="hs-art hx hx-pause" id="hs-art"><h1><span class="ink">${bilan?'Retenir la partie':'Vérifier que j’ai compris'}${encre()}</span></h1>${h}${banban('lit','hs-bb3',1)}</article>
+    <nav class="hs-bas hx-bas" aria-label="Questions"><button class="hs-prec" aria-label="Revenir à l’écran précédent" onclick="hsVa(-1)">${ico('back')}</button>${fait?b1+suite:suite+b1}</nav>`;
 }
+/* Une séance ouverte depuis la lecture y ramène. */
+const hxLecture=()=>!!stack.length&&stack[stack.length-1][0]==='lire';
+function hxLitSuite(){const p=stack.pop();view=p[0];ctx=p[1];hsVa(1);}
 function hxCles(){const L=[];Object.keys(HC().prets).forEach(id=>{const x=HC().prets[id].exos||{};Object.keys(x).forEach(n=>L.push([id,+n,id+'-'+n,x[n]]));});return L.sort((a,b)=>a[0]===b[0]?(a[1]||99)-(b[1]||99):0);}
 /* Clé <id>-0 : la synthèse du module entier. */
 const hxNom=(id,n)=>n?hsPret(id).parties[n-1].t:'Tout le module';
@@ -118,8 +145,8 @@ function hxListePts(k,pts){const D=hxD(k),p=hxE(k).p;
 function vHxHub(){
   hxCorpsMode();
   const k=ctx.k,D=hxD(k);if(!D)return nothing('Ces exercices ne sont pas chargés.');
-  const e=hxE(k),st=c=>hxStatut(e.p[c]),tout=D.sujets.every(s=>e.fait[s.n]),manque=hxManque(k,Object.keys(e.p));
-  const aQ=g=>D.q.some(q=>q.g===g),encours=g=>e.s&&e.s.g===g&&e.s.i>0;
+  const e=hxE(k),st=c=>hxStatut(e.p[c]),manque=hxManque(k,Object.keys(e.p));
+  const encours=g=>e.s&&e.s.g===g&&e.s.i>0;
   const lancer=(g,faire)=>`<button class="hs-b1" onclick="hxLance('${k}','${g}')">${encours(g)?'Reprendre':e.fait[g]?'Tout refaire':faire}</button>`;
   return `${hxTete(D.m,D.t)}<article class="hs-art hx"><h1><span class="ink">Ce que j’ai compris${encre()}</span></h1>
     <p>Un sujet à la fois. Un point est acquis quand vous le réussissez deux fois sous deux formes différentes, puis encore une fois un autre jour.</p>
@@ -128,9 +155,15 @@ function vHxHub(){
       return `<section class="hx-carte hx-suj${o?' on':''}"><button aria-expanded="${o}" onclick="HXO=${o?-1:i};render()">${hxAnneau(N)}<span><b>${esc(s.t)}</b><small style="color:${N.enc}">${N.c==='faire'?`À faire, environ ${s.min}\u00a0minutes`:N.t}</small></span><svg class="hs-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       ${o?`<div>${F.length?hxBarre('Faits retenus',F.map(st)):''}${Q.length?hxBarre('Mécanismes compris',Q.map(st)):''}${N.c==='faire'?'':hxListePts(k,s.pts)}
         ${e.fait[s.n]&&hxManque(k,s.pts).length?`<button class="hs-b2" onclick="hxLance('${k}','${s.n}',1)">Retravailler ces points</button>`:''}${lancer(s.n,'Commencer')}</div>`:''}</section>`;}).join('')}
-      ${!aQ('syn')?'':`<section class="hx-carte hx-bloc"><b>Retenir l’essentiel</b><p>Les dates, les chiffres, qui a fait quoi, et une vue d’ensemble. Environ ${D.min.syn||10}\u00a0minutes.</p>${lancer('syn','Commencer')}</section>`}
-      ${!aQ('fin')?'':`<section class="hx-carte hx-bloc"><b>Exercice final</b><p>La carte mentale, puis la fiche de la leçon à compléter. Les deux se gardent ici.</p>${tout?lancer('fin','Commencer'):`<p class="hx-att">Il s’ouvre quand ${D.sujets.length>1?'tous les sujets ont été travaillés':'le sujet a été travaillé'}.</p>`}
-        ${e.carte?`<button class="hs-b2" onclick="hxGardee('${k}','MENTALE')">Voir ma carte mentale</button>`:''}${e.fiche?`<button class="hs-b2" onclick="hxGardee('${k}','TROUS')">Voir ma fiche</button>`:''}</section>`}</div></article>`;
+      ${hxBlocs(k)}</div></article>`;
+}
+/* L’essentiel d’une partie : le tableau de bord et la page de fin de partie. */
+function hxBlocs(k){
+  const D=hxD(k),e=hxE(k),aQ=g=>D.q.some(q=>q.g===g),tout=D.sujets.every(s=>e.fait[s.n]);
+  const lancer=g=>`<button class="${e.fait[g]?'hs-b2':'hs-b1'}" onclick="hxLance('${k}','${g}')">${e.s&&e.s.g===g&&e.s.i>0?'Reprendre':e.fait[g]?'Tout refaire':'Commencer'}</button>`;
+  return `${!aQ('syn')?'':`<section class="hx-carte hx-bloc"><b>Retenir l’essentiel</b><p>Les dates, les chiffres, qui a fait quoi, et une vue d’ensemble. Environ ${D.min.syn||10}\u00a0minutes.</p>${lancer('syn')}</section>`}
+      ${!aQ('fin')?'':`<section class="hx-carte hx-bloc"><b>Exercice final</b><p>La carte mentale, puis la fiche de la leçon à compléter. Les deux se gardent ici.</p>${tout?lancer('fin'):`<p class="hx-att">Il s’ouvre quand ${D.sujets.length>1?'tous les sujets ont été travaillés':'le sujet a été travaillé'}.</p>`}
+        ${e.carte?`<button class="hs-b2" onclick="hxGardee('${k}','MENTALE')">Voir ma carte mentale</button>`:''}${e.fiche?`<button class="hs-b2" onclick="hxGardee('${k}','TROUS')">Voir ma fiche</button>`:''}</section>`}`;
 }
 
 /* ---- Une séance ---- */
@@ -467,9 +500,12 @@ function vHxBilan(){
     <div class="hx-ret${rev.length?' non':''}"><b>${v}</b><p>${rev.length?'Les points ci-dessous ont été manqués, ou pas encore confirmés après une erreur. Ils reviendront dans vos révisions.':'Revenez un autre jour pour confirmer ces points\u00a0: ils seront alors acquis.'}</p></div>
     ${rev.length?`<h2 class="hx-st">À revoir</h2>${hxListePts(k,rev)}<div class="hx-duo"><button class="hs-b2" onclick="hxLance('${k}','revoir')">Retravailler ces points</button><button class="hs-b2" onclick="hxCours('${ec.e}')">Relire le passage du cours</button></div>`:''}
     ${bien.length?`<h2 class="hx-st">Sur la bonne voie</h2>${hxListePts(k,bien)}`:''}</article>
-    <nav class="hs-bas hx-bas"><button class="hs-b2" onclick="back()">Mes exercices</button>${suiv&&!e.fait[suiv.n]?`<button class="hs-b1" onclick="hxLance('${k}','${suiv.n}')">Sujet suivant</button>`:suj&&!e.fait.syn&&!suiv&&D.q.some(q=>q.g==='syn')?`<button class="hs-b1" onclick="hxLance('${k}','syn')">Retenir l’essentiel</button>`:''}</nav>`;
+    <nav class="hs-bas hx-bas">${hxLecture()?`<button class="hs-b2" onclick="hxCours('${suj?suj.e:D.sujets[D.sujets.length-1].e}')">Relire l’écran</button>${HXS.g==='syn'&&!e.fait.fin&&D.sujets.every(s=>e.fait[s.n])&&D.q.some(q=>q.g==='fin')?`<button class="hs-b1" onclick="hxLance('${k}','fin')">Exercice final</button>`:'<button class="hs-b1" onclick="hxLitSuite()">Continuer la lecture</button>'}`:`<button class="hs-b2" onclick="back()">Mes exercices</button>${suiv&&!e.fait[suiv.n]?`<button class="hs-b1" onclick="hxLance('${k}','${suiv.n}')">Sujet suivant</button>`:suj&&!e.fait.syn&&!suiv&&D.q.some(q=>q.g==='syn')?`<button class="hs-b1" onclick="hxLance('${k}','syn')">Retenir l’essentiel</button>`:''}`}</nav>`;
 }
-function hxCours(id){const M=hsMod(),i=hsPlat(M).findIndex(x=>x.e.id===id);go('lire',{m:M.id,i:Math.max(0,i)});}
+function hxCours(id){const M=hsMod(),i=hsPlat(M).findIndex(x=>x.e.id===id);
+  /* Venu de la lecture, on y retourne au lieu d’en ouvrir une seconde. */
+  if(hxLecture()){stack.pop();view='lire';ctx={m:M.id,i:Math.max(0,i)};NAVDIR='in-l';render();scrollTo(0,0);return;}
+  go('lire',{m:M.id,i:Math.max(0,i)});}
 
 /* ---- Après chaque dessin ---- */
 function hxMonte(){hsMonte();if(/^hx/.test(view)){document.body.classList.add('hs-lit');hxTraits();}}

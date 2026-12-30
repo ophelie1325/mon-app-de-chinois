@@ -63,6 +63,8 @@ const compte=(h,re)=>(h.match(re)||[]).length;
           g.ans.forEach((a,j)=>{ev(`hsGlVa(${j})`);ok(D.querySelector('.hs-carte output').textContent===String(a)&&D.querySelector('.hs-gliss p').textContent===g.leg[j],ou+' : date '+a);});
           ev('hsGl(160)');ok(D.querySelector('#hs-gl .b').style.opacity==='1'&&D.querySelector('#hs-gl .a').style.opacity==='0.8',ou+' : fondu');ev('hsGlCale()');ok(ev('HS_GLP')===200,ou+' : calage');}
         ev('hsVa(1)');
+        /* Pages de questions intercalées (diagexos.js les joue) : on les passe. */
+        let z=0;while(ev('ctx.x')&&z++<5){ok(ev('ctx.i')===i&&!!D.querySelector('.hx-pause')&&!D.querySelector('.hs-fig'),ou+' : page de questions');ev('hsVa(1)');}
       }
       const hors=new Set([].concat(...L.map(e=>[].concat(...e.blocs.filter(b=>b.k==='fig'&&b.f.villes).map(b=>b.f.villes.map(c=>c[6]))))));
       ok(Object.keys(M.mots).every(z=>vus.has(z)||hors.has(z)),id+' : mot du lexique introuvable à l’écran — '+Object.keys(M.mots).filter(z=>!vus.has(z)&&!hors.has(z)));
