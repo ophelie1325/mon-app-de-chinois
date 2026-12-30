@@ -3,7 +3,7 @@
    Chargé après core.js, avant les fichiers data-*.js.
 
    Ce fichier existe parce que la synthèse vocale des navigateurs, et
-   particulièrement celle de Chrome sur Android, se comporte mal de six
+   particulièrement celle de Chrome sur Android, se comporte mal de plusieurs
    façons connues. Chacune est traitée ici, une fois pour toutes.
 
      1. Les voix arrivent après le chargement de la page, parfois
@@ -180,13 +180,37 @@ function chunk(txt){
   return out.filter(Boolean);
 }
 
+const ANDROID=typeof navigator!=='undefined'&&/Android/i.test(navigator.userAgent||'');
+
+/* --- 9. Une voix annoncée n’est pas toujours une voix qui parle -------
+   Le téléphone peut déclarer dix voix chinoises et rester muet avec celle
+   qu’on a choisie (pack absent, voix qui passe par le réseau…). On essaie
+   donc, dans l’ordre : la voix prévue, la langue seule (le téléphone
+   choisit), puis d’autres voix de Chine continentale. Ce qui a marché est
+   gardé pour la suite ; si tout échoue, un message donne la raison. */
+function voixEssais(v){
+  const L=[v,null];
+  zhVoices().filter(x=>/^(zh[-_]?cn|zh[-_]?hans|cmn)/i.test(x.lang)).forEach(x=>{if(L.length<5&&L.indexOf(x)<0)L.push(x);});
+  const s=[];L.forEach(x=>{if(s.indexOf(x)<0)s.push(x);});
+  const bon=SPEECH.bon;
+  if(bon&&bon.pour===(v?v.name:'')){
+    const i=s.findIndex(x=>(x?x.name:'')===bon.voix);
+    if(i>0)s.unshift(s.splice(i,1)[0]);
+  }
+  return s;
+}
+function voixEchec(code){
+  toast('Le téléphone n’a pas lu le chinois (code : '+code+', '+zhVoices().length+' voix). Notez ce message.');
+}
+
 /* --- 4. Battement de cœur contre la pause spontanée ----------------- */
 function startBeat(){
   stopBeat();
   SPEECH.beat=setInterval(()=>{
     try{
       if(!speechSynthesis.speaking){stopBeat();return;}
-      if(speechSynthesis.paused)speechSynthesis.resume();
+      /* Sur Android, pause() arrête la lecture pour de bon : on s’en passe. */
+      if(speechSynthesis.paused||ANDROID)speechSynthesis.resume();
       else{speechSynthesis.pause();speechSynthesis.resume();}
     }catch(e){stopBeat();}
   },5000);
@@ -257,33 +281,48 @@ function speakSeq(items,opts){
       return;
     }
     const f=frags[i++],{v,pitch}=voiceFor(f.who);
-    let u;
-    try{u=new SpeechSynthesisUtterance(f.t);}catch(e){SPEECH.speaking=false;return;}
-    if(v){u.voice=v;u.lang=v.lang;}else u.lang='zh-CN';
-    u.rate=Math.min(2,Math.max(.5,(Number(S.settings.rate)||.85)*(Number(o.vitesse)||1)));
-    u.pitch=Math.min(2,Math.max(0,pitch));
-    let done=false,parti=false;
-    u.onstart=()=>{parti=true;};
-    const advance=()=>{
-      if(aveugle&&!parti&&!done&&my===SPEECH.token){done=true;stopSpeech();canSpeak();return;}
-      if(done||my!==SPEECH.token)return;
-      done=true;
-      setTimeout(next,f.last?Math.max(0,Number(S.settings.pause)||0)*1000:0);
+    const essais=voixEssais(v);
+    let k=0,dernier='';
+    const suite=()=>{setTimeout(next,f.last?Math.max(0,Number(S.settings.pause)||0)*1000:0);};
+    const essaie=()=>{
+      if(my!==SPEECH.token)return;
+      clearGuard();
+      if(k>=essais.length){stopSpeech();if(aveugle)canSpeak();else voixEchec(dernier||'silence');return;}
+      const vx=essais[k++];
+      let u,fini=false,t0=0;const depart=Date.now();
+      try{u=new SpeechSynthesisUtterance(f.t);}catch(e){SPEECH.speaking=false;return;}
+      if(vx){u.voice=vx;u.lang=String(vx.lang||'zh-CN').replace(/_/g,'-');}else u.lang='zh-CN';
+      u.rate=Math.min(2,Math.max(.5,(Number(S.settings.rate)||.85)*(Number(o.vitesse)||1)));
+      u.pitch=Math.min(2,Math.max(0,pitch));
+      const rate=code=>{
+        if(fini||my!==SPEECH.token)return;
+        fini=true;dernier=code;clearGuard();
+        try{speechSynthesis.cancel();}catch(e){}
+        setTimeout(essaie,120);
+      };
+      const reussi=()=>{
+        if(fini||my!==SPEECH.token)return;
+        fini=true;SPEECH.bon={pour:v?v.name:'',voix:vx?vx.name:''};suite();
+      };
+      u.onstart=()=>{t0=Date.now();};
+      /* Finir en un clin d’œil, c’est n’avoir rien dit. */
+      u.onend=()=>{if(Date.now()-(t0||depart)<120&&/[\u4e00-\u9fff]/.test(f.t))rate('fin immédiate');else reussi();};
+      u.onerror=ev=>rate((ev&&ev.error)||'erreur');
+      /* 5. Filet : si aucun signe de départ n’arrive, on essaie autrement ;
+         si la lecture a commencé et que la fin n’arrive jamais, on avance. */
+      const budget=4000+f.t.length*900/Math.max(.5,u.rate);
+      const watch=()=>{
+        if(my!==SPEECH.token||fini)return;
+        let busy=false;
+        try{busy=speechSynthesis.speaking&&!speechSynthesis.paused;}catch(e){}
+        if(!t0){rate('pas de départ');return;}
+        if(busy&&Date.now()-t0<budget*3){SPEECH.guard=setTimeout(watch,budget);return;}
+        reussi();
+      };
+      SPEECH.guard=setTimeout(()=>{if(t0)SPEECH.guard=setTimeout(watch,budget);else watch();},3000);
+      try{speechSynthesis.speak(u);startBeat();}catch(e){rate('refus');}
     };
-    u.onend=advance;
-    u.onerror=advance;      /* une erreur ne doit jamais figer la suite */
-    /* 5. Filet : si ni onend ni onerror n’arrive, on avance quand même.
-       Budget large pour ne jamais couper une lecture qui se déroule bien. */
-    const budget=4000+f.t.length*900/Math.max(.5,u.rate);
-    const watch=()=>{
-      if(my!==SPEECH.token||done)return;
-      let busy=false;
-      try{busy=speechSynthesis.speaking&&!speechSynthesis.paused;}catch(e){}
-      if(busy){SPEECH.guard=setTimeout(watch,budget);return;}
-      advance();
-    };
-    SPEECH.guard=setTimeout(watch,budget);
-    try{speechSynthesis.speak(u);startBeat();}catch(e){advance();}
+    essaie();
   };
   if(occupe)setTimeout(next,90);else next();
 }
