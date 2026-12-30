@@ -9,6 +9,10 @@ const fs=require('fs'),path=require('path');
 const {JSDOM,VirtualConsole}=require('jsdom');
 const R=path.resolve(__dirname,'..'),lit=f=>fs.readFileSync(path.join(R,f),'utf8');
 let n=0;const echecs=[];const ok=(c,m)=>{n++;if(!c)echecs.push(m);};
+/* Le fond d’une carte et son dessin doivent couvrir la même zone : une même image garde le même cadre partout (champ im si la vue est recadrée). */
+{const cadre={};fs.readdirSync(path.join(R,'histoire')).filter(f=>f.endsWith('.js')).forEach(f=>{const m=lit('histoire/'+f).match(/\]=(\{[\s\S]*\});?\s*$/);if(!m)return;
+  (function voir(o){if(!o||typeof o!=='object')return;if(!Array.isArray(o)&&(o.type==='carte'||o.type==='glisse')&&o.img){const c=(o.im||o.vb.split(' ').map(Number)).join(' ');(cadre[o.img]=cadre[o.img]||{});(cadre[o.img][c]=cadre[o.img][c]||[]).push(f+' « '+o.t+' »');}Object.values(o).forEach(voir);})(JSON.parse(m[1]));});
+  Object.entries(cadre).forEach(([img,c])=>ok(Object.keys(c).length===1,'carte décalée : '+img+' est posée sur des zones différentes — '+JSON.stringify(c)));}
 function monter(tab,etat){
   const html=lit('histoire.html').replace(/<link[^>]*fonts\.(googleapis|gstatic)[^>]*>/g,'').replace(/<link rel="stylesheet"[^>]*>/g,'')
     .replace(/<script src="([^":]+?)(\?v=[^"]*)?"><\/script>/g,(m,s)=>'<script>'+lit(s).replace(/<\/script/gi,'<\\/script')+'\n</script>');
