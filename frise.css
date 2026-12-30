@@ -29,7 +29,7 @@ body.hs .hr-z,body.hs .hr .hs-rond{color:#2C2723}
 .hr-ep{left:0;top:234px;height:8px}
 .hr .pap button{top:0;left:0;height:0;padding:0;overflow:visible;text-align:left}.hr .pap button>*{position:absolute;white-space:nowrap}
 .hr .pap b{line-height:1.12;font-weight:700}.hr .pap .c{transform:translateX(-50%)}.hr .pap b span{font-family:var(--han-serif)}
-.hs-xw2{font-family:'ZCOOL XiaoWei',var(--han-serif);font-size:58px;line-height:1}
+.hs-xw2{font-family:'ZCOOL XiaoWei',var(--han-serif);font-size:58px;font-weight:400;line-height:1}
 .hr .hl{text-shadow:0 0 4px #EFE2C3,0 0 4px #EFE2C3,0 0 7px #EFE2C3,0 0 7px #EFE2C3}
 .hr .f{transform:translateX(-100%)}
 .hr .enc{left:0}

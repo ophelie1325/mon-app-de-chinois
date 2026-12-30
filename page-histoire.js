@@ -389,7 +389,7 @@ function hsRubanD(){
 }
 const hsAnn=y=>y<0?'−'+(-y):String(y);
 const hsDates=e=>hsAnn(e.a)+(e.b===e.a?'':' à '+hsAnn(e.b));
-function hsPas(px){return [1,2,5,10,20,50,100,200,500,1000,2000].find(p=>p*px>=62)||5000;}
+function hsPas(px,l){return [1,2,5,10,20,50,100,200,500,1000,2000].find(p=>p*px>=(l||62))||5000;}
 /* Place des traits : on étire l’échelle jusqu’à ce que deux lignes suffisent. */
 function hsRuPlan(L){
   const A=Math.min(...L.map(e=>e.a)),Z=Math.max(...L.map(e=>e.b)),S=Math.max(1,Z-A);let px=560/S,R,m=[A,Z];
@@ -409,8 +409,8 @@ function hsRuban(){
   return `<button class="hs-ru hs-soie" id="hs-ru" aria-expanded="${HS_RU.open}" aria-label="Frise de la partie : voir ce qui se passe en même temps" onclick="hsRuOuvre()"><span class="hs-monts"></span><span class="hs-ru-b">${g}${P.R.map(q=>`<span class="o" data-c="${q.c.toFixed(1)}" data-k="${q.e.k}" style="left:${(q.c-q.w/2).toFixed(1)}px;top:${12+q.r*32}px;width:${q.w.toFixed(1)}px"><span class="enc gris"></span><span class="enc rouge"></span>${q.w>88&&q.e.a!==q.e.b?`<span class="dt" style="left:0">${hsAnn(q.e.a)}</span><span class="dt" style="right:0">${hsAnn(q.e.b)}</span>`:`<span class="dt" style="left:50%;transform:translateX(-50%)">${hsDates(q.e)}</span>`}</span>`).join('')}</span></button>${HS_RU.open?hsRuPanneau(D):''}`;
 }
 function hsRuPanneau(D){
-  const W=Math.min(innerWidth,1180),m=26,A0=Math.min(...D.L.map(e=>e.a)),Z0=Math.max(...D.L.map(e=>e.b)),px0=(W-2*m)/Math.max(1,Z0-A0),pas=hsPas(px0),A=Math.floor(A0/pas)*pas,Z=Math.max(Math.ceil(Z0/pas)*pas,A+pas),f=(W-2*m)/(Z-A),X=y=>m+(y-A)*f,c=D.L[D.i];
-  let t='';for(let y=A;y<=Z;y+=pas)t+=`<i style="left:${X(y).toFixed(1)}px;width:2px;height:10px"></i><span class="dt" style="left:${X(y).toFixed(1)}px">${hsAnn(y)}</span>`;
+  const W=Math.min(innerWidth,1180),m=26,A0=Math.min(...D.L.map(e=>e.a)),Z0=Math.max(...D.L.map(e=>e.b)),px0=(W-2*m)/Math.max(1,Z0-A0),pas=hsPas(px0,Z0<1000?52:44),A=Math.floor(A0/pas)*pas,Z=Math.max(Math.ceil(Z0/pas)*pas,A+pas),f=(W-2*m)/(Z-A),X=y=>m+(y-A)*f,c=D.L[D.i];
+  let t='';const sp=pas/(pas>=10?5:pas>1?pas:1);if(sp<pas)for(let y=A;y<Z;y+=sp)if((y-A)%pas)t+=`<i class="p" style="left:${X(y).toFixed(1)}px"></i>`;for(let y=A;y<=Z;y+=pas)t+=`<i style="left:${X(y).toFixed(1)}px;width:2px;height:10px"></i><span class="dt" style="left:${X(y).toFixed(1)}px">${hsAnn(y)}</span>`;
   const E=c?D.L.filter(e=>e!==c&&e.a<=c.b&&e.b>=c.a&&(e.a<c.b||e.a===e.b||c.a===c.b)&&(e.b>c.a||e.a===e.b||c.a===c.b)):[];
   return `<div class="hs-ru-o hs-soie"><div class="hs-monts"></div><div class="hs-ru-h"><b>En même temps</b><button class="hs-rond" aria-label="Refermer la frise" onclick="hsRuOuvre()">${hsI('<path d="M6 15l6-6 6 6"/>')}</button></div>
     <div class="hs-ru-g">${c?`<div class="hs-ru-c" style="left:${(X(c.a)-(c.a===c.b?4:0)).toFixed(1)}px;width:${Math.max(8,(c.b-c.a)*f).toFixed(1)}px"></div>`:''}${D.L.map(e=>{const w=Math.max(14,(e.b-e.a)*f),x=Math.min((X(e.a)+X(e.b))/2-w/2,W-w-4),dw=e.a===e.b?40:Math.max(w,92),l=Math.min(Math.max(x+w/2-dw/2,8),W-dw-8),b=`border-width:0 ${Math.round(Math.min(30,w*.35))}px 0 ${Math.round(Math.min(18,w*.3))}px`;
@@ -496,8 +496,15 @@ function hsFiche(hz){
   if(neuf){d=document.createElement('section');d.id='hs-fiche';d.className='hs-fiche';d.setAttribute('role','dialog');HS_FOCUS=document.activeElement;}
   d.setAttribute('aria-label','Fiche\u00a0: '+nom);
   d.innerHTML=`<div class="hs-fi-p" role="slider" tabindex="0" aria-label="Hauteur de la fiche" aria-valuemin="30" aria-valuemax="92" aria-valuenow="${Math.round(HS_FI.h*100)}"></div><button class="hs-rond" aria-label="Fermer la fiche" onclick="hsFermeFiche()">${ico('close')}</button><div class="hs-fi-c">${c}</div>`;
-  if(neuf)document.body.appendChild(d);hsFiH(HS_FI.h);hsFiPoignee(d);
+  if(neuf)document.body.appendChild(d);document.body.classList.add('hs-fio');hsFiH(HS_FI.h);hsFiPoignee(d);if(neuf)hsFiMot(HS_FOCUS);
   const b=d.querySelector('.hs-rond');if(b.focus)b.focus({preventScroll:true});
+}
+/* La petite frise se replie sous la fiche (téléphone) : le mot touché reste
+   visible entre l’en-tête et la fiche. À la fermeture, le texte ne saute pas. */
+function hsFiMot(e){
+  const h=document.querySelector('.hs-haut');if(!h||!e||!e.closest||!e.closest('#hs-art')||innerWidth>899)return;
+  const r=e.getBoundingClientRect(),a=Math.max(0,h.getBoundingClientRect().bottom)+64,b=innerHeight*(1-HS_FI.h)-34;
+  if(r.top<a||r.bottom>b)scrollBy(0,r.top-Math.min(a+20,b-r.height));
 }
 function hsPorF(k){const F=window.FRISE,s=F.S[k],i=s[7];return i<0?`<span lang="zh">${s[3]}</span>`:`<span class="hr-por" style="background-size:${F.K*100}% ${F.L*100}%;background-position:${100*(i%F.K)/(F.K-1)}% ${100*Math.floor(i/F.K)/(F.L-1)}%"></span>`;}
 function hsFiH(h){const d=document.getElementById('hs-fiche');if(!d)return;HS_FI.h=Math.max(.3,Math.min(.92,h));d.style.transition='height .26s ease-out';d.style.height=Math.round(HS_FI.h*innerHeight)+'px';d.querySelector('.hs-fi-p').setAttribute('aria-valuenow',Math.round(HS_FI.h*100));
@@ -511,7 +518,7 @@ function hsFiPoignee(d){
   e.addEventListener('pointerup',up);e.addEventListener('pointercancel',up);
   e.addEventListener('keydown',v=>{const k={ArrowUp:.1,ArrowDown:-.1}[v.key];if(k){v.preventDefault();hsFiH(HS_FI.h+k);}});
 }
-function hsFermeFiche(){const d=document.getElementById('hs-fiche');if(!d)return;d.remove();const a=document.getElementById('hs-art');if(a)a.style.paddingBottom='';if(HS_FOCUS&&HS_FOCUS.isConnected&&HS_FOCUS.focus)HS_FOCUS.focus({preventScroll:true});HS_FOCUS=null;}
+function hsFermeFiche(){const d=document.getElementById('hs-fiche');if(!d)return;d.remove();const m=HS_FOCUS&&HS_FOCUS.isConnected&&HS_FOCUS.getBoundingClientRect?HS_FOCUS:null,y=m&&m.getBoundingClientRect().top;document.body.classList.remove('hs-fio');if(m&&scrollY>0)scrollBy(0,m.getBoundingClientRect().top-y);const h=m&&m.closest('#hs-art')&&document.querySelector('.hs-haut'),k=h?m.getBoundingClientRect().top-h.getBoundingClientRect().bottom-12:0;if(k<0)scrollBy(0,k);const a=document.getElementById('hs-art');if(a)a.style.paddingBottom='';if(HS_FOCUS&&HS_FOCUS.isConnected&&HS_FOCUS.focus)HS_FOCUS.focus({preventScroll:true});HS_FOCUS=null;}
 
 /* ---- Après chaque dessin ---- */
 let HS_T=null;
