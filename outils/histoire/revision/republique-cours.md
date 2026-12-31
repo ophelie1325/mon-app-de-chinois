@@ -244,7 +244,7 @@ Le mouvement (五四运动, Wǔ-Sì yùndòng) donne son nom à toute cette pér
 
 En juin 1919, ce sont les grèves de Shanghai qui ont fait céder le gouvernement. Pourquoi cette ville pèse-t-elle si lourd ? Et pourquoi la colère contre l’étranger y est-elle si vive ? La réponse est dans la ville elle-même.
 
-**Une ville géante.** Shanghai (上海, Shànghǎi) tient l’embouchure du Yangtze, donc la porte d’une immense partie du pays. Avant les guerres de l’opium, elle a environ 200 000 habitants. Elle dépasse le million vers 1900 et les trois millions en 1930. Presque tous viennent d’ailleurs, surtout des provinces voisines.
+**Une ville géante.** Shanghai (上海, Shànghǎi) tient l’embouchure du Yangtze, donc la porte d’une immense partie du pays. Vers 1843, quand le port s’ouvre aux étrangers, elle a environ 200 000 habitants. Elle dépasse le million vers 1900 et les trois millions en 1930. Presque tous viennent d’ailleurs, surtout des provinces voisines.
 
 **Trois administrations.** Depuis les traités du XIXᵉ siècle, des quartiers sont gouvernés par des étrangers : ce sont les concessions (租界, zūjiè). La ville est donc coupée en trois :
 
