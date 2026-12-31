@@ -35,9 +35,12 @@ ENC = {'Un débat chinois.': 'debat', 'Comment le raconter ?': 'debat', 'Des Chi
        'Que sait-on de ces massacres ?': 'sait', 'Alors, « unification » ou « conquête » ?': 'debat', 'Attention à deux pièges.': 'retenir', 'Lequel des deux compte le plus ?': 'debat', 'L’opium est-il le seul coupable ?': 'debat',
        'Un héros et un traître ?': 'debat', 'Une guerre de civilisations, ou une guerre d’intérêts ?': 'debat', 'Un débat chinois : patriotes ou foule xénophobe ?': 'debat', 'Alors, pourquoi trente ans d’efforts n’ont-ils pas suffi ?': 'debat',
        'À retenir : il y a deux « Tibet », celui de l’administration et celui des Tibétains.': 'retenir', 'Quand s’est-on installé pour de bon ?': 'debat', 'Et la Chine, dans tout cela ?': 'debat', 'Alors, qui commandait ?': 'debat',
-       'Alors, faut-il dire « serf » ?': 'debat', 'Conclusion de l’enquête.': 'retenir', 'Ce que l’on peut dire.': 'retenir', 'Des enfants ont-ils donc été sacrifiés ?': 'sait', 'Alors, indépendant ou non ?': 'debat'}
+       'Alors, faut-il dire « serf » ?': 'debat', 'Conclusion de l’enquête.': 'retenir', 'Ce que l’on peut dire.': 'retenir', 'Des enfants ont-ils donc été sacrifiés ?': 'sait', 'Alors, indépendant ou non ?': 'debat',
+       'Cet accord est-il valable ?': 'debat', 'Un même événement, deux récits.': 'debat', 'La CIA a-t-elle donc créé la révolte ?': 'debat', 'Retenez cette règle pour la suite : une ingérence prouvée n’efface pas une répression prouvée.': 'retenir',
+       'L’écart entre French et Yan Hao est énorme. Pourquoi ne peut-on pas trancher ?': 'sait', 'Et donc, la culture tibétaine est-elle libre ?': 'sait', 'Ce que dit l’État.': 'regle', 'Qui a raison, alors ?': 'debat', 'Que sait-on des raisons ?': 'sait',
+       'À quoi sert donc cette comparaison ?': 'retenir', 'Et pour nous, que vaut un récit d’exil ?': 'retenir', 'Alors, à qui se fier ?': 'retenir', 'Deux raccourcis à éviter.': 'retenir'}
 # Encadrés qui gardent la liste qui les suit, même sans « : ».
-AVEC_LISTE = {'Quand s’est-on installé pour de bon ?', 'Et la Chine, dans tout cela ?', 'Alors, qui commandait ?', 'Alors, faut-il dire « serf » ?'}
+AVEC_LISTE = {'Quand s’est-on installé pour de bon ?', 'Et la Chine, dans tout cela ?', 'Alors, qui commandait ?', 'Alors, faut-il dire « serf » ?', 'Cet accord est-il valable ?', 'Un même événement, deux récits.', 'Alors, à qui se fier ?', 'Deux raccourcis à éviter.'}
 
 def esc(t): return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 def nbsp(t):
@@ -72,7 +75,7 @@ class Module:
         if hz2 not in s.lex: ko(f'{num} : « {hz} » absent du lexique'); return hz
         L = s.lex[hz2]
         if py:
-            n = lambda x: re.sub(r'[\s’\-,]', '', unicodedata.normalize('NFC', x)).lower()
+            n = lambda x: re.sub(r'[\s’\-,?]', '', unicodedata.normalize('NFC', x)).lower()
             if n(py) != n(L[0]): ko(f'{num} : pinyin de {hz} — texte « {py} », lexique « {L[0]} »')
         s.vus.add(hz2)
         aff = f'<i class="hs-py">{L[0]}</i>' if num[0] in s.montre and py else ''
@@ -90,6 +93,8 @@ class Module:
             if '，' in m[1]: return garde(s.mot(m[1], m[3] + (m[4] or ''), '', num)) + (m[2] or '')
             return garde(s.mot(m[1], m[3], (' (' + m[4].lstrip(', ') + ')') if m[4] else '', num)) + (m[2] or '')
         t = re.sub(rf'([{HAN}，]+)(\*\*)? \(([{PY}]+?)(, [^)]*)?\)', a, t)
+        t = re.sub(rf'([{HAN}，]+？(?:[{HAN}，]+？)?) \(([{PY}?]+\?)\)', lambda m: garde(s.mot(m[1], m[2], '', num)), t)   # une question entière
+        t = re.sub(rf'\(([{HAN}]+·[{HAN}]+), ([{PY}]+)\)', lambda m: '(' + garde(s.mot(m[1], m[2], '', num)) + ')', t)   # nom en deux parties
         # (汉字, pinyin, suite)
         def b(m): return '(' + garde(s.mot(m[1], m[2], m[3] or '', num)) + ')'
         t = re.sub(rf'\(([{HAN}]+), ([{PY}]+?)(, [^)]*)?\)', b, t)
@@ -128,6 +133,12 @@ class Module:
                 out.append({'k': 'car', 'c': m[1], 'py': m[2], 'sens': m[3] or '', 'h': s.ligne(m[4], num), 'auj': s.ligne(re.sub(r'^Aujourd’hui(?: :|,) ', '', L[1]), num) if len(L) > 1 else ''})
                 if len(L) > 1 and not L[1].startswith('Aujourd’hui'): out[-1]['h'] += '<br>' + out[-1]['auj']; out[-1]['auj'] = ''
                 continue
+            if par.startswith('| '):   # tableau : deux colonnes comparées, ou qui | quand | comment | limite
+                T = [[c.strip() for c in x.strip().strip('|').split('|')] for x in par.split('\n')]; T = [T[0]] + T[2:]
+                if par.startswith('| |'): T = [[c.strip() for c in x.strip()[1:-1].split('|')] for x in par.split('\n')]; T = [T[0]] + T[2:]
+                if "'" in par or '*' in par or len(T[0]) not in (3, 4) or any(len(x) != len(T[0]) for x in T): ko(f'{num} : tableau illisible')
+                L = [[x[0], x[1], x[2]] if len(x) == 3 else [x[0] + ' (' + re.sub('^(Avant|Après|Vers|Surtout) ', lambda m: m[0].lower(), x[1]) + ')', x[2], x[3]] for x in T[1:]]
+                out.append({'k': 'fig', 'f': s.typo({'type': 'compare', 't': '', 'c': T[0][-2:], 'l': L})}); continue
             if par.startswith('> '):
                 out.append({'k': 'cit', 'h': s.ligne(par[2:], num)}); continue
             if par.startswith('- ') or par.startswith('1. '):
@@ -163,7 +174,7 @@ class Module:
             for e in P['ecrans']:
                 if e['id'] == num:
                     if isinstance(apres, str):   # les premiers mots d’un bloc : la figure le suit, même si le texte bouge
-                        nu = lambda b: re.sub('<[^>]+>|[\x01\x02]', '', b['c'] if b['k'] == 'car' else b.get('t', '') + ' ' + b.get('h', '') + ' '.join(b.get('li', []))).replace('\u00a0', ' ').strip()
+                        nu = lambda b: re.sub('<[^>]+>|[\x01\x02]', '', b['c'] if b['k'] == 'car' else b.get('t', '') + ' ' + b.get('h', '') + ' '.join(b.get('li', []))).replace('\u00a0', ' ').replace('\u2011', '-').strip()
                         k = [i for i, b in enumerate(e['blocs']) if nu(b).startswith(apres)]
                         if len(k) != 1: ko(f'{num} : {len(k)} bloc commence par « {apres} »'); return
                         apres = k[0]
@@ -189,7 +200,7 @@ class Module:
     def sourcer(s, fichier):
         """Relie chaque passage à ses sources : b['s'] = [[rang du thème, rangs des liens (vide = tous)]…]."""
         S = s.sources(); vus = set(); e = None
-        nu = lambda b: re.sub('<[^>]+>|[\x01\x02]', '', b['c'] if b['k'] == 'car' else b.get('t', '') + ' ' + b.get('h', '') + ' '.join(b.get('li', []))).replace('\u00a0', ' ').strip()
+        nu = lambda b: re.sub('<[^>]+>|[\x01\x02]', '', b['c'] if b['k'] == 'car' else b.get('t', '') + ' ' + b.get('h', '') + ' '.join(b.get('li', []))).replace('\u00a0', ' ').replace('\u2011', '-').strip()
         for l in open(os.path.join(RACINE, 'outils/histoire/sources', fichier), encoding='utf-8'):
             l = l.strip()
             if not l or l[0] == '#': continue
@@ -231,12 +242,13 @@ class Module:
             load_phrases_dict({'精神': [['jīng'], ['shen']], '知道': [['zhī'], ['dao']], '味道': [['wèi'], ['dao']]})   # ton neutre à l’oral : Xiandai Hanyu cidian, jīng·shen (énergie), zhī·dào, wèi·dào
             load_phrases_dict({'嫁妆': [['jià'], ['zhuang']], '铁姑娘': [['tiě'], ['gū'], ['niang']], '好东西': [['hǎo'], ['dōng'], ['xi']], '妻子': [['qī'], ['zi']], '太太': [['tài'], ['tai']], '爱人': [['ài'], ['ren']], '我爱人': [['wǒ'], ['ài'], ['ren']], '老婆': [['lǎo'], ['po']]})   # tons neutres du Xiandai Hanyu cidian
             load_phrases_dict({'为人民服务': [['wèi'], ['rén'], ['mín'], ['fú'], ['wù']]})   # erreur de pypinyin (wéi) : 为 « pour » se lit wèi, Xiandai Hanyu cidian
-            n = lambda x: re.sub(r'[\s’\-,，]', '', x).lower()
+            n = lambda x: re.sub(r'[\s’\-,，?]', '', x).lower()
+            nu = lambda h: re.sub('[，？·]', '', h)
             for h, (py, *_) in list(s.lex.items()):
-                o = pinyin(h.replace('，', ''), style=Style.TONE, heteronym=True); q = n(py)
+                o = pinyin(nu(h), style=Style.TONE, heteronym=True); q = n(py)
                 # sandhi de 不 et de 一, notés dans le texte ; 家 et 子 au ton plein ou neutre
-                sand = {'不': ['bú'], '一': ['yí', 'yì'], '头': ['tou'], '了': ['le'], '子': ['zǐ'], '系': ['xi']}   # 关系 : ton neutre courant
-                o = [x + [y for y in sand.get(c, []) if y not in x] for c, x in zip(h.replace('，', ''), o)]
+                sand = {'不': ['bú'], '一': ['yí', 'yì'], '头': ['tou'], '了': ['le'], '子': ['zǐ'], '系': ['xi'], '来': ['lai'], '过': ['guo'], '么': ['me'], '得': ['de']}   # 关系 : ton neutre courant
+                o = [x + [y for y in sand.get(c, []) if y not in x] for c, x in zip(nu(h), o)]
                 g = lambda i, r: r == '' if i == len(o) else any(r.startswith(x) and g(i+1, r[len(x):]) for x in o[i])
                 if not g(0, q): ko(f'pinyin à vérifier : {h} — {py}')
                 # syllabes séparées, pour colorer chaque ton et pour les exercices de vocabulaire

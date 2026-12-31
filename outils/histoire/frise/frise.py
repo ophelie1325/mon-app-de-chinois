@@ -22,6 +22,7 @@ def ou(m):
 PY_OK = {'共王', '慎靓王', '刘禅', '吕后', '成吉思汗'}
 sans = lambda s: re.sub(r"[ ’']", '', s).lower()
 def py_ok(z, p):
+    z = z.replace('·', '')
     if z in PY_OK: return
     if sans(p) not in {''.join(c).lower() for c in __import__('itertools').product(*pp(z, heteronym=True))}: pb.append(f'pinyin {z} {p}')
 def texte(t, qui):

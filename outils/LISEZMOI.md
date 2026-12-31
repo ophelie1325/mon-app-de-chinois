@@ -108,3 +108,9 @@ Champ facultatif `det` d’une carte : `[[x, y, 'nom'], …]`. Ces petits noms n
 - Figures nouvelles : `tibets` (« Les deux Tibet », trois boutons, maquette validée, noms des préfectures en grand) et `dessin` (`svg` écrit dans le script, `alt` obligatoire). `haut: 1` sur une carte qui glisse : la date se place en haut.
 - `AVEC_LISTE` dans `hist_lib.py` : encadrés qui gardent la liste qui les suit.
 - `cartes/tibet.py` et `tibet.json` : fond `tibet-voisins` (du Jammu au Sichuan), étapes de 1717 à 1793, voisins, Empire tibétain (contours de `dynasties.json`, à six dates : 626, 634, 662, 751, 763, 822). Fond `tibet-pays` : `cartes/tibet_pays.*`. Tous deux serviront aux exercices et à `tibet2`.
+
+### Module Tibet 2 (31 décembre 2026)
+- `histoire/tibet2.py` : vingt écrans, 15 fiches nouvelles. Fichier écrit d’après `module-tibet-2.md`.
+- `hist_lib.py` lit maintenant un tableau dans le texte (`| … |`) et l’affiche avec la figure `compare` : trois colonnes (sujet, puis deux réponses) ou quatre (qui, quand, comment, limite). Son titre se donne dans le script du module (`TIT`). Il lit aussi une question chinoise entière (`你高反了没有？ (Nǐ gāofǎn le méiyǒu?)`) et un nom avec un point médian (`阿沛·阿旺晋美`).
+- `cartes/tibet2.py` et `tibet2.json` : lieux et étapes de 1950 à 1959 sur le fond « tibet-voisins », lieux sur « tibet-pays », deux fonds nouveaux : `tibet-colorado.webp` (de l’Himalaya aux États-Unis) et `tibet-exil.webp` (du Tibet à l’Europe). Terres : paquet npm world-atlas, à donner en argument.
+- Jamais d’image du quatorzième dalaï-lama : regarder aussi les affiches et les murs dans les photos.

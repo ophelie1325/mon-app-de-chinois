@@ -1,0 +1,80 @@
+# Sources par passage : voir sources/qing.txt pour le mode d’emploi.
+@1.1
+Pourquoi 1950 | L’entrée de l’armée chinoise/1,2
+La bataille de Chamdo. | L’entrée de l’armée chinoise/3
+ul après Pourquoi l’armée | L’entrée de l’armée chinoise/3 ; Le soulèvement de 1959
+Lhassa cherche alors | L’appel à l’ONU
+L’accord. | L’accord de 1951
+Pourquoi signent-ils | L’accord de 1951
+ul après Ce que le Tibet | L’accord de 1951
+ul après Ce que Pékin promet | L’accord de 1951
+Cet accord est-il | L’accord de 1951
+Pourtant, l’accord | Le quatorzième dalaï-lama/1,2 ; Le dixième panchen-lama/1
+@1.2
+Parce que l’accord | Le Tibet depuis 1950
+En 1956, une révolte | Le Chushi Gangdruk et Lithang ; Le Tibet depuis 1950
+Comment cette guerre | Le Chushi Gangdruk et Lithang ; Le soulèvement de 1959
+Le dalaï-lama est pris | L’exil/1 ; Le quatorzième dalaï-lama/2
+ul après Mars 1959 : la | Le soulèvement de 1959
+Cette fois, l’Inde | La réforme agraire ; Le Tibet depuis 1950 ; L’exil/1
+Un même événement, | Livres blancs de l’État chinois ; Le soulèvement de 1959
+@1.3
+ul après Que fait la CIA | La CIA et le Tibet/1 ; Le soulèvement de 1959
+Comment le sait-on | La CIA et le Tibet/2
+Que savait le | La CIA et le Tibet/1
+La CIA a-t-elle | La CIA et le Tibet/1 ; Le soulèvement de 1959
+ul après Chaque camp tait | La CIA et le Tibet/2 ; « La colère des serfs »
+@1.4
+Premier temps, | La réforme agraire ; Livres blancs de l’État chinois/1
+Mais, pour savoir | La réforme agraire
+Second temps, | La réforme agraire
+ul après Et les monastères | Le Tibet depuis 1950 ; La réforme agraire ; Le soulèvement de 1959
+Quelqu’un a-t-il | Le dixième panchen-lama
+@1.5
+Premier chiffre : | Les droits humains au Tibet
+Deuxième chiffre : | Le soulèvement de 1959 ; La population tibétaine/1
+Troisième chiffre : | La population tibétaine
+ul après Troisième chiffre : | La population tibétaine/1 ; L’exil/1
+Yan Hao compte | La population tibétaine/1
+@2.0
+La partie 1 finissait | Le Tibet depuis 1950
+@2.1
+1980 : une respiration. | Le Tibet depuis 1950
+Pourquoi cela ne suffit-il | Le Tibet depuis 1950 ; Le plan de paix et les troubles de 1987-1989
+1987-1989 : la colère. | Le plan de paix et les troubles de 1987-1989/2 ; Le Tibet depuis 1950
+1995 : deux enfants | Le dixième panchen-lama/1
+ul après 1995 : deux enfants | Le onzième panchen-lama
+2000-2008 : l’argent | Le Tibet depuis 1950 ; Mars 2008/1
+Mars 2008 : Lhassa | Mars 2008/1
+Que s’est-il passé | Mars 2008/1,2,3,4,5
+Il existe une troisième | Mars 2008/1
+Depuis 2008 : un | Depuis 2009 ; Le quatorzième dalaï-lama/3
+@2.2
+Ce qui a changé : | Livres blancs de l’État chinois/1
+ul après Ce qui continue : | Livres blancs de l’État chinois/1
+ul après Ce qui se prépare : | La succession du dalaï-lama ; Livres blancs de l’État chinois/1
+@2.3
+Ce que dit l’État | Livres blancs de l’État chinois/1
+ul après Ce que montrent | L’école et la langue
+Et le tibétain | L’école et la langue
+ul après Pourquoi critique-t-on | Les internats
+ul après Existe-t-il encore | Les écoles du Golog
+Que sait-on des raisons | Les écoles du Golog
+@2.4
+ul après Que s’est-il passé | Les langues de France
+ul après Ce qui se ressemble | Les langues de France/4 ; L’école et la langue
+ul après Ce qui diffère | Les langues de France/1,4 ; Tashi Wangchuk
+@2.5
+Premier départ : 1959. | L’exil/1
+Ensuite, un passage | L’exil
+ul après Ensuite, un passage | Les passeports ; L’exil/2
+Second départ : vers | L’exil/2 ; L’asile/1
+Une question revient | L’asile/2,3,4
+@3.1
+Dans le premier module, | Les enquêteurs
+Alors, à qui se fier | Livres blancs de l’État chinois/2 ; « La colère des serfs »
+@3.2
+Parce qu’il faut un | L’accès au Tibet/1,2
+ul après Et les journalistes | L’accès au Tibet
+Est-ce que rien ne | L’accès au Tibet/1,2
+ul après Faute de pouvoir | L’école et la langue

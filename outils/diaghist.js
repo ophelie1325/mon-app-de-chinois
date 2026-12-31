@@ -49,7 +49,7 @@ const compte=(h,re)=>(h.match(re)||[]).length;
       ev(lit('histoire/'+id+'.js'));const M=ev(`HISTMODS['${id}']`),L=[].concat(...M.parties.map(P=>P.ecrans));
       ok(JSON.stringify(L.map(e=>[e.id,e.t]))===JSON.stringify([].concat(...H.prets[id].parties.map(p=>p.ecrans))),id+' : catalogue et module différents');
       for(const hz in M.mots){const p=ev(`pinyinCheck(${JSON.stringify(hz.replace('，',''))},${JSON.stringify(M.mots[hz][3])},true)`);ok(p.ok,id+' pinyin '+hz+' '+M.mots[hz][3]+' : '+p.why);
-        ok(M.mots[hz][3].split(' ').length===[...hz.replace('，','')].length,id+' syllabes de '+hz);}
+        ok(M.mots[hz][3].split(' ').length===[...hz.replace(/[，？·]/g,'')].length,id+' syllabes de '+hz);}
       if(!tab){ev(`S.hist={};go('plan',{m:'${id}'})`);M.parties.forEach((P,k)=>{ev(`ctx.o=${k};render()`);const x=propre(w,id+' plan '+k);ok(P.ecrans.every(e=>x.includes(ev(`esc(${JSON.stringify(e.t)})`))),id+' plan : écran absent');});}
       ev(`go('lire',{m:'${id}',i:0})`);
       ok(D.body.classList.contains('exo'),id+' : la lecture doit être plein écran');
