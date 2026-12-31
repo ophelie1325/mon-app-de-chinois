@@ -120,3 +120,4 @@ Champ facultatif `det` d’une carte : `[[x, y, 'nom'], …]`. Ces petits noms n
 - Fonds `tibet-pays` (relief et limites des trois pays) et `tibet-voisins` (relief et fleuves) dans `FONDS`. Champ facultatif `src` d’un fond : la source écrite sous la carte, à la place de la phrase commune.
 - CARTE : le nom du lieu à gauche de la flèche, l’indice à droite ; l’étiquette montre les deux, donc jamais de direction (« à l’ouest ») qui donnerait la réponse.
 - MENTALE : un titre d’une seule ligne sur téléphone, sinon le sceau 已学 passe dessus et une branche de quatre mots défile.
+- `tibet2-0.md` à `tibet2-3.md` (56 questions, 31 décembre 2026) : relus contre `textes/module-tibet-2.md`. Aucun jeu sur les nombres de morts ni sur les suicides de protestation. Points du cours sans question : la défaite de Chamdo (causes), le Chushi Gangdruk, le discours de 1987.
