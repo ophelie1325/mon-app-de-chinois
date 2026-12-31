@@ -601,5 +601,57 @@
  "龄": {
   "fr": "âge (年龄 : âge)"
  },
- "齿": "dents"
+ "齿": "dents",
+ "将": {
+  "type": null
+ },
+ "丬": "planche (forme réduite de 爿)",
+ "扬": {
+  "fr": "lever, faire monter ; répandre"
+ },
+ "批": {
+  "fr": "critiquer ; lot (classificateur)"
+ },
+ "拾": {
+  "py": "shí",
+  "fr": "ramasser"
+ },
+ "收": {
+  "fr": "recevoir ; ranger, ramasser"
+ },
+ "旧": {
+  "type": null
+ },
+ "条": {
+  "fr": "bande ; classificateur des choses longues et étroites"
+ },
+ "松": {
+  "fr": "pin ; lâche, détendu"
+ },
+ "椅": {
+  "fr": "siège (dans 椅子)"
+ },
+ "翻": {
+  "fr": "retourner, feuilleter ; traduire"
+ },
+ "羽": "plume, aile",
+ "表": {
+  "fr": "surface ; montre ; tableau ; exprimer"
+ },
+ "评": {
+  "fr": "juger, évaluer"
+ },
+ "译": {
+  "fr": "traduire",
+  "type": null
+ },
+ "读": {
+  "type": null
+ },
+ "闭": {
+  "fr": "fermer"
+ },
+ "选": {
+  "type": null
+ }
 }
