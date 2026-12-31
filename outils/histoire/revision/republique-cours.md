@@ -90,7 +90,7 @@ Les femmes ne votent pas. Pourtant, c’est un grand changement : environ 40 mil
 2. **Automne 1913.** Yuan se fait élire président, puis il interdit le Guomindang. Sans ses députés, le parlement ne peut plus siéger.
 3. **Janvier 1914.** Il dissout le parlement.
 
-**Pourquoi veut-il alors devenir empereur ?** Il a déjà tous les pouvoirs. Mais il croit qu’une couronne les rendra solides et durables. En décembre 1915, il accepte donc le trône. C’est une erreur de calcul : la même année, il a déjà cédé à une grande partie des « Vingt et une demandes » du Japon, et l’opinion le lui reproche. Le 25 décembre, le général Cai E (蔡锷, Cài È) soulève le Yunnan, dans le Sud-Ouest. D’autres provinces suivent. Surtout, les propres généraux de Yuan le lâchent, car ils n’ont rien à gagner à servir une nouvelle dynastie.
+**Pourquoi veut-il alors devenir empereur ?** Il a déjà presque tous les pouvoirs, et son mandat peut durer toute sa vie. Ses partisans disent qu’un pays habitué aux empereurs serait plus stable avec un trône. En décembre 1915, il accepte de devenir empereur. C’est une erreur de calcul : la même année, il a déjà cédé à une grande partie des « Vingt et une demandes » du Japon, et l’opinion le lui reproche. Le 25 décembre, le général Cai E (蔡锷, Cài È) soulève le Yunnan, dans le Sud-Ouest. D’autres provinces suivent. Surtout, les propres généraux de Yuan le lâchent, car ils n’ont rien à gagner à servir une nouvelle dynastie.
 
 Il renonce au trône le 22 mars 1916 et meurt de maladie le 6 juin.
 
@@ -285,3 +285,322 @@ L’actrice Ruan Lingyu (阮玲玉, Ruǎn Língyù) y bouleverse le public dans 
 **La conséquence :** les idées et la colère sont là, mais il manque une organisation capable de vaincre les généraux. Deux partis vont proposer la leur. C’est la partie 3.
 
 Vous pouvez maintenant vérifier ce que vous avez retenu.
+
+## Partie 3 — Nationalistes et communistes
+
+### Écran 3.0 — Avant de commencer
+
+Vous connaissez maintenant le problème : des généraux tiennent les provinces, des étrangers tiennent une partie des villes, et les paysans paient. Vous connaissez aussi ceux qui veulent agir : étudiants, ouvriers, partisans de Sun Yat-sen.
+
+Entre 1921 et 1937, deux partis veulent refaire le pays : les nationalistes et les communistes. Ils ont les mêmes ennemis au départ. Pourtant, ils finissent par se faire la guerre.
+
+**Pourquoi ces deux alliés deviennent-ils ennemis, et comment le plus faible survit-il ?** C’est la question de cette partie.
+
+**D’abord**, leur alliance, puis leur rupture.
+
+**Ensuite**, ce que font les nationalistes une fois au pouvoir.
+
+**Enfin**, comment les communistes, chassés des villes, renaissent dans les campagnes, puis échappent de peu à la destruction.
+
+### Écran 3.1 — Deux partis, une alliance (1921-1925)
+
+Revenons au lendemain du 4 mai. Deux groupes cherchent une organisation solide, chacun de son côté.
+
+**Les communistes.** Le 23 juillet 1921, une douzaine d’hommes se réunissent en secret dans la Concession française de Shanghai. Deux envoyés de l’Internationale communiste sont là. Cette organisation, installée à Moscou, aide les partis communistes du monde entier et leur donne des consignes. La réunion est découverte ; les participants la terminent donc sur un bateau, au lac Nanhu, à une centaine de kilomètres. C’est le premier congrès du **Parti communiste chinois** (中国共产党, Zhōngguó Gòngchǎndǎng), ou PCC.
+
+Parmi eux se trouve un jeune instituteur du Hunan, Mao Zedong (毛泽东, Máo Zédōng). Les deux fondateurs intellectuels, Chen Duxiu et Li Dazhao, que vous avez vus à l’université de Pékin, sont absents ; Chen est quand même élu à la tête du parti. Celui-ci compte une cinquantaine de membres dans tout le pays.
+
+[Photo : la maison du congrès à Shanghai ; le bateau du lac Nanhu, une reconstitution]
+
+**Les nationalistes.** De son côté, Sun Yat-sen a refondé son parti, le Guomindang. Mais il a appris une leçon amère : depuis 1912, il dépend toujours d’un général qui finit par le trahir ou le chasser. Il lui faut sa propre armée. Il demande de l’aide aux puissances occidentales, sans succès. La Russie soviétique, elle, accepte.
+
+**Pourquoi s’allier ?** Parce que chacun a besoin de l’autre :
+
+- **Sun** reçoit de l’argent, des armes et des conseillers ;
+- **les communistes**, trop peu nombreux, entrent dans un grand parti et peuvent agir au grand jour ;
+- **Moscou** soutient en Chine des gens opposés aux puissances qui lui sont hostiles.
+
+**Que dit l’accord ?** En janvier 1924, à Canton, le premier congrès du Guomindang le met en place :
+
+1. Des communistes entrent au Guomindang, un par un, à titre personnel.
+2. Le Parti communiste continue d’exister à côté.
+3. Le but commun est de réunir le pays et de se libérer des privilèges étrangers.
+
+Mais le deuxième point inquiète déjà. Dès juin 1924, des dirigeants nationalistes protestent : pas de parti à l’intérieur du parti. L’alliance porte donc en elle la dispute qui la détruira.
+
+**Une école pour faire une armée.** En mai 1924 s’ouvre l’Académie militaire de Huangpu (黄埔, Huángpǔ), près de Canton. En Europe, on l’appelle souvent Whampoa. L’Union soviétique donne deux millions de roubles et 8 000 fusils. Le directeur est un officier de Sun, Tchang Kaï-chek, en mandarin 蒋介石 (Jiǎng Jièshí). Un jeune communiste rentré de France, Zhou Enlai (周恩来, Zhōu Ēnlái), y dirige ensuite l’enseignement politique. Les futurs ennemis forment donc les mêmes soldats.
+
+Sun meurt en mars 1925, sans avoir réuni le pays. Deux mois plus tard, les tirs du 30 mai soulèvent les villes. Le Parti communiste, très actif dans les grèves, gagne alors beaucoup de nouveaux membres. La colère est immense, l’armée est prête. Reste à marcher vers le nord.
+
+### Écran 3.2 — Vers le nord, puis la rupture (1926-1928)
+
+En juillet 1926, Tchang Kaï-chek, devenu chef de l’armée, part de Canton. Son but : vaincre les chefs militaires et réunir la Chine. C’est l’**Expédition du Nord** (北伐, běifá).
+
+[Carte animée : l’Expédition du Nord, 1926-1928 : Canton, Wuhan, Shanghai, Nankin, Pékin]
+
+**Comment 100 000 hommes peuvent-ils gagner ?** En face, les généraux en ont six ou sept fois plus. Mais trois choses jouent contre eux :
+
+- **ils sont divisés** : l’armée du Sud les affronte l’un après l’autre ;
+- **leurs soldats se battent pour une solde**, alors que ceux du Sud ont appris pour quoi ils se battent ;
+- **la population aide leurs adversaires** : des unions paysannes et des syndicats, souvent organisés par des communistes, guident les troupes et bloquent les transports.
+
+Wuchang tombe le 10 octobre 1926, quinze ans jour pour jour après la révolution. En mars 1927, Shanghai et Nankin sont prises.
+
+**Pourquoi la rupture vient-elle au moment de la victoire ?** Parce que le succès fait apparaître ce qui sépare les deux partis.
+
+- **Dans les campagnes**, des unions paysannes s’attaquent aux propriétaires. Or beaucoup d’officiers nationalistes viennent de familles qui ont des terres.
+- **À Shanghai**, des ouvriers armés, dirigés par des communistes, ont pris la ville avant l’arrivée de l’armée. Les milieux d’affaires et les concessions ont peur.
+- **Dans le parti**, Tchang s’oppose au conseiller soviétique et à l’aile gauche du Guomindang, installés à Wuhan. Il risque de perdre la direction.
+
+**Le 12 avril 1927.** Avant l’aube, des hommes d’une société secrète, la Bande verte, déguisés en ouvriers, attaquent les milices ouvrières de Shanghai. L’armée arrive ensuite, comme pour séparer les combattants, et désarme les ouvriers. Le lendemain, une foule proteste ; les soldats tirent à la mitrailleuse. D’après l’histoire officielle du Parti communiste, plus de 300 personnes sont tuées en trois jours à Shanghai, et des milliers sont arrêtées ou disparaissent. La répression gagne Canton et d’autres villes. C’est une opération préparée, et non une émeute qui tourne mal.
+
+[Photo : des communistes arrêtés, Shanghai, avril 1927]
+
+**Et l’aile gauche du Guomindang ?** Elle rompt à son tour avec les communistes, en juillet. L’alliance est morte.
+
+**Qui a payé ?** Les communistes d’abord. Mais l’historien Yang Kuisong (杨奎松, Yáng Kuísōng) montre que le Guomindang s’est aussi blessé lui-même : dans les provinces, des notables ont profité de la répression pour se venger, et le parti a perdu une partie de ses membres les plus engagés.
+
+**La fin de l’expédition.** Tchang reprend la marche en 1928. Zhang Zuolin quitte Pékin. Le 4 juin, son train saute : des officiers de l’armée japonaise, qui le trouvent devenu trop indépendant, l’ont fait assassiner. Son fils, Zhang Xueliang (张学良, Zhāng Xuéliáng), prend sa suite. Malgré la pression du Japon, il se rallie à Tchang le 29 décembre 1928. Le pays est donc réuni, au moins sur le papier. La capitale est à Nankin (南京, Nánjīng).
+
+### Écran 3.3 — Nankin : construire un État (1928-1937)
+
+Les nationalistes ont gagné la guerre contre les généraux. Peuvent-ils maintenant faire ce que la république de 1912 n’a pas su faire, un État qui marche ?
+
+**Qui gouverne ?** Un seul parti, le Guomindang. Sun Yat-sen avait prévu une étape pendant laquelle le parti « éduquerait » le peuple avant de lui donner le vote. Cette étape devait être courte ; elle dure toutes ces années. Il n’y a donc pas d’élections nationales, et les journaux sont surveillés.
+
+**Ce qui avance :**
+
+- **les douanes** : la Chine fixe de nouveau elle-même ses droits de douane, un pouvoir perdu depuis les traités du XIXᵉ siècle ;
+- **la monnaie** : en 1935, un billet unique remplace les nombreuses monnaies d’argent et de papier ;
+- **les transports** : on construit des routes, et la ligne de Canton à Wuhan est achevée en 1936 ;
+- **l’école** : le pays passe d’environ 212 000 à 320 000 écoles primaires en une dizaine d’années.
+
+[Photo : un billet de 1936]
+
+**Ce qui bloque :**
+
+1. **Les anciens généraux.** Beaucoup se sont ralliés avec leur armée et gardent leur province. Nankin commande vraiment surtout dans le bas Yangtze.
+2. **Le village.** Le gouvernement ne touche presque pas au partage des terres. Or les taxes locales augmentent encore : dans le district de Wujin, au Jiangsu, les suppléments à l’impôt sur la terre sont presque multipliés par quatre en sept ans.
+3. **La guerre contre les communistes.** Elle absorbe des centaines de milliers de soldats.
+4. **Le Japon.** En septembre 1931, son armée occupe tout le Nord-Est. Tchang évite le combat, car il veut d’abord écraser les communistes. C’est le début du module suivant.
+
+[Carte : ce que Nankin contrôle vraiment vers 1930, et le Nord-Est occupé en 1931]
+
+**Alors, réussite ou échec ?** Les historiens en discutent. Les uns voient un État qui se construit vraiment, et que l’invasion japonaise a interrompu. Les autres insistent sur la corruption, la police politique et l’abandon des campagnes. Ces deux portraits peuvent être vrais ensemble : Nankin modernise des villes, mais il laisse les villages à leurs dettes. C’est justement là que les communistes vont trouver leur place.
+
+### Écran 3.4 — Une révolution dans les campagnes (1927-1934)
+
+Revenons en 1927, juste après la rupture. Les communistes sont chassés des villes. Ils tentent plusieurs soulèvements, presque tous manqués. Pour survivre, il ne leur reste que des endroits difficiles d’accès.
+
+**D’abord, un refuge.** En octobre 1927, Mao s’installe avec une petite troupe dans les monts Jinggang (井冈山, Jǐnggāngshān), entre le Jiangxi et le Hunan. Zhu De (朱德, Zhū Dé), un ancien officier devenu communiste, l’y rejoint l’année suivante avec ses soldats. Pourquoi là ? Parce que la montagne est facile à défendre, et qu’à la limite de deux provinces, aucun gouverneur ne se sent responsable.
+
+**Ensuite, une base.** La montagne est trop pauvre pour nourrir une armée. Leurs troupes passent donc plus à l’est, dans le sud du Jiangxi. En novembre 1931, à Ruijin (瑞金, Ruìjīn), elles proclament une « République soviétique chinoise ». Elle a ses écoles, sa monnaie, ses impôts, et environ trois millions d’habitants. « Soviétique » vient d’un mot russe qui veut dire « conseil ».
+
+[Carte : les monts Jinggang, Ruijin et la zone communiste du Jiangxi vers 1931]
+[Photo : un billet de la République soviétique chinoise, avec le portrait de Lénine]
+
+**Quelle est l’idée neuve ?** Pour les communistes de Moscou, la révolution doit venir des ouvriers. Or ils sont très peu nombreux en Chine, et leurs syndicats viennent d’être écrasés. Mao s’appuie donc sur les paysans, comme Peng Pai avant lui. Il en fait une stratégie en quatre temps :
+
+1. tenir une campagne loin des villes ;
+2. partager la terre ;
+3. recruter une armée parmi ceux qui l’ont reçue ;
+4. grandir, jusqu’à encercler les villes.
+
+**Est-ce la misère qui fait la révolution ?** Pas à elle seule. L’historien Huang Daoxuan (黄道炫, Huáng Dàoxuàn) note que des régions tout aussi pauvres ne se sont pas soulevées. D’après lui, il a fallu en plus un parti qui organise, une armée qui protège et des adversaires divisés.
+
+**L’autre visage de cette république : la violence.**
+
+- **Contre les propriétaires et les paysans riches** : on prend leurs terres, et beaucoup sont tués ou chassés.
+- **Entre communistes.** À partir de 1930, on cherche des espions du Guomindang, réunis dans une prétendue « Ligue anti-bolchevique » (AB团, AB tuán). On arrache des aveux sous la torture, et chaque aveu donne de nouveaux noms. L’historien Gao Hua (高华, Gāo Huá) relie cette purge à une lutte pour le pouvoir : des communistes de la région contestaient l’autorité de Mao. Plusieurs milliers de soldats et de cadres sont exécutés.
+
+**Comment cette république tombe-t-elle ?** Tchang Kaï-chek lance cinq campagnes contre elle. Les quatre premières échouent, car il n’y met pas toutes ses forces et ses troupes s’enfoncent dans un pays qu’elles connaissent mal. Pour la cinquième, à partir de 1933, il change de méthode :
+
+- environ 500 000 hommes, avec des canons ;
+- une avance lente, où l’on bâtit partout de petits forts, des **fortins** ;
+- un blocus qui prive la région de sel et de marchandises.
+
+En face, la base s’épuise. Dans certains villages, la plupart des hommes valides sont déjà partis à l’armée, et l’on recrute des garçons de 13 ou 14 ans. En octobre 1934, l’Armée rouge n’a plus le choix : elle doit fuir.
+
+### Écran 3.5 — La Longue Marche (1934-1936)
+
+Cette fuite va devenir le récit le plus célèbre du Parti communiste. Voyons d’abord ce qui s’est passé, puis ce qu’on en a fait.
+
+**Partir.** À la mi-octobre 1934, environ 86 000 personnes quittent le Jiangxi à pied. Elles emportent tout ce qu’elles peuvent, jusqu’à des machines, et avancent donc lentement. À la fin de novembre, au passage de la rivière Xiang, dans le Guangxi, l’armée nationaliste les rattrape. Entre les morts, les prisonniers et ceux qui s’enfuient, elles perdent plus de la moitié de leurs forces en quelques semaines.
+
+[Carte animée : le trajet, de Ruijin à Wuqi : rivière Xiang, Zunyi, fleuve Jinsha, Luding, montagnes enneigées, marécages, Wuqi ; les dates une par une]
+
+**Changer de chefs.** Du 15 au 17 janvier 1935, les dirigeants se réunissent à Zunyi (遵义, Zūnyì), dans le Guizhou. Il faut dire qui est responsable du désastre. On accuse le jeune chef du parti, Bo Gu (博古, Bó Gǔ), et Otto Braun, un conseiller allemand envoyé par Moscou. On leur reproche d’avoir défendu chaque position au lieu de se battre en mouvement. Mao, écarté du commandement depuis plus de deux ans, critique leur méthode et revient au centre de la direction. Il n’est pas encore le chef en titre, mais son autorité ne cesse ensuite de grandir.
+
+Avaient-ils vraiment un autre choix ? Huang Daoxuan en doute : face à un adversaire bien plus armé, la base était presque impossible à tenir. L’explication de Zunyi est donc aussi une arme dans une lutte pour la direction.
+
+[Photo : la maison de Zunyi]
+
+**Traverser.** Pour échapper à ses poursuivants, l’armée fait un immense détour par l’Ouest. Elle passe le pont de Luding, fait de chaînes, au-dessus d’une rivière violente. En Chine, chaque écolier connaît cette scène héroïque ; des historiens discutent de l’ampleur du combat. Puis viennent des montagnes enneigées et des marécages d’altitude, où l’on meurt de froid, de faim et de maladie.
+
+[Photo : le pont de Luding aujourd’hui ; les marécages de Ruo’ergai]
+
+Ces terres sont habitées par d’autres peuples que les Han, comme les Yi (彝族, Yízú), des montagnards du Sud-Ouest, et les Tibétains (藏族, Zàngzú). Leurs récoltes suffisent à peine pour eux. Or une armée affamée arrive. Des accords sont parfois passés, mais on prend aussi du grain, et des combats éclatent.
+
+**Se séparer.** En juin 1935, au Sichuan, l’armée de Mao retrouve une autre armée rouge, bien plus nombreuse, celle de Zhang Guotao (张国焘, Zhāng Guótāo), un des participants du congrès de 1921. Mais les deux chefs ne s’entendent pas : Mao veut aller vers le nord, Zhang vers le sud. Chacun part de son côté. Zhang sera battu, et il ne pourra plus disputer la première place à Mao.
+
+**Arriver.** Le 19 octobre 1935, moins de 8 000 personnes atteignent Wuqi, dans le nord du Shaanxi, où existe déjà une petite base communiste. Les autres sont mortes, ont déserté ou sont restées en route. D’autres armées rouges les rejoignent en octobre 1936. En janvier 1937, la direction du parti s’installe à Yan’an (延安, Yán’ān), dans des maisons creusées dans le lœss, la terre jaune de la région.
+
+[Photo : maisons creusées dans le lœss]
+
+**Quelle distance ?** La tradition dit 25 000 *li*, soit 12 500 km. Deux marcheurs britanniques, qui ont refait le trajet à pied, l’estiment à environ 6 000 km. Un journal de Pékin leur a répondu avec un autre calcul, plus de 9 000 km. Personne ne conteste en revanche l’épreuve elle-même.
+
+**Une défaite devenue légende.** Militairement, c’est un désastre : neuf personnes sur dix manquent à l’arrivée. Mais les survivants se connaissent, se font confiance et ont un chef. Mao comprend très vite la force de ce récit : dès décembre 1935, il dit que cette marche a semé des graines dans onze provinces. Le nom, 长征 (Chángzhēng), est aujourd’hui partout : dans les manuels, les films, et même sur des fusées.
+
+### Écran 3.6 — Ce qu’il faut retenir de la partie 3
+
+**La question était : pourquoi ces deux alliés deviennent-ils ennemis, et comment le plus faible survit-il ?**
+
+1. **Ils s’allient contre un même adversaire**, les chefs militaires, et avec la même aide, celle de Moscou.
+2. **Ils rompent au moment de gagner**, en 1927, car ils ne veulent pas la même Chine : la terre, les ouvriers et la direction du mouvement les opposent.
+3. **Les nationalistes tiennent les villes et l’État**, mais ils laissent les villages à leurs dettes.
+4. **Les communistes se réfugient là où l’État est loin.** Ils y perdent presque tout, mais ils y trouvent une méthode, une armée et un chef.
+
+**La conséquence :** en 1936, Tchang Kaï-chek croit pouvoir en finir avec eux. C’est la pression du Japon qui va l’en empêcher : à la fin de l’année, un de ses propres généraux l’oblige à une nouvelle alliance. C’est le début du module suivant.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu.
+
+## Partie 4 — Point langue
+
+### Écran 4.0 — Avant de commencer
+
+La « Nouvelle Culture » voulait changer la langue pour changer le pays. Que reste-t-il de ce projet dans le chinois que vous apprenez ? Presque tout : si vous pouvez lire un journal sans étudier d’abord la langue classique, c’est grâce à lui.
+
+**La question de cette partie : comment le chinois écrit est-il devenu la langue que vous apprenez ?**
+
+**D’abord**, le grand changement : écrire comme on parle.
+
+**Ensuite**, trois mots et formules de cette époque que l’on emploie encore.
+
+### Écran 4.1 — Écrire comme on parle
+
+**Avant : deux langues.** Un Chinois instruit de 1900 parle une langue et en écrit une autre. À l’écrit, il emploie la langue classique, 文言 (wényán) : très courte, très belle, mais éloignée de l’oral. Il faut des années pour la maîtriser. Elle sépare donc ceux qui ont étudié de tous les autres.
+
+Il existe pourtant depuis des siècles une langue écrite proche de la parole, 白话 (báihuà). C’est celle des contes et des grands romans, comme *Le Rêve dans le pavillon rouge*. Mais on la juge moins noble : elle sert à se distraire, pas à penser.
+
+**Un exemple.** « Pas encore arrivé » se dit 还没来 (hái méi lái) dans la langue parlée. En classique, on écrit 未至 (wèi zhì). Aucun caractère n’est le même.
+
+**Qui change cela ?** En trois ans, l’idée passe d’une revue à l’école :
+
+1. **Janvier 1917.** Hu Shi, que vous avez vu à l’université de Pékin, publie dans *Nouvelle Jeunesse* un article qui propose d’écrire toute la littérature en langue parlée.
+2. **Mai 1918.** Lu Xun montre que c’est possible avec *Le Journal d’un fou* (狂人日记, Kuángrén rìjì).
+3. **1919.** Avec le 4 mai, des centaines de petits journaux d’étudiants adoptent cette langue, car ils veulent être lus par tous.
+4. **Janvier 1920.** Le ministère de l’Éducation ordonne que les deux premières années de l’école primaire l’enseignent, dès la rentrée d’automne. Hu Shi estime que cette décision fait gagner vingt ans.
+
+[Photo : Le Journal d’un fou dans la revue, mai 1918]
+
+**Le classique a-t-il disparu ?** Non. Les lois et les journaux en gardent longtemps la marque. Encore aujourd’hui, les proverbes en quatre caractères en viennent, et on l’étudie à l’école. Quand un panneau dit 禁止入内 (jìnzhǐ rù nèi), « défense d’entrer », il parle encore un peu comme autrefois : à l’oral, on dirait 别进去 (bié jìnqù).
+
+### Écran 4.2 — Trois mots de l’époque
+
+Une langue nouvelle a besoin de mots nouveaux. En voici trois, avec leur histoire. Les deux premiers sont créés ou choisis pour traduire ; le troisième est une vieille image à laquelle on donne un sens politique.
+
+**她 (tā), « elle ».** Le chinois parlé dit *tā* pour « il » et « elle ». À l’écrit, on utilisait 他 pour les deux. Cela gêne ceux qui traduisent des romans européens. L’écrivain Liu Bannong (刘半农, Liú Bànnóng) propose donc d’écrire « elle » avec la clé de la femme, 女 (nǚ), à la place de celle de la personne, 亻. L’idée est imprimée dès 1918, dans *Nouvelle Jeunesse*.
+Elle provoque une vraie dispute en 1920. Certains disent que 他 suffit : si l’on veut l’égalité, pourquoi séparer ? Des femmes remarquent aussi qu’on leur retire la clé de l’être humain ; en 1934, une revue féminine refuse encore ce caractère. Il s’impose pourtant dans l’usage, et un dictionnaire officiel l’accueille en 1932.
+Aujourd’hui : 他 et 她 s’écrivent de deux façons, mais se disent toujours de la même.
+
+**幽默 (yōumò), l’humour.** En 1924, l’écrivain Lin Yutang (林语堂, Lín Yǔtáng) cherche à rendre le mot anglais *humour*. Il choisit deux caractères pour leur son, 幽 (yōu) et 默 (mò). Mais leur sens n’est pas un hasard : « caché » et « silencieux ». C’est l’humour qui ne rit pas fort.
+Aujourd’hui : 他很幽默 (tā hěn yōumò), « il a de l’humour ».
+
+**星星之火，可以燎原 (xīngxīng zhī huǒ, kěyǐ liáo yuán), « une étincelle peut embraser la plaine ».** L’image du feu dans la plaine est très ancienne : on la trouve déjà dans l’un des plus vieux livres chinois, le *Livre des documents*. En janvier 1930, des communistes doutent : leurs bases sont minuscules. Mao leur répond par une lettre, avec cette formule. Elle résume sa stratégie : ce qui est petit peut grandir, si l’herbe est sèche.
+Aujourd’hui : on l’emploie pour dire qu’un petit début peut tout changer.
+
+### Écran 4.3 — Ce qu’il faut retenir de la partie 4
+
+**La question était : comment le chinois écrit est-il devenu la langue que vous apprenez ?**
+
+1. **On a rapproché l’écrit de la parole.** Le changement part d’une revue, en 1917, et entre à l’école dès 1920.
+2. **On a créé des mots pour des besoins nouveaux**, souvent en traduisant, comme 她 et 幽默.
+3. **On n’a pas tout jeté.** Le classique vit encore dans les proverbes, les panneaux et des formules comme celle de l’étincelle.
+
+**La conséquence :** lire est devenu plus facile, et davantage de gens ont pu entrer dans le débat. Mais fallait-il pour cela attaquer toute la tradition ? La question divise encore. C’est la partie 5.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu.
+
+## Partie 5 — Clé de lecture du présent
+
+### Écran 5.0 — Avant de commencer
+
+Vous avez vu la chute de l’empire, le 4 mai, et la rupture entre nationalistes et communistes. Un de ces événements a encore sa fête chaque année en Chine : le 4 mai.
+
+**La question de cette partie : pourquoi tout le monde se réclame-t-il du 4 mai, sans parler de la même chose ?**
+
+**D’abord**, comment cette date est devenue une fête.
+
+**Ensuite**, ce que chacun y voit.
+
+**Enfin**, ce que ce débat dit de la Chine d’aujourd’hui.
+
+### Écran 5.1 — Être moderne sans se renier
+
+**Une date que l’on s’est disputée.** En 1939, pendant la guerre contre le Japon, les communistes et les nationalistes font tous deux du 4 mai une fête de la jeunesse. Mais les nationalistes changent vite d’avis : en 1944, ils fêtent la jeunesse le 29 mars, en souvenir d’un soulèvement manqué contre les Qing, à Canton, en 1911, et font du 4 mai une simple fête de la littérature. Beaucoup y voient une façon d’affaiblir un anniversaire où l’on réclame la science et la démocratie. En décembre 1949, la République populaire choisit de nouveau le 4 mai : c’est la fête de la jeunesse (青年节, Qīngnián jié) d’aujourd’hui.
+
+Choisir la date, c’était donc déjà choisir le sens.
+
+**Que voit chacun dans le 4 mai ?**
+
+- **Pour le Parti communiste**, c’est le point de départ. Le mouvement a réveillé les étudiants et les ouvriers, et il a préparé la fondation du parti en 1921.
+- **Pour des intellectuels plus libéraux**, c’est l’appel à la science et à la démocratie. D’après eux, cette tâche n’est pas finie.
+- **Pour d’autres**, c’est une rupture trop brutale avec la tradition. Le retour actuel des classiques à l’école, des vêtements anciens et des fêtes traditionnelles va dans leur sens.
+
+**Un débat entre historiens.** Le 4 mai a-t-il vraiment rejeté toute la tradition ? Deux réponses s’opposent :
+
+- **Oui, et c’est un problème**, dit Lin Yusheng (林毓生, Lín Yùshēng), un historien formé à Taïwan et aux États-Unis. Pour lui, des gens comme Chen Duxiu voyaient la tradition comme un bloc à rejeter en entier. Il souhaite plutôt la transformer, en gardant ce qui peut nourrir la liberté.
+- **Non, c’est exagéré**, répond Yan Jiayan (严家炎, Yán Jiāyán), professeur à l’université de Pékin. D’après lui, on visait surtout la morale d’obéissance et l’usage politique de Confucius. Les excès ont existé, mais on les a discutés et corrigés sur le moment.
+
+Pourquoi cela divise-t-il ? Parce que derrière le passé, on parle du présent. La question de 1919 est toujours là : comment prendre à l’étranger ce qui est utile, sans se regarder avec ses yeux ?
+
+[Photo : le monument au 4 mai à Pékin ; une visiteuse en vêtements anciens]
+
+**Et vu d’Europe ?** On présente souvent les années 1911-1937 comme un simple chaos, en attendant Mao. Pourtant, vous y avez rencontré des électeurs, une presse, des grévistes, des savants, des cinéastes et des villages qui essaient de changer. L’histoire n’était pas écrite d’avance, et les Chinois de 1925 ne savaient pas comment elle finirait.
+
+### Écran 5.2 — Ce qu’il faut retenir de la partie 5, et du module
+
+**La question était : pourquoi tout le monde se réclame-t-il du 4 mai, sans parler de la même chose ?**
+
+1. **Parce que ce mouvement avait plusieurs faces** : des idées, une révolte contre l’injustice étrangère, des ouvriers en grève.
+2. **Parce que chacun choisit celle qui lui ressemble** : la révolution, la liberté, ou la perte de la tradition.
+
+**Et pour tout le module ?** Voici le fil, de 1911 à 1937 :
+
+1. **Un empire abandonné.** Les provinces quittent les Qing en deux mois.
+2. **Une république sans armée.** Elle vote, mais Yuan Shikai a les soldats. Après lui, les généraux se partagent le pays.
+3. **Des villages qui paient.** Impôts, dettes, sécheresses et inondations s’ajoutent.
+4. **Une jeunesse qui cherche.** Elle change la langue, conteste la famille et descend dans la rue.
+5. **Deux partis armés.** Alliés contre les généraux, ils rompent en 1927. L’un prend l’État, l’autre se réfugie dans les campagnes.
+
+Dans ce module, une même question revient sans cesse : qui a une armée, et au service de quoi ? La suite répond par la guerre : le Japon est déjà dans le Nord-Est. C’est le module suivant.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu, partie par partie, puis sur tout le module.
+
+---
+
+### Sources principales
+- Wuchang, les forces et la rumeur, Huang Lingjun : https://www.aisixiang.com/data/6035.html ; déroulement et Li Yuanhong : https://chiculture.org.hk/en/photo-story/1822
+- Sun Yat-sen et l’accord avec Yuan : https://www.ebsco.com/research-starters/history/sun-yixian-overthrows-qing-dynasty
+- Élections, conditions de vote et électeurs, Zhang Yong : https://www.aisixiang.com/data/51872.html ; parlement et dissolution : https://www.wikiwand.com/en/articles/1912_Chinese_National_Assembly_election
+- Song Jiaoren, les télégrammes : https://www.aisixiang.com/data/62415.html ; le livre de Shang Xiaoming : https://www.thepaper.cn/newsDetail_forward_2428449
+- Yuan empereur : https://chiculture.org.hk/en/photo-story/2348
+- Chefs militaires : https://en.wikipedia.org/wiki/Warlord_Era ; 1917 et les emprunts au Japon : https://encyclopedia.1914-1918-online.net/article/civilian-and-military-power-china/?format=pdf ; impôt payé d’avance, Xu Hetao : https://www.aisixiang.com/data/174911.html
+- La terre, Long Denggao et He Guoqing : https://www.aisixiang.com/data/113175.html ; Huang Daoxuan : https://www.aisixiang.com/data/121205.html
+- Inondation de 1931 : https://disasterhistory.org/central-china-flood ; sécheresse de 1928-1930 : https://en.wikipedia.org/wiki/Chinese_famine_of_1928%E2%80%931930
+- Le village de la soie, Fei Xiaotong, prix de la soie : https://m.zhangyue.com/readbook/10199245/18.html?p2=104110 ; les prêteurs : https://biblioteca-repositorio.clacso.edu.ar/libreria_cm_archivos/pdf_813.pdf
+- Dingxian, Li Jinzheng : https://www.cuhk.edu.hk/ics/21c/media/articles/c085-200401043.pdf ; Zouping, Wu Fei : https://www.aisixiang.com/data/27634.html ; Peng Pai : https://www.thepaper.cn/newsDetail_forward_10676495
+- Nouvelle Culture : https://cpc.people.com.cn/GB/33837/2533813.html
+- Travailleurs chinois en France : https://encyclopedia.1914-1918-online.net/article/labour-china/?format=pdf ; le cimetière de Noyelles : https://inventaire-qualif.hautsdefrance.fr/dossier/pdf/d3811a58-b9d6-4308-93d6-a83a3bf9508c/cimetiere-chinois.pdf
+- Le Shandong : https://www.wikiwand.com/en/articles/Shandong_Problem ; la réunion du 22 avril 1919 à Paris : https://history.state.gov/historicaldocuments/frus1919Parisv05/d15
+- Le 4 mai, Ouyang Zhesheng : https://www.aisixiang.com/data/121159.html
+- Shanghai, habitants et pauvreté, Xiong Yuezhi : https://www.aisixiang.com/data/121360.html ; le jardin du Bund : https://www.thepaper.cn/newsDetail_forward_4766675 ; les sièges chinois : https://api.parliament.uk/historic-hansard/commons/1928/may/02/shanghai-municipal-council ; Ruan Lingyu : https://en.wikipedia.org/wiki/Ruan_Lingyu
+- Le 30 mai 1925 : https://cpc.people.com.cn/GB/33837/2533866.html
+- Congrès de 1921 : https://cpc.people.com.cn/BIG5/64162/64165/67447/68002/5002382.html ; l’alliance de 1924 : https://www.qstheory.cn/books/2019-07/31/c_1119408590_4.htm
+- Expédition du Nord : https://aais.njau.edu.cn/dfiles/210317/file/tushuodangshi4.pdf ; le 12 avril 1927 : https://cpc.people.com.cn/BIG5/33837/2534011.html ; Yang Kuisong : https://www.aisixiang.com/data/34438.html ; Zhang Zuolin et Zhang Xueliang en 1928 : https://www.163.com/dy/article/IN4BTDO7055627ID.html
+- Nankin : https://chiculture.org.hk/en/photo-story/2774 ; la monnaie : https://en.wikipedia.org/wiki/Economic_history_of_China_(1912%E2%80%931949)
+- La zone communiste du Jiangxi, Huang Daoxuan : https://www.aisixiang.com/data/47507.html ; les purges, Gao Hua : https://www.cuhk.edu.hk/ics/21c/media/articles/c054-199907002.pdf
+- Longue Marche : https://www.wikiwand.com/en/Long_March ; rivière Xiang : https://academic.mu.edu/meissnerd/longmarch.htm
+- Langue, 1920 : https://www.peopleapp.com/rmharticle/30014909641 ; le caractère 她 : https://m.jiemian.com/article/5772915_yidian.html ; le mot 幽默 : https://www.thenewslens.com/article/98872 ; la lettre de Mao : https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19300105.htm
+- Le 4 mai devenu fête, Yang Tao : https://www.cuhk.edu.hk/ics/21c/media/articles/c119-200909037.pdf
+- Le débat sur la tradition, Lin Yusheng : https://www.aisixiang.com/data/138406.html ; Yan Jiayan : https://www.aisixiang.com/data/157264.html
