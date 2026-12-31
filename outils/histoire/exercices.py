@@ -12,6 +12,7 @@ from hist_lib import RACINE, nbsp, insec
 DOS = os.path.join(RACINE, 'outils/histoire/exercices')
 FORMES = ('PLUS', 'DOC', 'CLASSER', 'RELIER', 'CHAINE', 'ERREUR', 'CARTE', 'DATE', 'ANNEE', 'MENTALE', 'TROUS')
 _q = json.load(open(os.path.join(RACINE, 'outils/histoire/cartes/qing.json'), encoding='utf-8'))
+_tp, _tv = (json.load(open(os.path.join(RACINE, 'outils/histoire/cartes', f), encoding='utf-8')) for f in ('tibet_pays.json', 'tibet.json'))
 # Fonds de carte sans noms. im : l’image et le rectangle qu’elle couvre ; vb : ce qu’on montre.
 # lieux : x, y, décalage du nom, ancrage, et un rayon pour une région (cercle en pointillé).
 FONDS = {
@@ -35,6 +36,13 @@ FONDS = {
  'module': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [0, 0, 358, 290], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
    'Dzoungarie et Tarim': (73.2, 107.8, 0, 31, 'middle', 16), 'Terres à l’est de l’Oussouri': (321, 67, 30, 31, 'end', 14), 'Nankin': (257.9, 179.4, 9, 4, 'start'), 'Canton': (231.5, 244.1, 4, 18, 'middle'),
    'Taïwan': (279.7, 234.3, 10, 4, 'start'), 'Sichuan': (172, 194.2, 0, 27, 'middle', 13), 'Mongolie du Nord': (172, 77.5, 0, -18, 'middle', 14), 'Shandong': (251.2, 150.5, 15, 4, 'start', 10), 'Guangxi': (203, 241.3, -13, 2, 'end', 10)}},
+ # Le Tibet : Lhassa, Ladakh (Leh) par la projection de cartes/tibet_pays.py et cartes/tibet.py ; les régions sont des cercles posés à peu près, comme les noms de la carte du cours.
+ 'tibet-pays': {'img': 'img/histoire/tibet-pays.webp', 'im': [0, 0, 720, 494], 'vb': [0, 0, 720, 494], 'cote': ''.join(_tp['pays'].values()), 'eau': '', 'src': 'Limites des trois pays approchées. Relief : Natural Earth ; limites : données ouvertes ECharts.', 'lieux': {
+   'Ü-Tsang': (236, 285, 0, 50, 'middle', 15), 'Kham': (556.7, 301.1, 0, -38, 'middle', 15), 'Amdo': (520, 150, 0, 50, 'middle', 15), 'Lhassa': (363.5, 346.8, 0, 38, 'middle'),
+   'Ladakh': (16.8, 184.9, 20, 8, 'start'), 'Bassin du Sichuan': (690, 310, 24, 48, 'end', 11)}},
+ 'tibet-voisins': {'img': 'img/histoire/tibet-voisins.webp', 'im': [0, 0, 358, 198], 'vb': [0, 0, 358, 198], 'cote': '', 'eau': _tv['eau'], 'src': 'Relief et fleuves : Natural Earth.', 'lieux': {
+   'Ladakh': (51.6, 65.7, 0, -11, 'middle'), 'Népal': (115.8, 147.5, 0, 24, 'middle', 11), 'Sichuan': (334.6, 112.7, 0, 25, 'middle', 12), 'Prairies du Nord': (146.4, 85.2, 0, 26, 'middle', 13),
+   'Plaine de l’Inde': (172.6, 179.1, 15, 4, 'start', 11), 'Bassin du Tarim': (112.9, 17.4, 17, 4, 'start', 13)}},
 }
 PT = r'\(([A-Z]\d(?:, [A-Z]\d)*)\)'
 typo = lambda t: insec(nbsp(t.strip()))
@@ -133,7 +141,7 @@ def lire(cle):
                 fd = prend(r'Fond : (\S+)$'); F = FONDS.get(fd[0][1][1]) if fd else None
                 q['l'] = [[typo(m[1]), sans(m[2]), pts(l)] for l, m in prend(r'- (?!piège : )(.*?) → (.*)')]; q['x'] = [[sans(m[1]), pts(l)] for l, m in prend(r'- piège : (.*)')]
                 if not F: e('fond de carte inconnu'); continue
-                q['fd'] = {k: v for k, v in F.items() if k != 'lieux'}; Lx = {typo(k): v for k, v in F['lieux'].items()}
+                q['fd'] = {k: typo(v) if k == 'src' else v for k, v in F.items() if k != 'lieux'}; Lx = {typo(k): v for k, v in F['lieux'].items()}
                 for z in q['l'] + q['x']:
                     if z[0] not in Lx: e('lieu absent du fond : ' + z[0])
                 q['p'] = [list(Lx.get(z[0], (0, 0, 0, 0, 'start'))) for z in q['l'] + q['x']]
@@ -181,7 +189,8 @@ def lire(cle):
     for g in () if court else ('MENTALE', 'TROUS'):
         if sum(q['f'] == g and q['g'] == 'fin' for q in Q) != 1: KO.append('exercice final : une question ' + g + ' exigée')
     for p in P:
-        mn = 2 if court or synt else 3
+        # Tibet : deux questions suffisent pour un point secondaire (décision d’Ophélie, 30 décembre 2026), trois pour un mécanisme.
+        mn = 2 if court or synt or ident in ('tibet1', 'tibet2') and P[p][0] != 'm' else 3
         if len(app[p]) < mn or len(set(app[p].values())) < 2: KO.append(f'point {p} : {mn} questions et 2 formes au moins — {dict(app[p])}')
     if re.search(r"'|\"|…\.|  \S", t): KO.append('apostrophe droite, guillemet droit ou espace double : ' + re.search(r".{0,20}('|\"|…\.|  \S)", t)[0])
     # --- pinyin

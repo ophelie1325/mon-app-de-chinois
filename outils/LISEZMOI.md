@@ -114,3 +114,9 @@ Champ facultatif `det` d’une carte : `[[x, y, 'nom'], …]`. Ces petits noms n
 - `hist_lib.py` lit maintenant un tableau dans le texte (`| … |`) et l’affiche avec la figure `compare` : trois colonnes (sujet, puis deux réponses) ou quatre (qui, quand, comment, limite). Son titre se donne dans le script du module (`TIT`). Il lit aussi une question chinoise entière (`你高反了没有？ (Nǐ gāofǎn le méiyǒu?)`) et un nom avec un point médian (`阿沛·阿旺晋美`).
 - `cartes/tibet2.py` et `tibet2.json` : lieux et étapes de 1950 à 1959 sur le fond « tibet-voisins », lieux sur « tibet-pays », deux fonds nouveaux : `tibet-colorado.webp` (de l’Himalaya aux États-Unis) et `tibet-exil.webp` (du Tibet à l’Europe). Terres : paquet npm world-atlas, à donner en argument.
 - Jamais d’image du quatorzième dalaï-lama : regarder aussi les affiches et les murs dans les photos.
+
+### Exercices du Tibet (31 décembre 2026)
+- `histoire/exercices/tibet1-0.md` à `tibet1-4.md` (68 questions), relus contre le cours en ligne. Pour `tibet1` et `tibet2` seulement, `exercices.py` accepte deux questions pour un fait, un débat ou une limite ; un mécanisme en demande toujours trois.
+- Fonds `tibet-pays` (relief et limites des trois pays) et `tibet-voisins` (relief et fleuves) dans `FONDS`. Champ facultatif `src` d’un fond : la source écrite sous la carte, à la place de la phrase commune.
+- CARTE : le nom du lieu à gauche de la flèche, l’indice à droite ; l’étiquette montre les deux, donc jamais de direction (« à l’ouest ») qui donnerait la réponse.
+- MENTALE : un titre d’une seule ligne sur téléphone, sinon le sceau 已学 passe dessus et une branche de quatre mots défile.
