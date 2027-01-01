@@ -1,6 +1,6 @@
 # La justice — notes du passage A (31 décembre 2026)
 
-Module `justice`, ligne 2 de la file. Texte : `justice-cours.md` (30 écrans au lieu de 16). Exercices : `justice-exercices/justice-0.md` à `-5.md`, 131 questions. **À lire par Ophélie avant tout code.** Environ 97 consultations web sur 100.
+Module `justice`, ligne 2 de la file. Texte : `justice-cours.md` (30 écrans au lieu de 16). Exercices : `justice-exercices/justice-0.md` à `-5.md`, 73 questions (131 au départ ; les 58 autres sont dans `justice-reserve.md`). Avant la mise en ligne : adapter le moteur, qui exige deux formes pour « Acquis » (voir `outils/LISEZMOI.md`). **À lire par Ophélie avant tout code.** Environ 97 consultations web sur 100.
 
 Le passage B relit d’abord le cours sans ces notes.
 

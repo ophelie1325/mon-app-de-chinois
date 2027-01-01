@@ -117,7 +117,7 @@ def lire(cle):
                     c = prend(r'Centre : (.*)')
                     if len(c) != 1: e('centre exigé')
                     else: q['m'] = [typo(z) for z in c[0][1][1].split(' | ')]
-                    if len(q['c']) != 4 or not 10 <= len(q['i']) <= 12 or max(cpt) > 4: e('carte mentale : 4 branches, 10 à 12 éléments, 4 au plus par branche')
+                    if len(q['c']) != 4 or not 8 <= len(q['i']) <= 12 or max(cpt) > 4: e('carte mentale : 4 branches, 8 à 12 éléments, 4 au plus par branche')
                     for i in q['i']:
                         if len(i) != 5: e('mot-clé et explication exigés : ' + i[0])
                         elif len(i[3]) > 24: e('mot-clé trop long : ' + i[3])
@@ -189,9 +189,10 @@ def lire(cle):
     for g in () if court else ('MENTALE', 'TROUS'):
         if sum(q['f'] == g and q['g'] == 'fin' for q in Q) != 1: KO.append('exercice final : une question ' + g + ' exigée')
     for p in P:
-        # Tibet : deux questions suffisent pour un point secondaire (décision d’Ophélie, 30 décembre 2026), trois pour un mécanisme.
-        mn = 2 if court or synt or ident in ('tibet1', 'tibet2') and P[p][0] != 'm' else 3
-        if len(app[p]) < mn or len(set(app[p].values())) < 2: KO.append(f'point {p} : {mn} questions et 2 formes au moins — {dict(app[p])}')
+        # Moins de questions (Ophélie, 1er janvier 2027) : deux pour un mécanisme, sous deux formes ; une peut suffire pour un point secondaire.
+        mn = 2 if P[p][0] == 'm' else 1
+        if len(app[p]) < mn or len(set(app[p].values())) < mn: KO.append(f'point {p} : {mn} question(s) et forme(s) au moins — {dict(app[p])}')
+        elif len(set(app[p].values())) < 2: print(f'   À SAVOIR : point {p} sous une seule forme, le moteur ne pourra pas le marquer « Acquis ».')
     if re.search(r"'|\"|…\.|  \S", t): KO.append('apostrophe droite, guillemet droit ou espace double : ' + re.search(r".{0,20}('|\"|…\.|  \S)", t)[0])
     # --- pinyin
     for hz, py in re.findall(r'([\u4e00-\u9fff]+)(?:,| \() ?([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü’A-ZĀÁǍÀĒÉĚÈ ]+)\)', t):

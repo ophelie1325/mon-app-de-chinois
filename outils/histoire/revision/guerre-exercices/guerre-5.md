@@ -5,12 +5,12 @@ Modèle : court
 
 ## Ce qu’il faut avoir compris
 
-### Sujet 1 — Une mémoire à la fois officielle et familiale (écran 5.1, 6 min)
+### Sujet 1 — Une mémoire à la fois officielle et familiale (écran 5.1, 5 min)
 - P1 [fait] L’État organise cette mémoire : deuil national depuis 2014, « quatorze ans » dans les manuels depuis 2017, défilé en 2025.
 - P2 [débat] Huit ans ou quatorze ? Partir de 1931 n’oublie plus le Nord-Est, mais déplace aussi le regard sur le gouvernement nationaliste.
 - P3 [mécanisme] Une phrase japonaise sur Taïwan réveille 1895, 1931 et Yasukuni. L’État encourage cette lecture, mais les familles ont aussi leurs souvenirs.
 
-### Sujet 2 — Taïwan : tout dépend de la première date (écran 5.2, 6 min)
+### Sujet 2 — Taïwan : tout dépend de la première date (écran 5.2, 5 min)
 - R1 [débat] Chaque récit sur Taïwan commence à une date différente : 1895 et 1945, 1947, 1949 ou 1950.
 - R2 [mécanisme] La guerre civile n’a pas été close par un traité, donc 1949 continue de peser. Chaque récit laisse dans l’ombre ce qui le gêne.
 
@@ -51,19 +51,9 @@ Retour : Les deux nombres ont un sens : la guerre générale, ou toute la résis
 
 Retour : Pour comprendre une actualité, il faut parfois trois dates anciennes.
 
-### Q4 · PLUS · Cette mémoire est-elle seulement une affaire d’État ?
-
-- [x] Des familles ont leurs propres souvenirs. (P3)
-- [ ] L’État préfère que l’on n’en parle pas. (P1) — Il organise des cérémonies et des défilés.
-- [x] Les derniers témoins disparaissent, leurs enfants racontent. (P1, P3)
-- [x] L’État encourage une certaine lecture. (P1, P3)
-- [ ] Les familles ont tout oublié. (P3) — Beaucoup ont un aïeul qui a fui ou combattu.
-
-Retour : Ce que l’État encourage, il ne l’a pas inventé.
-
 ## Sujet 2
 
-### Q5 · RELIER · Reliez chaque récit à la date qui compte le plus pour lui.
+### Q4 · RELIER · Reliez chaque récit à la date qui compte le plus pour lui.
 
 - Pékin → 1895, quand le Japon prend l’île (R1)
 - Le Guomindang → 1949, le début de l’exil (R1)
@@ -74,23 +64,7 @@ Retour : Ce que l’État encourage, il ne l’a pas inventé.
 
 Retour : Demandez d’abord : par quelle date commence-t-on ?
 
-### Q6 · CLASSER · À quel récit appartient chaque phrase ? Phrases imaginées.
-
-A : Pékin
-
-B : Le Guomindang d’aujourd’hui
-
-C : Beaucoup de jeunes habitants de l’île
-
-- [A] « L’île doit revenir à la patrie. » (R1)
-- [B] « Pas d’indépendance, mais il faut se parler. » (R1)
-- [C] « Nous avons notre propre histoire. » (R1)
-- [A] « Une guerre civile non finie nous sépare. » (R1, R2)
-- [C] « Nos élections sont libres depuis les années 1990. » (R1)
-
-Retour : Connaître un récit ne veut pas dire l’approuver.
-
-### Q7 · PLUS · Pourquoi 1949 n’appartient-il pas encore tout à fait au passé ?
+### Q5 · PLUS · Pourquoi 1949 n’appartient-il pas encore tout à fait au passé ?
 
 - [x] Aucun traité n’a fini la guerre civile. (R2)
 - [ ] Les deux rives se bombardent chaque semaine. (R2) — Il n’y a plus de combats, mais pas de paix signée.
@@ -100,7 +74,7 @@ Retour : Connaître un récit ne veut pas dire l’approuver.
 
 Retour : Une guerre sans traité laisse une question sans réponse commune.
 
-### Q8 · ERREUR · Une étape de ce raisonnement est fausse. Laquelle ?
+### Q6 · ERREUR · Une étape de ce raisonnement est fausse. Laquelle ?
 
 1. Chaque récit choisit une première date. (R1)
 2. Cette date met certains faits en lumière. (R1, R2)

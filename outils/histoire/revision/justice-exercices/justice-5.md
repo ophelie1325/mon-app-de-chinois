@@ -46,22 +46,9 @@ Retour : Pour la peine, on demande : 判了几年 (pàn le jǐ nián), « il a p
 
 Retour : C’est l’explication d’un dictionnaire des Han, pas une preuve de l’origine du mot.
 
-### Q4 · CLASSER · Dans l’écriture d’aujourd’hui, ou disparu ?
-
-A : Toujours dans le caractère 法 (fǎ)
-
-B : Disparu
-
-- [A] L’eau, à gauche. (A2)
-- [B] La bête à une corne. (A2)
-- [A] L’élément qui veut dire « partir » ou « écarter ». (A2)
-- [B] Le troisième élément de la forme ancienne. (A2)
-
-Retour : La bête a quitté l’écriture ; l’eau est restée.
-
 ## Sujet 2
 
-### Q5 · CLASSER · Qiu Ju n’a pas obtenu ce qu’elle voulait. Qui explique cela, et comment ?
+### Q4 · CLASSER · Qiu Ju n’a pas obtenu ce qu’elle voulait. Qui explique cela, et comment ?
 
 A : Su Li
 
@@ -74,17 +61,7 @@ B : Miao Yinzhi
 
 Retour : Le débat dure depuis 1996, à partir d’un film.
 
-### Q6 · PLUS · À la fin du film, le chef du village est emmené. Pourquoi Qiu Ju n’est-elle pas contente ?
-
-- [x] Elle voulait qu’il reconnaisse son tort. (B1)
-- [ ] Elle voulait une peine plus longue. (B1) — Elle ne demandait pas la prison.
-- [x] Les deux familles s’étaient réconciliées. (B1)
-- [ ] Elle n’a pas reçu assez d’argent. (B1) — Elle ne voulait pas d’argent.
-- [x] La réponse arrive quand elle n’en veut plus. (B1)
-
-Retour : C’est tout le sens de 说法 (shuōfa) : une explication, une reconnaissance.
-
-### Q7 · RELIER · Une nouvelle, une question à poser.
+### Q5 · RELIER · Une nouvelle, une question à poser.
 
 - « La loi interdit désormais cette pratique » → est-ce appliqué, et combien de fois ? (B2)
 - « 96,5 % des médiations réussissent » → qui a fait le compte ? (B2)
@@ -95,7 +72,7 @@ Retour : C’est tout le sens de 说法 (shuōfa) : une explication, une reconna
 
 Retour : Règle ou pratique ? Qui a compté ? De quelle affaire parle-t-on ?
 
-### Q8 · CLASSER · Règle, ou pratique ?
+### Q6 · CLASSER · Règle, ou pratique ?
 
 A : La règle
 

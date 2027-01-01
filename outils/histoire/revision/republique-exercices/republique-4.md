@@ -5,12 +5,12 @@ Modèle : court
 
 ## Ce qu’il faut avoir compris
 
-### Sujet 1 — Écrire comme on parle (écran 4.1, 6 min)
+### Sujet 1 — Écrire comme on parle (écran 4.1, 5 min)
 - H1 [mécanisme] La langue classique, éloignée de l’oral, sépare ceux qui ont étudié des autres. La langue écrite proche de la parole existe depuis des siècles, mais on la juge moins noble.
 - H2 [fait] De 1917 à 1920, la langue proche de la parole passe d’un article de Hu Shi à l’école primaire.
 - H3 [fait] Le classique n’a pas disparu : proverbes, panneaux, école.
 
-### Sujet 2 — Trois mots de l’époque (écran 4.2, 6 min)
+### Sujet 2 — Trois mots de l’époque (écran 4.2, 5 min)
 - M1 [débat] 她 (tā) est proposé pour traduire « elle ». Des adversaires y voient une séparation inutile, et des femmes refusent de perdre la clé de la personne.
 - M2 [fait] 幽默 (yōumò) rend le son de l’anglais humour, avec des caractères qui veulent dire « caché » et « silencieux ».
 - M3 [mécanisme] La formule de l’étincelle reprend une image très ancienne. Mao s’en sert en 1930 pour dire que de petites bases peuvent grandir.
@@ -42,17 +42,7 @@ Retour : Les deux existaient depuis longtemps. Ce qui change vers 1917, c’est 
 
 Retour : Janvier 1917, mai 1918, 1919, janvier 1920.
 
-### Q3 · PLUS · Où rencontre-t-on encore la langue classique ?
-
-- [x] Dans les proverbes en quatre caractères. (H3)
-- [ ] Dans les conversations de tous les jours. (H1) — Elle est éloignée de l’oral.
-- [x] Sur certains panneaux. (H3)
-- [x] Dans des textes étudiés à l’école. (H3)
-- [ ] Dans les messages envoyés entre amis. (H1) — On y écrit comme on parle.
-
-Retour : 禁止入内 (jìnzhǐ rù nèi), sur une porte, garde ce style bref.
-
-### Q4 · PLUS · Pourquoi changer la langue écrite est-il un acte politique, pour ces jeunes ?
+### Q3 · PLUS · Pourquoi changer la langue écrite est-il un acte politique, pour ces jeunes ?
 
 - [x] Davantage de gens pourront lire et discuter. (H1)
 - [ ] Cela permet d’écrire dans une langue étrangère. (H1) — On écrit en chinois, comme on parle.
@@ -64,7 +54,7 @@ Retour : Une langue plus proche de tous, c’est un débat plus ouvert.
 
 ## Sujet 2
 
-### Q5 · RELIER · Reliez chaque mot à son histoire.
+### Q4 · RELIER · Reliez chaque mot à son histoire.
 
 - 她 (tā) → on a changé la clé d’un caractère pour traduire (M1)
 - 幽默 (yōumò) → on a imité un son anglais (M2)
@@ -75,7 +65,7 @@ Retour : Une langue plus proche de tous, c’est un débat plus ouvert.
 
 Retour : Traduire, imiter un son, reprendre une vieille image : trois façons d’enrichir une langue.
 
-### Q6 · CLASSER · Pour ou contre 她 (tā) ? Ces phrases sont imaginées.
+### Q5 · CLASSER · Pour ou contre 她 (tā) ? Ces phrases sont imaginées.
 
 A : Pour
 
@@ -89,7 +79,7 @@ B : Contre
 
 Retour : L’usage a tranché, mais les questions posées en 1920 restent intéressantes.
 
-### Q7 · PLUS · Pourquoi Mao parle-t-il d’étincelle, en janvier 1930 ?
+### Q6 · PLUS · Pourquoi Mao parle-t-il d’étincelle, en janvier 1930 ?
 
 - [x] Des communistes doutent de leurs petites bases. (M3)
 - [ ] Il annonce l’incendie des villes. (M3) — C’est une image, pas un ordre.
@@ -99,12 +89,3 @@ Retour : L’usage a tranché, mais les questions posées en 1920 restent intér
 
 Retour : Aujourd’hui, on emploie la formule bien au-delà de la politique.
 
-### Q8 · PLUS · Que savez-vous de 幽默 (yōumò) ?
-
-- [x] Lin Yutang lance le mot en 1924. (M2)
-- [ ] Il traduit un mot du japonais. (M2) — Il part de l’anglais.
-- [x] Le son rappelle le mot anglais. (M2)
-- [x] Ses caractères évoquent le silence. (M2)
-- [ ] On ne l’emploie plus aujourd’hui. (M2) — On dit couramment 他很幽默 (tā hěn yōumò).
-
-Retour : Un mot choisi pour son bruit, et dont le sens parle de silence.

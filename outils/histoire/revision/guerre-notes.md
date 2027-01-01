@@ -1,6 +1,6 @@
 # Quatorze ans de guerre — notes du passage A (1er janvier 2027)
 
-Module `guerre`, ligne 3 de la file. Texte : `guerre-cours.md` (31 écrans au lieu de 9, cinq parties au lieu de quatre). Exercices : `guerre-exercices/guerre-0.md` à `-5.md`, 144 questions. Statut : à coder (après la validation des lignes 1 et 2 par Ophélie). 97 consultations web, appels refusés ou redirigés compris.
+Module `guerre`, ligne 3 de la file. Texte : `guerre-cours.md` (31 écrans au lieu de 9, cinq parties au lieu de quatre). Exercices : `guerre-exercices/guerre-0.md` à `-5.md`, 80 questions (144 au départ ; les 64 autres sont dans `guerre-reserve.md`). Statut : à coder (après la validation des lignes 1 et 2 par Ophélie). 97 consultations web, appels refusés ou redirigés compris.
 
 Le passage B relit d’abord le cours sans ces notes.
 
@@ -87,4 +87,4 @@ Anciens → nouveaux écrans : 1.1 → 1.1 à 1.3 ; 1.2 → 1.3, 1.4 et 2.3 ; 1.
 
 ## 8. Exercices
 
-Contrôlés avec `exercices.py` sur une copie locale du module : zéro échec (structure, points, formes, hasard, pinyin, apostrophes). Aucune question ne joue sur un nombre de morts. Deux questions CARTE (`guerre-1` Q23, fond « guerre1894 » ; `guerre-2` Q37, fond « crises »). Au passage B : ajouter un fond pour les trois batailles et un DOC si une figure s’y prête ; `diagexos.js` et `vuesexos.py` restent à passer.
+Contrôlés avec `exercices.py` sur une copie locale du module : zéro échec (structure, points, formes, hasard, pinyin, apostrophes). Aucune question ne joue sur un nombre de morts. Deux questions CARTE (`guerre-1` Q13, fond « guerre1894 » ; `guerre-2` Q17, fond « crises »). Au passage B : ajouter un fond pour les trois batailles et un DOC si une figure s’y prête ; `diagexos.js` et `vuesexos.py` restent à passer. Avant la mise en ligne : adapter le moteur, qui exige deux formes pour « Acquis » (voir `outils/LISEZMOI.md`).

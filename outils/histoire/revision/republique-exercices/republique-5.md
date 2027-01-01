@@ -41,17 +41,7 @@ C : Des défenseurs de la tradition
 
 Retour : Le même jour, trois héritages. Aucun n’est inventé, chacun choisit.
 
-### Q3 · PLUS · En 1944, les nationalistes déplacent la fête de la jeunesse au 29 mars. Que peut-on comprendre ?
-
-- [x] Une date porte un message politique. (K1, K2)
-- [ ] Ils ignorent ce qui s’est passé en 1919. (K1) — Ils fêtaient le 4 mai cinq ans plus tôt.
-- [x] Beaucoup y voient une façon d’affaiblir le 4 mai. (K2)
-- [ ] Les communistes les ont obligés à le faire. (K1) — Eux gardent le 4 mai.
-- [x] Ils préfèrent un souvenir de la lutte contre les Qing. (K1)
-
-Retour : Le 29 mars rappelle un soulèvement manqué, à Canton, en 1911.
-
-### Q4 · CLASSER · Lin Yusheng ou Yan Jiayan ?
+### Q3 · CLASSER · Lin Yusheng ou Yan Jiayan ?
 
 A : Lin Yusheng
 
@@ -65,7 +55,7 @@ B : Yan Jiayan
 
 Retour : Tous deux pensent que la tradition peut servir. Ils ne jugent pas 1919 de la même façon.
 
-### Q5 · PLUS · Pourquoi ce débat d’historiens intéresse-t-il encore ?
+### Q4 · PLUS · Pourquoi ce débat d’historiens intéresse-t-il encore ?
 
 - [x] Il touche à ce que l’on veut garder aujourd’hui. (K4)
 - [ ] On ignore si la manifestation a eu lieu. (K3) — Les faits sont établis.
@@ -75,7 +65,7 @@ Retour : Tous deux pensent que la tradition peut servir. Ils ne jugent pas 1919 
 
 Retour : On discute rarement du passé pour lui seul.
 
-### Q6 · ERREUR · Une étape de ce résumé est fausse. Laquelle ?
+### Q5 · ERREUR · Une étape de ce résumé est fausse. Laquelle ?
 
 1. Le mouvement de 1919 a plusieurs faces. (K2)
 2. Chacun en retient une. (K2)
@@ -88,7 +78,7 @@ Retour : On discute rarement du passé pour lui seul.
 
 Retour : Le 4 mai est alors devenu, pour eux, une fête de la littérature.
 
-### Q7 · PLUS · « De 1911 à 1937, la Chine n’a connu que le chaos. » Que répondre avec ce module ?
+### Q6 · PLUS · « De 1911 à 1937, la Chine n’a connu que le chaos. » Que répondre avec ce module ?
 
 - [x] On y a voté, fondé des revues et des écoles. (K4)
 - [ ] C’est exact, il n’y avait plus d’État. (K4) — Il y a eu des gouvernements, à Pékin puis à Nankin.

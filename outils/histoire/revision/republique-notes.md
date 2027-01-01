@@ -1,6 +1,6 @@
 # La République — notes du passage A (31 décembre 2026)
 
-Module `republique`, ligne 1 de la file. Texte : `republique-cours.md` (26 écrans au lieu de 10). Exercices : `republique-exercices/republique-0.md` à `-5.md`, 126 questions. **À lire par Ophélie avant tout code.** 100 consultations web utilisées, sur 100.
+Module `republique`, ligne 1 de la file. Texte : `republique-cours.md` (26 écrans au lieu de 10). Exercices : `republique-exercices/republique-0.md` à `-5.md`, 71 questions (126 au départ ; les 55 autres sont dans `republique-reserve.md`). **À lire par Ophélie avant tout code.** 100 consultations web utilisées, sur 100.
 
 Le passage B relit d’abord le cours sans ces notes.
 
@@ -85,4 +85,4 @@ Anciens → nouveaux écrans : 1.1 → 1.1 à 1.3 ; 1.2 → 1.4 ; 1.3 → 1.5 ; 
 
 ## 8. Exercices
 
-Contrôlés avec les règles de `exercices.py` sur une copie locale du module : zéro échec (structure, points, formes, hasard, pinyin, apostrophes). Aucun DOC ne demande une figure : en ajouter au passage B si une figure s’y prête. Une seule question CARTE (`republique-3`, Q31, fond « crises ») ; un fond pour l’Expédition du Nord et la Longue Marche en permettrait d’autres. À refaire après la lecture d’Ophélie si le texte change.
+Contrôlés avec les règles de `exercices.py` sur une copie locale du module : zéro échec (structure, points, formes, hasard, pinyin, apostrophes). Aucun DOC ne demande une figure : en ajouter au passage B si une figure s’y prête. Une seule question CARTE (`republique-3`, Q15, fond « crises ») ; un fond pour l’Expédition du Nord et la Longue Marche en permettrait d’autres. À refaire après la lecture d’Ophélie si le texte change. Avant la mise en ligne : adapter le moteur, qui exige deux formes pour « Acquis » (voir `outils/LISEZMOI.md`).
