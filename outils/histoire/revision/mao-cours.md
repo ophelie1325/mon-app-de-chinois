@@ -67,7 +67,7 @@ Pendant que les équipes de la réforme agraire partent dans les villages, une g
 
 **Comment commence-t-elle ?** La Corée était une colonie du Japon. En 1945, l’armée soviétique en a occupé le nord, et l’armée américaine le sud. Deux États sont nés, et chacun veut réunir le pays à son profit. Le 25 juin 1950, la Corée du Nord de Kim Il-sung attaque le Sud, avec l’accord de Staline, le dirigeant de l’Union soviétique. Longtemps, les manuels chinois ont seulement écrit que « la guerre a éclaté ».
 
-Les États-Unis interviennent sous le drapeau de l’ONU et envoient leur flotte devant Taïwan. À l’automne, ils repoussent l’armée du Nord et avancent vers le fleuve Yalu (鸭绿江, Yālù jiāng), qui sépare la Corée de la Chine. Pékin a prévenu qu’elle ne l’accepterait pas.
+Les États-Unis interviennent sous le drapeau de l’ONU et envoient leur flotte devant Taïwan. À l’automne, ils repoussent l’armée du Nord et avancent vers le fleuve Yalu (鸭绿江, Yālù jiāng), qui sépare la Corée de la Chine. Pékin a prévenu qu’il ne l’accepterait pas.
 
 [Carte à étapes : la Corée de juin 1950 à juillet 1953 : 1. l’attaque du Nord ; 2. l’avancée américaine vers le Yalu, octobre 1950 ; 3. les troupes chinoises passent le Yalu ; 4. la ligne de 1953]
 
@@ -77,7 +77,7 @@ Les États-Unis interviennent sous le drapeau de l’ONU et envoient leur flotte
 - la réforme agraire n’est pas finie, et Taïwan n’est pas prise ;
 - l’armée américaine a des avions, une marine et la bombe atomique.
 
-Le général Lin Biao, le vainqueur du Nord-Est en 1948, est l’un des plus opposés à l’intervention.
+Le général Lin Biao (林彪, Lín Biāo), le vainqueur du Nord-Est en 1948, est l’un des plus opposés à l’intervention.
 
 **Pourquoi Mao décide-t-il quand même d’y aller ?** Shen Zhihua retient trois raisons :
 
@@ -93,7 +93,7 @@ Le 19 octobre 1950, les premières troupes passent le Yalu. On les appelle des �
 
 ### Écran 1.4 — La guerre de Corée (1950-1953)
 
-**La première surprise.** Les troupes chinoises marchent la nuit et se cachent le jour. Les Américains ne les voient donc pas venir. À la fin de 1950, elles les repoussent loin au sud et reprennent Séoul. Mais elles manquent de camions, de nourriture et d’avions. Plus elles avancent, plus elles s’éloignent de leurs réserves. Au printemps 1951, elles doivent reculer à leur tour.
+**La première surprise.** Les troupes chinoises marchent la nuit et se cachent le jour. Les Américains ne les voient donc pas venir. À la fin de 1950, elles les repoussent loin au sud, et elles prennent Séoul en janvier 1951. Mais elles manquent de camions, de nourriture et d’avions. Plus elles avancent, plus elles s’éloignent de leurs réserves. Au printemps 1951, elles doivent reculer à leur tour.
 
 **La guerre s’immobilise.** À partir de l’été 1951, on se bat pour des collines, près de la ligne où tout avait commencé. On négocie en même temps, pendant deux ans. Pourquoi si longtemps ? Surtout parce que des milliers de prisonniers chinois et nord-coréens ne veulent pas rentrer chez eux, et que les deux camps se disputent leur sort. L’armistice est signé le 27 juillet 1953, quelques mois après la mort de Staline. Un armistice arrête les combats. Ce n’est pas un traité de paix, et il n’y en a toujours pas.
 
@@ -309,7 +309,9 @@ De l’automne 1959 à 1961, la Chine rurale meurt de faim. En Chine, on dit sur
 
 Quand des enquêteurs viennent enfin, en 1960, ils comptent plus d’un million de morts dans cette seule région. Il y avait pourtant du grain dans les greniers de l’État.
 
-**Et ailleurs ?** Toutes les provinces n’ont pas été frappées de la même façon. D’après l’historien Cao Shuji (曹树基, Cáo Shùjī), l’Anhui a perdu environ 18 % de ses habitants, le Sichuan 13 %, le Guizhou 10 %. Dans ces provinces, les dirigeants voulaient plus que d’autres montrer leur zèle. En revanche, les villes ont eu faim, mais elles ont beaucoup moins souffert : leurs rations passaient avant.
+**Et ailleurs ?** Toutes les provinces n’ont pas été frappées de la même façon. D’après l’historien Cao Shuji (曹树基, Cáo Shùjī), l’Anhui a perdu environ 18 % de ses habitants, le Sichuan 13 %, le Guizhou 10 %.
+
+**Pourquoi ces écarts ?** Les chercheurs en discutent. Certains accusent le zèle des dirigeants locaux. Cao Shuji y ajoute la mémoire : les régions qui avaient connu une grande famine au XIXᵉ siècle auraient mieux protégé leur grain. Les villes, elles, ont eu faim, mais ont beaucoup moins souffert : leurs rations passaient avant.
 
 [Carte : les provinces chinoises, avec la part des habitants morts d’après Cao Shuji : Anhui, Sichuan, Guizhou, Gansu, Henan ; le point de Xinyang]
 
@@ -359,7 +361,7 @@ Des paysans lui disent aussi une phrase qu’il n’oubliera pas : « trois dixi
 
 Chen Yun, l’homme des prix de 1949, aide à remettre l’économie en ordre. Les récoltes remontent à partir de 1962.
 
-**Pourquoi cette sortie prépare-t-elle une autre crise ?** Parce qu’elle divise la direction. Dans plusieurs provinces, on a laissé des familles cultiver chacune son champ, et elles produisent davantage. Liu Shaoqi et Deng Xiaoping veulent bien l’accepter. Mao refuse, à l’été 1962 : pour lui, c’est revenir à la propriété privée. Il n’oublie pas non plus la phrase de Liu. En effet, si l’erreur est humaine, de qui parle-t-on ? Nous retrouverons cette question au début de la partie 4.
+**Pourquoi cette sortie prépare-t-elle une autre crise ?** Parce qu’elle divise la direction. Dans plusieurs provinces, on a laissé des familles cultiver chacune son champ, et elles produisent davantage. Liu Shaoqi veut bien l’accepter. Deng Xiaoping (邓小平, Dèng Xiǎopíng) aussi. Ce Sichuanais, qui a étudié et travaillé en France dans sa jeunesse, dirige alors l’administration du Parti. Retenez son nom : c’est lui qui gouvernera après Mao. Mao refuse, à l’été 1962 : pour lui, c’est revenir à la propriété privée. Il n’oublie pas non plus la phrase de Liu. En effet, si l’erreur est humaine, de qui parle-t-on ? Nous retrouverons cette question au début de la partie 4.
 
 [Fiches : Liu Shaoqi ; Deng Xiaoping]
 
@@ -367,7 +369,7 @@ Chen Yun, l’homme des prix de 1949, aide à remettre l’économie en ordre. L
 
 Nous avons suivi la catastrophe jusqu’au bout. Revenons maintenant en arrière, pour suivre un autre fil qui traverse les mêmes années.
 
-**Le fait étonne.** Vers 1949, un Chinois peut espérer vivre entre 35 et 40 ans. En 1980, environ 65 ans. La famine a brutalement interrompu ce progrès, puis il a repris. C’est l’une des hausses les plus rapides que l’on connaisse. Il faut tenir les deux ensemble. Mais attention : l’une n’est pas le prix de l’autre. D’autres pays d’Asie ont fait reculer la mort sans famine.
+**Le fait étonne.** Vers 1949, un Chinois peut espérer vivre entre 35 et 40 ans. En 1980, environ 65 ans. Dans le même temps, la mort des bébés a reculé de plus de moitié. La famine a brutalement interrompu ce progrès, puis il a repris. C’est l’une des hausses les plus rapides que l’on connaisse. Il faut tenir les deux ensemble. Mais attention : l’une n’est pas le prix de l’autre. D’autres pays d’Asie ont fait reculer la mort sans famine.
 
 **Comment y est-on arrivé ?** Pas surtout par des hôpitaux. La plupart des gens mouraient de maladies que l’on peut éviter. Les moyens ont donc été simples et collectifs :
 
@@ -549,3 +551,405 @@ Parce qu’elle a toujours suivi la même idée : **ne plus dépendre de personn
 **La conséquence :** à la fin de la vie de Mao, la Chine a retrouvé une place dans le monde. Elle commence même à acheter des usines à l’étranger. Le pays qui reçoit Nixon en 1972 est pourtant épuisé : depuis six ans, il est en pleine Révolution culturelle. C’est elle qu’il faut maintenant raconter.
 
 Vous pouvez maintenant vérifier ce que vous avez retenu.
+
+## Partie 4 — La Révolution culturelle et la sortie (1966-1978)
+
+### Écran 4.0 — Avant de commencer
+
+Revenons à l’intérieur du pays, au milieu des années 1960. La famine est finie, les champs produisent de nouveau. On pourrait croire le plus dur passé. Pourtant, en 1966, Mao appelle les jeunes à se révolter contre son propre parti, et le pays plonge dans dix ans de troubles.
+
+**Pourquoi un dirigeant attaque-t-il le parti qu’il a lui-même conduit au pouvoir, et comment le pays en sort-il ?** C’est la question de cette partie.
+
+**D’abord**, nous verrons pourquoi Mao lance ce mouvement, et comment il devient si violent.
+
+**Ensuite**, ce que vivent ceux qui le traversent, surtout les jeunes envoyés à la campagne.
+
+**Enfin**, comment la mort de Mao, en 1976, ouvre une autre époque.
+
+### Écran 4.1 — Pourquoi Mao attaque son propre parti
+
+Pour comprendre 1966, il faut repartir de 1962. Souvenez-vous : Liu Shaoqi a parlé d’« erreur humaine », et Mao a refusé que les familles cultivent chacune leur champ. Depuis, Liu, Deng Xiaoping et les administrations dirigent le quotidien. Mao, qui a plus de 70 ans, a l’impression qu’on ne l’écoute plus.
+
+**Trois peurs se rejoignent.**
+
+1. **La peur que la révolution se perde.** Mao regarde l’Union soviétique. À ses yeux, des cadres bien payés y ont trahi les ouvriers, et Khrouchtchev a renié Staline. Il appelle cela le « révisionnisme » : changer la révolution de l’intérieur. Il pense que la même chose arrive en Chine.
+2. **La peur de perdre le pouvoir.** À la fin de 1964, Mao et Liu se disputent en réunion. Liu veut punir des cadres corrompus dans les villages. Mao répond que le vrai danger est plus haut, chez « ceux qui, dans le Parti, prennent la voie capitaliste ». Liu commence à comprendre qu’il est visé.
+3. **La peur de l’après.** Les jeunes n’ont pas connu la guerre. Mao croit qu’on n’apprend la révolution qu’en la faisant.
+
+**Comment commence-t-on ? Par une pièce de théâtre.** À la fin de 1965, un article attaque une pièce sur un fonctionnaire honnête des Ming, renvoyé parce qu’il avait critiqué son empereur. Pour Mao, le public comprendra : l’empereur, c’est lui ; le fonctionnaire, c’est Peng Dehuai. L’attaque contre un écrivain sert donc à atteindre ceux qui le protègent, à la mairie de Pékin, puis au sommet.
+
+Le 16 mai 1966, un texte du Parti annonce que des « représentants de la bourgeoisie » se cachent dans le Parti, le gouvernement et l’armée. C’est le début officiel de la **Révolution culturelle** (文化大革命, Wénhuà dàgémìng).
+
+**Mais avec qui attaquer un parti que l’on dirige ?** Ses cadres ne vont pas se punir eux-mêmes. Mao s’appuie donc sur trois forces : sa femme, Jiang Qing (江青, Jiāng Qīng), et un petit groupe de radicaux ; l’armée, que commande Lin Biao ; et surtout la jeunesse.
+
+[Fiches : Liu Shaoqi ; Jiang Qing ; Lin Biao]
+
+### Écran 4.2 — L’été 1966 : les gardes rouges
+
+À la fin de mai 1966, des lycéens de Pékin se donnent un nom : les **gardes rouges** (红卫兵, Hóngwèibīng). Mao leur écrit qu’il les soutient. Leur slogan vient de lui : « On a raison de se révolter » (造反有理, zàofǎn yǒulǐ). Le 18 août, il en reçoit plus d’un million sur la place Tiananmen, avec leur brassard rouge. Dans leur main, ils ont le *Petit Livre rouge*, un recueil de ses phrases, que Lin Biao avait fait imprimer pour l’armée.
+
+[Photo : des gardes rouges à Pékin, 1967]
+
+**Que doivent-ils détruire ?** Les « quatre vieilleries » : les idées, la culture, les coutumes et les habitudes anciennes. Ils changent donc les noms des rues, brûlent des livres, brisent des temples et des mosquées, au Tibet comme dans les villes han. Ils entrent chez les gens, fouillent et emportent.
+
+[Photo : aux tombeaux des Ming, la statue qui remplace celle que l’on a détruite]
+
+**Pourquoi des élèves tuent-ils des professeurs ?** La question est difficile. Plusieurs causes s’ajoutent :
+
+- **on les y autorise** : la police reçoit l’ordre de ne pas intervenir, et les cours sont arrêtés ;
+- **on leur désigne des coupables** : vous vous souvenez des étiquettes de 1950. Les enfants de « bonne » origine s’en prennent à ceux des familles « propriétaires » ou « droitières » ;
+- **on leur a appris que la violence contre un ennemi de classe est juste** ;
+- **on a peur** : celui qui n’ose pas frapper peut devenir suspect.
+
+Le 5 août 1966, dans un lycée de filles de Pékin, des élèves battent à mort leur directrice adjointe, Bian Zhongyun (卞仲耘, Biàn Zhòngyún). C’est la première enseignante tuée dans la capitale. En août et en septembre, à Pékin seulement, 1 772 personnes sont tuées, d’après un décompte publié plus tard par la presse locale. Environ 100 000 autres sont chassées de la ville. Le 23 août, l’écrivain Lao She (老舍, Lǎo Shě), l’auteur du *Tireur de pousse-pousse*, est humilié et battu en public. Il meurt le lendemain, noyé dans un lac.
+
+**Et au sommet ?** Liu Shaoqi est accusé d’être le premier « partisan de la voie capitaliste ». Il est humilié devant la foule en 1967, puis enfermé et privé de soins. Le chef de l’État meurt le 12 novembre 1969, à Kaifeng, et il est incinéré sous un faux nom. Sa famille ne l’apprendra que des années plus tard.
+
+[Photo : Liu Shaoqi pendant une séance de critique publique, 1967]
+[Fiches : Bian Zhongyun ; Lao She]
+
+### Écran 4.3 — Le chaos, puis l’armée (1967-1971)
+
+Liu Shaoqi est tombé. Le but de Mao semble atteint. Alors, pourquoi le mouvement ne s’arrête-t-il pas ?
+
+**Parce qu’il n’y a plus d’autorité.** En janvier 1967, à Shanghai, des ouvriers révoltés prennent la mairie. Mao les félicite, et l’on fait pareil dans tout le pays. Mais plusieurs groupes veulent le pouvoir en même temps, et chacun se dit le plus fidèle à Mao. Ils se battent, d’abord avec des pierres, puis avec des armes prises dans les dépôts. En 1967, on tire dans les rues de plusieurs grandes villes. À Chongqing, un cimetière garde encore les tombes de ces combats.
+
+[Photo : les tombes de Chongqing]
+
+**Mao fait donc appel à l’armée.** Dans chaque ville et chaque district, on crée un « comité révolutionnaire » : des militaires, d’anciens cadres et quelques révoltés. En novembre 1968, il y en a presque partout. L’ordre revient.
+
+**Mais c’est le retour de l’ordre qui tue le plus.** Cela surprend, car on retient surtout les gardes rouges. Le sociologue américain Andrew Walder a étudié 2 213 histoires locales, publiées en Chine à partir des années 1980. Quand une mort est liée à un événement précis, c’est presque trois fois sur quatre l’action des autorités qui l’a causée, et non celle des révoltés. Pourquoi ? Parce que les nouveaux comités doivent montrer qu’ils sont les maîtres. À partir de 1968, ils lancent des campagnes pour « nettoyer les rangs ». Ils cherchent des espions et des ennemis cachés, et ils en trouvent, souvent sous la torture. Les villages sont touchés aussi. Le Guangxi est la province la plus frappée.
+
+**Le bilan.** Walder estime le nombre de morts entre 1,1 et 1,6 million, et celui des personnes persécutées entre 22 et 30 millions. Ce sont des calculs, à partir de ce que les districts ont bien voulu écrire.
+
+[Schéma : 1966, les gardes rouges ; 1967, les factions ; 1968-1971, l’armée et les comités : la part des morts connues à chaque étape]
+
+**Et les gardes rouges ?** Ils ont servi. Maintenant, ils gênent. En 1968, des millions de jeunes sont en ville, sans cours, sans travail, et habitués à la rue. Que faire d’eux ?
+
+[Fiche : Andrew Walder]
+
+### Écran 4.4 — Partir à la campagne
+
+Le 22 décembre 1968, *Le Quotidien du peuple* publie une phrase de Mao : il est très nécessaire que les jeunes instruits aillent à la campagne, pour être « rééduqués » par les paysans pauvres. En quelques mois, les gares se remplissent.
+
+**Le mouvement** s’appelle « monter à la montagne, descendre à la campagne » (上山下乡, shàngshān xiàxiāng). De 1968 à 1979, environ 16,5 millions de jeunes partent. On les appelle les « jeunes instruits » (知青, zhīqīng).
+
+**Pourquoi les envoyer ?** L’historien Michel Bonnin, le grand spécialiste français du sujet, distingue plusieurs raisons :
+
+- **disperser les gardes rouges**, et rétablir l’autorité de Mao ;
+- **former une génération fidèle**, loin des livres et de la ville ;
+- **réduire le chômage en ville**. Cette raison existe, mais pour lui elle ne suffit pas : le mouvement continue même quand les usines embauchent.
+
+[Carte : du Heilongjiang au Yunnan, où l’on envoie les jeunes]
+[Photo : le « diplôme d’honneur » d’un jeune de Hangzhou envoyé au Heilongjiang]
+
+**Que vivent-ils ?** Certains défrichent les terres glacées du Heilongjiang. D’autres plantent des arbres à caoutchouc au Yunnan. Beaucoup découvrent une pauvreté qu’ils n’imaginaient pas. Les paysans, eux, n’ont rien demandé : ils doivent nourrir des citadins qui ne savent pas travailler la terre. Des jeunes filles sont à la merci des cadres locaux. D’autres jeunes nouent des amitiés pour la vie.
+
+**Et les études ?** Les universités ne recrutent plus depuis 1966. À partir de 1970, elles reprennent peu à peu, mais sans examen : on est recommandé par son unité de travail. Une bonne origine de classe et de bonnes relations comptent donc plus que les connaissances.
+
+**Ce qu’ils en gardent.** On parle parfois de « génération perdue ». Beaucoup ont perdu leurs études. Mais ils ont aussi vu la vraie vie des villages, et appris à douter des slogans. Certains en parlent avec colère, d’autres avec nostalgie, souvent les deux. Xi Jinping, le président actuel, fut l’un d’eux : il a passé sept ans dans un village du Shaanxi.
+
+À la fin de 1978, des dizaines de milliers de jeunes se mettent en grève au Yunnan pour obtenir le droit de rentrer. Le gouvernement cède. En un peu plus d’un an, environ six millions reviennent.
+
+[Fiche : Michel Bonnin]
+
+### Écran 4.5 — Croire, puis douter : l’affaire Lin Biao (1971)
+
+Dans les villages, des jeunes commencent donc à douter. Un événement va étendre ce doute à tout le pays.
+
+**Qui est Lin Biao en 1971 ?** Le numéro deux. Il a gagné le Nord-Est en 1948, remplacé Peng Dehuai en 1959, et donné à Mao l’appui de l’armée en 1966. Depuis 1969, les statuts du Parti disent même qu’il est le successeur de Mao. C’est une chose unique : on n’avait jamais écrit le nom d’un héritier.
+
+**Pourquoi se brouillent-ils ?** Parce que l’armée est devenue trop forte. Depuis 1968, des militaires dirigent presque toutes les provinces. En 1970, Lin Biao et ses proches veulent rétablir le poste de chef de l’État, vide depuis la chute de Liu. Mao y voit une façon de prendre le pouvoir. Il commence à écarter ses hommes.
+
+**La nuit du 12 au 13 septembre 1971**, Lin Biao, sa femme et son fils montent dans un avion et quittent la Chine. L’appareil s’écrase en Mongolie vers deux heures et demie du matin. Les neuf occupants meurent.
+
+[Photo : les restes de l’avion, Mongolie, septembre 1971]
+
+**Ce que l’on sait, et ce que l’on ne sait pas.**
+
+- *La version officielle* : Lin Biao préparait un coup d’État et l’assassinat de Mao. Découvert, il a fui vers l’Union soviétique.
+- *Ce qui est établi* : son fils avait réuni quelques officiers et rédigé un projet de complot. L’avion manquait de carburant.
+- *Ce qui reste discuté* : Lin Biao, malade, savait-il tout ? A-t-il décidé lui-même de partir ? Les archives ne sont pas ouvertes.
+
+**Pourquoi cet accident ébranle-t-il tant de gens ?** Le pouvoir fait lire le projet du fils dans tout le pays, pour prouver la trahison. L’effet n’est pas celui que l’on attendait. En effet, le texte dit des choses que beaucoup pensent tout bas : les paysans ont faim, les jeunes sont sacrifiés, Mao monte les uns contre les autres. Et une question simple se pose : si Mao est infaillible, comment a-t-il pu choisir un traître pour héritier ? Beaucoup de Chinois diront que leur foi s’est brisée ce jour-là.
+
+**Après 1971**, le mouvement perd de sa force. Zhou Enlai remet un peu d’ordre, et Mao rappelle Deng Xiaoping en 1973. Mais Jiang Qing et les radicaux sont toujours là.
+
+[Fiche : Lin Biao]
+
+### Écran 4.6 — Qui raconte ces dix ans ?
+
+Avant de voir comment cette époque finit, arrêtons-nous un instant. Comment savons-nous ce que les gens ont vécu ?
+
+**Des livres venus des villes.** Les récits les plus connus en Occident ont été écrits par des professeurs, des artistes ou leurs enfants. Ils ont énormément souffert, et leur témoignage est précieux. Mais ils ne parlent que de ce qu’ils ont vu. Or la plupart des Chinois vivaient alors à la campagne.
+
+**Une autre voix.** Gao Mobo (高默波, Gāo Mòbō) est né dans un village pauvre du Jiangxi. Il est devenu professeur en Australie. Il raconte autre chose : dans son village, ces années ont aussi apporté une école, un soignant, des pièces de théâtre. Et les villageois n’ont pas vécu la même époque que les lettrés.
+
+**Que lui répond-on ?** D’autres historiens lui reprochent de minimiser les violences. Les travaux d’Andrew Walder leur donnent un argument : des campagnes aussi ont connu des tueries, surtout au Guangxi.
+
+**Alors, qui a raison ?** La question est mal posée. Un village du Jiangxi n’est pas un village du Guangxi, et un fils de paysan n’est pas une fille de professeur. Les mémoires peuvent être vraies toutes les deux. Ce qui serait faux, c’est de prendre l’une pour tout le pays.
+
+**Retenez la règle**, car elle sert pour toute l’histoire : devant un récit, demandez qui parle, d’où, et qui ne parle pas.
+
+[Fiche : Gao Mobo]
+
+### Écran 4.7 — 1976, l’année où tout bascule
+
+Reprenons le fil. En 1975, Mao a 81 ans et parle à peine. Deux groupes se préparent à sa succession. D’un côté, Zhou Enlai et Deng Xiaoping, qui veulent remettre l’économie en marche. De l’autre, Jiang Qing et les radicaux, qui veulent continuer la révolution. L’année 1976 va trancher, en neuf mois.
+
+**8 janvier : la mort de Zhou Enlai.** Le Premier ministre était très aimé. Beaucoup pensaient qu’il avait limité les dégâts. En fait, il a protégé des gens, et il a aussi signé des arrestations. Au début d’avril, à la fête des morts, des foules déposent des couronnes et des poèmes pour lui, place Tiananmen. C’est un hommage, et c’est aussi une critique des radicaux. Le 5 avril, la place est vidée de force. Le 7, Deng Xiaoping, accusé d’être derrière ces foules, perd toutes ses fonctions.
+
+[Photo : des affiches écrites à la main, Pékin, août 1976]
+
+**28 juillet, 3 h 42 : Tangshan.** La terre tremble sous cette ville minière (唐山, Tángshān), à 150 km de Pékin. En quelques secondes, elle est presque rasée. Plus de 242 000 personnes meurent. Pourquoi tant ? Le séisme est très fort et se produit juste sous la ville, en pleine nuit, quand tout le monde dort dans des maisons qui n’étaient pas faites pour résister. Environ 100 000 soldats viennent dégager les survivants, souvent à la main. Le gouvernement refuse l’aide étrangère : il veut montrer que la Chine n’a besoin de personne. Le nombre de morts ne sera publié que trois ans plus tard.
+
+[Photos : un bâtiment détruit, 1976 ; la bibliothèque laissée en ruine ; le mur des noms]
+
+**9 septembre : la mort de Mao.** Il meurt à 82 ans. Beaucoup pleurent sincèrement. D’autres se taisent. Tous se demandent ce qui va suivre.
+
+[Photo : un cortège de deuil, septembre 1976]
+
+**6 octobre : la fin des radicaux.** Mao avait choisi comme successeur un homme peu connu, Hua Guofeng (华国锋, Huà Guófēng). Il n’est d’aucun des deux groupes. Mais il sait que les radicaux veulent sa place. Avec l’appui de vieux chefs de l’armée, il les prend de vitesse : il les convoque à une réunion et les fait arrêter, sans un coup de feu. Ils sont quatre, dont Jiang Qing. On les appelle la « bande des Quatre » (四人帮, Sìrénbāng). Des foules fêtent la nouvelle dans les rues.
+
+La Révolution culturelle est finie.
+
+[Fiches : Zhou Enlai ; Hua Guofeng ; Jiang Qing]
+
+### Écran 4.8 — 1977-1978 : retrouver l’examen, et le droit de juger
+
+On passe souvent de Mao à Deng d’un seul coup. Entre les deux, c’est pourtant Hua Guofeng qui gouverne, pendant deux ans. Son pouvoir vient d’une seule chose : Mao l’a choisi. Il ne peut donc pas dire que Mao s’est trompé. Il promet de suivre tout ce que Mao a décidé. On surnommera sa ligne « les deux *quoi que* » (两个凡是, liǎng gè fánshì) : quoi que Mao ait décidé, on le garde ; quoi qu’il ait ordonné, on le suit. Il relance aussi l’industrie et achète des usines à l’étranger.
+
+[Photo : Hua Guofeng à Paris, 1979]
+
+**Deng Xiaoping revient** en juillet 1977 et demande à s’occuper de l’école. Au début d’août, il réunit trente-trois savants et enseignants pendant cinq jours. Un professeur de chimie de Wuhan, Zha Quanxing, se lève : il faut supprimer les recommandations et rétablir l’examen, dès cette année. Deng accepte. C’est le retour du concours d’entrée à l’université, le **gaokao** (高考, gāokǎo).
+
+L’examen a lieu dès l’hiver. 5,7 millions de personnes se présentent : des lycéens, des ouvriers, des jeunes instruits qui ont révisé la nuit dans leur village. Moins d’un candidat sur vingt est reçu.
+
+[Graphique : sur 100 candidats, moins de 5 reçus]
+
+**Pourquoi cet examen compte-t-il tant ?** Parce qu’il change la règle du jeu. Depuis 1950, l’étiquette de la famille pouvait fermer toutes les portes. Désormais, on peut de nouveau changer de vie par l’étude.
+
+**Une phrase contre « les deux *quoi que* ».** Le 11 mai 1978, un article affirme : « La pratique est le seul critère de la vérité. » La phrase a l’air d’une leçon de philosophie. En réalité, elle dit que même les paroles de Mao doivent être jugées à leurs résultats. Or c’est sur ces paroles que repose le pouvoir de Hua Guofeng. Les amis de Deng la font donc discuter dans tout le pays.
+
+**On répare.** Des centaines de milliers de victimes sont réhabilitées, et les étiquettes de classe disparaissent peu à peu. En novembre 1978, l’hommage à Zhou Enlai de 1976 n’est plus un crime.
+
+**Jusqu’où peut-on critiquer ?** Au même moment, un mur de Pékin, à Xidan, se couvre d’affiches. Le 5 décembre, un électricien, Wei Jingsheng (魏京生, Wèi Jīngshēng), y réclame la démocratie. Deng laisse faire, tant que les critiques visent le passé. En mars 1979, Wei écrit que Deng peut devenir un nouveau dictateur. Il est arrêté, puis condamné à quinze ans de prison. La limite est tracée : on peut juger Mao, mais pas le pouvoir du Parti.
+
+En décembre 1978, une réunion de la direction du Parti confirme le tournant. C’est le début du module suivant.
+
+[Fiches : Deng Xiaoping ; Zha Quanxing ; Wei Jingsheng]
+
+### Écran 4.9 — Ce qu’il faut retenir de la partie 4
+
+**La question était : pourquoi Mao attaque-t-il son propre parti, et comment le pays en sort-il ?**
+
+**Pourquoi ?** Par peur : peur que la révolution se perde, comme à Moscou ; peur d’être écarté, après la famine ; peur de ce que feront les jeunes après lui.
+
+**Comment cela devient-il si violent ?**
+
+1. **Les jeunes frappent**, parce qu’on leur donne des coupables et qu’on retient la police.
+2. **Les groupes se battent**, parce qu’il n’y a plus d’autorité.
+3. **L’armée et les comités rétablissent l’ordre**, et c’est alors que l’on tue le plus.
+
+**Comment en sort-on ?** En trois temps : le doute, après la mort de Lin Biao en 1971 ; l’arrestation des radicaux, en octobre 1976 ; le retour de l’examen et de la critique, en 1977 et 1978.
+
+**La conséquence :** un parti qui a failli se détruire lui-même. Ses vieux dirigeants, dont Deng, ont été humiliés et parfois enfermés. Ils en gardent deux idées : plus jamais un tel chaos, et plus jamais l’économie en second. Ces deux idées expliquent une grande partie du module suivant.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu.
+
+## Partie 5 — Point langue
+
+### Écran 5.0 — Avant de commencer
+
+Chaque fois que vous lisez du pinyin ou un caractère simplifié, vous utilisez quelque chose qui date de l’époque de Mao. Et plusieurs mots de ces années s’entendent encore.
+
+**La question de cette partie : qu’est-ce que cette époque a changé dans la langue que vous apprenez ?**
+
+**D’abord**, comment on a choisi une langue commune.
+
+**Ensuite**, pourquoi on a simplifié les caractères et créé le pinyin.
+
+**Enfin**, des mots de cette époque que l’on emploie toujours, et un caractère, 共.
+
+### Écran 5.1 — Une langue pour tous
+
+**Le problème.** En 1949, un paysan du Guangdong et un ouvrier de Pékin ne se comprennent pas. Or le nouvel État veut des soldats, des enseignants et des ouvriers qui travaillent partout. Il lui faut donc une langue commune.
+
+**Le choix.** En 1955 et 1956, la République populaire définit le **putonghua** (普通话, pǔtōnghuà, « langue commune »). Elle prend :
+
+- la prononciation de Pékin ;
+- le vocabulaire des parlers du Nord, les plus répandus ;
+- la grammaire des grands auteurs modernes.
+
+Ce n’était pas une idée neuve. La République de 1912 cherchait déjà une « langue nationale ». Cette langue garde donc d’autres noms ailleurs : à Taïwan, on dit 国语 (guóyǔ) ; à Singapour, 华语 (huáyǔ). Avec quelques différences d’accent et de vocabulaire, c’est la même langue.
+
+[Photo : « Tout le monde parle putonghua », école maternelle de Shanghai, 2008]
+
+**Et les autres langues ?** En droit, le putonghua ne remplace pas les langues des minorités. Dans la vie, beaucoup de gens parlent encore cantonais, shanghaïen ou un autre parler en famille, puis passent au putonghua au travail. Mais les plus jeunes les parlent moins.
+
+### Écran 5.2 — Des caractères plus simples, et le pinyin
+
+Une langue commune ne suffit pas : il faut encore savoir la lire. En 1949, la grande majorité des adultes ne sait pas. On cherche donc à rendre l’écriture plus facile, de deux façons.
+
+**1. Simplifier** (简体字, jiǎntǐzì). Un premier plan paraît en janvier 1956, et une liste complète de 2 236 caractères en 1964. On réduit le nombre de traits : 學 devient 学, 國 devient 国. Les a-t-on inventés ? En grande partie, non. Beaucoup de ces formes existaient depuis longtemps dans l’écriture rapide. Le gouvernement nationaliste avait essayé la même chose en 1935, puis renoncé. Taïwan et Hong Kong gardent les formes traditionnelles.
+
+Un second plan, encore plus simple, est lancé en décembre 1977. Il déplaît, et il est retiré en 1986. La simplification a donc une limite : trop de caractères finissent par se ressembler.
+
+**2. Noter le son : le pinyin** (拼音, pīnyīn, « assembler les sons »). Pendant des années, un comité hésite entre des signes de forme chinoise et l’alphabet latin. En 1956, Mao choisit l’alphabet latin. Le 11 février 1958, l’Assemblée nationale populaire adopte le pinyin. Le membre le plus connu du comité est Zhou Youguang (周有光, Zhōu Yǒuguāng), un économiste passionné de langues, mort en 2017 à 111 ans.
+
+[Photo : le projet de 1956, avec ses lettres inventées]
+
+**Le pinyin devait-il remplacer les caractères ?** Certains l’espéraient. Cela ne s’est pas fait : trop de mots se prononcent de la même façon. Il est resté une aide. Il sert à l’école, dans les dictionnaires et, aujourd’hui, à écrire sur un téléphone.
+
+[Fiche : Zhou Youguang]
+
+### Écran 5.3 — Des mots de cette époque que l’on entend encore
+
+Les communes et les cantines ont disparu. Leurs mots, eux, sont restés, souvent avec un autre sens.
+
+- **单位 (dānwèi)**, l’unité de travail. Beaucoup de gens disent encore 我们单位 (wǒmen dānwèi) pour « ma boîte », surtout dans une administration, une école ou une entreprise d’État.
+- **吃大锅饭 (chī dàguōfàn)**, mot à mot « manger à la grande marmite ». C’était la cantine commune. Aujourd’hui, on le dit d’un endroit où tout le monde est payé pareil, que l’on travaille ou non.
+- **下乡 (xiàxiāng)**, « descendre à la campagne ». Pour les gens qui ont autour de 70 ans, le mot évoque un départ de jeunesse. Aujourd’hui, on l’emploie aussi pour un médecin ou un fonctionnaire envoyé au village.
+- **知青 (zhīqīng)**, le « jeune instruit ». Il existe des restaurants décorés comme une cantine de ces années, et on les appelle 知青饭店 (zhīqīng fàndiàn).
+- **吃苦 (chīkǔ)**, « manger de l’amertume » : supporter une vie dure. Le mot est plus ancien, mais cette génération l’emploie souvent pour parler d’elle-même.
+
+**À vous d’écouter.** Le ton compte autant que le mot. 大锅饭 (dàguōfàn) est presque toujours un reproche. 知青 (zhīqīng) peut être triste, fier ou tendre : laissez la personne vous le montrer.
+
+### Écran 5.4 — Un caractère : 共
+
+Ce module parle de communes, de Parti communiste et de République populaire. Un même caractère les réunit.
+
+**共 (gòng), ensemble.** Les formes les plus anciennes montrent deux mains qui tiennent un objet. On ne sait pas lequel. C’est peut-être la première forme de 供 (gōng), « offrir ». De « tenir à deux mains », ou « tenir à plusieurs », on passe à « ensemble ». Cette explication est probable, pas certaine.
+
+**Ses mots.**
+
+- 公共 (gōnggòng), « public » : 公共汽车 (gōnggòng qìchē), c’est le bus, mot à mot la « voiture publique » ;
+- 一共 (yígòng), « en tout », que l’on dit chaque jour au moment de payer : 一共多少钱？ (Yígòng duōshao qián?) ;
+- 共和国 (gònghéguó), « république » : 和 (hé) veut dire « en accord » ;
+- 共产 (gòngchǎn), « mettre les biens en commun » : 共产党 (gòngchǎndǎng), c’est le Parti communiste.
+
+**Le lien.** Le mot du grand parti et celui de l’addition au restaurant partagent donc la même idée : mettre ensemble.
+
+### Écran 5.5 — Ce qu’il faut retenir de la partie 5
+
+**La question était : qu’est-ce que cette époque a changé dans la langue que vous apprenez ?**
+
+1. **Une langue commune**, le putonghua, définie en 1955-1956 pour qu’un pays immense se comprenne.
+2. **Des outils pour lire** : les caractères simplifiés et le pinyin. Ils s’appuient sur des essais plus anciens.
+3. **Des mots** : 单位, 大锅饭, 下乡. Les choses ont disparu ou changé, mais les mots gardent la mémoire.
+
+**La conséquence :** en parlant chinois, vous entendrez cette époque sans qu’on vous la raconte. Que reste-t-il d’autre ? C’est la partie 6.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu.
+
+## Partie 6 — Clé de lecture du présent
+
+### Écran 6.0 — Avant de commencer
+
+Mao est mort depuis cinquante ans. L’économie n’a plus grand-chose à voir avec la sienne. Pourtant, son portrait est toujours au centre de Pékin.
+
+**La question de cette partie : que reste-t-il de cette époque, et pourquoi en parle-t-on si peu, ou si différemment ?**
+
+**D’abord**, ce qui reste dans la vie des gens.
+
+**Ensuite**, ce qu’on en dit, et ce qu’on tait.
+
+### Écran 6.1 — Ce qui reste dans les papiers et dans les gestes
+
+**Dans les papiers.** Le hukou de 1958 existe toujours. On peut maintenant vivre et travailler ailleurs, et les petites villes accueillent plus facilement les ruraux. Mais, dans les plus grandes, il décide encore en partie de l’école ou de l’hôpital auxquels une famille a droit. Quand une mère de Pékin parle de l’école de son fils, elle parle donc souvent, sans le dire, d’un règlement de 1958.
+
+**Dans les gestes.** Les anciens jeunes instruits ont aujourd’hui autour de 70 ans. Ils remplissent les parcs le matin, chantent en chœur, gardent leurs petits-enfants. Beaucoup économisent chaque yuan et ne jettent aucun reste. Ce n’est pas de l’avarice : ils ont connu la faim, ou des parents qui l’ont connue.
+
+[Photo : des personnes âgées font de la gymnastique dans un parc, Pékin, janvier 2020]
+
+**Dans les familles.** Deux choses expliquent bien des disputes entre générations :
+
+- **la peur de manquer** : « Mange encore ! » n’est pas une simple politesse pour qui a eu faim ;
+- **la foi dans l’examen** : pour des parents à qui l’on a fermé l’université, les études de l’enfant sont une revanche.
+
+**En parler.** Avec une personne que vous connaissez bien, vous pouvez demander :
+
+**你爸妈下过乡吗？** (Nǐ bà mā xiàguo xiāng ma?) « Tes parents ont été envoyés à la campagne ? » Avec une personne jeune, parlez plutôt de ses grands-parents : 你爷爷奶奶 (nǐ yéye nǎinai).
+
+La question ne demande pas un avis politique, mais une histoire de famille. Si l’on vous répond 都过去了 (dōu guòqù le), « c’est du passé », n’insistez pas.
+
+### Écran 6.2 — Ce qu’on dit, ce qu’on tait
+
+**La position officielle.** Après 1978, le Parti avait un problème. S’il condamnait Mao en bloc, il condamnait aussi sa propre histoire. S’il ne disait rien, il ne pouvait pas changer de politique. En juin 1981, il adopte donc une résolution, sous l’autorité de Deng Xiaoping :
+
+- la Révolution culturelle est un « désordre intérieur », et le plus grave recul depuis 1949 ;
+- Mao en porte la principale responsabilité ;
+- mais, sur toute sa vie, « ses mérites viennent en premier, ses fautes en second ».
+
+[Photo : la porte Tiananmen et le portrait de Mao, 2024]
+
+**Dans le silence.** Cette phrase a permis de tourner la page. Elle a aussi permis de la fermer. Aujourd’hui, la famine et la Révolution culturelle prennent peu de place à l’école, et les archives s’ouvrent difficilement. *Stèles*, le livre de Yang Jisheng, n’a pas été publié sur le continent. Pourtant, des historiens chinois travaillent : presque tous les chiffres de ce module viennent d’eux. Des romanciers écrivent, des familles se souviennent.
+
+**Pourquoi le souvenir de Mao reste-t-il vivant ?** Pour des raisons très différentes :
+
+- la fierté d’un pays qui ne se laisse plus commander ;
+- le regret d’une époque jugée plus égale, surtout chez ceux qui ont perdu leur emploi dans les années 1990 ;
+- l’habitude : un porte-bonheur, un portrait sur les billets de banque.
+
+Une personne qui aime Mao n’approuve donc pas forcément la famine, et souvent elle ignore combien de gens en sont morts.
+
+**Un piège à éviter.** Résumer ces trente ans aux morts, c’est effacer ceux qui ont appris à lire et vécu plus vieux. Les résumer aux progrès, c’est effacer les morts. Beaucoup de familles portent les deux histoires à la fois.
+
+### Écran 6.3 — Ce qu’il faut retenir de la partie 6, et du module
+
+**La question était : que reste-t-il de cette époque, et pourquoi en parle-t-on si peu, ou si différemment ?**
+
+1. **Il reste des règles**, comme le hukou, et **des habitudes**, comme la peur de manquer.
+2. **On en parle peu**, parce que le Parti ne peut ni oublier Mao, ni le juger jusqu’au bout.
+3. **On en parle différemment**, parce que les gens n’ont pas vécu la même chose.
+
+**Et pour tout le module ?** Voici le fil, de 1949 à 1978 :
+
+1. **Bâtir.** Le Parti rétablit l’ordre, partage la terre, construit des usines. Il le fait vite, et souvent par la peur.
+2. **Serrer.** Il prend le grain, attache les paysans à leur village, fait taire les critiques.
+3. **S’emballer.** En 1958, plus rien ne l’arrête. C’est le Grand Bond, puis la famine.
+4. **Se déchirer.** Mao et Liu Shaoqi ne tirent pas la même leçon. En 1966, Mao lance la jeunesse contre son propre parti.
+5. **Sortir.** Mao meurt en 1976. L’examen revient, et l’on recommence à juger les idées à leurs résultats.
+
+Dans ce module, une question revient sans cesse : **que se passe-t-il quand personne ne peut dire à un chef qu’il se trompe ?** Mais il en laisse aussi une autre : qu’est-ce qu’un pays peut faire quand tout le monde s’y met ? En 1978, la Chine est pauvre, mais sa population vit plus longtemps, et elle sait souvent lire. Deng Xiaoping va partir de là. C’est le module suivant.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu, partie par partie, puis sur tout le module.
+
+---
+
+### Sources principales
+- Les prix à Shanghai en 1949 : https://www.yicai.com/news/101096580.html (Yicai, journal économique de Shanghai)
+- La réforme agraire : https://en.wikipedia.org/wiki/Land_Reform_Movement (les terres, et les estimations des morts, auteur par auteur) ; https://www.cuhk.edu.hk/ics/21c/media/articles/c111-200812069.pdf (revue *Twenty-First Century*, Hong Kong)
+- La campagne contre les « contre-révolutionnaires », Yang Kuisong : https://www.aisixiang.com/data/48152.html
+- La décision d’entrer en Corée, Shen Zhihua : https://www.aisixiang.com/data/3648.html
+- La guerre de Corée : https://cn.chinadaily.com.cn/a/202010/22/WS5f918f9aa3101e7ce972acc3.html (agence Xinhua, 2020) ; https://en.wikipedia.org/wiki/Bombing_of_North_Korea (les bombardements) ; https://en.wikipedia.org/wiki/War_crimes_in_the_Korean_War ; https://eprints.soas.ac.uk/37492/1/korean-war-seventieth-anniversary-north-korea-south (université SOAS, Londres)
+- Le premier plan et les 156 projets : https://www.cssn.cn/skgz/bwyc/202509/t20250929_5917594.shtml (Académie chinoise des sciences sociales)
+- Le grain et le hukou, Wang Haiguang : https://www.aisixiang.com/data/48092.html
+- 1957, Shen Zhihua : https://www.aisixiang.com/data/63114.html
+- La résolution de 1981 : https://courses.edx.org/asset-v1:TsinghuaX+10610224x+1T2016+type@asset+block/%E5%85%B3%E4%BA%8E%E5%BB%BA%E5%9B%BD%E4%BB%A5%E6%9D%A5%E5%85%9A%E7%9A%84%E8%8B%A5%E5%B9%B2%E5%8E%86%E5%8F%B2%E9%97%AE%E9%A2%98%E7%9A%84%E5%86%B3%E8%AE%AE.pdf (texte complet, université Tsinghua) ; https://www.gov.cn/test/2008-06/23/content_1024934_3.htm (gouvernement chinois, partie sur la Révolution culturelle)
+- L’acier de 1958 : https://news.ifeng.com/c/7fjcx6nBleZ
+- Le grain, les faux chiffres et les exportations, Yang Jisheng : https://www.cuhk.edu.hk/ics/21c/media/articles/c110-200807033.pdf
+- Les causes de la chute des récoltes, Li Wei et Dennis Tao Yang : https://www.gwern.net/doc/economics/2005-li.pdf ; la part du climat : https://www.weather.com.cn/drought/ghzs/04/416323.shtml
+- Lushan, récit de Huang Kecheng, qui y était : https://www.aisixiang.com/data/79148.html
+- Xinyang, Lu Jiabin : https://www.aisixiang.com/data/24181.html
+- Le nombre de morts, Cao Shuji : https://hanminzuzhuyi.github.io/file/yigong/dayuejin/1959_1961年中国的人口死亡及其成因_曹树基.pdf ; les différentes estimations : https://www.aisixiang.com/data/22927.html ; https://www.aisixiang.com/data/71783.html
+- L’enquête de Liu Shaoqi en 1961 : https://www.163.com/news/article/5SH5MBHH00011247_2.html ; son discours du 27 janvier 1962 : https://www.marxists.org/chinese/liushaoqi/1967/131.htm
+- L’espérance de vie et la mortalité des enfants : https://pmc.ncbi.nlm.nih.gov/articles/PMC4331212 (étude de Kimberly Babiarz et autres, 2015)
+- Savoir lire, recensements : https://www.stats.gov.cn/sj/ndsj/2005/html/D0404C.HTM (Bureau national des statistiques)
+- Tu Youyou et le projet 523 : https://pmc.ncbi.nlm.nih.gov/articles/PMC4966551
+- La rupture avec Moscou, Shen Zhihua : https://www.aisixiang.com/data/4405.html (la radio et la flotte) ; https://www.aisixiang.com/data/12616.html (le Grand Bond et la rupture)
+- La guerre avec l’Inde : https://www.mapsofindia.com/on-this-day/21st-november-1962-china-declares-unilateral-ceasefire-in-the-sino-indian-war (point de vue indien)
+- Le Troisième Front : https://paper.people.com.cn/zgjjzk/html/2009-09/28/content_355712.htm
+- L’île de Zhenbao, Li Danhui : https://www.aisixiang.com/data/4065.html
+- Le vote de l’ONU : https://china.usc.edu/sites/default/files/article/attachments/1971-UN-China-seating.pdf
+- Le ping-pong et Nixon : https://cpc.people.com.cn/n1/2021/0225/c64387-32036337.html
+- Mao et Liu Shaoqi en 1964, Luo Pinghan : https://www.aisixiang.com/data/30940.html ; la fin de Liu Shaoqi : https://cpc.people.com.cn/GB/33837/2534877.html
+- L’été 1966 à Pékin, Wang Youqin : https://www.aisixiang.com/data/36564.html
+- Les morts de la Révolution culturelle, Andrew Walder : https://sociology.stanford.edu/sites/sociology/files/walder-ssh.pdf
+- Les jeunes instruits, Michel Bonnin : https://www.aisixiang.com/data/53905.html
+- Lin Biao, Wang Haiguang : https://www.aisixiang.com/data/67637.html
+- Gao Mobo : https://en.wikipedia.org/wiki/Gao_Mobo
+- Avril 1976 : https://chinadigitaltimes.net/chinese/266013.html ; Tangshan : https://m.163.com/dy/article/K4QQ2A0O0521WC6C.html
+- Le retour de l’examen : https://m.thepaper.cn/newsDetail_forward_2176598
+- Le mur de Xidan et Wei Jingsheng : https://www.rfa.org/mandarin/yataibaodao/renquanfazhi/hc-12052018102345.html (Radio Free Asia, financée par les États-Unis ; en partie le récit de Wei lui-même)
+- Les caractères simplifiés : https://en.wikipedia.org/wiki/Chinese_Character_Simplification_Scheme ; le pinyin : https://home.csulb.edu/~txie/461/Readings/HowPinyinMade.doc ; 共 : https://en.wiktionary.org/wiki/共
