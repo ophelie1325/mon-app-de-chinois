@@ -281,13 +281,13 @@ La colère reste. Quand l’armée japonaise attaque le Henan, en 1944, des pays
 
 L’écrivain Liu Zhenyun (刘震云, Liú Zhènyún), né dans la région, en a tiré un récit. Il interroge sa grand-mère sur cette famine. Elle lui demande de laquelle il parle, car il y en a eu tant.
 
-**Enseigner quand même.** Tous les réfugiés ne sont pas des paysans. Trois universités de Pékin et de Tianjin décident de ne pas fermer. Elles s’installent d’abord à Changsha, dans le Hunan. Quand la ville est menacée, elles repartent pour Kunming, dans l’extrême Sud-Ouest. Une partie des étudiants et des professeurs fait la route à pied, pendant plus de deux mois. Ils en profitent pour récolter des plantes et noter des chansons.
+**Enseigner quand même.** Tous les réfugiés ne sont pas des paysans. Trois universités de Pékin et de Tianjin décident de ne pas fermer. Elles s’installent d’abord à Changsha, dans le Hunan. Quand la ville est menacée, elles repartent pour Kunming, dans l’extrême Sud-Ouest. Près de 300 étudiants et professeurs font la route à pied, en soixante-huit jours. Ils en profitent pour récolter des plantes et pour noter plus de deux cents chansons de villages.
 
 C’est l’**Université associée du Sud-Ouest**, 西南联大 (Xīnán Liándà). On enseigne sous des toits de tôle, entre deux alertes. En neuf ans, environ 8 000 étudiants y passent. Deux d’entre eux, Yang Chen-ning et Lee Tsung-dao, recevront le prix Nobel de physique en 1957.
 
 [Photo : les salles de classe de Kunming ; carte : la marche de Changsha à Kunming]
 
-**Qu’est-ce que cela montre ?** Que la même guerre détruit et rassemble à la fois. Des étudiants de Pékin découvrent des villages qu’ils n’avaient jamais vus. Des paysans du Henan découvrent, eux, ce que vaut leur gouvernement. Les uns et les autres s’en souviendront dans les années qui viennent.
+**Qu’est-ce que cela montre ?** Que la même guerre détruit et rassemble à la fois. Des étudiants de Pékin découvrent des villages qu’ils n’avaient jamais vus. Des paysans du Henan découvrent, eux, ce que vaut leur gouvernement. Ces découvertes pèseront quand il faudra choisir un camp, après 1945.
 
 [Fiches : Liu Zhenyun ; Yang Chen-ning ; Lee Tsung-dao ; Anthony Garnaut]
 
@@ -313,7 +313,7 @@ La Chine a tenu par son espace et par ses habitants. A-t-elle tenu seule ? Presq
 
 **Août 1945 : la fin.** Tout se joue en dix jours. Les États-Unis larguent deux bombes atomiques, sur Hiroshima puis Nagasaki. Entre les deux, l’Union soviétique déclare la guerre au Japon, et elle envahit le Nord-Est. Le 15 août, l’empereur annonce à la radio que le Japon accepte les conditions des Alliés. Le 9 septembre, à Nankin, l’armée japonaise de Chine se rend. La Chine devient l’un des cinq membres permanents du Conseil de sécurité de l’ONU.
 
-Il y a cent ans, on lui imposait des traités. Elle fait maintenant partie de ceux qui écrivent les règles. Mais dans quel état ?
+Un siècle plus tôt, on lui imposait des traités. Elle fait maintenant partie de ceux qui écrivent les règles. Mais dans quel état ?
 
 [Fiches : Tchang Kaï-chek ; Franklin Roosevelt ; Winston Churchill]
 
@@ -356,3 +356,367 @@ Pour beaucoup de Chinois, le second geste efface donc le premier.
 **La conséquence :** la guerre a changé les deux partis. Les nationalistes en sortent vainqueurs, mais épuisés et contestés. Les communistes, presque détruits en 1936, ont maintenant une grande armée et des millions de paysans organisés. Leur ennemi commun a disparu. C’est la partie 3.
 
 Vous pouvez maintenant vérifier ce que vous avez retenu.
+
+## Partie 3 — La guerre civile, et deux rives (1945-1950)
+
+### Écran 3.0 — Avant de commencer
+
+Août 1945 : le Japon a perdu. Dans les rues de Chongqing, on fait éclater des pétards. Le pays sort de quatorze ans de guerre, et tout le monde veut la paix.
+
+Tchang Kaï-chek est alors l’un des vainqueurs de la guerre mondiale. Il a trois fois plus de soldats que Mao Zedong, et l’appui des États-Unis. Quatre ans plus tard, il est réfugié sur une île.
+
+**Comment le plus fort a-t-il perdu, et que devient chacun des deux camps ?** C’est la question de cette partie.
+
+**D’abord**, nous verrons pourquoi la paix échoue.
+
+**Ensuite**, pourquoi les villes, puis les campagnes, échappent aux nationalistes.
+
+**Puis** les batailles qui décident de tout, et la façon très différente dont deux villes changent de main : Changchun et Pékin.
+
+**Enfin**, l’année 1949, vue des deux côtés du détroit de Taïwan.
+
+### Écran 3.1 — La paix manquée (1945-1946)
+
+Le 28 août 1945, treize jours après l’annonce de la capitulation japonaise, Mao Zedong descend d’un avion à Chongqing. Il vient négocier avec l’homme qui a voulu le détruire pendant dix ans.
+
+[Photo : Mao Zedong et Tchang Kaï-chek à Chongqing, 1945]
+
+**Pourquoi acceptent-ils de se parler ?** Parce qu’aucun des deux n’a intérêt à paraître vouloir la guerre.
+
+- **La population** n’en peut plus. Celui qui recommence sera jugé coupable.
+- **Tchang** n’est pas prêt. Ses meilleures armées sont dans le Sud-Ouest, loin des villes à reprendre.
+- **Les communistes** sont encore plus faibles que lui.
+- **Washington et Moscou** poussent tous deux à un accord.
+
+Les discussions durent quarante-trois jours. Le 10 octobre, on signe un texte : les deux camps veulent la paix, la démocratie et un gouvernement commun. En janvier 1946, un général américain, George Marshall, obtient même un cessez-le-feu.
+
+**Alors pourquoi cela échoue-t-il ?** Parce que l’accord évite les deux seules questions qui comptent :
+
+1. **À qui obéissent les armées ?** Tchang veut que les troupes communistes passent sous ses ordres. Or Mao sait que sans armée, son parti disparaîtrait, comme à Shanghai en 1927.
+2. **Qui gouverne les bases communistes ?** Le parti refuse de les rendre, et Tchang refuse un État dans l’État.
+
+**Et le Nord-Est met le feu.** C’est la région la plus industrielle du pays, et le Japon vient de la quitter. Chacun court donc pour y arriver le premier, avec l’aide d’un plus grand que lui :
+
+- **les Soviétiques**, qui l’occupent depuis août 1945, laissent les communistes s’y installer et prendre des armes japonaises. Mais ils se servent aussi : ils démontent des usines et emportent les machines ;
+- **les Américains** transportent par avion et par bateau les troupes de Tchang vers le nord, et ils les équipent.
+
+[Carte à étapes : août 1945 à juin 1946 : l’armée soviétique dans le Nord-Est, les troupes communistes qui y montent à pied et par mer, les troupes nationalistes transportées par les Américains]
+
+Quand l’armée soviétique s’en va, au printemps 1946, les deux armées chinoises se retrouvent face à face. À la fin de juin, la guerre générale commence. Chaque camp en accuse l’autre. Les historiens, eux, relèvent surtout que ni l’un ni l’autre ne croyait que l’adversaire tiendrait sa parole.
+
+Au départ, les nombres sont clairs : 4,3 millions de soldats d’un côté, 1,27 million de l’autre. En un an, Tchang prend beaucoup de villes, et même Yan’an, la capitale communiste. Pourtant, c’est à ce moment-là qu’il commence à perdre.
+
+[Fiches : George Marshall ; Mao Zedong ; Tchang Kaï-chek]
+
+### Écran 3.2 — Comment les nationalistes perdent les villes
+
+Les villes sont la base des nationalistes. C’est là que vivent les commerçants, les fonctionnaires et les professeurs qui les ont soutenus. En 1945, elles accueillent leur armée avec joie. En 1948, elles ne croient plus en elle. Que s’est-il passé ?
+
+**D’abord, un retour qui tourne mal.** Dans les villes que le Japon occupait, des responsables revenus de Chongqing saisissent maisons, usines et voitures. C’était pour l’État, disent-ils ; beaucoup les gardent pour eux. Et ils traitent parfois les habitants restés sur place comme des traîtres.
+
+**Ensuite, l’argent qui fond.** Voici l’enchaînement :
+
+1. la guerre civile coûte bien plus que ce que l’impôt rapporte ;
+2. l’État imprime donc des billets pour payer ses soldats ;
+3. il y a de plus en plus de billets, mais pas plus de riz ni de tissu : les prix montent ;
+4. comme les prix montent, l’État doit imprimer encore plus.
+
+C’est l’**hyperinflation**. Un salaire reçu le matin vaut moins le soir, alors on court l’échanger contre du riz. Ceux qui vivent d’un salaire fixe sont ruinés : les professeurs, les employés, les soldats.
+
+[Photo : une foule devant une banque de Shanghai, décembre 1948]
+
+**Puis, la réforme qui achève tout.** Le 19 août 1948, l’État crée une nouvelle monnaie, le **yuan-or** (金圆券, jīnyuánquàn). Un seul vaut trois millions d’anciens. Pour que l’on y croie, il prend deux mesures :
+
+- les prix sont bloqués ;
+- chacun doit remettre son or, son argent et ses dollars contre les nouveaux billets.
+
+À Shanghai, c’est le fils de Tchang, Chiang Ching-kuo (蒋经国, Jiǎng Jīngguó), qui fait appliquer l’ordre. Il emprisonne des spéculateurs. Mais les marchands, obligés de vendre à perte, cachent leurs marchandises. Les magasins se vident. Les prix finissent par exploser, et l’État cède. En novembre, il fixe un nouveau prix officiel de l’or : il est cinq fois plus élevé.
+
+**Qui a perdu ?** Ceux qui avaient obéi. Une famille qui avait donné son or en août a perdu en trois mois les quatre cinquièmes de sa valeur. Une grande partie de cet or partira ensuite à Taïwan. Pour l’historien Wu Jingping (吴景平, Wú Jǐngpíng), cette réforme n’a pas causé à elle seule la chute du régime. Mais elle lui a fait perdre la confiance de ceux qui la lui gardaient encore.
+
+La plupart de ces citadins ne deviennent pas communistes pour autant. Simplement, ils ne lèveront plus le petit doigt pour défendre le gouvernement.
+
+[Fiches : Chiang Ching-kuo ; Wu Jingping]
+
+### Écran 3.3 — Comment les communistes gagnent les campagnes
+
+Pendant que les villes se détournent, que font les communistes ? Ils n’ont presque pas de villes, mais ils ont des villages. Or faire la guerre demande des hommes et du grain, et les deux viennent des villages.
+
+**Un changement de politique.** Pendant la guerre contre le Japon, ils baissaient seulement les loyers, pour ne fâcher personne. En mai 1946, à la veille de la guerre civile, ils décident de prendre la terre des propriétaires et de la partager. En octobre 1947, une loi étend ce partage à toutes leurs zones : c’est la **réforme agraire** (土地改革, tǔdì gǎigé).
+
+**Pourquoi à ce moment-là ?** Pour deux raisons, qui se renforcent :
+
+- **la justice** : c’est le vieux but du parti, et des paysans la réclament ;
+- **la guerre** : celui qui a reçu un champ a une raison de se battre, car si les nationalistes reviennent, il le perdra.
+
+**Comment cela se passe-t-il ?** Une équipe arrive au village. Elle réunit les plus pauvres et les pousse à raconter ce qu’ils ont subi : la dette, la fille vendue, le père mort de faim. Cela s’appelle 诉苦 (sùkǔ), « dire son amertume ». Peu à peu, la tristesse devient colère, et la colère reçoit un visage : celui du propriétaire. Puis on juge, et on partage.
+
+[Photo : une réunion de village pendant la réforme agraire]
+
+**La violence.** Elle dépasse vite les grands propriétaires. Dans le district de Xingxian, au Shanxi, une enquête du Parti lui-même, en 1948, compte 2 024 personnes tuées. Regardez qui elles étaient :
+
+- 666 propriétaires et 200 paysans riches ;
+- mais aussi 657 paysans moyens et 52 paysans pauvres.
+
+Plus de la moitié n’étaient donc pas les ennemis désignés. Pourquoi ? Parce que des équipes craignaient de paraître trop molles, et que des villageois ont réglé de vieux comptes. Au début de 1948, le Parti juge que l’on est allé trop loin, et il freine.
+
+**Et donc, les paysans ont-ils suivi par conviction ou par peur ?** Les deux, selon les gens et les lieux. L’historien Zhang Ming (张鸣, Zhāng Míng) voit surtout dans cette réforme un moyen de mobiliser pour la guerre. D’autres insistent sur ce que la terre a changé pour des familles qui n’avaient rien. Le résultat militaire, lui, est net : à l’automne 1948, l’armée communiste, devenue l’**Armée populaire de libération**, compte 2,8 millions d’hommes. Une partie vient des villages. Une autre vient des prisonniers nationalistes, que l’on fait parler de leur propre misère avant de les enrôler.
+
+**En face**, on recrute autrement. Les soldats de Tchang sont souvent pris de force, mal nourris et battus. Ils désertent, ou changent de camp. En deux ans, les 4,3 millions sont devenus 3,65, et moins de la moitié peut aller au front.
+
+[Fiches : Zhang Ming]
+
+### Écran 3.4 — Six mois qui décident de tout (septembre 1948 - janvier 1949)
+
+À l’automne 1948, les deux armées ont presque la même taille. Trois grandes batailles commencent alors l’une après l’autre, et se recouvrent en partie. À la fin, les nationalistes ont perdu plus de 1,5 million d’hommes, tués, blessés, prisonniers ou passés en face.
+
+[Carte à étapes : 1. Liaoshen, le Nord-Est, septembre à novembre 1948 ; 2. Huaihai, autour de Xuzhou, novembre 1948 à janvier 1949 ; 3. Pingjin, Pékin et Tianjin, novembre 1948 à janvier 1949]
+
+**1. Le Nord-Est.** Les troupes nationalistes y tiennent surtout des villes isolées les unes des autres. L’armée de Lin Biao (林彪, Lín Biāo), un des meilleurs généraux communistes, coupe la voie ferrée qui les relie au reste du pays. Elles sont prises au piège, et la région tombe en entier.
+
+**Changchun, la ville affamée.** Dans cette ville du Nord-Est, la bataille a été un siège. De juin à octobre 1948, l’armée communiste entoure la ville pour obliger la garnison à se rendre.
+
+- **Les nationalistes** prennent le grain et poussent les civils dehors, pour avoir moins de bouches à nourrir.
+- **Les communistes** ont reçu l’ordre de ne pas les laisser passer, pour que la garnison ait faim plus vite.
+
+Des familles restent donc bloquées entre les deux lignes, sans rien. En septembre, un télégramme de Lin Biao à Mao signale plus de 2 000 morts de faim dans cette zone en quelques jours. Le passage est alors ouvert, et environ 200 000 personnes sortent. Combien étaient mortes ? L’ancien maire de la ville a écrit 120 000. L’historien Frank Dikötter dit au moins 160 000. Ce sont des estimations, et le sujet reste peu abordé en Chine.
+
+**2. Huaihai.** Cette bataille (淮海, Huáihǎi) se livre dans la plaine, entre le Yangtze et le fleuve Jaune. Les communistes sont moins nombreux : 600 000 contre 800 000. Mais ils ont les villages avec eux. Selon les chiffres officiels, 5,43 millions de paysans portent le grain, les munitions et les blessés, souvent avec des brouettes. Les troupes nationalistes finissent encerclées, et la bataille s’arrête au bout de soixante-six jours. La route de Nankin est ouverte.
+
+[Photo : des paysans et leurs brouettes, Huaihai]
+
+**3. Pékin et Tianjin.** À Tianjin, la garnison refuse de se rendre : la ville est prise d’assaut en janvier 1949. Reste Pékin, à une centaine de kilomètres. Son chef, le général Fu Zuoyi (傅作义, Fù Zuòyì), sait maintenant qu’il ne peut plus gagner. Des professeurs et des notables le supplient d’épargner la vieille capitale. Sa propre fille, communiste en secret, le presse aussi. Il négocie. Le 31 janvier 1949, ses troupes ont quitté la ville, et l’armée communiste entre sans tirer. Les palais, les temples et les maisons sont sauvés.
+
+[Photo : l’entrée de l’armée communiste à Pékin, 1949]
+
+**Une guerre, deux fins de siège.** À Changchun, chaque camp a calculé avec la faim des habitants. À Pékin, un accord les a protégés. Ce que l’on raconte le plus volontiers, c’est Pékin.
+
+[Fiches : Lin Biao ; Fu Zuoyi]
+
+### Écran 3.5 — 1949 : la République populaire
+
+Après ces trois batailles, le nord du Yangtze est communiste. Le gouvernement nationaliste demande à négocier. Il espère garder la moitié sud du pays. Mais le Parti communiste, qui est en train de gagner, demande presque une reddition. Le 20 avril 1949, le gouvernement refuse de signer.
+
+La suite va très vite. Dans la nuit, l’armée communiste commence à traverser le Yangtze sur un front de plus de 500 km, surtout dans des bateaux en bois. Le 23 avril, elle est à Nankin. Le 27 mai, elle tient Shanghai.
+
+[Carte à étapes : avril à décembre 1949 : la traversée du Yangtze, Nankin, Shanghai, Canton, Chongqing, puis le départ vers Taïwan]
+[Photo : soldats communistes devant le palais présidentiel de Nankin, avril 1949]
+
+**Le nouvel État.** Le 21 septembre, Mao ouvre à Pékin une assemblée où siègent, à côté des communistes, de petits partis et des personnalités qui les soutiennent. Il y dit une phrase restée célèbre : « les Chinois, un quart de l’humanité, sont désormais debout ». On la cite souvent, à tort, comme un mot du 1ᵉʳ octobre.
+
+Ce jour-là, le **1ᵉʳ octobre 1949**, sur la place Tiananmen, il proclame la **République populaire de Chine** (中华人民共和国, Zhōnghuá Rénmín Gònghéguó). C’est encore aujourd’hui la fête nationale.
+
+[Photo : Mao proclame la République populaire, 1ᵉʳ octobre 1949]
+
+**Que ressentent les gens ?** Cela dépend de ce qu’ils ont vécu :
+
+- **pour beaucoup**, c’est la fin de la guerre, de la faim et d’un siècle où les étrangers faisaient la loi ;
+- **pour d’autres**, anciens soldats de Tchang, propriétaires ou commerçants, c’est le début de la peur ;
+- **pour plus d’un million de personnes**, c’est l’exil. C’est elles que nous allons suivre maintenant.
+
+### Écran 3.6 — 1949 : l’autre rive
+
+À la fin de 1949, Tchang Kaï-chek transporte son gouvernement à **Taïwan** (台湾, Táiwān). Pourquoi là ? Parce que l’île est séparée du continent par plus de cent kilomètres de mer, et que l’armée communiste n’a presque pas de marine. Environ 1,2 million de personnes le suivent, selon les travaux récents ; d’autres vont jusqu’à deux millions. Près de la moitié sont des soldats, souvent très jeunes.
+
+[Carte : le détroit de Taïwan, Taipei, les îles Kinmen et Penghu, le Fujian]
+
+**Une île qui a déjà son histoire.** Des peuples autochtones y vivent depuis des millénaires. Des paysans du Fujian et du Guangdong s’y sont ensuite installés. De 1895 à 1945, elle a été une colonie japonaise. Ses habitants n’ont donc pas vécu la même guerre : plus de 200 000 Taïwanais ont servi dans l’armée du Japon.
+
+**La rencontre a mal commencé.** En 1945, beaucoup avaient accueilli les troupes chinoises avec espoir. Mais les nouveaux responsables prennent les meilleures places et les usines, et les prix s’envolent. Le 28 février 1947, toute l’île se soulève. C’est le 二二八 (Èr-Èrbā), « 2-2-8 ». L’armée envoyée par Tchang écrase la révolte et tue une grande partie des notables. Un rapport officiel taïwanais, en 1992, estime le nombre de morts entre 18 000 et 28 000. C’est un calcul, et il est discuté.
+
+Quand le gouvernement vaincu arrive, deux ans plus tard, la méfiance est donc déjà là. Il gouverne par la **loi martiale** : l’armée juge des civils, et les nouveaux partis sont interdits. Cela dure trente-huit ans, de 1949 à 1987.
+
+**Pourquoi l’armée communiste ne prend-elle pas l’île ?** Deux événements l’arrêtent.
+
+1. **Kinmen, octobre 1949.** Cette petite île, tout près de la côte du Fujian, est tenue par les nationalistes. Environ 9 000 soldats communistes y débarquent. La marée descend, leurs bateaux restent échoués, et presque aucun renfort ne peut venir. Presque tous sont tués ou capturés.
+2. **La Corée, juin 1950.** En janvier, les États-Unis disaient ne pas vouloir défendre Taïwan. Le 25 juin, la Corée du Nord, alliée de Moscou, attaque le Sud. Washington craint une avancée communiste partout en Asie. Le 27 juin, le président Truman envoie donc sa flotte dans le détroit.
+
+À partir de là, personne ne peut plus traverser en armes. Des familles sont coupées en deux pour près de quarante ans. Les deux gouvernements affirment chacun être la seule vraie Chine, et aucun traité n’a mis fin à cette guerre.
+
+[Fiches : Tchang Kaï-chek ; Harry Truman ; les peuples autochtones de Taïwan]
+
+### Écran 3.7 — Ce qu’il faut retenir de la partie 3
+
+**La question était : comment le plus fort a-t-il perdu, et que devient chacun des deux camps ?**
+
+Il n’y a pas une seule cause. Elles s’enchaînent :
+
+1. **La paix échoue** sur une question de confiance : aucun des deux ne veut confier son armée à l’autre.
+2. **Les nationalistes perdent les villes.** La corruption et l’argent sans valeur leur enlèvent ceux qui les soutenaient.
+3. **Les communistes organisent les campagnes.** Ils donnent de la terre, et ils font peur. Ils y gagnent des soldats et des porteurs.
+4. **Les armées échangent leurs places.** L’une fond, l’autre grossit, en partie avec les hommes de la première.
+5. **L’étranger pèse des deux côtés**, sans décider à lui seul : des armes japonaises laissées par les Soviétiques, des avions et des fusils américains.
+
+**La conséquence :** deux gouvernements, de chaque côté d’un bras de mer. Sur le continent, le Parti communiste doit maintenant construire un État. C’est le module suivant. À Taïwan, une autre histoire commence, et elle a son propre module.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu.
+
+## Partie 4 — Point langue
+
+### Écran 4.0 — Avant de commencer
+
+Dans ce module, vous avez croisé des noms étranges : 九一八, « 9-1-8 », ou 二二八, « 2-2-8 ». Ce ne sont pas des codes. Et vous avez vu la même guerre porter deux noms selon celui qui parle.
+
+**La question de cette partie : que nous apprennent les mots que les Chinois emploient pour raconter cette époque ?**
+
+**D’abord**, comment on fait d’une date un nom.
+
+**Ensuite**, des mots qui disent dans quel camp on se trouve.
+
+**Enfin**, deux caractères de la guerre et du pouvoir.
+
+### Écran 4.1 — Quand une date devient un nom
+
+En français, on dit « le 14 juillet » ou « le 11 novembre ». Le chinois fait la même chose, mais plus court : il colle le chiffre du mois et celui du jour. On dit les chiffres un par un.
+
+- **五四** (Wǔ-Sì) : le 4 mai. C’est le mouvement de 1919, que vous connaissez.
+- **九一八** (Jiǔ-Yībā) : le 18 septembre 1931, l’attaque de Shenyang.
+- **七七事变** (Qī-Qī shìbiàn) : « l’incident du 7 juillet » 1937, au pont Lugou.
+- **二二八** (Èr-Èrbā) : le 28 février 1947, à Taïwan.
+
+**Deux choses à remarquer.** D’abord, le mois vient toujours avant le jour, comme dans 七月七号 (qīyuè qī hào), « le 7 juillet ». Ensuite, l’année n’est pas dite : si l’on ne la connaît pas, on ne comprend pas. Ces noms supposent donc que tout le monde se souvient.
+
+**事变 (shìbiàn), « l’incident ».** 事 (shì), c’est « une affaire, un événement » ; 变 (biàn), c’est « changer ». Le mot désigne un événement soudain qui change tout. Le français « incident » est donc trop faible : il fait penser à une petite chose.
+
+**Le pont, lui, a deux noms.** « Pont Marco Polo » est un nom donné par des étrangers, parce que le voyageur l’a décrit. Un Chinois dira 卢沟桥 (Lúgōuqiáo), et ne reconnaîtra peut-être pas l’autre nom.
+
+Aujourd’hui : on entend 九一八 chaque année, le 18 septembre, quand des villes du Nord-Est font sonner leurs sirènes.
+
+### Écran 4.2 — Choisir un mot, c’est choisir un camp
+
+Une guerre a souvent autant de noms que de camps. En voici trois, avec ce qu’ils disent de celui qui parle.
+
+**抗日战争 (Kàng Rì zhànzhēng), « la guerre de résistance contre le Japon ».** 抗 (kàng) veut dire « résister », et 日 (Rì) est le début de 日本 (Rìběn), « le Japon ». À l’oral, on dit souvent 抗战 (kàngzhàn). Le nom place la Chine du côté de celui qui se défend. Les deux rives l’emploient.
+
+**解放 (jiěfàng), « la libération ».** C’est le mot du continent pour 1949. Il est entré dans la langue de tous les jours, même quand on ne parle pas de politique. Une grand-mère vous dira 解放前 (jiěfàng qián), « avant la Libération », pour dire « avant 1949 », ou 解放以后 (jiěfàng yǐhòu), « après ». C’est un repère de temps.
+À Taïwan, on n’emploie pas ce mot : pour les familles arrivées cette année-là, 1949 est l’année de l’exil.
+
+**内战 (nèizhàn), « la guerre civile ».** Mot à mot : « guerre de l’intérieur ». C’est le mot le plus neutre. Sur le continent, les livres écrivent plutôt 解放战争 (jiěfàng zhànzhēng), « la guerre de libération ».
+
+**Et les noms des chefs ?** « Tchang Kaï-chek » et « Sun Yat-sen » viennent du cantonais. En mandarin, personne ne les reconnaîtra ainsi. Dites 蒋介石 (Jiǎng Jièshí) et 孙中山 (Sūn Zhōngshān).
+
+### Écran 4.3 — Deux caractères : 军 et 权
+
+Ce module parle d’armées et de pouvoir. Voici d’où viennent ces deux mots.
+
+**军 (jūn), l’armée.** Forme traditionnelle : 軍, avec le char 車. Deux explications existent. Le *Shuowen*, un dictionnaire de la dynastie des Han, y voit des chars disposés en cercle : un campement. Les formes gravées sur les bronzes, plus anciennes, suggèrent autre chose : le char donnerait le sens, et l’autre élément le son.
+Aujourd’hui : 军人 (jūnrén), « militaire » ; 冠军 (guànjūn), « champion », à l’origine « le premier de l’armée ».
+
+**权 (quán), le pouvoir, le droit.** Forme traditionnelle : 權, avec l’arbre 木 pour le sens et 雚 pour le son. C’était d’abord un nom d’arbre. Un autre mot de même son, « poids de balance », a emprunté le caractère. Or celui qui tient la balance décide : de « peser », on est donc passé à « pouvoir ».
+Attention au piège : 权力 (quánlì) et 权利 (quánlì) se prononcent exactement de la même façon. Le premier veut dire « le pouvoir », le second « un droit ». Les droits humains se disent 人权 (rénquán).
+
+### Écran 4.4 — Ce qu’il faut retenir de la partie 4
+
+**La question était : que nous apprennent les mots que les Chinois emploient pour raconter cette époque ?**
+
+1. **Une date suffit à nommer un événement**, car on suppose que tout le monde s’en souvient.
+2. **Un mot peut montrer un camp.** « Libération » et « exil » parlent de la même année.
+3. **Un mot politique peut devenir ordinaire.** « Avant la Libération » sert aujourd’hui à dater un souvenir de famille.
+
+**La conséquence :** quand vous écoutez quelqu’un raconter cette époque, notez d’abord les mots qu’il choisit. Ils vous disent d’où il parle. C’est justement ce que va montrer la partie 5.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu.
+
+## Partie 5 — Clé de lecture du présent
+
+### Écran 5.0 — Avant de commencer
+
+La guerre contre le Japon s’est terminée en 1945, et la guerre civile a cessé vers 1950. Pourtant, vous en entendrez parler en Chine au cinéma, aux informations et à table.
+
+**La question de cette partie : pourquoi ces deux guerres sont-elles encore si présentes ?**
+
+**D’abord**, la mémoire de la guerre contre le Japon.
+
+**Ensuite**, les récits qui s’opposent sur Taïwan.
+
+### Écran 5.1 — Une mémoire à la fois officielle et familiale
+
+**Une mémoire organisée par l’État.** Elle a beaucoup changé depuis une dizaine d’années :
+
+- **en 2014**, le 13 décembre devient un jour de deuil national pour les victimes de Nankin ;
+- **en 2017**, le ministère de l’Éducation demande aux manuels d’écrire « quatorze ans de résistance » au lieu de « huit ans » ;
+- **le 3 septembre 2025**, un grand défilé militaire célèbre à Pékin les quatre-vingts ans de la victoire.
+
+**Pourquoi passer de huit ans à quatorze ?** Compter huit ans, c’est partir du pont Lugou, en 1937, quand tout le pays entre en guerre. Compter quatorze ans, c’est partir de l’attaque de Shenyang, en 1931, et donc ne plus oublier les habitants du Nord-Est. Mais ce choix a aussi un effet politique : il déplace le regard. En 1931, le gouvernement nationaliste ne se battait pas encore. Un historien chinois, Liu Jiangyong, a proposé une solution moyenne : garder « huit ans » pour la guerre générale, et « quatorze » pour toute la résistance.
+
+**Mais aussi une mémoire de famille.** Beaucoup de Chinois ont un grand-parent ou un arrière-grand-parent qui a fui, eu faim ou combattu. Ce n’est donc pas seulement une affaire de manuels. Or les témoins disparaissent. Le 13 décembre 2026, pour la première fois, aucun survivant de Nankin n’assistait à la cérémonie. Il n’en reste que dix-neuf sur la liste officielle, et la plupart ont plus de quatre-vingt-dix ans. Leurs enfants et leurs petits-enfants prennent le relais.
+
+[Photo : la cérémonie du 13 décembre, sans visage reconnaissable ; le mémorial de Nankin]
+
+**Comment cela se voit-il dans l’actualité ?** Un exemple. Le 7 novembre 2025, la Première ministre japonaise, Takaichi Sanae, déclare devant le Parlement qu’une attaque contre Taïwan pourrait mettre en danger la survie du Japon. Il pourrait alors employer son armée. Pékin réagit très durement, déconseille les voyages au Japon et reporte la sortie de films japonais.
+
+Pour comprendre la force de cette réaction, il faut réunir ce que vous savez : Taïwan a été prise à la Chine par le Japon en 1895. Le Nord-Est a été envahi en 1931 au nom de la sécurité du Japon. Et cette dirigeante s’est rendue plusieurs fois à Yasukuni. Tokyo parle d’un voisin qui s’arme et qu’il faut dissuader. Pour beaucoup de Chinois, il s’agit d’une vieille histoire qui recommence. L’État encourage cette lecture, mais il ne l’a pas inventée.
+
+**En parler.** Si vous êtes en confiance avec quelqu’un, demandez-lui une histoire de famille plutôt qu’un avis politique :
+
+**你爷爷奶奶给你讲过以前的事吗？** (Nǐ yéye nǎinai gěi nǐ jiǎngguo yǐqián de shì ma?) « Tes grands-parents t’ont déjà raconté comment c’était, avant ? »
+
+### Écran 5.2 — Taïwan : tout dépend de la première date
+
+La guerre contre le Japon a au moins une fin claire. La guerre civile, elle, n’en a pas : aucun traité ne l’a close. C’est pourquoi 1949 continue de peser. On entend plusieurs récits, et il faut les connaître tous.
+
+- **Pour Pékin**, l’île est une partie de la Chine, arrachée par le Japon en **1895** et rendue en **1945**. Une guerre civile non terminée l’a ensuite séparée. On parle donc de « réunification », 统一 (tǒngyī).
+- **Pour le Guomindang**, l’ancien parti de Tchang, c’était longtemps la « vraie Chine » en exil depuis **1949**. Ses dirigeants d’aujourd’hui refusent l’indépendance, et ils défendent surtout le dialogue avec Pékin.
+- **Pour beaucoup d’habitants**, surtout les plus jeunes, Taïwan a sa propre histoire. Le massacre de **1947** y compte plus que la bataille de Huaihai. Elle est devenue une démocratie dans les années 1990. Dans les sondages universitaires, une grande majorité préfère que la situation actuelle dure.
+- **Pour Washington**, l’île est aussi une pièce de sa stratégie en Asie, depuis **1950**.
+
+[Schéma : une ligne du temps avec les quatre dates, 1895, 1945-1947, 1949, 1950 ; on touche un récit, et son point de départ s’allume]
+
+**Pourquoi ces récits ne se rejoignent-ils pas ?** Parce que chacun commence à une date différente. Aucun n’est inventé de toutes pièces, mais chacun laisse dans l’ombre ce qui le gêne. Le récit de Pékin parle peu de 1947. Celui du Guomindang a longtemps caché la même année. D’autres passent vite sur les liens anciens avec le Fujian.
+
+Quand on vous parle de Taïwan, posez-vous donc une question simple : par quelle date commence-t-on ? Le module sur Taïwan reprendra tout cela depuis l’île elle-même.
+
+### Écran 5.3 — Ce qu’il faut retenir de la partie 5, et du module
+
+**La question était : pourquoi ces deux guerres sont-elles encore si présentes ?**
+
+1. **Parce que la première a laissé des comptes ouverts** : des crimes peu jugés, des excuses affaiblies par des gestes.
+2. **Parce que la seconde n’a pas été close** : deux gouvernements, et pas de traité.
+3. **Parce que les États s’en servent**, et parce que les familles s’en souviennent. L’un n’empêche pas l’autre.
+
+**Et pour tout le module ?** Voici le fil, de 1931 à 1950 :
+
+1. **Attendre.** Le Japon prend le Nord-Est, et Tchang combat d’abord les communistes.
+2. **S’unir, un peu.** À Xi’an, en 1936, un général l’oblige à changer d’ennemi.
+3. **Tenir.** La guerre générale détruit l’Est. Le pays résiste par l’espace, les montagnes, les villages, puis les alliés.
+4. **Se déchirer.** La victoire de 1945 supprime l’ennemi commun. En quatre ans, le plus faible devient le plus fort.
+5. **Se séparer.** En 1949, une République populaire naît à Pékin, et l’ancienne république survit à Taipei.
+
+Dans le module précédent, une question revenait sans cesse : qui a une armée ? Ici, une autre s’y ajoute : qui a les habitants avec soi, et à quel prix ? Le nouveau pouvoir de 1949 a promis la terre, l’ordre et la dignité. Que va-t-il en faire ? C’est le module suivant.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu, partie par partie, puis sur tout le module.
+
+---
+
+### Sources principales
+- Le 18 septembre 1931, Meng Lingwei : https://www.aisixiang.com/data/105996.html
+- Le Japon en Chine du Nord et le 9 décembre 1935 : https://aais.njau.edu.cn/dfiles/210317/file/tushuodangshi11.pdf
+- Xi’an, Yang Kuisong : https://www.aisixiang.com/data/95159.html
+- Le pont Lugou : https://en.wikipedia.org/wiki/Marco_Polo_Bridge_incident
+- Shanghai, les raisons de Tchang, Yang Tianshi : https://news.ifeng.com/a/20160528/48866234_0.shtml ; la bataille : https://mwi.westpoint.edu/urban-warfare-project-case-study-17-battle-of-shanghai/
+- Nankin, la défense de la ville : https://www.thenewslens.com/article/115279 ; le massacre, rapport commun des historiens chinois et japonais : https://m.thepaper.cn/newsDetail_forward_1316608
+- L’inondation de 1938, Micah Muscolino : https://disasterhistory.org/yellow-river-flood-1938-47 ; travaux plus récents sur les morts : https://en.wikipedia.org/wiki/1938_Yellow_River_flood
+- Les bombes sur Chongqing et le tunnel : https://www.cambridge.org/core/product/706A875D63192F82219A10673EF8DFE0/core-reader
+- Wang Jingwei : https://en.wikipedia.org/wiki/Wang_Jingwei_regime ; https://ebsco.com/research-starters/history/wang-jingwei
+- Les bases communistes, Huang Daoxuan : https://www.aisixiang.com/data/94980.html ; les effectifs : https://www.aisixiang.com/data/92206.html
+- Les pertes et les troupes retenues, Chen Xiangyang et Sun Ying : https://www.aisixiang.com/data/89107.html
+- Les Cent Régiments et la Nouvelle 4ᵉ Armée : https://chiculture.org.hk/en/photo-story/3240 ; https://en.wikipedia.org/wiki/Hundred_Regiments_Offensive
+- Les trois tout, Himeta Mitsuyoshi : https://en.wikipedia.org/wiki/Three_Alls_policy
+- L’unité 731 : https://ebsco.com/research-starters/history/unit-731
+- Les « femmes de réconfort », l’enquête de Su Zhiliang : https://m.thepaper.cn/newsDetail_forward_1347451
+- La famine du Henan, Anthony Garnaut et Lloyd Eastman : https://en.wikipedia.org/wiki/Chinese_famine_of_1942%E2%80%931943 ; Liu Zhenyun : https://www.bjnews.com.cn/detail/163459966914369.html
+- L’université de Kunming : https://www.tsinghua.edu.cn/info/1181/48021.htm ; la marche : https://finance.sina.cn/2021-04-13/detail-ikmyaawa9354093.d.html
+- L’aide soviétique : https://en.wikipedia.org/wiki/Soviet_Volunteer_Group ; la route de Birmanie : https://en.wikipedia.org/wiki/Burma_Road ; Ichi-Go et l’aide américaine : https://www.wikiwand.com/en/Second_Sino_Japanese_War
+- Les excuses de 1995 : https://en.wikipedia.org/wiki/Murayama_Statement ; Yasukuni en octobre 2026 : https://news.cgtn.com/news/2026-10-17/China-condemns-Japanese-politicians-over-Yasukuni-Shrine-offerings-1Rk1uGMt00E/p.html
+- Chongqing, 1945, Jin Chongji : https://www.thepaper.cn/newsDetail_forward_3272861 ; l’échec de la médiation américaine : https://press-files.anu.edu.au/downloads/press/n10954/html/ch07.xhtml?page=14
+- Les Soviétiques dans le Nord-Est : https://en.wikipedia.org/wiki/Soviet_occupation_of_Manchuria
+- La monnaie de 1948, Wu Jingping : https://m.thepaper.cn/newsDetail_forward_1274689
+- La réforme agraire, Yang Kuisong : https://www.aisixiang.com/data/78817.html ; Zhang Ming : https://www.aisixiang.com/data/13973.html
+- Les trois grandes batailles : https://www.cac.gov.cn/2026-06/16/c_1783352538394176.htm ; les porteurs de Huaihai : https://cn.chinadaily.com.cn/a/202104/11/WS6072ad04a3101e7ce97488b4.html
+- Changchun : https://m.sohu.com/n/387040804/ ; Frank Dikötter : https://www.thenewslens.com/article/93496
+- Pékin : https://cpc.people.com.cn/BIG5/64093/67507/8422601.html ; la traversée du Yangtze : https://cpc.people.com.cn/BIG5/64162/64167/4512613.html
+- Le discours du 21 septembre 1949 : https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19490921.htm
+- Kinmen : https://www.sohu.com/a/1018705_111230 ; la flotte américaine en juin 1950, Yao Yu : https://www.thepaper.cn/newsDetail_forward_6703385
+- Le 28 février 1947 : https://en.wikipedia.org/wiki/February_28_incident ; les exilés de 1949 : https://waseda.repo.nii.ac.jp/record/77042/files/RILAS_10_32.pdf
+- « Quatorze ans » dans les manuels : https://www.xinhuanet.com/politics/2017-01/11/c_1120284611.htm ; la cérémonie du 13 décembre 2026 : https://www.thepaper.cn/newsDetail_forward_34689961 ; la crise de novembre 2025 : https://www.yahoo.com/news/articles/why-does-taiwan-issue-touch-093000566.html
+- Caractères : https://en.wiktionary.org/wiki/軍 (軍) ; https://en.wiktionary.org/wiki/權 (權)
