@@ -160,6 +160,199 @@ On peut donc discuter du nombre. Le massacre, lui, est établi, et les historien
 4. **La guerre générale vient d’une petite fusillade**, parce que personne ne veut plus céder.
 5. **Elle coûte en six mois** les deux plus grandes villes du Nord, Shanghai, la capitale et les meilleures troupes.
 
-**La conséquence :** à la fin de 1937, le Japon croit avoir gagné. Il attend que la Chine se rende. Or elle ne se rend pas. Comment un pays qui a tout perdu tient-il encore huit ans ? C’est la partie 2.
+**La conséquence :** à la fin de 1937, le Japon croit avoir gagné. Il attend que la Chine se rende. Or elle ne se rend pas. Comment un pays qui a tout perdu tient-il encore près de huit ans ? C’est la partie 2.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu.
+
+## Partie 2 — Tenir (1938-1945)
+
+### Écran 2.0 — Avant de commencer
+
+Au début de 1938, le Japon tient les grandes villes de l’Est et les chemins de fer. Il a une armée moderne et la maîtrise du ciel. La Chine n’a plus ni sa capitale, ni ses meilleurs soldats. Logiquement, la guerre devrait s’arrêter là.
+
+Elle dure encore près de huit ans, et la Chine finit dans le camp des vainqueurs.
+
+**Comment la Chine a-t-elle tenu, et qui en a payé le prix ?** C’est la question de cette partie.
+
+**D’abord**, nous suivrons le gouvernement dans sa retraite vers l’ouest.
+
+**Ensuite**, nous verrons que la Chine est alors coupée en trois zones, avec trois pouvoirs et plusieurs façons de résister, ou de ne pas le faire.
+
+**Puis** nous regarderons la guerre à hauteur d’habitant : les violences, la faim, les écoles qui déménagent.
+
+**Enfin**, les alliés, la victoire de 1945 et ce qu’elle laisse derrière elle.
+
+### Écran 2.1 — Reculer pour tenir (1938)
+
+Après Nankin, le Japon propose la paix, mais à des conditions que Tchang juge inacceptables. Il a une autre idée, et elle tient à la géographie.
+
+**Échanger de l’espace contre du temps.** La Chine est immense. Plus l’armée japonaise avance, plus elle doit laisser de soldats derrière elle pour garder les villes et les voies ferrées. À la fin, elle n’aura plus assez d’hommes pour aller plus loin. Il faut donc reculer, mais lentement, et vers un endroit qu’elle ne pourra pas atteindre.
+
+**Première étape : ralentir l’ennemi, à n’importe quel prix.** Au début de juin 1938, l’armée japonaise avance dans la plaine du Nord. Elle peut couper une ligne de chemin de fer essentielle, puis descendre sur Wuhan, où s’est réfugié le gouvernement. Or dans cette plaine, le fleuve Jaune coule plus haut que les champs, entre des digues. Le 9 juin, à Huayuankou (花园口, Huāyuánkǒu), près de Zhengzhou, l’armée nationaliste ouvre la digue, avec l’accord de Tchang.
+
+[Carte à étapes : le fleuve Jaune avant et après juin 1938 ; les zones inondées du Henan, de l’Anhui et du Jiangsu ; la ligne de chemin de fer ; Wuhan]
+
+Le fleuve quitte son lit. Il traverse trois provinces vers le sud-est, pendant près de neuf ans. Presque personne n’a été prévenu, sauf les villages tout proches.
+
+- **Le résultat militaire est limité.** L’avance est bloquée à cet endroit. Mais le Japon passe alors par le Yangtze, et il prend Wuhan en octobre. On a gagné quelques mois.
+- **Le prix humain est immense.** Une enquête de 1948 compte près de 900 000 morts, par la noyade, puis surtout par la faim et la maladie, et 3,9 millions de personnes parties de chez elles. Des travaux plus récents parlent de 400 000 à 500 000 morts.
+- **Le gouvernement ment.** Il accuse les bombes japonaises, et n’avoue qu’après la guerre.
+
+Cette décision pose une question que l’on retrouvera : jusqu’où un État peut-il sacrifier une partie de son peuple pour en sauver le reste ?
+
+**Deuxième étape : une capitale derrière les montagnes.** Le gouvernement remonte le Yangtze jusqu’à **Chongqing** (重庆, Chóngqìng), dans le Sud-Ouest, qui fait alors partie du Sichuan. À l’est, les gorges du fleuve barrent la route. Au nord, des montagnes ferment la région. Et la plaine du Sichuan est fertile : elle peut nourrir l’armée. Des usines entières ont été démontées et suivent par bateau, pièce par pièce.
+
+[Carte en relief : Chongqing, le bassin du Sichuan, les monts Daba et Qinling, les Trois Gorges ; la route de Nankin à Wuhan, puis à Chongqing]
+
+**Troisième étape : tenir sous les bombes.** Ne pouvant pas venir à pied, le Japon vient par les airs. De 1938 à 1943, ses avions larguent plus de 20 000 bombes sur la ville. Elles tuent environ 15 000 personnes. Les habitants creusent des abris dans la roche, mais ils sont trop petits et mal construits. Le 5 juin 1941, l’alerte dure plus de cinq heures. Dans le plus grand tunnel, l’air manque, et la foule panique dans le noir. Les bilans de cette seule nuit vont d’un millier de morts à plusieurs fois plus. La colère se tourne alors contre le gouvernement, qui devait protéger les gens.
+
+[Photo : Chongqing sous les bombes ; des habitants devant un abri]
+
+Chongqing ne tombera jamais. À la fin de 1938, le calcul de Tchang s’est donc vérifié : le Japon est arrivé au bout de ses forces, et la ligne de front ne bouge presque plus pendant cinq ans. Mais derrière cette ligne, que se passe-t-il ?
+
+### Écran 2.2 — Une Chine, trois pouvoirs
+
+À partir de 1939, la vie d’un Chinois dépend de l’endroit où il se trouve. Il y a trois zones.
+
+[Carte : la Chine vers 1940 : la zone occupée avec ses villes et ses voies ferrées, la zone du gouvernement de Chongqing, les bases communistes en taches derrière les lignes ; Yan’an]
+
+**1. La Chine de Chongqing.** C’est celle du gouvernement nationaliste, dans le Sud et l’Ouest. Son armée tient la ligne de front.
+
+**2. La Chine occupée.** Ce sont les grandes villes et les chemins de fer de l’Est. Pour la gouverner, le Japon a besoin de Chinois. Le plus célèbre est **Wang Jingwei** (汪精卫, Wāng Jīngwèi). Jeune, il avait risqué la mort en essayant de tuer un prince des Qing. Il a ensuite été un proche de Sun Yat-sen, puis le rival de Tchang. En décembre 1938, il quitte Chongqing et propose de négocier. Le 30 mars 1940, il prend la tête d’un gouvernement installé à Nankin, sous contrôle japonais.
+
+**Pourquoi un héros de la révolution fait-il cela ?** On avance deux explications. D’abord, il croyait la guerre perdue, et il voulait éviter d’autres morts. Ensuite, il en voulait à Tchang, qui avait pris la première place. Dans les faits, il n’obtient presque aucun pouvoir. En Chine, il reste le modèle du traître, le 汉奸 (hànjiān). Il meurt de maladie en 1944.
+
+**3. La Chine des communistes.** Le Japon tient les villes et les rails, mais pas les villages. C’est dans ce vide que s’installent les communistes. Leurs soldats passent derrière les lignes japonaises et y créent des **bases**. Leur méthode tient en trois points :
+
+- **se battre en petits groupes**, attaquer puis disparaître : c’est la **guérilla** ;
+- **baisser les loyers de la terre**, sans prendre les terres, pour garder tout le monde de leur côté, propriétaires compris ;
+- **organiser chaque village** : une école, une milice, un impôt plus régulier qu’ailleurs.
+
+Le résultat est spectaculaire. L’armée communiste compte environ 120 000 hommes en avril 1938. En 1945, le Parti en annonce 1,2 million. L’historien Huang Daoxuan, que vous connaissez par la République, juge ce nombre à peu près juste.
+
+**Alors, qui a résisté ?** Longtemps, chacun a raconté sa moitié. Taipei parlait surtout de l’armée nationaliste, Pékin surtout des communistes. Voici ce que l’on peut dire des deux.
+
+- **Les nationalistes** ont livré presque toutes les grandes batailles. D’après leurs propres comptes, ils y ont perdu plus de 2,9 millions de soldats, tués, blessés ou disparus.
+- **Les communistes** ont livré une seule grande offensive, celle des Cent Régiments, en 1940. Ils ont surtout empêché l’armée japonaise d’être tranquille : selon des historiens du continent, celle-ci a dû leur consacrer plus de la moitié de ses troupes de Chine certaines années. Pour Huang Daoxuan, survivre derrière les lignes était déjà une façon de résister.
+
+Depuis les années 1980, les livres et les films de Chine continentale parlent davantage des soldats nationalistes.
+
+**Et l’alliance entre les deux ?** Elle existe sur le papier, mais chacun surveille l’autre. Plus les communistes grandissent, plus Tchang s’inquiète. En janvier 1941, dans l’Anhui, ses troupes encerclent et détruisent une partie de la **Nouvelle 4ᵉ Armée**, une armée communiste. Les nationalistes l’accusent d’avoir désobéi à un ordre de déplacement ; les communistes parlent de trahison. L’alliance n’est pas rompue, car le Japon est toujours là. Mais on sait désormais ce qui arrivera quand il ne le sera plus.
+
+[Fiches : Wang Jingwei ; Huang Daoxuan ; Peng Dehuai]
+
+### Écran 2.3 — La guerre contre les habitants
+
+L’écran précédent parlait d’armées. Or la plupart des morts de cette guerre ne sont pas des soldats. Pourquoi l’armée japonaise s’en prend-elle aussi aux civils ? En grande partie parce que la guérilla se cache au milieu d’eux. Pour atteindre les combattants, elle frappe ceux qui les nourrissent.
+
+**« Les trois tout ».** Après l’offensive des Cent Régiments, l’armée japonaise se venge sur les campagnes du Nord. Les Chinois ont résumé ses ordres en trois mots : tout tuer, tout brûler, tout piller. C’est la **politique des trois tout** (三光政策, sānguāng zhèngcè). On détruit des villages, les récoltes et les puits. On vide des régions entières, pour que les bases communistes n’aient plus ni grain ni abri. L’historien japonais Himeta Mitsuyoshi estime que ces campagnes ont causé plus de 2,7 millions de morts civils, en comptant la faim et la maladie.
+
+**L’unité 731.** Près de Harbin, dans le Manzhouguo, un médecin militaire, Ishii Shirō, dirige un centre secret. On y prépare des armes faites de microbes. Pour les mettre au point, on infecte et on tue des prisonniers, chinois et russes surtout : au moins 3 000 personnes. Des puces porteuses de la peste sont aussi lâchées sur des villes chinoises, et ces attaques font bien plus de victimes.
+
+**Et après la guerre ?** Les États-Unis veulent ces résultats, et ils ne veulent pas que l’Union soviétique les ait. Ils promettent donc à Ishii et à son équipe de ne pas les juger, en échange de leurs dossiers. Ishii meurt chez lui en 1959.
+
+[Photo : les ruines de l’unité 731 à Pingfang, près de Harbin, aujourd’hui un musée]
+
+**Les femmes des « maisons de réconfort ».** L’armée japonaise ouvre des lieux où des femmes sont forcées de se prostituer pour ses soldats. On les appelle les **« femmes de réconfort »** (慰安妇, wèi’ānfù), un mot inventé par l’armée, et que les victimes n’ont pas choisi. Elles sont chinoises, coréennes, taïwanaises, philippines et d’autres pays encore. Beaucoup ont été trompées par une promesse de travail, ou enlevées. L’équipe de l’historien Su Zhiliang (苏智良, Sū Zhìliáng) a retrouvé la trace de 166 de ces lieux, rien qu’à Shanghai.
+
+Après la guerre, presque toutes se taisent, car c’est sur elles que tombe la honte. On ne les écoute vraiment qu’à partir de 1991, quand des Coréennes portent plainte à Tokyo. Il était déjà bien tard : leur nombre total reste discuté.
+
+Ces trois histoires ont un point commun. Elles ont été longtemps cachées ou peu jugées. C’est une des raisons pour lesquelles cette guerre n’est pas tout à fait finie dans les mémoires. Nous y reviendrons à la fin du module.
+
+[Fiches : Ishii Shirō ; Su Zhiliang ; Himeta Mitsuyoshi]
+
+### Écran 2.4 — La guerre des gens ordinaires
+
+Les violences de l’armée japonaise n’expliquent pas toutes les souffrances. L’inondation de 1938 l’a montré : le gouvernement chinois en a causé aussi. Quittons donc les soldats, et regardons comment on vit, ou l’on survit.
+
+**Partir.** Des dizaines de millions de personnes fuient, à pied, avec ce qu’elles peuvent porter. Elles vont vers l’ouest, vers les concessions de Shanghai, ou simplement dans la montagne voisine.
+
+[Photo : des réfugiés sur une route]
+
+**La faim au Henan (1942-1943).** Le Henan est une province de plaine, coupée en deux par le front. En 1942, la sécheresse, puis les sauterelles détruisent les récoltes. Mais une mauvaise récolte ne suffit pas à faire une famine. Trois décisions l’aggravent :
+
+1. les armées, chinoise et japonaise, continuent de prendre du grain, parfois les dernières réserves ;
+2. les provinces voisines refusent d’envoyer le leur ;
+3. Chongqing réagit tard, et envoie de l’argent là où il n’y a plus rien à acheter.
+
+**Combien de morts ?** Les chiffres courants parlent de deux à trois millions. L’administration en a compté près d’un million et demi en 1943. L’historien Anthony Garnaut, qui a repris les registres, trouve ces nombres trop élevés : pour lui, moins d’un million, sans doute autour de 700 000.
+
+La colère reste. Quand l’armée japonaise attaque le Henan, en 1944, des paysans désarment des soldats chinois en fuite, et parfois les tuent.
+
+L’écrivain Liu Zhenyun (刘震云, Liú Zhènyún), né dans la région, en a tiré un récit. Il interroge sa grand-mère sur cette famine. Elle lui demande de laquelle il parle, car il y en a eu tant.
+
+**Enseigner quand même.** Tous les réfugiés ne sont pas des paysans. Trois universités de Pékin et de Tianjin décident de ne pas fermer. Elles s’installent d’abord à Changsha, dans le Hunan. Quand la ville est menacée, elles repartent pour Kunming, dans l’extrême Sud-Ouest. Une partie des étudiants et des professeurs fait la route à pied, pendant plus de deux mois. Ils en profitent pour récolter des plantes et noter des chansons.
+
+C’est l’**Université associée du Sud-Ouest**, 西南联大 (Xīnán Liándà). On enseigne sous des toits de tôle, entre deux alertes. En neuf ans, environ 8 000 étudiants y passent. Deux d’entre eux, Yang Chen-ning et Lee Tsung-dao, recevront le prix Nobel de physique en 1957.
+
+[Photo : les salles de classe de Kunming ; carte : la marche de Changsha à Kunming]
+
+**Qu’est-ce que cela montre ?** Que la même guerre détruit et rassemble à la fois. Des étudiants de Pékin découvrent des villages qu’ils n’avaient jamais vus. Des paysans du Henan découvrent, eux, ce que vaut leur gouvernement. Les uns et les autres s’en souviendront dans les années qui viennent.
+
+[Fiches : Liu Zhenyun ; Yang Chen-ning ; Lee Tsung-dao ; Anthony Garnaut]
+
+### Écran 2.5 — Avec qui ? Les alliés et la victoire (1937-1945)
+
+La Chine a tenu par son espace et par ses habitants. A-t-elle tenu seule ? Presque, pendant quatre ans. Ensuite, sa guerre se fond dans la guerre mondiale.
+
+**De 1937 à 1941 : l’aide soviétique.** Moscou veut que le Japon reste occupé en Chine, loin de ses propres frontières. Il prête de l’argent et envoie des centaines d’avions. Des pilotes soviétiques combattent en secret ; 236 y laissent la vie. Mais en avril 1941, l’Union soviétique signe un pacte avec le Japon, et ces pilotes s’en vont.
+
+**Une route à la main.** Les ports sont occupés. Comment faire entrer le matériel ? Par l’arrière. Plus de 200 000 habitants du Yunnan et de Birmanie, des femmes et des enfants aussi, ouvrent une route de plus de 1 100 km dans la montagne, presque sans machines. C’est la **route de Birmanie**. Le Japon la coupe en 1942.
+
+[Carte : la route de Birmanie, de Lashio à Kunming ; le pont aérien au-dessus de l’Himalaya. Photo : des ouvriers et des ouvrières sur la route]
+
+**Décembre 1941 : Pearl Harbor.** Le Japon attaque la flotte américaine. Les États-Unis entrent en guerre, et la Chine a enfin des alliés déclarés. Cela change trois choses :
+
+- **le matériel** : l’aide américaine arrive par avion, au-dessus de l’Himalaya ;
+- **le statut** : en janvier 1943, Washington et Londres renoncent à leurs privilèges judiciaires, obtenus un siècle plus tôt après la guerre de l’Opium. C’est la fin des « traités inégaux », du moins pour ces deux pays ;
+- **l’avenir** : en novembre 1943, au Caire, Roosevelt et Churchill rencontrent Tchang Kaï-chek. Ils annoncent que le Japon devra rendre à la Chine le Nord-Est, Taïwan et les îles Penghu, aussi appelées Pescadores.
+
+[Photo : Tchang Kaï-chek, Roosevelt et Churchill au Caire, 1943]
+
+**1944 : presque battus au moment de gagner.** Le Japon recule dans le Pacifique, mais en Chine il lance sa plus grande offensive, **Ichi-Go**, avec 500 000 hommes. Il veut une route de terre et la destruction des bases aériennes américaines. Il traverse le pays du nord au sud. L’armée nationaliste, mal nourrie et usée, s’effondre en plusieurs endroits, et elle perd des centaines de milliers d’hommes. Cette défaite ne sauve pas le Japon. En revanche, elle abîme Tchang : les Américains doutent de lui, et les communistes occupent une partie du terrain.
+
+**Août 1945 : la fin.** Tout se joue en dix jours. Les États-Unis larguent deux bombes atomiques, sur Hiroshima puis Nagasaki. Entre les deux, l’Union soviétique déclare la guerre au Japon, et elle envahit le Nord-Est. Le 15 août, l’empereur annonce à la radio que le Japon accepte les conditions des Alliés. Le 9 septembre, à Nankin, l’armée japonaise de Chine se rend. La Chine devient l’un des cinq membres permanents du Conseil de sécurité de l’ONU.
+
+Il y a cent ans, on lui imposait des traités. Elle fait maintenant partie de ceux qui écrivent les règles. Mais dans quel état ?
+
+[Fiches : Tchang Kaï-chek ; Franklin Roosevelt ; Winston Churchill]
+
+### Écran 2.6 — Les comptes de la guerre
+
+**Combien de victimes ?** Le bilan officiel chinois est de plus de 35 millions, morts et blessés réunis. Pour les morts seuls, les estimations vont le plus souvent de 14 à 20 millions. Pourquoi est-ce si vague ? Parce que personne ne comptait : les registres avaient brûlé, des régions avaient changé trois fois de maître, et l’on mourait de faim ou de maladie autant que de balles.
+
+**Qui a été jugé ?** Deux tribunaux surtout s’en chargent, celui de Nankin et celui de Tokyo. Des généraux et des ministres sont condamnés, certains à mort. Mais il reste trois trous :
+
+- **l’empereur.** Les États-Unis, qui occupent le Japon, le laissent en place, car ils ont besoin de lui pour gouverner le pays ;
+- **l’unité 731**, comme vous l’avez vu ;
+- **les « femmes de réconfort »**, dont on ne parle presque pas.
+
+**Pourquoi est-ce encore un sujet ?** À cause de deux séries de gestes qui se contredisent.
+
+- **Le Japon s’est excusé.** Le 15 août 1995, le Premier ministre Murayama Tomiichi parle de « domination coloniale » et d’« agression », et présente ses excuses. D’autres ont repris ces mots après lui.
+- **Mais des gestes les affaiblissent.** À Tokyo, le sanctuaire **Yasukuni** honore les soldats morts pour le Japon, et parmi eux quatorze des principaux condamnés du procès de Tokyo. Des Premiers ministres s’y sont rendus, ou y envoient des offrandes, encore en octobre 2026. Des manuels scolaires ont aussi minimisé les crimes.
+
+Pour beaucoup de Chinois, le second geste efface donc le premier.
+
+**Vu d’Europe**, cette guerre est presque absente. On cite Stalingrad et la Normandie, rarement Shanghai ou Wuhan. Pourtant, la Chine a retenu une grande partie de l’armée de terre japonaise pendant huit ans, et c’est l’un des pays qui ont payé le prix humain le plus lourd.
+
+[Photo : la reddition japonaise à Nankin, 9 septembre 1945]
+
+[Fiches : Murayama Tomiichi]
+
+### Écran 2.7 — Ce qu’il faut retenir de la partie 2
+
+**La question était : comment la Chine a-t-elle tenu, et qui en a payé le prix ?**
+
+**Elle a tenu pour quatre raisons :**
+
+1. **l’espace** : le Japon ne pouvait pas occuper tout le pays ;
+2. **les montagnes** : Chongqing était hors d’atteinte des soldats, mais pas des avions ;
+3. **deux résistances** : une armée qui tient le front, des guérillas qui usent l’arrière ;
+4. **des alliés** : l’Union soviétique d’abord, les États-Unis ensuite.
+
+**Le prix, ce sont les civils qui l’ont payé** : massacres, faim, bombes, exil. L’armée japonaise en est la première responsable. Mais le gouvernement chinois a lui aussi sacrifié les siens, au bord du fleuve Jaune et au Henan.
+
+**La conséquence :** la guerre a changé les deux partis. Les nationalistes en sortent vainqueurs, mais épuisés et contestés. Les communistes, presque détruits en 1936, ont maintenant une grande armée et des millions de paysans organisés. Leur ennemi commun a disparu. C’est la partie 3.
 
 Vous pouvez maintenant vérifier ce que vous avez retenu.
