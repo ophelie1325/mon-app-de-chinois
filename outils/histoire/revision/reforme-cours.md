@@ -95,7 +95,7 @@ Ce village s’appelle **Xiaogang** (小岗, Xiǎogǎng). Il se trouve dans l’
 
 ### Écran 1.4 — Ce que le partage change au village
 
-Comment s’appelle ce nouveau système, et à qui est la terre ? Son nom est **包干到户** (bāogān dào hù), le « contrat par famille ». La terre n’est pas vendue : elle appartient toujours au village. Mais chaque famille en reçoit une part à cultiver. Elle livre à l’État la quantité fixée, elle laisse un peu au village, et **le reste est à elle**.
+Comment s’appelle ce nouveau système, et à qui est la terre ? Son nom est **包干到户** (bāogān dào hù), le « contrat par famille ». La terre n’est pas vendue : elle appartient toujours au village. Mais chaque famille en reçoit une part à cultiver, et organise elle-même ses journées. Elle livre à l’État la quantité fixée, elle laisse un peu au village, et **le reste est à elle**.
 
 **Le résultat.** De 1978 à 1984, la récolte de céréales augmente d’un tiers. La plupart des familles mangent enfin à leur faim. Pourquoi cela marche-t-il ? L’économiste Lin Yifu (林毅夫, Lín Yìfū) a fait le calcul pour toute l’agriculture :
 
@@ -143,7 +143,7 @@ En 1980, quatre **zones économiques spéciales** (经济特区, jīngjì tèqū
 - **La zone** offre le terrain, des impôts plus bas et des ouvriers peu payés.
 - **Les objets fabriqués** partent pour l’étranger.
 
-**Pourquoi là ?** Regardez la carte. Chaque zone fait face à un endroit où vivent des Chinois qui ont de l’argent et des cousins sur le continent. Et toutes sont loin de Pékin : si l’essai échoue, le reste du pays n’est pas touché. Certains, au Parti, y voient quand même le retour des concessions étrangères d’autrefois. Le débat durera dix ans.
+**Pourquoi là ?** Regardez la carte. Shenzhen touche Hong Kong, Zhuhai touche Macao, Xiamen fait face à Taïwan. Et beaucoup de familles de Shantou ont des parents partis s’enrichir en Asie du Sud-Est. De l’autre côté de la mer, il y a donc des Chinois qui ont de l’argent, et des cousins sur le continent. Et toutes sont loin de Pékin : si l’essai échoue, le reste du pays n’est pas touché. Certains, au Parti, y voient quand même le retour des concessions étrangères d’autrefois. Le débat durera dix ans.
 
 **Le résultat.** Shenzhen (深圳, Shēnzhèn) n’était pas un simple « village de pêcheurs », comme on le lit partout. C’était un district de villages et de bourgs. C’est aujourd’hui une ville de plus de dix-huit millions d’habitants.
 
@@ -498,7 +498,7 @@ Pour comprendre ceux-là, il faut entrer dans une usine d’État vers 1990. C�
 
 **Ce que cela fait aux gens.** De 1998 à 2003, plus de 28 millions de salariés d’État sont mis à pied, selon les chiffres officiels. On ne dit pas « chômeurs ». On dit 下岗 (xiàgǎng), « descendre de son poste ». Le mot adoucit la chose. Il a aussi un sens précis : on garde un lien avec l’usine, qui verse une petite allocation pendant trois ans au plus. Après, plus rien, ou presque.
 
-**Les plus touchés** ont entre 35 et 50 ans. Les femmes sont souvent renvoyées les premières. Ce sont ceux que la Révolution culturelle avait privés d’école. Ils n’ont donc pas de diplôme pour se reconvertir. Vous reconnaissez la génération des jeunes instruits : c’est à elle que l’on demande, une deuxième fois, de payer.
+**Les plus touchés** ont entre 35 et 50 ans. Les femmes sont souvent renvoyées les premières. Ce sont ceux que la Révolution culturelle avait privés d’école. Ils n’ont donc pas de diplôme, et souvent, ils n’ont connu qu’une seule usine. Vous reconnaissez la génération des jeunes instruits : c’est à elle que l’on demande, une deuxième fois, de payer.
 
 **Et donc ?** Pour l’État, l’opération réussit : il garde moins d’entreprises, mais de plus solides. Entre 1995 et 2001, il passe de 113 à 76 millions de salariés. La richesse du pays augmente. Mais ce sont ces familles-là qui ont payé, et non tout le monde.
 
@@ -784,7 +784,7 @@ Puis vient une question. Pourquoi tant d’écoles sont-elles tombées, parfois 
 
 **La réponse.** En novembre, l’État annonce un plan de 4 000 milliards de yuans en deux ans. L’idée est simple : si l’étranger n’achète plus, construisons. On bâtit des lignes de train rapide, des routes, des logements, et l’on reconstruit le Sichuan.
 
-- **Ce qui réussit.** La croissance tombe à 6,2 % au début de 2009, puis remonte à plus de 10 % un an plus tard. Les migrants retrouvent du travail. La Chine tire l’économie mondiale avec elle.
+- **Ce qui réussit.** La croissance tombe à 6,2 % au début de 2009, puis remonte à plus de 10 % à la fin de la même année. Les migrants retrouvent du travail. La Chine tire l’économie mondiale avec elle.
 - **Ce qui pèse ensuite.** Environ 70 % de l’argent du plan ne vient pas de Pékin, mais des provinces, des banques et des entreprises. Les villes n’ont pas le droit d’emprunter directement. Elles créent donc des sociétés qui empruntent pour elles, avec leurs terrains en garantie. Pour rembourser, elles doivent vendre toujours plus de terrains, et toujours plus cher. Gardez ce mécanisme en tête : il explique en partie la crise du logement des années 2020.
 
 [Photo : une ligne de train rapide en construction, Hangzhou, 2010]
@@ -935,7 +935,7 @@ Ils ne sont donc pas forcément en désaccord. Ils ne partent pas du même point
 
 Deng avait ouvert la porte, et l’on admirait beaucoup l’Occident. Pourquoi tant de Chinois s’en méfient-ils aujourd’hui ? Une partie de la réponse tient en une nuit.
 
-**Le 7 mai 1999**, l’OTAN, l’alliance militaire menée par les États-Unis, bombarde la Yougoslavie pour arrêter la guerre au Kosovo. Vers minuit, des avions américains frappent l’**ambassade de Chine à Belgrade**. Trois journalistes chinois sont tués : Shao Yunhuan, Xu Xinghu et Zhu Ying.
+Au printemps 1999, l’OTAN, l’alliance militaire menée par les États-Unis, bombarde la Yougoslavie. Elle dit vouloir arrêter la guerre au Kosovo. **Dans la nuit du 7 au 8 mai**, des avions américains frappent l’**ambassade de Chine à Belgrade**. Trois journalistes chinois sont tués : Shao Yunhuan, Xu Xinghu et Zhu Ying.
 
 [Photos : l’ambassade dix ans après ; des étudiants manifestent à Nankin, 1999]
 
