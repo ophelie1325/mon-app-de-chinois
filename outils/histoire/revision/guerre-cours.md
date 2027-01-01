@@ -233,7 +233,7 @@ Le résultat est spectaculaire. L’armée communiste compte environ 120 000 hom
 **Alors, qui a résisté ?** Longtemps, chacun a raconté sa moitié. Taipei parlait surtout de l’armée nationaliste, Pékin surtout des communistes. Voici ce que l’on peut dire des deux.
 
 - **Les nationalistes** ont livré presque toutes les grandes batailles. D’après leurs propres comptes, ils y ont perdu plus de 2,9 millions de soldats, tués, blessés ou disparus.
-- **Les communistes** ont livré une seule grande offensive, celle des Cent Régiments, en 1940. Ils ont surtout empêché l’armée japonaise d’être tranquille : selon des historiens du continent, celle-ci a dû leur consacrer plus de la moitié de ses troupes de Chine certaines années. Pour Huang Daoxuan, survivre derrière les lignes était déjà une façon de résister.
+- **Les communistes** ont livré une seule grande offensive, celle des Cent Régiments, en 1940, sous les ordres d’un de leurs généraux, Peng Dehuai (彭德怀, Péng Déhuái). Ils ont surtout empêché l’armée japonaise d’être tranquille : selon des historiens du continent, celle-ci a dû leur consacrer plus de la moitié de ses troupes de Chine certaines années. Pour Huang Daoxuan, survivre derrière les lignes était déjà une façon de résister.
 
 Depuis les années 1980, les livres et les films de Chine continentale parlent davantage des soldats nationalistes.
 
@@ -309,7 +309,7 @@ La Chine a tenu par son espace et par ses habitants. A-t-elle tenu seule ? Presq
 
 [Photo : Tchang Kaï-chek, Roosevelt et Churchill au Caire, 1943]
 
-**1944 : presque battus au moment de gagner.** Le Japon recule dans le Pacifique, mais en Chine il lance sa plus grande offensive, **Ichi-Go**, avec 500 000 hommes. Il veut une route de terre et la destruction des bases aériennes américaines. Il traverse le pays du nord au sud. L’armée nationaliste, mal nourrie et usée, s’effondre en plusieurs endroits, et elle perd des centaines de milliers d’hommes. Cette défaite ne sauve pas le Japon. En revanche, elle abîme Tchang : les Américains doutent de lui, et les communistes occupent une partie du terrain.
+**1944 : presque battus au moment de gagner.** Le Japon recule dans le Pacifique, mais en Chine il lance sa plus grande offensive, **Ichi-Go**, avec 500 000 hommes. Il veut une route de terre et la destruction des bases aériennes américaines. Il traverse le pays du nord au sud. L’armée nationaliste, mal nourrie et usée, s’effondre en plusieurs endroits, et elle perd des centaines de milliers d’hommes. Cette défaite ne sauve pas le Japon. En revanche, elle affaiblit Tchang : les Américains doutent de lui, et les communistes occupent une partie du terrain.
 
 **Août 1945 : la fin.** Tout se joue en dix jours. Les États-Unis larguent deux bombes atomiques, sur Hiroshima puis Nagasaki. Entre les deux, l’Union soviétique déclare la guerre au Japon, et elle envahit le Nord-Est. Le 15 août, l’empereur annonce à la radio que le Japon accepte les conditions des Alliés. Le 9 septembre, à Nankin, l’armée japonaise de Chine se rend. La Chine devient l’un des cinq membres permanents du Conseil de sécurité de l’ONU.
 
@@ -330,7 +330,7 @@ Un siècle plus tôt, on lui imposait des traités. Elle fait maintenant partie 
 **Pourquoi est-ce encore un sujet ?** À cause de deux séries de gestes qui se contredisent.
 
 - **Le Japon s’est excusé.** Le 15 août 1995, le Premier ministre Murayama Tomiichi parle de « domination coloniale » et d’« agression », et présente ses excuses. D’autres ont repris ces mots après lui.
-- **Mais des gestes les affaiblissent.** À Tokyo, le sanctuaire **Yasukuni** honore les soldats morts pour le Japon, et parmi eux quatorze des principaux condamnés du procès de Tokyo. Des Premiers ministres s’y sont rendus, ou y envoient des offrandes, encore en octobre 2026. Des manuels scolaires ont aussi minimisé les crimes.
+- **Mais des gestes les affaiblissent.** À Tokyo, le sanctuaire **Yasukuni** honore les soldats morts pour le Japon, et parmi eux quatorze des principaux accusés du procès de Tokyo. Des Premiers ministres s’y sont rendus, ou y envoient des offrandes, encore en octobre 2026. Des manuels scolaires ont aussi minimisé les crimes.
 
 Pour beaucoup de Chinois, le second geste efface donc le premier.
 
@@ -361,7 +361,7 @@ Vous pouvez maintenant vérifier ce que vous avez retenu.
 
 ### Écran 3.0 — Avant de commencer
 
-Août 1945 : le Japon a perdu. Dans les rues de Chongqing, on fait éclater des pétards. Le pays sort de quatorze ans de guerre, et tout le monde veut la paix.
+Août 1945 : le Japon a perdu. Le pays sort de quatorze ans de guerre, et tout le monde veut la paix.
 
 Tchang Kaï-chek est alors l’un des vainqueurs de la guerre mondiale. Il a trois fois plus de soldats que Mao Zedong, et l’appui des États-Unis. Quatre ans plus tard, il est réfugié sur une île.
 
@@ -637,7 +637,7 @@ La guerre contre le Japon s’est terminée en 1945, et la guerre civile a cess�
 - **en 2017**, le ministère de l’Éducation demande aux manuels d’écrire « quatorze ans de résistance » au lieu de « huit ans » ;
 - **le 3 septembre 2025**, un grand défilé militaire célèbre à Pékin les quatre-vingts ans de la victoire.
 
-**Pourquoi passer de huit ans à quatorze ?** Compter huit ans, c’est partir du pont Lugou, en 1937, quand tout le pays entre en guerre. Compter quatorze ans, c’est partir de l’attaque de Shenyang, en 1931, et donc ne plus oublier les habitants du Nord-Est. Mais ce choix a aussi un effet politique : il déplace le regard. En 1931, le gouvernement nationaliste ne se battait pas encore. Un historien chinois, Liu Jiangyong, a proposé une solution moyenne : garder « huit ans » pour la guerre générale, et « quatorze » pour toute la résistance.
+**Pourquoi passer de huit ans à quatorze ?** Compter huit ans, c’est partir du pont Lugou, en 1937, quand tout le pays entre en guerre. Compter quatorze ans, c’est partir de l’attaque de Shenyang, en 1931, et donc ne plus oublier les habitants du Nord-Est. Mais ce choix a aussi un effet politique : il déplace le regard. En 1931, le gouvernement nationaliste ne se battait pas encore. Un professeur de l’université Tsinghua, Liu Jiangyong, rappelle que les deux nombres ont un sens : « huit ans » pour la guerre générale, « quatorze » si l’on compte aussi la résistance du Nord-Est.
 
 **Mais aussi une mémoire de famille.** Beaucoup de Chinois ont un grand-parent ou un arrière-grand-parent qui a fui, eu faim ou combattu. Ce n’est donc pas seulement une affaire de manuels. Or les témoins disparaissent. Le 13 décembre 2026, pour la première fois, aucun survivant de Nankin n’assistait à la cérémonie. Il n’en reste que dix-neuf sur la liste officielle, et la plupart ont plus de quatre-vingt-dix ans. Leurs enfants et leurs petits-enfants prennent le relais.
 
