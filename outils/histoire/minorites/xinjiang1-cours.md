@@ -259,7 +259,7 @@ Celui qui veut les détruire existe : c’est l’empire des Qing (1644-1912). L
 
 En trois ans, le pays se vide. Un historien chinois du XIXᵉ siècle, Wei Yuan, donne l’ordre de grandeur : sur environ 600 000 personnes, 40 foyers sur 100 emportés par la variole, 30 tués, 20 en fuite. L’historien américain Peter Perdue, comme d’autres, parle de génocide. Le livre blanc de 2019, lui, parle seulement d’une « rébellion » que l’on a réprimée.
 
-**Et le Sud ?** Les Dzoungars gardaient en otages une famille de khojas. Les Qing la libèrent, et comptent sur deux frères pour tenir les oasis en leur nom. Mais le plus jeune veut un pays à lui. En 1757, il tue un officier des Qing, et la guerre commence. En 1759, les frères battus s’enfuient vers l’ouest, où le prince du Badakhshan, dans l’Afghanistan et le Tadjikistan d’aujourd’hui, les élimine. Désormais, la steppe et les oasis obéissent ensemble à l’empereur de Pékin. On les appelle bientôt 新疆.
+**Et le Sud ?** Les Dzoungars gardaient en otages une famille de khojas. Les Qing la libèrent, et comptent sur deux frères pour tenir les oasis en leur nom. Mais le plus jeune veut un pays à lui. En 1757, il tue un officier des Qing, et la guerre commence. En 1759, les frères battus s’enfuient vers l’ouest, où le prince du Badakhshan, dans l’Afghanistan et le Tadjikistan d’aujourd’hui, les élimine. Désormais, la steppe et les oasis obéissent ensemble à l’empereur de Pékin. On les appelle bientôt 新疆 (Xīnjiāng).
 
 **Un pays vidé, puis repeuplé.** C’est la conséquence la plus durable, et elle explique la carte des peuples d’aujourd’hui. Les Qing font venir en Dzoungarie :
 
@@ -553,7 +553,7 @@ En 1931, un fonctionnaire chinois veut épouser une jeune musulmane de la régio
 
 **Pourquoi l’État tombe-t-il en quelques mois ?** Pour trois raisons.
 
-1. **Personne ne le reconnaît.** Il écrit à Moscou, à Londres, à Ankara, à Kaboul. L’URSS a elle-même des millions de musulmans juste derrière la frontière : elle ne veut pas d’un État islamique voisin, et le combat. La Grande-Bretagne soutient le gouvernement chinois.
+1. **Personne ne le reconnaît.** Le nouvel État écrit à Moscou, à Londres, à Ankara, à Kaboul. L’URSS a elle-même des millions de musulmans juste derrière la frontière : elle ne veut pas d’un État islamique voisin, et le combat. La Grande-Bretagne soutient le gouvernement chinois.
 2. **Les Hui le détruisent.** En février 1934, des troupes hui prennent Kashgar. Elles vengent aussi des Hui et des Han tués par les révoltés en 1933. Selon la presse de l’époque, de 1 700 à 2 000 habitants sont massacrés.
 3. **Ses chefs se divisent.** Khoja Niyaz négocie avec Moscou et Sheng Shicai. Il accepte de dissoudre la république, et on le nomme vice-président du gouvernement d’Urumqi. Il livre aussi son propre Premier ministre à Sheng, d’après plusieurs récits.
 
@@ -563,7 +563,7 @@ En 1931, un fonctionnaire chinois veut épouser une jeune musulmane de la régio
 
 **<u>Sheng Shicai</u>** (盛世才, Shèng Shìcái) est un officier venu du nord-est de la Chine. En 1933, il tient Urumqi, mais Ma Zhongying l’assiège. Il lui faut un allié, vite. Le gouvernement chinois est à Nankin, à 3 000 kilomètres. L’Union soviétique est juste derrière la frontière.
 
-**Pourquoi Moscou accepte-t-elle ?** Un rapport soviétique de 1944 donne une raison : empêcher le Japon, qui occupe déjà le nord-est de la Chine, de s’installer ici aussi. Sheng agite une autre peur : en 1934, il écrit à <u>Staline</u>, le chef de l’Union soviétique, que les Britanniques et les Japonais pourraient y créer un État musulman. En janvier 1934, des soldats et des avions soviétiques entrent donc dans la province et sauvent Sheng.
+**Pourquoi Moscou accepte-t-elle ?** Un rapport soviétique de 1944 donne une raison : empêcher le Japon, qui occupe déjà le nord-est de la Chine, de s’installer ici aussi. En janvier 1934, des soldats et des avions soviétiques entrent donc dans la province et sauvent Sheng. Celui-ci sait entretenir cette peur : en juin, il écrit à <u>Staline</u>, le chef de l’Union soviétique, que les Britanniques et les Japonais pourraient créer ici un État musulman.
 
 **Ce que Sheng y gagne, ce que Moscou y gagne.**
 
@@ -628,7 +628,7 @@ Traître à tout le monde ? On peut lire cette liste autrement. Il a changé d�
 
 [Carte : la route de Mackiernan, d’Urumqi à la frontière du Tibet. Photo : portrait de Mackiernan, si l’image est une œuvre du gouvernement américain.]
 
-**Que prouve cette histoire ?** Que les États-Unis avaient un agent sur place et qu’ils ont eu des contacts avec Osman. Elle ne prouve pas qu’ils ont créé la résistance kazakhe : elle avait commencé neuf ans plus tôt. Vous reconnaissez la règle du module sur le Tibet : **une ingérence prouvée n’explique pas tout le reste.**
+**Que prouve cette histoire ?** Que les États-Unis avaient un agent sur place et qu’ils ont eu des contacts avec Osman. Elle ne prouve pas qu’ils ont créé la résistance kazakhe : elle avait commencé neuf ans plus tôt. Le module sur le Tibet arrive à la même règle : **une ingérence prouvée n’explique pas tout le reste.**
 
 ### Écran 4.7 — 1949 : tout se décide en quelques semaines
 

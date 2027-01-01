@@ -68,7 +68,7 @@ Retour : Le second module expliquera comment 6 est devenu 42.
 ### Q4 · CHAINE · Suivez l’eau d’un karez, de la montagne au champ.
 
 1. La neige des sommets fond en été. (D1)
-2. L’eau entre dans le sol, au pied de la montagne. (D1)
+2. Une partie de l’eau se retrouve sous terre, au pied de la montagne. (D1)
 3. Un premier puits descend jusqu’à elle. (D1)
 4. Une galerie en légère pente la conduit à l’ombre. (D1)
 5. Elle sort à l’air libre, juste avant les cultures. (D1)
@@ -120,9 +120,9 @@ Retour : On peut adopter la cuisine de ses voisins sans descendre d’eux.
 - Turfan, vers 500 → surtout du chinois (E2)
 - Les oasis après le IXᵉ siècle → du turc, de plus en plus (E2)
 - en trop : du mandchou, langue de la cour (E2)
-- en trop : du français ancien, langue de marchands (E2)
+- en trop : du mongol, langue de Gengis Khan (E2)
 
-Retour : Le tokharien et le français sont de la même grande famille, mais personne n’y parlait français.
+Retour : Le tokharien appartient à la même grande famille que le français, et il a disparu.
 
 ## Synthèse (5 min)
 

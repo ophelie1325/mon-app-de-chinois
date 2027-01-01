@@ -1,6 +1,6 @@
 # Le Xinjiang jusqu’en 1949 — notes d’écriture (1er janvier 2027)
 
-Module `xinjiang1`, ligne 15 de `methode-codage-modules.md`. Texte : `xinjiang1-cours.md` (30 écrans, quatre parties). 99 consultations web, refus et redirections compris. Exercices : pas écrits (ligne 16).
+Module `xinjiang1`, ligne 15 de `methode-codage-modules.md`. Texte : `xinjiang1-cours.md` (30 écrans, quatre parties). 99 consultations web, refus et redirections compris. Exercices : écrits à la ligne 16 (voir section 7).
 
 **Le passage suivant relit le cours sans ces notes, puis les ouvre.**
 
@@ -86,3 +86,46 @@ Plan proposé :
 4. **Qui raconte ?** : qui a enquêté et comment (tableau) ; qui paie (NED, RFA, État chinois) ; témoins qui ont changé de récit ; le mot « génocide » et le vote de l’ONU ; « Et en France ? » ; point langue (疆, 馕…) ; clé de lecture ; conclusion des deux modules.
 
 Matière déjà sourcée : `propositions-tibet-xinjiang-20261228.md`, parties B et C ter ; module 13B, écran 2.3 ; `module-minorites-2.md`, écrans 1.2 à 1.4. Chiffres de population : Toops 2004 (1953 : 75 % et 6 % ; 1964 : 54 % et 33 % ; 1990 : 47 % et 38 % ; 2000 : 45 % et 41 %).
+
+## 7. Contrôle du cours et exercices (ligne 16, 1er janvier 2027 au soir)
+
+94 consultations web (refus et redirections compris). La section 4 ci-dessus est traitée ; ce qui reste ouvert est en fin de section.
+
+**Erreurs corrigées dans le cours**
+
+- 4.4 : Nankin est à 3 000 km d’Urumqi, pas 2 500. Khoja Niyaz : arrêté en novembre 1937 ; date de l’exécution discutée (1938, ou 1943), donc non donnée. Sheng quitte son poste à la fin d’août 1944 (nommé ministre le 29, parti le 11 septembre).
+- 4.5 : Elihan Tore est emmené en juin 1946 (le 16, après l’accord du 6), pas en juillet.
+- 4.7 : Deng Liqun arrive à Ghulja le 14 ou le 15 août, pas le 17 ; Burhan Shahidi se rallie le 26 septembre, un jour après Tao Zhiyue ; la rencontre avec Staline est du 27 juin. Ajout : Staline y conseille de passer de 5 à 30 % de Chinois (**à rappeler dans `xinjiang2`, écran sur les migrations**).
+- 4.1 : le maître ottoman (Ahmet Kemal) arrive en 1914, pas en 1913 ; son école ferme au bout de deux mois.
+- 2.5 : Torghuts, 170 000 départs et la moitié à peine d’arrivées (Universalis), au lieu de 300 000 et un tiers. Les deux frères khojas ne refusent pas ensemble : le cadet d’abord.
+- 2.6 : « se lassent de ses pillages » retiré (aucune source) ; viols d’Uch-Turfan ajoutés (cause de la révolte) ; règle des marchands précisée.
+- 2.7 : débat de 1875 complété (Li Hongzhang contre Zuo Zongtang) ; rumeur de 1864 et démenti de l’empereur ; écoles chinoises d’après la thèse d’Eric Schluessel.
+- 3.5 : « Turbans » est aussi repris par des habitants ; « l’essentiel » de la liste des quatorze peuples, et non toute la liste. 3.4 : *Manas* n’est pas seulement su par cœur.
+- 3.1 : le roman s’appelle *La Pérégrination vers l’Ouest*, comme dans les autres modules.
+- Personnes et lieux présentés : An Lushan, Staline, Mandchous, Gansu, Dunhuang, Samarcande.
+
+**Sources ouvertes à cette étape (à ajouter aux sources par passage)**
+
+- 1.3 (Turfan) : https://history.yale.edu/sites/default/files/files/VALERIE%20HANSEN%20and%20XINJIANG%20RONG.pdf
+- 2.3 : https://en.wikipedia.org/wiki/Sultan_Satuq_Bughra_Khan (tombe restaurée en 1995) ; https://en.wikipedia.org/wiki/Kutadgu_Bilig
+- 2.4 : https://en.wikipedia.org/wiki/Afaq_Khoja (la lettre du dalaï-lama repose sur un seul article chinois)
+- 2.5 : https://en.wikipedia.org/wiki/Amursana ; https://en.wikipedia.org/wiki/Revolt_of_the_Altishahr_Khojas ; https://www.universalis.fr/encyclopedie/kalmouks/2-l-exode/ ; https://en.wikipedia.org/wiki/Torghut
+- 2.6 : https://toyo-bunko.repo.nii.ac.jp/record/3613/files/TBRL18_04_Onuma%20Takahiro.pdf ; https://en.wikipedia.org/wiki/Jihangir ; https://sup.org/books/asian-studies/borderland-capitalism/excerpt/excerpt-introduction (begs et terres, aussi pour 3.3)
+- 2.7 : https://www.aisixiang.com/data/168092.html (débat de 1875, emprunts, suicide de Yaqub Beg) ; https://www.wikiwand.com/en/articles/Muslim_Rebellion (1864) ; https://dash.harvard.edu/bitstream/handle/1/33493602/SCHLUESSEL-DISSERTATION-2016.pdf?sequence=4 (écoles, chefs de village et de l’eau)
+- 3.4 : https://en.wikipedia.org/wiki/Epic_of_Manas
+- 4.1 : https://dergipark.org.tr/en/download/article-file/158380 ; https://en.wikipedia.org/wiki/German_Turfan_expeditions
+- 4.3 : https://en.wikipedia.org/wiki/Khoja_Niyaz ; https://en.wikipedia.org/wiki/Sabit_Damolla
+- 4.4 : https://digitalarchive.wilsoncenter.org/document/121823 (rapport soviétique de 1944) ; https://digitalarchive.umd.edu/document/96512/download (lettre de Sheng, juin 1934) ; https://www.aisixiang.com/data/54590.html
+- 4.5 : https://digitalarchive.umd.edu/document/96445/download (décision du 4 mai 1943) ; https://en.wikipedia.org/wiki/Elihan_Tore
+- 4.7 : https://digitalarchive.wilsoncenter.org/document/113380 (27 juin 1949) ; https://digitalarchive.wilsoncenter.org/document/176341 (avions, 26 septembre) ; https://en.wikipedia.org/wiki/Peaceful_Liberation_of_Xinjiang ; https://en.wikipedia.org/wiki/Isa_Alptekin
+
+**Pas confirmé dans une source ouverte (à tenter à la ligne 19, sinon attribuer ou retirer)**
+
+- 4.3 : la raison de l’hostilité soviétique (les musulmans d’URSS) est un raisonnement courant ; aucun document soviétique ouvert ne le dit.
+- 2.6 : la barrière entre colons et oasis « pour l’ordre » : la source parle de maintenir l’ordre de la frontière ; la suite de la phrase est notre explication.
+- 2.5 : mort exacte des deux frères au Badakhshan.
+- 3.3 : bazar hebdomadaire, curage de printemps, durée des muqam. 4.6 : « bandit » pour Pékin.
+- 4.5 : aucun bilan des civils han tués ; le texte le dit.
+- Kashgar et la mort de Yaqub Beg : Kim Hodong cité d’après des comptes rendus.
+
+**Exercices** : `xinjiang1-exercices/`, 78 questions (12, 21, 15, 21, et 9 pour la synthèse). Structure contrôlée par `exercices.py` sur un module simulé : zéro échec. À faire à la ligne 19 : créer le fond de carte `xinjiang` dans `FONDS` (lieux : Turfan, Khotan, Kashgar, Dzoungarie en région, Urumqi, Kucha) pour la question 9 de la partie 1 ; passer `diagexos.js` et `vuesexos.py`. Points à une seule question : partie 1, C3, D3, E3 ; partie 2, C3, E2, I2 ; partie 4, E2. Aucun jeu sur les nombres de morts.

@@ -46,7 +46,7 @@ Texte de référence : `xinjiang1-cours.md`, écrans 2.1 à 2.7.
 ### Q1 · CHAINE · Pourquoi les Han vont-ils si loin à l’ouest ? Remontez la chaîne.
 
 1. Des cavaliers de la steppe attaquent le nord de la Chine. (C1)
-2. Ces cavaliers vivent en partie du tribut des oasis. (C1)
+2. Or ces cavaliers tirent des oasis du grain et de l’argent. (C1)
 3. Prendre les oasis les affaiblirait donc. (C1)
 4. Un chef xiongnu se soumet. (C1)
 5. La cour crée un poste de protecteur. (C1)
