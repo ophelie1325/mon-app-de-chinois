@@ -333,3 +333,248 @@ Comment est-on passé d’une détente à la peur ? Par une chaîne.
 Aucune de ces étapes ne rendait la suivante obligatoire. À plusieurs moments, on pouvait choisir autre chose. Hu Yaobang l’avait fait ; Ilham Tohti le proposait.
 
 L’État choisit, à partir de 2017, de ne plus chercher seulement les coupables, mais de transformer toute une population. C’est le sujet de la partie 3.
+
+## Partie 3 — Depuis 2017 : transformer une population
+
+### Écran 3.0 — Avant de commencer
+
+La partie 2 s’arrêtait sur des attentats, et sur un État décidé à ce que cela ne se reproduise jamais. Nous arrivons aux années dont tout le monde parle.
+
+Sur ce sujet, vous lirez deux phrases toutes faites : « tout est inventé » et « tout est prouvé ». Aucune des deux n’est vraie. Cette partie pose donc, pour chaque sujet, la même question : **que sait-on, par qui, et que ne sait-on pas ?**
+
+**D’abord**, nous lirons les règles de 2017, puis nous verrons qui a été enfermé, et combien.
+
+**Ensuite**, nous prendrons quatre domaines de la vie : les naissances, la religion, le travail, l’école.
+
+**Enfin**, nous verrons ce qui a changé depuis 2019.
+
+### Écran 3.1 — Quand un geste ordinaire devient un signe
+
+**Tout commence par un homme et un texte.** En août 2016, <u>Chen Quanguo</u> (陈全国, Chén Quánguó) devient secrétaire du Parti au Xinjiang. Il arrive du Tibet, où il a mis en place un contrôle très serré. Au printemps 2017, la région adopte un règlement de « **dé-extrémisation** » (去极端化, qù jíduānhuà). Il entre en vigueur le 1er avril.
+
+**Que dit-il ?** Il dresse la liste de ce que l’on doit tenir pour de l’extrémisme. En voici une partie, résumée :
+
+- diffuser des idées extrémistes ;
+- forcer quelqu’un à suivre une pratique religieuse ;
+- refuser la radio, la télévision ou les services publics ;
+- porter un voile qui couvre le visage, ou y obliger quelqu’un ;
+- porter une barbe « anormale », ou donner à un enfant un prénom qui « exalte » la religion ;
+- se marier ou divorcer seulement devant un religieux ;
+- retirer ses enfants de l’école ;
+- gêner exprès la politique des naissances.
+
+**Relisez cette liste lentement.** Elle mélange deux sortes de choses. Certaines sont des violences faites à autrui : forcer, menacer. Beaucoup de pays les punissent. D’autres sont des choix personnels : une barbe, un prénom. Et aucune mesure ne dit où commence une barbe « anormale ».
+
+**C’est là le cœur du problème.** En effet, si le signe est flou, celui qui décide est l’agent devant vous. Et, s’il doit montrer des résultats, il a intérêt à voir des signes partout.
+
+**Comment cherche-t-on ces signes ?** Avec des moyens énormes.
+
+1. **Des postes de police de quartier** : 7 629 dans la région, selon un discours officiel.
+2. **Des caméras et des données** : visages, empreintes, téléphones, déplacements. Un logiciel les réunit et signale des personnes à vérifier.
+3. **Des visites à la maison** : des fonctionnaires logent chez des familles et notent ce qu’ils voient.
+
+[Schéma : trois sources (rue, téléphone, maison) qui vont vers un même fichier, puis vers une décision humaine. But : comprendre qu’une machine signale, mais que des gens décident.]
+
+**Une fuite permet de voir le résultat.** En février 2020, des médias publient un tableau venu de Karakax, un district proche de Khotan. Il suit 311 personnes qui ont de la famille à l’étranger, et note la raison de leur enfermement. On y lit : avoir de la famille à l’étranger, avoir demandé un passeport, avoir porté un voile, avoir eu trop d’enfants. L’agence américaine AP a comparé le tableau à des entretiens et à un outil chinois de vérification d’identité. Pour le ministère chinois des Affaires étrangères, ce sont des « absurdités ».
+
+**Et donc ?** Avant 2017, on cherchait des coupables : des gens qui avaient fait quelque chose. Désormais, on cherche des **risques** : des gens qui pourraient, peut-être, penser quelque chose. Cela change tout, car on peut prouver que l’on n’a rien fait. On ne peut pas prouver que l’on ne pense rien.
+
+### Écran 3.2 — Les centres : une école ou une prison ?
+
+Où vont les personnes signalées ? Dans des lieux dont le nom officiel est **centre de formation professionnelle** (职业技能教育培训中心, zhíyè jìnéng jiàoyù péixùn zhōngxīn). On les appelle souvent « camps » à l’étranger. Partons de ce que l’État en dit lui-même.
+
+**Le livre blanc d’août 2019 décrit trois sortes de « stagiaires » :**
+
+1. des gens entraînés vers l’extrémisme, mais dont les actes ne sont pas assez graves pour être un crime ;
+2. des gens dangereux mais qui n’ont causé aucun dommage, et qui reconnaissent leur faute ;
+3. des condamnés qui ont fini leur peine, mais que l’on juge encore dangereux.
+
+**Qui décide ?** Pour la troisième catégorie, un tribunal. Pour les deux premières, la police, parfois avec le parquet. **Aucun juge.** C’est donc le texte officiel qui l’établit : on pouvait y être envoyé sans avoir commis de crime, et sans procès.
+
+**Que s’y passe-t-il ?** Ici, les récits s’opposent. Le rapport le plus solide vient du **Haut-Commissariat de l’ONU aux droits de l’homme**, publié le 31 août 2022. Ses enquêteurs n’ont pas pu se rendre sur place. Ils ont lu des textes chinois, des fuites et des images satellites, et interrogé longuement 40 personnes, dont 26 anciens détenus.
+
+| | L’État chinois | Le rapport de l’ONU |
+|---|---|---|
+| Entrer | On est volontaire, ou aidé à temps | Aucune des personnes interrogées n’avait pu contester la décision ni voir un avocat |
+| Sortir | On rentre régulièrement à la maison, on peut demander un congé | Une privation de liberté |
+| À l’intérieur | On apprend le chinois, la loi, un métier | Les deux tiers des anciens détenus décrivent des traitements qui relèvent de la torture ou des mauvais traitements |
+| Violences sexuelles | Des mensonges | Des récits crédibles ; mais l’ONU ne peut pas dire si elles étaient répandues |
+| Aujourd’hui | Tout le monde a « obtenu son diplôme » ; fermés depuis la fin de 2019 | Impossible à confirmer sans accès |
+
+**Une autre fuite, en 2022, montre l’intérieur.** Ce sont les **fichiers de police du Xinjiang** : des milliers de documents et de photos de 2017 et 2018, tirés des ordinateurs de la police par un pirate inconnu. On y lit qu’un évadé qui n’obéit pas à un tir d’avertissement peut être abattu. On ne donne pas un tel ordre dans une école. Quatorze médias ont vérifié une partie des fichiers. Ils portent surtout sur un seul district.
+
+[Photo : vue extérieure d’un centre, avec sa source, sa date et son lieu, si l’image est libre. Aucune photo de détenu identifiable.]
+
+**Alors, école ou prison ?** Les deux mots cachent quelque chose. On y donnait bien des cours, et l’on y enfermait des gens qui n’avaient pas le droit de partir. Un lieu où l’on apprend, mais dont on ne peut pas sortir, avec des gardes armés, n’est pas une école. **Sur ce point, les documents chinois et les témoins disent la même chose.**
+
+### Écran 3.3 — Combien de personnes ?
+
+L’État n’a jamais donné de chiffre. Tout ce que vous lirez est donc une estimation. D’où viennent-elles ?
+
+**« Un million ».** C’est le nombre le plus cité, à partir de 2018. Il repose d’abord sur deux bases fragiles :
+
+- quelques entretiens, dans quelques villages du Sud, dont on a étendu le résultat à toute la région ;
+- un tableau attribué à la police, publié par une chaîne d’exilés en Turquie, et que personne n’a pu confirmer.
+
+On doit l’une des premières estimations à une ONG, l’autre au chercheur allemand <u>Adrian Zenz</u>. Nous reparlerons de lui dans la partie 4.
+
+**Ce que l’on a appris depuis.** Les fichiers de police de 2022 permettent de compter dans un endroit précis : le district de Shufu, près de Kashgar. D’après Zenz, un peu plus de 12 % des adultes ouïghours et des autres minorités y étaient enfermés en 2018, dans un centre, une maison d’arrêt ou une prison. Un adulte sur huit. L’ONU cite, pour certains districts, des estimations de 10 à 20 %.
+
+**Peut-on multiplier ?** C’est tentant, mais risqué : rien ne dit que tous les districts se ressemblent. L’ONU écrit donc qu’elle ne peut pas confirmer de total, mais que l’échelle est « très importante ».
+
+**Il existe pourtant un chiffre officiel, et on l’oublie souvent : celui des procès.** Car on peut aussi enfermer par la voie ordinaire.
+
+- De 2017 à 2021, les procureurs du Xinjiang ont poursuivi **540 826 personnes**. Ce sont leurs propres comptes, réunis par Human Rights Watch.
+- Le sommet est en 2017, avec 215 823 personnes. En 2021, on en compte 44 603.
+- Les peines se sont allongées. Avant 2017, environ une condamnation sur dix dépassait cinq ans. En 2017, c’est presque neuf sur dix.
+
+Attention : toutes ces personnes ne sont pas des prisonniers politiques. Il y a aussi des voleurs et des trafiquants. Mais le nombre de voleurs n’explique pas une telle montée en une seule année.
+
+[Graphique : les personnes poursuivies par année, 2017 à 2021 ; sobre, sans décoration.]
+
+**Que peut-on écrire, alors ?**
+
+- **Solide** : des centaines de milliers de personnes, au moins, ont été enfermées, et beaucoup sans procès.
+- **Probable, mais pas démontré** : un million ou plus, en comptant tout.
+- **Inconnu** : le total exact, et le nombre de morts en détention.
+
+Entre « des centaines de milliers » et « un million », l’écart est grand. Il ne change pas la nature des faits. Mais dire l’incertitude protège : si l’on affirme un chiffre fragile, celui qui le démonte croira avoir tout démonté.
+
+### Écran 3.4 — Les naissances : une chute, deux explications
+
+Pour les centres, l’État ne publie rien. Pour les naissances, c’est le contraire : les chiffres viennent de ses propres annuaires, et personne ne les conteste. C’est leur cause qui divise.
+
+**Le fait.** Voici le nombre de naissances pour 1 000 habitants au Xinjiang :
+
+- **2017** : 15,9
+- **2018** : 10,7
+- **2019** : 8,1
+- **2021** : 5,6
+
+En deux ans, il a presque baissé de moitié. Dans l’ensemble de la Chine, les naissances baissaient aussi, mais bien plus lentement. Dans les régions de Kashgar et de Khotan, où vivent surtout des Ouïghours, la chute est plus forte encore.
+
+[Graphique : ces quatre points, et la moyenne chinoise de 2019, 10,5.]
+
+**La règle avait-elle changé ?** Presque pas pour les minorités. Depuis 1992, elles avaient droit à deux enfants en ville et à trois à la campagne ; en 2017, ce nombre reste le même. Ce sont les Han qui obtiennent alors le même droit. **Ce qui change en 2017, ce n’est donc pas la règle, c’est la façon de l’appliquer.**
+
+**Première explication, celle de l’État.** La chercheuse <u>Li Xiaoxia</u> (李晓霞, Lǐ Xiǎoxiá), d’un centre de recherche officiel du Xinjiang, écrit en janvier 2021 pour répondre à Adrian Zenz. Elle avance :
+
+- que l’on se marie plus tard et que l’on étudie plus longtemps ;
+- que l’extrémisme, qui condamnait la contraception, a reculé ;
+- et aussi que l’on applique strictement la limite des naissances, avec des sanctions, des primes, et une aide à la stérilisation et au stérilet.
+
+Des chercheurs chinois ajoutent en 2024 qu’une partie des couples a pu seulement retarder une naissance.
+
+**Seconde explication, celle de Zenz, puis de l’ONU.** Les gens ne vont pas tous changer d’avis la même année. En 2018, on compte 243 stérilisations pour 100 000 habitants au Xinjiang, contre 32 dans toute la Chine. Et avoir trop d’enfants figure parmi les raisons d’enfermement du tableau de Karakax. Des femmes racontent des stérilets et des avortements imposés. L’ONU en conclut que la contrainte a probablement contribué à la chute.
+
+**Regardez bien : les deux explications ne s’excluent pas.** Li Xiaoxia parle elle-même de sanctions et d’application stricte. La différence tient à un mot. Elle dit « application de la loi » ; l’ONU dit « contrainte ». Or, quand on risque l’enfermement, accepter un stérilet est-il encore un choix ?
+
+**Une chose à ne pas dire.** « Les Ouïghours disparaissent. » Entre les recensements de 2010 et de 2020, ils passent d’environ 10,2 à 11,6 millions. C’est l’argument préféré de Pékin, et le chiffre est juste. Mais il additionne dix années. Il ne dit rien de ce qui a commencé en 2017.
+
+### Écran 3.5 — Prier : ce qui reste, ce qui a disparu
+
+Le règlement de 2017 visait des gestes religieux. Qu’est devenue la religion elle-même ?
+
+**Combien de mosquées ?** Deux chiffres circulent, et ils ne mesurent pas la même chose.
+
+- **L’État** dit qu’il y a environ 24 000 mosquées au Xinjiang, plus que dans bien des pays. Il ajoute que l’on rebâtit de vieux bâtiments dangereux.
+- **L’ASPI**, un institut australien, estime en 2020 qu’environ 16 000 mosquées ont été abîmées ou détruites depuis 2017, dont 8 500 rasées. Sa méthode : regarder des images satellites d’un échantillon de lieux, puis calculer pour toute la région. C’est donc une estimation, pas un compte. L’institut reçoit de l’argent du ministère australien de la Défense.
+
+**Que peut-on vérifier ?** Des cas, un par un, en comparant deux images du même lieu. Ainsi, le mausolée de l’imam Asim, dans le désert près de Khotan, où venaient des foules de pèlerins, a été en grande partie démoli. Une enquête de l’agence de presse française AFP a montré des dizaines de cimetières détruits. Sur le total, l’ONU dit qu’elle ne peut pas conclure sans aller voir.
+
+[Images avant et après d’un même mazar, vues du ciel, seulement si leur licence est libre ; sinon, un plan simple avec les deux dates.]
+
+**Une mosquée debout n’est pas toujours une mosquée ouverte.** Le chiffre de l’État compte des bâtiments. Il ne dit pas qui peut y entrer. Au Xinjiang, un mineur, un étudiant ou un fonctionnaire ne peut pas pratiquer librement, et prier souvent peut attirer l’attention.
+
+**Vous vous souvenez de Rahile Dawut ?** <u>Rahile Dawut</u> (热依拉·达吾提, Rèyīlā Dáwútí) est la chercheuse qui a décrit les mazars, dans le premier module. Son travail était financé et publié par l’État. Elle a disparu à la fin de 2017. Pendant six ans, sa famille n’a rien su. En septembre 2023, la fondation américaine Dui Hua, qui suit les prisonniers en Chine, a annoncé qu’elle avait été condamnée à la prison à vie, en décembre 2018, pour « séparatisme ». La fondation cite une source dans l’administration chinoise. Aucun jugement n’a été publié.
+
+**Est-ce pareil pour tous les musulmans de Chine ?** Non, et c’est une confusion fréquente. À Xi’an ou à Lanzhou, on voit des mosquées pleines et des restaurants halal. Ailleurs qu’au Xinjiang, la pression existe aussi : des dômes et des inscriptions en arabe ont été enlevés. Mais un <u>Hui</u> de Xi’an n’est pas enfermé parce qu’il a fait sa prière. Si un ami vous dit « j’ai vu des musulmans très tranquilles en Chine », il a sûrement raison. Il ne parle simplement pas de Kashgar.
+
+### Écran 3.6 — Travailler : une aide que l’on peut refuser ?
+
+Pékin répond souvent aux critiques par un mot : l’emploi. Et c’est vrai que le Sud manque de travail. Mais comment le travail est-il donné ?
+
+**Le système** s’appelle le **transfert de main-d’œuvre** (劳动力转移, láodònglì zhuǎnyí). Des fonctionnaires vont dans les villages, font la liste des adultes sans emploi régulier et leur proposent une place : dans une usine proche, dans une autre ville, parfois dans une autre province. Selon les rapports officiels, on a compté environ 3,4 millions de transferts en 2025. La même personne peut compter plusieurs fois.
+
+**Où est le problème ?** Un programme de ce genre existe aussi pour des paysans pauvres han. La question n’est donc pas « aide-t-on les gens à travailler ? ». La question est : **peut-on dire non ?**
+
+- **Des chercheurs de Chongqing** sont allés au sud du Xinjiang en 2021 et ont interrogé des dizaines d’Ouïghours. Leur conclusion : aucun signe de travail forcé dans le coton, des salaires plus élevés qu’ailleurs, et beaucoup de machines. La limite : l’article ne dit pas comment les personnes ont été choisies, ni si elles pouvaient parler sans risque.
+- **Adrian Zenz** n’est pas allé sur place. Il lit des documents officiels. Il y trouve des objectifs chiffrés par village, et des « séances d’éducation » répétées pour les gens qui refusent, notés comme « paresseux ». La limite : ces textes montrent une pression, mais pas ce qu’a vécu chaque travailleur.
+- **L’ONU** conclut que les programmes semblent comporter de la contrainte et de la discrimination. Pour les personnes venues des centres, elle est plus nette : elles ne pouvaient pas refuser.
+
+**Comparez les deux premières méthodes.** L’une a des voix, mais peut-être pas libres. L’autre a des textes, mais pas de voix. C’est pourquoi aucune ne suffit seule.
+
+**Le coton.** Le Xinjiang produit l’essentiel du coton chinois. Il y en a donc peut-être dans votre tee-shirt. Depuis juin 2022, les États-Unis bloquent tout produit de la région, sauf si l’entreprise prouve qu’il est fait librement. L’Union européenne a voté en 2024 une interdiction plus large, pour tous les produits du travail forcé, d’où qu’ils viennent.
+
+**Est-ce que cela aide les Ouïghours ?** On en discute. Le boycott prive l’État d’un bénéfice et oblige les marques à regarder leurs fournisseurs. Mais il touche aussi des gens qui travaillent librement dans la région. Et il protège au passage des producteurs américains. Les trois choses peuvent être vraies à la fois.
+
+### Écran 3.7 — Grandir : l’école et l’internat
+
+Une société se transmet par ses enfants. C’est pourquoi l’école est, comme au Tibet, le lieu où se joue l’avenir.
+
+**La langue.** Vous avez vu le mouvement commencer en 2002. À partir de 2017, il s’achève : presque partout, le chinois standard devient la langue de l’école, dès la maternelle. L’ouïghour, quand il reste, est une matière. En 2026, une loi valable dans tout le pays fait du chinois standard la langue de base de l’enseignement.
+
+**L’argument de l’État** : le chinois donne accès aux études et aux emplois. C’est exact. L’école gratuite dure quinze ans dans le sud du Xinjiang, maternelle et lycée compris, et 97 % des jeunes vont au lycée, selon le livre blanc de 2025.
+
+**L’argument des critiques** : on pourrait apprendre le chinois sans perdre l’ouïghour. Des enfants reviennent à la maison et cherchent leurs mots pour parler à leur grand-mère.
+
+**Les internats.** Le nombre d’enfants qui dorment à l’école a beaucoup augmenté. Trois raisons se mélangent :
+
+1. les villages sont loin les uns des autres ;
+2. des parents travaillent ailleurs, dans le cadre des transferts ;
+3. des parents étaient enfermés.
+
+En septembre 2023, trois experts de l’ONU disent leur grande inquiétude : ces écoles séparent des enfants de leur famille et de leur langue. Ils parlent d’une forte expansion, mais ne donnent pas de nombre. En juillet 2026, une base de données tenue par des bénévoles, la Xinjiang Victims Database, avance une estimation : plus de 140 000 enfants séparés d’au moins un parent, dans le Sud, en 2017 et 2018. Nous n’avons pas pu en contrôler le calcul.
+
+**Et les enfants eux-mêmes ?** Presque aucune enquête ne leur donne la parole. C’est un des grands silences du sujet. Ils ont aujourd’hui entre quinze et vingt-cinq ans. Beaucoup parlent chinois sans accent, et ils raconteront peut-être un jour.
+
+### Écran 3.8 — Et aujourd’hui ?
+
+Ce que vous venez de lire décrit surtout les années 2017 à 2020. Beaucoup d’articles parlent encore du Xinjiang au présent avec des images de 2018. Qu’est-ce qui a changé ?
+
+**Ce qui a diminué ou disparu**
+
+- **Les grands centres.** L’État les dit fermés depuis la fin de 2019. Des journalistes ont vu des sites vides ou transformés. Même des critiques sévères, comme Zenz, écrivent que la grande vague d’enfermement est retombée.
+- **Le contrôle visible.** Fin 2021, un nouveau secrétaire du Parti remplace Chen Quanguo. Il y a moins de barrages dans les rues.
+- **Les poursuites** sont revenues à un niveau bien plus bas.
+- **Les attentats.** L’État n’en signale plus depuis des années.
+
+**Ce qui continue**
+
+- **Les prisons.** Des centaines de milliers de personnes condamnées en 2017 et 2018 ont reçu de longues peines. Elles y sont donc encore.
+- **Les détentions courtes**, de quelques jours, d’après un ancien policier de Khotan qui a fui à la fin de 2023. C’est un seul témoin.
+- **Les passeports.** Sortir de Chine reste très difficile. Des Ouïghours de l’étranger ont pu revenir en visite, mais encadrés.
+- **Le silence des familles.** Le 27 février 2025, la Thaïlande a renvoyé en Chine 40 Ouïghours qui y étaient détenus. Un an plus tard, des experts de l’ONU disaient que leurs proches ne savaient pas où ils étaient.
+
+**Ce qui grandit : le tourisme.** L’État compte 302 millions de visites en 2024, presque toutes faites par des Chinois. On y va pour les lacs, les dunes, les brochettes et les vieilles ruelles de Kashgar. Beaucoup en reviennent enchantés, et sincères. Ils ont vu un pays superbe, des danses, des rues sûres.
+
+**Le voyageur a-t-il donc vu « la vérité » ?** Il a vu ce que l’on peut voir. Une rue calme est un fait. Ce qu’elle a coûté ne se voit pas depuis la rue. Un habitant ne le dira pas à un inconnu, car c’est lui qui prendrait le risque.
+
+**Et la vie matérielle ?** Elle s’est améliorée. L’espérance de vie est de 77 ans en 2024, selon l’État, contre 30 en 1949. Nous n’avons pas trouvé de calcul indépendant, ni de chiffre séparé pour les Ouïghours.
+
+### Écran 3.9 — Ce qu’il faut retenir de cette partie
+
+Que sait-on, par qui, et que ne sait-on pas ?
+
+**Établi, y compris par des textes chinois**
+
+- On a pu être enfermé sans crime et sans juge.
+- Les poursuites ont explosé en 2017, et les peines se sont allongées.
+- Les naissances ont chuté de moitié en deux ans, avec une application stricte de la limite.
+- L’école est passée au chinois.
+
+**Établi par des sources qui se recoupent, mais nié par l’État**
+
+- Des mauvais traitements dans des centres.
+- Des lieux saints détruits.
+- Une pression pour accepter un emploi.
+
+**Incertain**
+
+- Le nombre total de personnes enfermées.
+- L’étendue des violences les plus graves.
+- Le nombre de mosquées détruites.
+
+Et que répond l’État à l’ensemble ? Qu’il a mis fin au terrorisme. Les attentats ont cessé, en effet. Mais un résultat n’explique pas le prix payé, ni par qui. Parmi les gens enfermés, combien avaient fait du mal à quelqu’un ? **L’État ne l’a jamais dit.**
+
+Vous avez beaucoup lu « selon », « d’après », « estime ». À qui peut-on se fier, au bout du compte ? C’est la dernière partie.
