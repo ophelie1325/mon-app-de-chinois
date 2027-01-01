@@ -363,7 +363,7 @@ Sur ce sujet, vous lirez deux phrases toutes faites : « tout est inventé » et
 - retirer ses enfants de l’école ;
 - gêner exprès la politique des naissances.
 
-**Relisez cette liste lentement.** Elle mélange deux sortes de choses. Certaines sont des violences faites à autrui : forcer, menacer. Beaucoup de pays les punissent. D’autres sont des choix personnels : une barbe, un prénom. Et aucune mesure ne dit où commence une barbe « anormale ».
+**Relisez cette liste lentement.** Elle mélange deux sortes de choses. Certaines sont des violences faites à autrui : forcer, menacer. Beaucoup de pays les punissent. D’autres sont des choix personnels : une barbe, un prénom. Et aucun article ne dit où commence une barbe « anormale ».
 
 **C’est là le cœur du problème.** En effet, si le signe est flou, celui qui décide est l’agent devant vous. Et, s’il doit montrer des résultats, il a intérêt à voir des signes partout.
 
@@ -377,7 +377,7 @@ Sur ce sujet, vous lirez deux phrases toutes faites : « tout est inventé » et
 
 **Une fuite permet de voir le résultat.** En février 2020, des médias publient un tableau venu de Karakax, un district proche de Khotan. Il suit 311 personnes qui ont de la famille à l’étranger, et note la raison de leur enfermement. On y lit : avoir de la famille à l’étranger, avoir demandé un passeport, avoir porté un voile, avoir eu trop d’enfants. L’agence américaine AP a comparé le tableau à des entretiens et à un outil chinois de vérification d’identité. Pour le ministère chinois des Affaires étrangères, ce sont des « absurdités ».
 
-**Et donc ?** Avant 2017, on cherchait des coupables : des gens qui avaient fait quelque chose. Désormais, on cherche des **risques** : des gens qui pourraient, peut-être, penser quelque chose. Cela change tout, car on peut prouver que l’on n’a rien fait. On ne peut pas prouver que l’on ne pense rien.
+**Et donc ?** Avant 2017, on cherchait des coupables : des gens qui avaient fait quelque chose. Désormais, on cherche des **risques** : des gens qui pourraient, peut-être, penser quelque chose. Cela change tout : on peut parfois prouver que l’on n’a rien fait, mais jamais que l’on ne pense rien.
 
 ### Écran 3.2 — Les centres : une école ou une prison ?
 
@@ -488,7 +488,7 @@ Le règlement de 2017 visait des gestes religieux. Qu’est devenue la religion 
 
 **Vous vous souvenez de Rahile Dawut ?** <u>Rahile Dawut</u> (热依拉·达吾提, Rèyīlā Dáwútí) est la chercheuse qui a décrit les mazars, dans le premier module. Son travail était financé et publié par l’État. Elle a disparu à la fin de 2017. Pendant six ans, sa famille n’a rien su. En septembre 2023, la fondation américaine Dui Hua, qui suit les prisonniers en Chine, a annoncé qu’elle avait été condamnée à la prison à vie, en décembre 2018, pour « séparatisme ». La fondation cite une source dans l’administration chinoise. Aucun jugement n’a été publié.
 
-**Est-ce pareil pour tous les musulmans de Chine ?** Non, et c’est une confusion fréquente. À Xi’an ou à Lanzhou, on voit des mosquées pleines et des restaurants halal. Ailleurs qu’au Xinjiang, la pression existe aussi : des dômes et des inscriptions en arabe ont été enlevés. Mais un <u>Hui</u> de Xi’an n’est pas enfermé parce qu’il a fait sa prière. Si un ami vous dit « j’ai vu des musulmans très tranquilles en Chine », il a sûrement raison. Il ne parle simplement pas de Kashgar.
+**Est-ce pareil pour tous les musulmans de Chine ?** Non, et c’est une confusion fréquente. À Xi’an ou à Lanzhou, on voit des mosquées pleines et des restaurants halal. Ailleurs qu’au Xinjiang, la pression existe aussi : des dômes et des inscriptions en arabe ont été enlevés. Mais nous n’avons trouvé aucune source qui décrive, chez les <u>Hui</u> de ces villes, des enfermements de masse comparables. Si un ami vous dit « j’ai vu des musulmans très tranquilles en Chine », il a sûrement raison. Il ne parle simplement pas de Kashgar.
 
 ### Écran 3.6 — Travailler : une aide que l’on peut refuser ?
 
@@ -506,7 +506,7 @@ Pékin répond souvent aux critiques par un mot : l’emploi. Et c’est vrai qu
 
 **Le coton.** Le Xinjiang produit l’essentiel du coton chinois. Il y en a donc peut-être dans votre tee-shirt. Depuis juin 2022, les États-Unis bloquent tout produit de la région, sauf si l’entreprise prouve qu’il est fait librement. L’Union européenne a voté en 2024 une interdiction plus large, pour tous les produits du travail forcé, d’où qu’ils viennent.
 
-**Est-ce que cela aide les Ouïghours ?** On en discute. Le boycott prive l’État d’un bénéfice et oblige les marques à regarder leurs fournisseurs. Mais il touche aussi des gens qui travaillent librement dans la région. Et il protège au passage des producteurs américains. Les trois choses peuvent être vraies à la fois.
+**Est-ce que cela aide les Ouïghours ?** On en discute. Le boycott prive l’État d’un bénéfice et oblige les marques à regarder leurs fournisseurs. Mais il touche aussi des gens qui travaillent librement dans la région. Et des critiques y voient une arme de la rivalité avec la Chine. Ces trois remarques peuvent être vraies à la fois.
 
 ### Écran 3.7 — Grandir : l’école et l’internat
 
@@ -516,7 +516,7 @@ Une société se transmet par ses enfants. C’est pourquoi l’école est, comm
 
 **L’argument de l’État** : le chinois donne accès aux études et aux emplois. C’est exact. L’école gratuite dure quinze ans dans le sud du Xinjiang, maternelle et lycée compris, et 97 % des jeunes vont au lycée, selon le livre blanc de 2025.
 
-**L’argument des critiques** : on pourrait apprendre le chinois sans perdre l’ouïghour. Des enfants reviennent à la maison et cherchent leurs mots pour parler à leur grand-mère.
+**L’argument des critiques** : on pourrait apprendre le chinois sans perdre l’ouïghour. Ils craignent que des enfants ne sachent bientôt plus parler avec leurs grands-parents.
 
 **Les internats.** Le nombre d’enfants qui dorment à l’école a beaucoup augmenté. Trois raisons se mélangent :
 
@@ -526,7 +526,7 @@ Une société se transmet par ses enfants. C’est pourquoi l’école est, comm
 
 En septembre 2023, trois experts de l’ONU disent leur grande inquiétude : ces écoles séparent des enfants de leur famille et de leur langue. Ils parlent d’une forte expansion, mais ne donnent pas de nombre. En juillet 2026, une base de données tenue par des bénévoles, la Xinjiang Victims Database, avance une estimation : plus de 140 000 enfants séparés d’au moins un parent, dans le Sud, en 2017 et 2018. Nous n’avons pas pu en contrôler le calcul.
 
-**Et les enfants eux-mêmes ?** Presque aucune enquête ne leur donne la parole. C’est un des grands silences du sujet. Ils ont aujourd’hui entre quinze et vingt-cinq ans. Beaucoup parlent chinois sans accent, et ils raconteront peut-être un jour.
+**Et les enfants eux-mêmes ?** Presque aucune enquête ne leur donne la parole. C’est un des grands silences du sujet. Ceux qui avaient dix ans en 2017 en ont aujourd’hui environ vingt. Ils raconteront peut-être un jour.
 
 ### Écran 3.8 — Et aujourd’hui ?
 
@@ -578,3 +578,210 @@ Que sait-on, par qui, et que ne sait-on pas ?
 Et que répond l’État à l’ensemble ? Qu’il a mis fin au terrorisme. Les attentats ont cessé, en effet. Mais un résultat n’explique pas le prix payé, ni par qui. Parmi les gens enfermés, combien avaient fait du mal à quelqu’un ? **L’État ne l’a jamais dit.**
 
 Vous avez beaucoup lu « selon », « d’après », « estime ». À qui peut-on se fier, au bout du compte ? C’est la dernière partie.
+
+## Partie 4 — Qui raconte, et avec quelles preuves ?
+
+### Écran 4.0 — Avant de commencer
+
+La partie 3 s’est appuyée sur des livres blancs, des fuites, des satellites, des chercheurs et des témoins. Chacun a un intérêt, et personne n’a pu travailler librement sur place. Cette dernière partie répond donc à la question laissée ouverte : **à qui peut-on se fier, et jusqu’où ?**
+
+**D’abord**, nous verrons qui a enquêté et comment, puis qui paie.
+
+**Ensuite**, un cas difficile : que faire d’un témoin qui change son récit ?
+
+**Puis** nous regarderons le mot « génocide », et nous ferons un détour par la France.
+
+**Enfin**, vous aurez les mots chinois pour en parler, et une méthode à garder.
+
+### Écran 4.1 — Ceux qui ont enquêté
+
+Voici les sources que vous avez croisées, avec le même traitement pour toutes.
+
+| Qui | Comment | Point fort | Limite |
+|---|---|---|---|
+| L’État chinois | Livres blancs, lois, annuaires, visites guidées | Il a tous les dossiers | Il choisit ce qu’il montre ; il ne laisse pas vérifier |
+| Le Haut-Commissariat de l’ONU, 2022 | 40 entretiens, textes, fuites, satellites | Méthode écrite, incertitudes dites | Aucun accès au terrain |
+| Adrian Zenz | Documents et statistiques chinois, fuites | Chacun peut relire ses sources | Il travaille pour une fondation anticommuniste ; il ne va pas sur place |
+| L’ASPI, institut australien | Images satellites | On voit les bâtiments | On ne voit pas les gens ; argent de la Défense australienne |
+| Des agences et des journaux | Voyages surveillés, entretiens à l’étranger | Comparent plusieurs témoins | Peu de temps, peu d’accès |
+| La Xinjiang Victims Database | Témoignages de familles, un nom par fiche | Des personnes, pas des totaux | Seulement les cas que l’on a osé signaler |
+| Des chercheurs chinois | Enquêtes sur place | Ils peuvent aller voir | Ils ne peuvent pas tout publier |
+
+**Que remarque-t-on ?** Ceux qui peuvent voir ne peuvent pas tout dire. Ceux qui peuvent tout dire ne peuvent pas aller voir. Il faut donc croiser.
+
+**Voici un exemple où croiser marche.** En avril 2021, l’État chinois a voulu montrer que la base de données des victimes était fausse. Il a donc vérifié ses 12 050 noms. Et il a répondu :
+
+- 1 342 noms sont inventés ;
+- 10 708 personnes existent bien ;
+- parmi elles, 6 962 « vivent normalement », 3 244 ont été **condamnées**, 238 sont mortes, 264 vivent à l’étranger.
+
+Lisez cette réponse deux fois. Elle voulait discréditer la base. Or elle confirme près de neuf noms sur dix, et reconnaît que plus d’une personne sur quatre est condamnée. **Deux adversaires, qui n’ont aucun intérêt commun, sont donc d’accord sur l’essentiel de cette liste.** C’est l’une des preuves les plus solides que l’on puisse avoir.
+
+### Écran 4.2 — Qui paie ?
+
+On vous dira un jour : « Tout cela est payé par les Américains. » Est-ce vrai ? En partie. Regardons.
+
+**Du côté américain**
+
+- La **NED**, une fondation financée par le Congrès des États-Unis, dit avoir versé 8,76 millions de dollars à des organisations ouïghoures entre 2004 et 2020. Le Congrès mondial ouïghour en a reçu une part.
+- **Radio Free Asia** est elle aussi payée par l’État américain. Elle a souvent été la première à donner des noms, car des journalistes ouïghours y téléphonaient dans la région. Son sort montre sa dépendance : en 2025, le président Trump coupe les fonds et la radio ferme ses rédactions ; au début de 2026, le Congrès vote de l’argent, et elle reprend.
+
+**Du côté chinois**
+
+- L’État paie ses médias, ses livres blancs, et des films sur le Xinjiang.
+- Il invite des journalistes, des diplomates et des vidéastes étrangers, et choisit l’itinéraire.
+
+**L’argent prouve-t-il le mensonge ?** Non. L’argent explique **pourquoi on parle de ce sujet-là**, et pas d’un autre. Il ne dit pas si c’est vrai. Un journaliste payé par Washington peut donner une information exacte. Un livre blanc payé par Pékin aussi : plusieurs faits de ce module en viennent.
+
+**La bonne question est donc : cette information tient-elle sans celui qui la donne ?** Voici trois cas.
+
+- Les naissances : elles viennent des annuaires chinois. Elles tiennent sans Zenz.
+- Les poursuites : elles viennent des procureurs chinois. Elles tiennent sans Human Rights Watch.
+- « Un million » : ce nombre repose sur des calculs faits par des gens engagés dans le débat. Il reste une estimation.
+
+**Et l’ingérence ?** Vous connaissez la règle des modules sur le Tibet : une ingérence prouvée n’efface pas une répression prouvée. Les États-Unis ont enfermé des Ouïghours à Guantánamo, puis ont pris la défense des Ouïghours contre Pékin. Leur intérêt a changé. Les faits de 2017, eux, n’en dépendent pas.
+
+### Écran 4.3 — Un témoin qui change son récit
+
+Les documents ne disent pas ce que l’on ressent, ni ce qui se passe la nuit. Pour cela, il faut des témoins. Or Pékin souligne que certains ont changé de version. C’est un argument sérieux : prenons le cas le plus connu, sans l’écarter.
+
+**<u>Tursunay Ziyawudun</u>** est une Ouïghoure du nord du Xinjiang, mariée à un Kazakh. Elle a été enfermée en 2018, puis libérée.
+
+- **Février 2020.** Elle est au Kazakhstan. Elle dit au site américain BuzzFeed News qu’elle n’a pas été battue ni maltraitée. Le pire, explique-t-elle, était la souffrance morale. Elle raconte que des jeunes femmes étaient emmenées la nuit, puis revenaient sans rien dire.
+- **Février 2021.** Elle est aux États-Unis. Elle dit à la BBC qu’elle a été battue, et violée plusieurs fois par des hommes masqués.
+
+**Les deux récits se contredisent. Comment l’expliquer ?** Trois réponses sont possibles.
+
+1. **Elle a menti la seconde fois.** C’est ce que dit Pékin. L’argument : elle vivait alors aux États-Unis, aidée par une association ouïghoure.
+2. **Elle s’est tue la première fois.** L’argument : au Kazakhstan, elle craignait d’être renvoyée en Chine, et elle le disait déjà dans cet entretien. De plus, beaucoup de victimes de viol mettent longtemps à parler.
+3. **Un mélange** : des souvenirs exacts, et d’autres changés par le temps ou par des questions répétées.
+
+**Peut-on trancher ?** Pas avec son seul témoignage. La BBC elle-même écrivait qu’il était impossible de tout vérifier.
+
+**Alors, que fait-on ?** On ne jette pas un récit parce qu’il a changé. On ne le prend pas non plus comme une preuve suffisante. On cherche **ce qui ne dépend pas de lui** :
+
+- d’autres personnes, qui ne se connaissent pas, décrivent-elles la même chose ? Pour les mauvais traitements, oui : l’ONU l’a constaté pour les deux tiers des anciens détenus interrogés. Pour les viols, plusieurs récits existent, mais l’ONU ne se prononce pas sur leur nombre ;
+- existe-t-il un document ? Pour les enfermements, oui. Pour les viols, non.
+
+**Et les témoins présentés par l’État ?** Il faut leur appliquer la même règle. Quand un proche resté au Xinjiang déclare devant une caméra officielle que tout va bien, dit-il vrai ? C’est possible. Mais il ne pourrait pas dire le contraire sans risque. Son récit, seul, ne suffit pas davantage.
+
+**Retenez la phrase du module sur le Tibet : l’a-t-il vécu, vu, ou entendu ?** Ajoutez-en une seconde : **que risquait-il à le dire, ce jour-là, à cet endroit-là ?**
+
+### Écran 4.4 — Le mot « génocide »
+
+Vous avez vu des faits. Reste un mot, qui divise même ceux qui sont d’accord sur les faits.
+
+**Que veut dire ce mot en droit ?** Une convention de l’ONU le définit depuis 1948. Il faut deux choses réunies :
+
+1. **un acte** : tuer, blesser gravement, imposer des conditions de vie mortelles, **empêcher les naissances**, ou transférer de force des enfants ;
+2. **une intention** : vouloir détruire, en tout ou en partie, un groupe national, ethnique, racial ou religieux **comme tel**.
+
+On peut donc, en droit, parler de génocide sans massacre. Beaucoup de gens l’ignorent, et pensent aussitôt à des morts par milliers. Or aucune des sources lues pour ce module ne décrit ici un massacre de masse.
+
+**Qui l’emploie, et sur quelle base ?**
+
+- **Les États-Unis**, en janvier 2021, à la veille d’un changement de président. Leur argument principal : les naissances empêchées. D’après la presse américaine, des juristes de leur propre ministère doutaient que les preuves suffisent.
+- **L’Assemblée nationale française**, le 20 janvier 2022, par 169 voix contre 1, avec 5 abstentions. Ce vote n’oblige à rien. Le gouvernement français, lui, a refusé d’employer le mot : ce n’est pas à lui, dit-il, d’en juger.
+
+**Qui ne l’emploie pas ?**
+
+- **Le rapport de l’ONU** n’utilise pas ce mot. Il dit que les faits « pourraient constituer des crimes internationaux, en particulier des **crimes contre l’humanité** ». C’est aussi l’un des crimes les plus graves qui existent. Mais il ne demande pas de prouver que l’on veut détruire un peuple.
+- **Pékin** rejette les deux mots. Son argument : la population ouïghoure a augmenté.
+
+**Où est la difficulté ?** Dans l’intention. Voulait-on détruire un peuple, ou le rendre obéissant, par la force ? Les textes connus parlent de contrôle et de transformation. Pour certains juristes, empêcher des naissances dans un peuple précis suffit à montrer l’intention. Pour d’autres, non. Aucun tribunal international n’a été saisi, donc aucun juge n’a tranché.
+
+**Le vote de 2022.** En octobre, au Conseil des droits de l’homme, on demande seulement d’ouvrir un débat sur le rapport. C’est refusé, par 19 voix contre 17, et 11 abstentions. Parmi ceux qui refusent, il y a des pays musulmans : l’Indonésie, le Pakistan, le Qatar. Pourquoi ? Certains ont des prêts et des chantiers chinois. Certains ne veulent pas que l’on vienne un jour regarder chez eux. Certains trouvent aussi que l’Occident choisit ses victimes.
+
+**Un vote ne dit pas ce qui s’est passé. Il dit qui a voulu en parler.**
+
+### Écran 4.5 — Et en France ?
+
+La France a connu des attentats, elle aussi, et elle a eu peur. Cet écran quitte donc le Xinjiang un instant. Une comparaison aide à voir ce qui est ordinaire, et ce qui ne l’est pas.
+
+**Premier cas : après le 13 novembre 2015.** Ce soir-là, des attentats tuent 130 personnes à Paris et à Saint-Denis. L’État déclare l’**état d’urgence**. Pendant près de deux ans, le ministre ou le préfet peut décider de fouiller une maison ou d’obliger quelqu’un à rester dans sa commune, **sans passer d’abord par un juge**.
+
+- Plus de 4 300 logements et locaux sont fouillés.
+- À la fin de juin 2017, ces fouilles ont mené à 30 enquêtes antiterroristes.
+
+La plupart de ces fouilles n’ont donc mené à aucune enquête pour terrorisme. Des musulmans ont dit avoir été visés pour leur seule pratique religieuse.
+
+**Ce qui se ressemble** : une peur réelle après des morts réels ; des décisions prises avant le juge ; des signes religieux pris pour un danger.
+
+**Ce qui diffère :**
+
+- **L’échelle.** Des milliers de fouilles, et non des centaines de milliers de personnes enfermées.
+- **Le recours.** On pouvait saisir un tribunal ensuite, et des décisions ont été annulées.
+- **Les comptes.** Ces chiffres viennent du Parlement, qui les a publiés pendant que cela se passait. Pour les centres du Xinjiang, on attend toujours un nombre.
+
+**Second cas, plus ancien et moins flatteur : l’Algérie.** De 1957 à 1961, l’armée française y combat des indépendantistes. Pour les couper des villageois, elle vide des villages entiers et déplace plus de deux millions de personnes, un quart du pays, dans des **camps de regroupement**. Officiellement, il s’agit de les protéger et de les moderniser. En 1959, un jeune fonctionnaire, <u>Michel Rocard</u>, futur Premier ministre, écrit un rapport sur la faim et la mort des enfants. L’historien <u>Fabien Sacriste</u> estime le nombre de morts à près de 200 000.
+
+**Ce qui se ressemble** : une population entière tenue pour suspecte, et le même vocabulaire, « protéger », « moderniser ». **Ce qui diffère** : c’était une guerre coloniale ; et un rapport a pu sortir, être publié dans la presse, et faire scandale.
+
+**À quoi sert cette comparaison ?** À éviter deux erreurs. La première : croire que « eux » sont comme cela, et « nous » non. La seconde : croire que, puisque nous l’avons fait, nous n’avons plus le droit de le dire.
+
+### Écran 4.6 — Point langue
+
+Vous avez la méthode. Il vous manque les mots, et d’abord ceux du quotidien. Car, avec des Chinois, on parle du Xinjiang surtout à table.
+
+**Manger :**
+
+- 馕 (náng) : le pain rond. Le mot vient du persan, comme le *naan* indien ;
+- 羊肉串 (yángròuchuàn) : la brochette d’agneau, vendue dans toute la Chine. Regardez le caractère 串 : deux morceaux sur un bâton ;
+- 大盘鸡 (dàpánjī) : « le poulet au grand plat », avec des pommes de terre et des nouilles larges ;
+- 手抓饭 (shǒuzhuāfàn) : « le riz que l’on prend à la main », c’est le *polo*. À l’oral, on dit souvent 抓饭 (zhuāfàn) ;
+- 哈密瓜 (Hāmìguā) : le melon de Hami.
+
+**Se déplacer et parler des gens :**
+
+- 巴扎 (bāzhā) : le marché. C’est le mot *bazar*, venu de l’ouïghour ;
+- 维族 (Wéizú) : la forme courte de 维吾尔族, très courante à l’oral ;
+- 内地 (nèidì) : « l’intérieur », c’est-à-dire le reste de la Chine, vu du Xinjiang ou du Tibet ;
+- 新疆人 (Xīnjiāngrén) : quelqu’un du Xinjiang. Attention, ce peut être un Han comme un Ouïghour.
+
+**Quelle heure est-il ?** Toute la Chine vit à l’heure de Pékin. Mais, au Xinjiang, le soleil se lève environ deux heures plus tard. Beaucoup d’habitants comptent donc avec une heure locale, 新疆时间 (Xīnjiāng shíjiān), qui a deux heures de retard sur 北京时间 (Běijīng shíjiān). Avant un rendez-vous, on demande :
+
+北京时间还是新疆时间？ (Běijīng shíjiān háishi Xīnjiāng shíjiān?) « À l’heure de Pékin ou à l’heure du Xinjiang ? »
+
+**Au restaurant, à l’oral :** 老板，来一个馕，十串羊肉串！ (Lǎobǎn, lái yí ge náng, shí chuàn yángròuchuàn!) « Patron, un pain et dix brochettes ! »
+
+**Entendre les mots officiels.** Dans les journaux, vous lirez 自治区 (zìzhìqū), la région autonome ; 稳定 (wěndìng), la stabilité ; 反恐 (fǎnkǒng), la lutte antiterroriste. Ces mots disent le point de vue de l’État. Les reconnaître vous aide à savoir qui parle.
+
+### Écran 4.7 — Clé de lecture : cinq questions, et une conversation
+
+Il reste à vous servir de tout cela. Voici cinq questions, à poser à tout article sur le Xinjiang, quel que soit son camp.
+
+1. **De quelle année parle-t-on ?** Une phrase au présent peut décrire 2018.
+2. **De quel endroit ?** Kashgar n’est pas Urumqi, et le Xinjiang n’est pas toute la Chine.
+3. **Est-ce un compte, ou une estimation ?** Si c’est une estimation, à partir de combien de cas ?
+4. **Cette information tient-elle sans celui qui la donne ?**
+5. **Que risquait la personne qui parle ?**
+
+**Trois raccourcis à éviter.**
+
+- « Il y a eu des attentats, **donc** il fallait le faire. » Le terrorisme était réel. Mais punir ceux qui tuent et enfermer ceux qui prient sont deux choses différentes.
+- « C’est payé par les Américains, **donc** c’est faux. » L’argent n’est pas une preuve, ni dans un sens ni dans l’autre.
+- « J’y suis allé, tout va bien, **donc** il ne s’est rien passé. » On a vu une rue, un jour, sans pouvoir poser de questions.
+
+**Et avec un ami chinois ?** Beaucoup de Chinois ont vu les images de 2009 et des attentats, mais n’ont jamais lu ce que vous venez de lire : en Chine, on n’en parle pas librement. Votre ami peut être sincère et choqué par vos mots. Il peut aussi savoir, et préférer se taire. Surtout, ne posez jamais ces questions à un Ouïghour qui vit en Chine, et encore moins par écrit : une réponse peut lui coûter très cher.
+
+Commencez donc par ce qu’il connaît :
+
+你吃过大盘鸡没有？ (Nǐ chīguo dàpánjī méiyǒu?) « Tu as déjà mangé du poulet au grand plat ? »
+
+La discussion ira peut-être plus loin, peut-être pas. C’est à lui de choisir.
+
+### Écran 4.8 — Ce qu’il faut retenir de cette partie, et des deux modules
+
+À qui peut-on se fier ? **À ce qui tient sans celui qui le dit.** Les naissances, les procès, les règlements sont dans des textes chinois. Les noms d’une base de données ont été confirmés par son adversaire. Pour le reste, on dit qui parle, sur quelle base, et ce que l’on ignore.
+
+Reprenons maintenant toute l’histoire en cinq phrases.
+
+1. Le Xinjiang, ce sont deux pays, la steppe et les oasis, réunis par les Qing en 1759.
+2. Ses habitants ont plusieurs origines, et aucun peuple n’y a toujours vécu seul.
+3. Après 1949, l’État chinois y a apporté des routes, des écoles et des millions d’habitants nouveaux, et une autonomie dont il garde les clés.
+4. Après des années de détente, la peur a grandi des deux côtés, jusqu’à des attentats.
+5. À partir de 2017, l’État a traité un peuple entier comme un risque. Il a enfermé un très grand nombre de gens, souvent sans procès.
+
+**Aucune de ces phrases n’efface les autres.** Les attentats n’effacent pas les centres. Les centres n’effacent pas les morts de 2009 ou de Kunming. Les routes n’effacent ni les uns ni les autres.
+
+Au début du premier module, deux récits se disputaient le passé : « c’est chinois depuis toujours », « c’est à nous depuis toujours ». Vous savez maintenant que le passé ne donne raison à aucun. La question d’aujourd’hui est ailleurs, et elle est plus simple à dire : **comment traite-t-on les gens qui vivent là ?**
