@@ -35,7 +35,7 @@ Il existe aussi deux lieux à part. À l’est, **Turfan** (吐鲁番, Tǔlǔfā
 
 [Photo : le Tianshan vu depuis la steppe ; photo : les dunes du Taklamakan. But : voir que les deux mondes n’ont rien en commun.]
 
-**Pourquoi cette coupure est-elle si importante ?** Parce que les deux moitiés n’ont pas eu les mêmes habitants ni les mêmes maîtres. Pendant la plus grande partie de l’histoire, ce sont deux pays. C’est un empire, celui des Qing, qui les réunit sous une seule autorité chinoise au XVIIIᵉ siècle, et qui leur donne un nom commun.
+**Pourquoi cette coupure est-elle si importante ?** Parce que les deux moitiés n’ont pas eu les mêmes habitants ni les mêmes maîtres. Pendant la plus grande partie de l’histoire, ce sont deux pays. C’est un empire installé à Pékin, celui des Qing, qui les réunit durablement au XVIIIᵉ siècle, et qui leur donne un nom commun.
 
 **Or il y a plusieurs noms, et chacun est un point de vue.**
 
@@ -101,7 +101,7 @@ Qui a creusé les premiers canaux ? On aimerait répondre « les ancêtres de te
 - Des chercheurs y ont vu des **migrants venus de l’ouest**, à cause de leur visage et de leurs tissus.
 - En 1989, l’écrivain ouïghour <u>Turghun Almas</u> (1924-2001) s’en est servi pour affirmer que **les Ouïghours étaient là avant la civilisation chinoise**. Son livre a été interdit deux ans plus tard.
 
-**Que dit la science ?** En 2021, une équipe internationale a étudié l’ADN de treize de ces personnes. La réponse a surpris tout le monde : elles ne viennent ni de l’ouest ni de l’est. Elles descendent d’une population très ancienne d’Asie, restée longtemps sans se mélanger. Pourtant, ces gens n’étaient pas coupés du monde : ils avaient du blé venu de l’ouest, du millet venu de l’est, et mangeaient des laitages. **On peut donc adopter la cuisine de ses voisins sans descendre d’eux.**
+**Que dit la science ?** En 2021, une équipe internationale a étudié l’ADN de treize de ces personnes. La réponse a surpris : elles ne viennent ni de l’ouest ni de l’est. Elles descendent d’une population très ancienne d’Asie, restée longtemps sans se mélanger. Pourtant, ces gens n’étaient pas coupés du monde : ils avaient du blé venu de l’ouest, du millet venu de l’est, et mangeaient des laitages. **On peut donc adopter la cuisine de ses voisins sans descendre d’eux.**
 
 Attention, treize personnes ne sont pas toute une région. L’étude parle de ces cimetières-là.
 
@@ -109,7 +109,7 @@ Attention, treize personnes ne sont pas toute une région. L’étude parle de c
 
 - À **Khotan**, une langue iranienne, cousine lointaine du persan.
 - À **Kucha** et à **Turfan**, des langues que l’on appelle **tokhariennes**. Elles appartiennent à la grande famille indo-européenne, comme le français.
-- À **Turfan** vivaient aussi de nombreux Chinois, arrivés comme soldats et colons. C’est l’oasis la plus proche de la Chine.
+- À **Turfan** vivaient aussi de nombreux Chinois, soldats, colons ou familles qui fuyaient les guerres. Vers l’an 500, ils y sont même la majorité. C’est une exception : Turfan est l’une des oasis les plus proches de la Chine.
 
 Le turc n’arrive en force que plus tard, à partir du IXᵉ siècle. Vous verrez dans la partie 2 avec qui.
 
@@ -160,7 +160,7 @@ En 60 av. J.-C., un chef xiongnu se soumet aux Han. La cour crée alors un poste
 1. En 640, ils prennent Turfan. En 648, ils battent Kucha.
 2. En 658, ils tiennent quatre garnisons, dont Kashgar et Khotan. Là encore, les familles royales restent.
 3. À partir de 670, l’<u>Empire tibétain</u> leur prend une partie des oasis ; les Tang les reprennent en 692.
-4. En 755, la révolte d’An Lushan éclate en Chine. La cour rappelle ses soldats. Peu à peu isolées, les dernières garnisons tombent vers 790, surtout aux mains des Tibétains.
+4. En 755, un général des Tang, An Lushan, se révolte en Chine. La cour rappelle donc ses soldats. Peu à peu isolées, les dernières garnisons tombent vers 790, surtout aux mains des Tibétains.
 
 Le module Le Tibet jusqu’en 1950 raconte la même guerre, vue depuis Lhassa.
 
@@ -168,10 +168,10 @@ Le module Le Tibet jusqu’en 1950 raconte la même guerre, vue depuis Lhassa.
 
 **C’est ici que commence la grande dispute.** La région est-elle chinoise « depuis les Han » ?
 
-- **Ce que dit l’État chinois**, dans un livre blanc de 2019 : en 60 av. J.-C., la région entre officiellement dans le territoire chinois. Sur quelle base ? La création du protecteur. Son intérêt : montrer que la souveraineté est ancienne, et que la conquête des Qing était un retour.
+- **Ce que dit l’État chinois**, dans un livre blanc de 2019 : en 60 av. J.-C., la région entre dans le territoire chinois. Sur quelle base ? La création du protecteur. Son intérêt : montrer que la souveraineté est ancienne, et que la conquête des Qing était un retour.
 - **Ce que l’on constate dans les sources** : une présence militaire réelle, deux fois, avec de très longues interruptions, dans des pays qui gardaient leurs rois.
 
-Les faits cités par le livre blanc sont donc exacts. **C’est le mot « depuis » qui pose problème : il fait oublier les siècles où il n’y a personne.**
+Les faits cités par le livre blanc sont donc exacts. **C’est le mot « depuis » qui pose problème : il fait oublier les siècles où aucun pouvoir venu de Chine ne commande ici.**
 
 ### Écran 2.2 — Les premiers Ouïghours : un empire, puis un royaume bouddhiste (744-1390)
 
@@ -179,7 +179,7 @@ Vers 790, les Tang partent. Qui arrive ? Pour le savoir, quittons un instant les
 
 **Un empire de la steppe.** En 744, un peuple de langue turque y fonde un empire : ce sont les <u>Ouïghours</u> de l’Antiquité, que les Chinois appellent 回鹘 (Huíhú). Leur nom est le même que celui des Ouïghours d’aujourd’hui, mais vous allez voir que le lien entre les deux n’est pas simple.
 
-Ils entrent dans l’histoire de la Chine par une guerre. En 755, An Lushan se révolte contre les Tang. Les Ouïghours envoient leur cavalerie et aident l’empereur à gagner. En échange, ils reçoivent d’énormes quantités de soie. Ils s’enrichissent, bâtissent une capitale, et leur souverain adopte une religion venue de Perse, le **manichéisme**, qui oppose la lumière et les ténèbres.
+Ils entrent dans l’histoire de la Chine par une guerre. C’est la révolte d’An Lushan, en 755, celle qui a vidé les garnisons des oasis. Les Ouïghours envoient leur cavalerie et aident l’empereur à gagner. En échange, ils reçoivent d’énormes quantités de soie. Ils s’enrichissent, bâtissent une capitale, et leur souverain adopte une religion venue de Perse, le **manichéisme**, qui oppose la lumière et les ténèbres.
 
 **La chute.** En 840, un autre peuple turc, les <u>Kirghizes</u>, détruit cette capitale. Les Ouïghours s’enfuient dans plusieurs directions. Une partie d’entre eux arrive à **Turfan**, prend la ville et y fonde un nouveau royaume : **Qocho** (高昌, Gāochāng).
 
@@ -189,7 +189,7 @@ Ils entrent dans l’histoire de la Chine par une guerre. En 755, An Lushan se r
 
 Ainsi, pendant des siècles, les gens que l’on appelle « Ouïghours » ne sont pas musulmans. Ils font peindre des bouddhas.
 
-**Pourquoi ce petit royaume compte-t-il autant ?** À cause de son écriture. En 1209, son roi comprend que les Mongols sont les plus forts et se soumet de lui-même à <u>Gengis Khan</u> (成吉思汗, Chéngjísī Hán). Or les Mongols n’écrivent pas encore leur langue. Ils prennent donc des Ouïghours comme secrétaires, et leur alphabet. Plus tard, les Mandchous le reprendront aux Mongols. Les enseignes en mandchou de la Cité interdite sont donc écrites avec un petit-fils de l’alphabet de Turfan.
+**Pourquoi ce petit royaume compte-t-il autant ?** À cause de son écriture. En 1209, son roi comprend que les Mongols sont les plus forts et se soumet de lui-même à <u>Gengis Khan</u> (成吉思汗, Chéngjísī Hán). Or les Mongols n’écrivent pas encore leur langue. Ils prennent donc des Ouïghours comme secrétaires, et leur alphabet. Plus tard, les Mandchous, le peuple du Nord-Est qui fondera l’empire des Qing, le reprendront aux Mongols. Les enseignes en mandchou de la Cité interdite sont donc écrites avec un petit-fils de l’alphabet de Turfan.
 
 **Comment le royaume finit-il ?** Au XIVᵉ siècle, il passe sous le contrôle de princes mongols d’Asie centrale. L’un d’eux, devenu musulman, attaque Turfan dans les années 1390 pour y imposer l’islam. La ville devient musulmane au cours du siècle suivant. Le mot « ouïghour » désignait un royaume bouddhiste. Une fois la ville musulmane, il sort peu à peu de l’usage. Il ne reviendra qu’au XXᵉ siècle.
 
@@ -201,11 +201,11 @@ Revenons en arrière, au Xᵉ siècle. Pendant que Turfan peint des bouddhas, qu
 
 **Qui sont les Karakhanides ?** Une dynastie turque (喀喇汗, Kālǎhàn), qui règne sur un vaste pays des deux côtés des montagnes, avec Kashgar parmi ses capitales. À l’ouest, elle a pour voisins de riches États musulmans, avec lesquels elle commerce et se bat.
 
-**Comment devient-elle musulmane ?** Par son roi. Selon la tradition, un prince de Kashgar, <u>Satuq Bughra Khan</u>, se convertit au Xᵉ siècle, renverse son oncle et impose sa foi. Le récit que l’on en possède a été écrit bien après et mêle histoire et miracles. Mais le résultat est sûr : vers l’an 950-960, les Karakhanides sont un État musulman. C’est l’un des premiers États turcs à le devenir.
+**Comment devient-elle musulmane ?** Par son roi. Selon la tradition, un prince de Kashgar, <u>Satuq Bughra Khan</u>, se convertit au Xᵉ siècle, renverse son oncle et impose sa foi. Le récit que l’on en possède a été écrit bien après et mêle histoire et miracles. Mais le résultat est sûr : au milieu du Xᵉ siècle, les Karakhanides deviennent un État musulman. C’est l’un des premiers États turcs à le devenir.
 
 [Photo : la tombe de Satuq Bughra Khan à Artush, en précisant que le bâtiment est moderne.]
 
-**La guerre avec Khotan.** Au sud-est de Kashgar, Khotan est un royaume bouddhiste, riche de son jade, allié de Dunhuang et de la cour de Chine. Les deux voisins s’affrontent pendant des dizaines d’années.
+**La guerre avec Khotan.** Au sud-est de Kashgar, Khotan est un royaume bouddhiste, riche de son jade. Il a pour alliés la cour de Chine et Dunhuang, la ville-oasis qui garde l’entrée de la Chine, au Gansu. Les deux voisins s’affrontent pendant des dizaines d’années.
 
 - En 971, Khotan a pris l’avantage : son roi envoie à la cour chinoise des Song un éléphant capturé à Kashgar.
 - Vers 1006, c’est fini : un chef karakhanide se fait appeler souverain de Khotan. Le royaume bouddhiste disparaît, et sa langue iranienne avec lui.
@@ -218,7 +218,7 @@ Revenons en arrière, au Xᵉ siècle. Pendant que Turfan peint des bouddhas, qu
 
 Cette guerre a bien eu lieu, et elle a bien étendu l’islam. Mais elle n’explique pas tout. Turfan, à l’est, ne devient musulmane que quatre siècles plus tard. Et presque toutes les grandes religions se sont répandues en partie par des rois et des guerres ; en France aussi, l’histoire commence souvent par le baptême d’un roi.
 
-**Une culture écrite en turc.** Au XIᵉ siècle, deux œuvres naissent dans cet État : un grand poème de conseils à un prince, le *Kutadgu Bilig*, et un dictionnaire du turc rédigé pour des lecteurs arabes, par <u>Mahmud de Kashgar</u>. Ce sont parmi les plus anciens grands textes des langues turques. Aujourd’hui, l’Ouzbékistan, la Turquie, les Ouïghours et l’État chinois les revendiquent tous comme leur patrimoine.
+**Une culture écrite en turc.** Au XIᵉ siècle, deux œuvres naissent dans cet État : un grand poème de conseils à un prince, le *Kutadgu Bilig*, offert vers 1070 au souverain de Kashgar, et un dictionnaire du turc rédigé pour des lecteurs arabes, par <u>Mahmud de Kashgar</u>. Ce sont parmi les plus anciens grands textes des langues turques. Aujourd’hui, l’Ouzbékistan, la Turquie, les Ouïghours et l’État chinois les revendiquent tous comme leur patrimoine.
 
 **Et donc, de qui descendent les Ouïghours d’aujourd’hui ?** Des deux royaumes à la fois : celui de Turfan, qui leur a laissé son nom, et celui de Kashgar, qui leur a laissé sa religion. Et, sous les deux, des habitants plus anciens des oasis.
 
@@ -228,11 +228,11 @@ Les deux royaumes turcs finissent l’un après l’autre sous l’autorité des
 
 **Les héritiers de Gengis Khan.** À sa mort, en 1227, l’empire se partage entre ses fils. La région revient surtout au deuxième, <u>Tchaghataï</u> (察合台, Cháhétái), et à ses descendants. En un siècle et demi, ces princes changent : ils parlent turc et deviennent musulmans, comme les gens qu’ils gouvernent.
 
-**Un État à Yarkand.** En 1514, l’un d’eux, <u>Saïd Khan</u>, prend Kashgar, Yarkand et Khotan. Son État, avec Yarkand pour capitale (叶尔羌, Yè’ěrqiāng), réunit peu à peu la plupart des oasis, parfois jusqu’à Hami. Il dure plus de cent cinquante ans. Ce n’est pas un État chinois : les Ming, au même moment, s’arrêtent à l’ouest du Gansu.
+**Un État à Yarkand.** En 1514, l’un d’eux, <u>Saïd Khan</u>, prend Kashgar, Yarkand et Khotan. Son État, avec Yarkand pour capitale (叶尔羌, Yè’ěrqiāng), réunit peu à peu la plupart des oasis, parfois jusqu’à Hami. Il dure plus de cent cinquante ans. Ce n’est pas un État chinois : les Ming, au même moment, s’arrêtent au bout du Gansu, la province chinoise voisine à l’est.
 
 [Carte : le khanat de Yarkand vers 1600, la Chine des Ming et la frontière de Jiayuguan.]
 
-**Alors, d’où vient le problème ? De la religion.** Au XVIᵉ siècle, des maîtres **soufis** arrivent de Samarcande et de sa région. Le **soufisme** est une voie de l’islam où l’on cherche à s’approcher de Dieu par la prière, le chant et l’enseignement d’un maître. Ces maîtres, les **khojas** (和卓, hézhuó), disent descendre du prophète Mahomet. Les princes les admirent et leur donnent des terres.
+**Alors, d’où vient le problème ? De la religion.** Au XVIᵉ siècle, des maîtres **soufis** arrivent de Samarcande, aujourd’hui en Ouzbékistan, et de sa région. Le **soufisme** est une voie de l’islam où l’on cherche à s’approcher de Dieu par la prière, le chant et l’enseignement d’un maître. Ces maîtres, les **khojas** (和卓, hézhuó), disent descendre du prophète Mahomet. Les princes les admirent et leur donnent des terres.
 
 Peu à peu, les maîtres deviennent plus puissants que leurs élèves. Mais leur famille se divise en deux branches, chacune avec ses fidèles :
 
@@ -241,7 +241,7 @@ Peu à peu, les maîtres deviennent plus puissants que leurs élèves. Mais leur
 
 Elles se disputent l’influence sur le prince, puis le pouvoir lui-même.
 
-**La faute de calcul.** Vers 1678, le chef de la Montagne blanche, <u>Afaq Khoja</u>, est chassé. Il cherche de l’aide et, selon plusieurs récits, va jusqu’à demander l’appui du dalaï-lama. Celui-ci l’aurait adressé à ses propres protégés : les <u>Dzoungars</u> (准噶尔, Zhǔngá’ěr), des Mongols de l’Ouest, bouddhistes, maîtres de la steppe du Nord.
+**La faute de calcul.** Dans les années 1670, le chef de la Montagne blanche, <u>Afaq Khoja</u>, est chassé par le prince. Il cherche de l’aide et, selon plusieurs récits, va jusqu’à demander l’appui du dalaï-lama. Celui-ci l’aurait adressé à ses propres protégés : les <u>Dzoungars</u> (准噶尔, Zhǔngá’ěr), des Mongols de l’Ouest, bouddhistes, maîtres de la steppe du Nord.
 
 Les Dzoungars viennent, prennent les oasis vers 1680, et **y restent**. Pendant plus de soixante-dix ans, des khojas gouvernent pour eux, et les villes paient un tribut. Un maître musulman, pour battre un autre musulman, a donc ouvert la porte à des bouddhistes.
 
@@ -259,14 +259,14 @@ Celui qui veut les détruire existe : c’est l’empire des Qing (1644-1912). L
 
 En trois ans, le pays se vide. Un historien chinois du XIXᵉ siècle, Wei Yuan, donne l’ordre de grandeur : sur environ 600 000 personnes, 40 foyers sur 100 emportés par la variole, 30 tués, 20 en fuite. L’historien américain Peter Perdue, comme d’autres, parle de génocide. Le livre blanc de 2019, lui, parle seulement d’une « rébellion » que l’on a réprimée.
 
-**Et le Sud ?** Deux frères khojas, que les Dzoungars gardaient en otages, sont libérés par les Qing pour gouverner les oasis en leur nom. Ils refusent, et veulent un pays à eux. Les Qing les battent en 1759, et un prince voisin les exécute. Désormais, la steppe et les oasis obéissent ensemble à l’empereur de Pékin. On les appelle bientôt 新疆.
+**Et le Sud ?** Les Dzoungars gardaient en otages une famille de khojas. Les Qing la libèrent, et comptent sur deux frères pour tenir les oasis en leur nom. Mais le plus jeune veut un pays à lui. En 1757, il tue un officier des Qing, et la guerre commence. En 1759, les frères battus s’enfuient vers l’ouest, où le prince du Badakhshan, dans l’Afghanistan et le Tadjikistan d’aujourd’hui, les élimine. Désormais, la steppe et les oasis obéissent ensemble à l’empereur de Pékin. On les appelle bientôt 新疆.
 
 **Un pays vidé, puis repeuplé.** C’est la conséquence la plus durable, et elle explique la carte des peuples d’aujourd’hui. Les Qing font venir en Dzoungarie :
 
 - des **Han** et des **Hui**, des musulmans de langue chinoise, pour cultiver la terre ;
 - des paysans musulmans du Sud, installés dans la vallée de l’Ili ;
 - des <u>Sibe</u> (锡伯族, Xībózú), soldats venus du Nord-Est, à l’autre bout de l’empire ;
-- en 1771, des <u>Torghuts</u>, des Mongols qui vivaient près de la Volga. Ils fuient la Russie. On cite souvent 300 000 départs ; un tiers seulement serait arrivé ;
+- en 1771, des <u>Torghuts</u>, des Mongols qui vivaient près de la Volga. La Russie se mêle de plus en plus de leurs affaires, et ils décident de revenir vers le pays de leurs ancêtres. Environ 170 000 personnes partent, d’après l’*Encyclopædia Universalis* ; la moitié à peine arrive. D’autres auteurs donnent de 150 000 à 400 000 départs ;
 - des **Kazakhs**, venus des steppes de l’ouest avec leurs troupeaux.
 
 [Carte animée : les Dzoungars s’effacent ; cinq flèches arrivent, une par peuple. But : comprendre que le mélange du Nord vient d’un vide.]
@@ -279,12 +279,12 @@ Les Qing ont conquis un pays plus grand que bien des royaumes, à des mois de ma
 
 **Un général, et des chefs locaux.** À partir de 1762, un général installé dans la vallée de l’Ili commande toute la région. C’est un pouvoir militaire, pas une province. Mais, dans les oasis, ce sont des notables musulmans, les **begs** (伯克, bókè), qui lèvent l’impôt, rendent la justice ordinaire et surveillent l’eau. La population garde sa langue et sa religion.
 
-**Séparer les gens.** Les soldats vivent dans des citadelles, à côté des villes. Les colons han et hui peuvent s’installer dans le Nord, mais pas dans le bassin du Tarim : seuls des marchands y passent, avec un permis. Pourquoi cette barrière ? La cour craint qu’ils ne trompent les habitants, et qu’une révolte n’éclate. Vers 1800, il y a environ 155 000 Han et Hui dans le Nord, et 320 000 musulmans turcophones dans le Sud, d’après les comptes des Qing.
+**Séparer les gens.** Les soldats vivent dans des citadelles, à côté des villes. Les colons han et hui peuvent s’installer dans le Nord, mais pas dans le bassin du Tarim : seuls des marchands y passent, avec un permis. Ils ne doivent ni y installer leur famille, ni se mêler aux habitants. Pourquoi cette barrière ? Pour l’ordre : moins les gens se rencontrent, moins il y a de querelles, et donc de révoltes à réprimer si loin de Pékin. Vers 1800, il y a environ 155 000 Han et Hui dans le Nord, et 320 000 musulmans turcophones dans le Sud, d’après les comptes des Qing.
 
 **Est-ce que cela marche ?** Les premières décennies sont plutôt calmes. Mais le système a deux faiblesses.
 
-1. **Les abus.** Personne ne surveille vraiment un fonctionnaire si éloigné. En 1765, à Uch-Turfan, des habitants épuisés par les corvées et humiliés par leur gouverneur se révoltent. Les Qing reprennent la ville après des mois de siège, exécutent plus de 2 000 hommes et déportent les femmes et les enfants.
-2. **Les exilés.** Des descendants des khojas vivent de l’autre côté des montagnes, à Kokand, aujourd’hui en Ouzbékistan. L’un d’eux, <u>Jahangir</u>, prend Kashgar en 1826 avec l’aide de cet État voisin. Beaucoup d’habitants l’accueillent, puis se lassent de ses pillages. Les Qing le capturent et l’exécutent.
+1. **Les abus.** Personne ne surveille vraiment un fonctionnaire si éloigné. En 1765, à Uch-Turfan, une oasis de l’ouest, des habitants épuisés par les corvées se révoltent. Ils accusent aussi le fils et les serviteurs du gouverneur d’avoir violé des femmes. Les Qing reprennent la ville après des mois de siège, exécutent plus de 2 000 hommes et déportent les femmes et les enfants.
+2. **Les exilés.** Des descendants des khojas vivent de l’autre côté des montagnes, à Kokand, aujourd’hui en Ouzbékistan. L’un d’eux, <u>Jahangir</u>, prend Kashgar en 1826 avec l’aide de cet État voisin. Une grande partie des habitants le suit. Les Qing reprennent la ville l’année suivante, le capturent en 1828 et l’exécutent à Pékin.
 
 À chaque crise, les Qing tiennent. Mais garder le Xinjiang coûte plus cher qu’il ne rapporte : il faut envoyer chaque année de l’argent des provinces de l’Est.
 
@@ -292,9 +292,9 @@ Les Qing ont conquis un pays plus grand que bien des royaumes, à des mois de ma
 
 ### Écran 2.7 — Tout perdre, tout reprendre (1864-1911)
 
-Dans les années 1850, d’immenses révoltes ravagent la Chine, dont celle des Taiping. L’argent promis à l’Ouest n’arrive plus. On demande donc davantage aux habitants.
+Dans les années 1850, d’immenses révoltes ravagent la Chine, dont celle des Taiping, dans le bassin du Yangtze. L’argent promis à l’Ouest n’arrive plus. Les Qing augmentent donc les impôts des habitants, en inventent de nouveaux, et vendent des postes de fonctionnaires.
 
-**1864 : l’explosion.** En 1862, des Hui se sont soulevés plus à l’est, au Shaanxi et au Gansu. Au Xinjiang, des soldats et des habitants hui craignent d’être tués par précaution. Ils prennent les armes les premiers, à Kucha puis à Urumqi. Les musulmans turcophones, excédés par les impôts et la corruption, se joignent à eux. En quelques mois, les Qing perdent presque tout, et les Han des villes sont massacrés en grand nombre.
+**1864 : l’explosion.** En 1862, des Hui se sont soulevés plus à l’est, au Shaanxi et au Gansu. Au Xinjiang, une rumeur court : les autorités prépareraient le massacre des Hui, par précaution. L’empereur dément. Mais, en juin 1864, des Hui prennent les armes les premiers, à Kucha puis à Urumqi. Les musulmans turcophones, excédés par les impôts et la corruption, se joignent à eux. En quelques mois, les Qing perdent presque tout, et les Han des villes sont massacrés en grand nombre.
 
 **Un nouvel homme fort : <u>Yaqub Beg</u>** (阿古柏, Āgǔbǎi). C’est un officier venu de Kokand, accompagné d’une petite troupe. Il profite des rivalités, soumet les oasis une par une, et fonde un État autour de Kashgar.
 
@@ -303,7 +303,12 @@ Dans les années 1850, d’immenses révoltes ravagent la Chine, dont celle des 
 
 On cite souvent la plainte d’un habitant : « Du temps des Chinois, il y avait de tout ; maintenant, il n’y a rien. »
 
-**Faut-il reprendre le Xinjiang ?** À Pékin, on hésite, car la mer paraît plus menacée que l’Ouest. Le général <u>Zuo Zongtang</u> (左宗棠, Zuǒ Zōngtáng) l’emporte : si l’on perd le Xinjiang, dit-il, la Mongolie puis Pékin seront en danger. Il emprunte de l’argent, prépare ses vivres, et avance en 1876. Yaqub Beg meurt en mai 1877. Maladie, poison, suicide ? Les récits se contredisent ; l’historien coréen Kim Hodong penche pour une attaque. Son État s’écroule aussitôt, et Kashgar tombe en décembre.
+**Faut-il reprendre le Xinjiang ?** À Pékin, deux hauts responsables s’opposent, et l’argent manque pour tout faire.
+
+- <u>Li Hongzhang</u> (李鸿章, Lǐ Hóngzhāng) veut garder l’argent pour la marine. Son argument : le danger vient de la mer, et l’empire peut vivre sans le Xinjiang.
+- Le général <u>Zuo Zongtang</u> (左宗棠, Zuǒ Zōngtáng) veut les deux. Son argument : tenir le Xinjiang protège la Mongolie, et tenir la Mongolie protège Pékin.
+
+En 1875, Zuo l’emporte. Il emprunte à des banques étrangères, prépare ses vivres, et avance en 1876. Yaqub Beg meurt en mai 1877. Maladie, poison, suicide ? Les récits se contredisent, et des historiens chinois écrivent encore qu’il s’est tué ; l’historien coréen Kim Hodong penche pour une attaque. Son État s’écroule aussitôt, et Kashgar tombe en décembre.
 
 Entre-temps, la Russie a occupé la vallée de l’Ili, en 1871. Elle en rend la plus grande partie par un traité, en 1881.
 
@@ -315,9 +320,9 @@ Entre-temps, la Russie a occupé la vallée de l’Ili, en 1871. Elle en rend la
 - Des indépendantistes ouïghours voient dans cet État une première **libération**. Il était bien indépendant des Qing.
 - Les historiens ajoutent ce que les deux oublient : il ne se disait pas « ouïghour », et une partie de la population a fini par souhaiter son départ.
 
-**1884 : une province.** Les Qing tirent la leçon : gouverner de loin ne suffit plus. Ils font du Xinjiang une province comme les autres, avec des magistrats chinois et Urumqi pour capitale. Les begs perdent leur rôle officiel. Des écoles chinoises ouvrent pour former des interprètes ; beaucoup de familles évitent d’y envoyer leurs fils.
+**1884 : une province.** Les Qing tirent la leçon : gouverner de loin ne suffit plus. Ils font du Xinjiang une province comme les autres, avec des magistrats chinois et Urumqi pour capitale. Les begs perdent leur rôle officiel. Des écoles chinoises ouvrent pour les enfants musulmans. Quelques élèves deviennent interprètes ou petits fonctionnaires, et leur famille y gagne. Mais d’autres s’enfuient, et leurs parents les cachent.
 
-**C’est donc en 1884, et non en 60 av. J.-C., que la région est administrée comme le reste de la Chine.** En pratique, sous le magistrat, les villages gardent leurs notables, leurs juges religieux et leurs habitudes.
+**C’est donc en 1884, et non en 60 av. J.-C., que la région est administrée comme le reste de la Chine.** En pratique, sous le magistrat, les villages proposent leurs propres chefs et leur responsable de l’eau, et gardent leurs juges religieux.
 
 ### Écran 2.8 — Ce qu’il faut retenir de cette partie
 
@@ -354,7 +359,7 @@ On présente souvent le Xinjiang comme une terre d’islam. C’est vrai aujourd
 **Comment est-il arrivé ?** Par les marchands et les moines venus de l’Inde, au début de notre ère. Les oasis l’adoptent d’abord, et c’est par elles qu’il passe en Chine. Deux villes ont joué un grand rôle.
 
 - **Kucha** (龟兹, Qiūcí). Près de la ville, à Kizil, on a creusé dans la falaise plus de 200 grottes, peintes entre le IIIᵉ et le VIIIᵉ siècle environ. Leur bleu vient d’une pierre d’Afghanistan, le lapis-lazuli. Le moine <u>Kumarajiva</u> (鸠摩罗什, Jiūmóluóshí), né à Kucha vers 344, traduit en chinois des textes que l’on récite encore dans les temples de Chine.
-- **Khotan**. On y copie des textes sacrés ; l’un d’eux part pour la Chine dès 282. En 644, le pèlerin chinois Xuanzang, le moine du *Voyage en Occident*, s’y arrête.
+- **Khotan**. On y copie des textes sacrés ; l’un d’eux part pour la Chine dès 282. En 644, le pèlerin chinois Xuanzang, le moine qui a inspiré le roman *La Pérégrination vers l’Ouest*, s’y arrête.
 
 [Photo : grotte de Kizil, détail au bleu de lapis-lazuli. Carte : le chemin du bouddhisme, de l’Inde à Dunhuang.]
 
@@ -418,7 +423,7 @@ Les notables font aussi travailler les villageois sans les payer : c’est la co
 Jusqu’ici, nous avons suivi les gens du Sud. Mais vous vous souvenez que la Dzoungarie a été vidée, puis repeuplée. Qui rencontre-t-on au nord et dans les montagnes, vers 1900 ?
 
 - **Les <u>Kazakhs</u>** (哈萨克族, Hāsàkèzú). Ce sont des bergers musulmans de langue turque. L’hiver, ils vivent dans les vallées ; l’été, ils montent leurs tentes de feutre dans les hauts pâturages de l’Altaï et du Tianshan. Ils sont organisés en clans, qui traversent les frontières sans les voir. Retenez-le : en 1944, ce détail deviendra une affaire internationale.
-- **Les <u>Kirghizes</u>** (柯尔克孜族, Kē’ěrkèzīzú). Ils mènent la même vie plus au sud, près de Kashgar. Leurs chanteurs récitent *Manas*, l’histoire d’un héros, plus longue que l’*Iliade* et l’*Odyssée* réunies. Ils la savent par cœur.
+- **Les <u>Kirghizes</u>** (柯尔克孜族, Kē’ěrkèzīzú). Ils mènent la même vie plus au sud, près de Kashgar. Leurs chanteurs récitent *Manas*, l’histoire d’un héros, plus longue que l’*Iliade* et l’*Odyssée* réunies. Ils la disent sans livre, et chaque chanteur a sa façon de la raconter.
 - **Les <u>Hui</u>** (回族, Huízú). Musulmans eux aussi, mais de langue chinoise. Ils sont soldats, aubergistes, marchands. Leur place est délicate : les Han les voient comme des musulmans, les musulmans turcophones les voient comme des Chinois. Selon les années, ils se battent contre les uns ou contre les autres.
 - **Les Mongols.** Les descendants des Torghuts élèvent leurs bêtes, et sont bouddhistes.
 - **Les Sibe.** Ils cultivent la vallée de l’Ili. Oubliés loin de chez eux, ils parlent encore une langue presque identique au mandchou.
@@ -433,13 +438,13 @@ Jusqu’ici, nous avons suivi les gens du Sud. Mais vous vous souvenez que la Dz
 
 ### Écran 3.5 — Comment on devient « ouïghour »
 
-Demandez à un habitant de Kashgar, en 1900, ce qu’il est. Il répond probablement : « musulman », ou « de Kashgar ». Les Chinois, eux, ont un mot méprisant : les « Turbans ». **Personne, ou presque, ne dit « ouïghour ».** Comment ce nom revient-il ?
+Demandez à un habitant de Kashgar, en 1900, ce qu’il est. Il répond probablement : « musulman », ou « de Kashgar ». Les Chinois, eux, disent « Turbans » (缠头, chántóu). Le mot est souvent méprisant ; certains habitants le reprennent pourtant pour parler d’eux-mêmes. **Personne, ou presque, ne dit « ouïghour ».** Comment ce nom revient-il ?
 
 **Première étape, vers 1910 : un nom retrouvé dans les livres.** Des savants européens étudient alors l’ancien royaume de Turfan. Leurs travaux sont lus dans l’Empire russe, où vivent des dizaines de milliers d’émigrés venus des oasis. L’un d’eux, un écrivain, signe « l’Enfant de l’Ouïghour ». L’idée plaît : nous aussi, nous avons eu un empire.
 
 **Deuxième étape, les années 1920 : un nom de combat.** La révolution de 1917 a fait naître l’Union soviétique. Celle-ci classe ses habitants par « nationalités ». En 1921, à Tachkent, des militants venus du Xinjiang prennent le nom « ouïghour » pour leur organisation. On lit souvent que le nom du peuple a été décidé ce jour-là. L’historien <u>David Brophy</u>, qui a travaillé sur les archives, répond que c’est trop simple : au début, c’était le nom d’un mouvement politique, et ses membres eux-mêmes n’étaient pas d’accord sur ceux qu’il désignait.
 
-**Troisième étape, 1934-1935 : un nom officiel.** Au Xinjiang, le gouverneur de l’époque, allié de Moscou, reprend la méthode soviétique. Il reconnaît quatorze peuples, et choisit trois caractères pour celui-ci : 维吾尔 (Wéiwú’ěr). Les communistes garderont cette liste après 1949.
+**Troisième étape, 1934-1935 : un nom officiel.** Au Xinjiang, le gouverneur de l’époque, allié de Moscou, reprend la méthode soviétique. Il reconnaît quatorze peuples, et choisit trois caractères pour celui-ci : 维吾尔 (Wéiwú’ěr). Les communistes garderont l’essentiel de cette liste après 1949.
 
 **Le nom est-il alors adopté par tous ?** Pas tout de suite. En 1934, un journal de Kashgar doit encore expliquer à ses lecteurs qu’ils sont des Ouïghours. Certains nationalistes refusent même ce nom : ils préfèrent « Turcs », pour ne pas être séparés des Kazakhs et des Kirghizes.
 
@@ -505,7 +510,7 @@ Ni l’un ni l’autre ne conquiert la région. Mais les fonctionnaires chinois 
 
 **Fallait-il les prendre ?** Les Allemands disaient les sauver de l’eau, du vol et de la destruction. Mais une partie des peintures a brûlé à Berlin, sous les bombes, pendant la Seconde Guerre mondiale. Aujourd’hui, en Chine, on parle de pillage. Ce que nous savons de l’histoire ancienne de la région repose pourtant en grande partie sur ces objets. Les deux phrases sont vraies.
 
-**Les maîtres d’école.** Un autre courant arrive, avec moins de bruit. Dans l’Empire russe et l’Empire ottoman, des musulmans veulent une école moderne : des mathématiques, de la géographie, et pas seulement la récitation du Coran. Des marchands d’Artush, les frères <u>Musabayev</u>, ouvrent une école de ce type en 1883. Ils envoient des jeunes étudier à Kazan, en Russie, et à Istanbul. En 1913, ils font venir un maître ottoman, qui enseigne aussi que tous les Turcs et tous les musulmans sont frères.
+**Les maîtres d’école.** Un autre courant arrive, avec moins de bruit. Dans l’Empire russe et l’Empire ottoman, des musulmans veulent une école moderne : des mathématiques, de la géographie, et pas seulement la récitation du Coran. Des marchands d’Artush, les frères <u>Musabayev</u>, ouvrent une école de ce type en 1883. Ils envoient des jeunes étudier à Kazan, en Russie, et à Istanbul. En 1914, un maître ottoman arrive à Artush avec l’appui de riches marchands. Il enseigne aussi que tous les Turcs et tous les musulmans sont frères. Les autorités ferment son école au bout de deux mois et l’emprisonnent.
 
 **Et donc ?** Les consuls passent, les écoles restent. Plusieurs des hommes qui fonderont la république de 1933 ont été formés dans ce milieu.
 
@@ -548,17 +553,17 @@ En 1931, un fonctionnaire chinois veut épouser une jeune musulmane de la régio
 
 **Pourquoi l’État tombe-t-il en quelques mois ?** Pour trois raisons.
 
-1. **Personne ne le reconnaît.** Il écrit à Moscou, à Londres, à Ankara, à Kaboul. L’URSS craint qu’il ne donne des idées à ses propres musulmans, et le combat. La Grande-Bretagne soutient le gouvernement chinois.
+1. **Personne ne le reconnaît.** Il écrit à Moscou, à Londres, à Ankara, à Kaboul. L’URSS a elle-même des millions de musulmans juste derrière la frontière : elle ne veut pas d’un État islamique voisin, et le combat. La Grande-Bretagne soutient le gouvernement chinois.
 2. **Les Hui le détruisent.** En février 1934, des troupes hui prennent Kashgar. Elles vengent aussi des Hui et des Han tués par les révoltés en 1933. Selon la presse de l’époque, de 1 700 à 2 000 habitants sont massacrés.
-3. **Ses chefs se divisent.** Khoja Niyaz négocie avec Moscou et Sheng Shicai. En échange d’un poste, il leur livre son propre Premier ministre.
+3. **Ses chefs se divisent.** Khoja Niyaz négocie avec Moscou et Sheng Shicai. Il accepte de dissoudre la république, et on le nomme vice-président du gouvernement d’Urumqi. Il livre aussi son propre Premier ministre à Sheng, d’après plusieurs récits.
 
 **Une remarque de méthode.** Le livre blanc chinois de 2019 écrit : « il n’y a jamais eu d’État appelé Turkestan oriental ». Or cet État a existé quelques mois, avec un journal, des monnaies et un gouvernement. Ce que l’on peut dire exactement est différent : **il a été proclamé, il a été éphémère, et aucun pays ne l’a reconnu.** De l’autre côté, des sites d’exilés en parlent comme d’un pays établi. Il n’a jamais tenu toute la région, ni même tout le Sud.
 
 ### Écran 4.4 — Sheng Shicai : Moscou à Urumqi (1933-1944)
 
-**<u>Sheng Shicai</u>** (盛世才, Shèng Shìcái) est un officier venu du nord-est de la Chine. En 1933, il tient Urumqi, mais Ma Zhongying l’assiège. Il lui faut un allié, vite. Le gouvernement chinois est à 2 500 kilomètres. L’Union soviétique est juste derrière la frontière.
+**<u>Sheng Shicai</u>** (盛世才, Shèng Shìcái) est un officier venu du nord-est de la Chine. En 1933, il tient Urumqi, mais Ma Zhongying l’assiège. Il lui faut un allié, vite. Le gouvernement chinois est à Nankin, à 3 000 kilomètres. L’Union soviétique est juste derrière la frontière.
 
-**Pourquoi Moscou accepte-t-elle ?** Parce que Staline ne veut à sa porte ni un État musulman, ni une base japonaise. En janvier 1934, des soldats et des avions soviétiques entrent donc dans la province et sauvent Sheng.
+**Pourquoi Moscou accepte-t-elle ?** Un rapport soviétique de 1944 donne une raison : empêcher le Japon, qui occupe déjà le nord-est de la Chine, de s’installer ici aussi. Sheng agite une autre peur : en 1934, il écrit à <u>Staline</u>, le chef de l’Union soviétique, que les Britanniques et les Japonais pourraient y créer un État musulman. En janvier 1934, des soldats et des avions soviétiques entrent donc dans la province et sauvent Sheng.
 
 **Ce que Sheng y gagne, ce que Moscou y gagne.**
 
@@ -568,11 +573,11 @@ En 1931, un fonctionnaire chinois veut épouser une jeune musulmane de la régio
 **Deux visages.** Le même homme ouvre des écoles et remplit les prisons.
 
 1. **L’ouverture.** Il proclame l’égalité entre les peuples, en reconnaît quatorze, et laisse chacun avoir ses écoles et ses journaux dans sa langue. C’est lui qui rend officiel le nom « ouïghour ».
-2. **La terreur.** En 1937, une révolte éclate à Kashgar. Des troupes soviétiques l’écrasent. Au même moment, Staline purge son propre pays. Sheng fait de même : chefs religieux, intellectuels, officiers, ouïghours, hui, han. Khoja Niyaz y passe aussi. Combien de victimes ? L’historien <u>James Millward</u> estime de 50 000 à 100 000 morts ; un autre auteur compte 100 000 personnes tuées, torturées ou emprisonnées. Aucun registre complet n’est public.
+2. **La terreur.** En 1937, une révolte éclate à Kashgar. Des troupes soviétiques l’écrasent. Au même moment, Staline purge son propre pays. Sheng fait de même : chefs religieux, intellectuels, officiers, ouïghours, hui, han. Khoja Niyaz est arrêté en novembre 1937, puis exécuté. Combien de victimes ? L’historien <u>James Millward</u> estime de 50 000 à 100 000 morts ; un autre auteur compte 100 000 personnes tuées, torturées ou emprisonnées. Aucun registre complet n’est public.
 
-**Le retournement.** En 1942, l’Allemagne avance en Russie, et Sheng pense que Staline va perdre. Il change de camp. Il se rapproche de <u>Tchang Kaï-chek</u> (蒋介石, Jiǎng Jièshí), le chef des nationalistes chinois, et chasse les Soviétiques. Des communistes chinois, qui travaillaient pour lui, sont arrêtés et exécutés en 1943. Parmi eux, <u>Mao Zemin</u> (毛泽民, Máo Zémín), le frère de Mao Zedong.
+**Le retournement.** En 1941, l’Allemagne envahit l’Union soviétique. En 1942, elle avance encore, et le protecteur de Sheng paraît près de s’écrouler. Sheng change donc de camp. Il se rapproche de <u>Tchang Kaï-chek</u> (蒋介石, Jiǎng Jièshí), le chef des nationalistes chinois, et chasse les Soviétiques. Des communistes chinois, qui travaillaient pour lui, sont arrêtés et exécutés en 1943. Parmi eux, <u>Mao Zemin</u> (毛泽民, Máo Zémín), le frère de Mao Zedong, le chef des communistes chinois.
 
-Un an plus tard, l’Allemagne recule. Sheng essaie de revenir vers Moscou. Trop tard : en septembre 1944, le gouvernement chinois l’éloigne avec un poste de ministre.
+Un an plus tard, l’Allemagne recule. Sheng essaie de revenir vers Moscou. Trop tard : Staline refuse. À la fin d’août 1944, le gouvernement chinois l’éloigne avec un poste de ministre.
 
 **Et donc ?** Sheng laisse deux choses qui vont exploser ensemble : des peuples qui ont maintenant un nom, une école, une élite ; et une haine du pouvoir chinois. Quant à Staline, il n’a pas pardonné.
 
@@ -586,11 +591,11 @@ Un an plus tard, l’Allemagne recule. Sheng essaie de revenir vers Moscou. Trop
 
 [Carte : les trois districts et le reste de la province, avec la rivière Manas comme ligne de front.]
 
-**Des massacres.** À Ghulja et alentour, des civils han sont tués, surtout dans les premiers mois. Une déclaration de janvier 1945 promet de « balayer » les Chinois et parle d’une « dette de sang ». Du côté du gouvernement, des prisonniers révoltés sont exécutés. Nos sources ne donnent pas de bilan sûr.
+**Des massacres.** À Ghulja et alentour, des civils han sont tués, surtout dans les premiers mois. Une déclaration de janvier 1945 promet de « balayer » les Chinois et parle d’une « dette de sang ». Du côté du gouvernement, des prisonniers sont torturés et exécutés. Nos sources ne donnent pas de bilan sûr.
 
-**Pourquoi Moscou arrête-t-elle tout ?** Parce qu’elle a obtenu mieux ailleurs. En août 1945, Staline signe un traité avec Tchang Kaï-chek et reçoit de grands avantages dans le nord-est de la Chine. La république devient une monnaie d’échange. Moscou la pousse donc à négocier. Elihan Tore refuse ; en juillet 1946, des agents l’emmènent en URSS, et il finira sa vie à Tachkent.
+**Pourquoi Moscou arrête-t-elle tout ?** Parce qu’elle a obtenu mieux ailleurs. En août 1945, Staline signe un traité avec Tchang Kaï-chek et reçoit de grands avantages dans le nord-est de la Chine. La république devient une monnaie d’échange. Moscou la pousse donc à négocier. Elihan Tore s’y oppose ; en juin 1946, des agents soviétiques l’emmènent de force, et il finira sa vie à Tachkent.
 
-**Un essai de gouvernement commun.** En juin 1946, un accord est signé. La république disparaît sur le papier, et une coalition se forme à Urumqi, avec le général <u>Zhang Zhizhong</u> (张治中, Zhāng Zhìzhōng). Son second est le nouveau chef des révoltés : <u>Ehmetjan Qasimi</u> (阿合买提江, Āhémǎitíjiāng), un Ouïghour de l’Ili formé à Moscou. En un an, tout casse : chacun accuse l’autre de ne pas respecter l’accord. En 1947, les trois districts se gouvernent de nouveau seuls.
+**Un essai de gouvernement commun.** L’accord est signé ce même mois de juin 1946. La république disparaît sur le papier, et une coalition se forme à Urumqi, avec le général <u>Zhang Zhizhong</u> (张治中, Zhāng Zhìzhōng). Son second est le nouveau chef des révoltés : <u>Ehmetjan Qasimi</u> (阿合买提江, Āhémǎitíjiāng), un Ouïghour de l’Ili formé à Moscou. En un an, tout casse : chacun accuse l’autre de ne pas respecter l’accord. En 1947, les trois districts se gouvernent de nouveau seuls.
 
 **Libération, complot ou marionnette ?** L’historien <u>Ablet Kamalov</u>, qui travaille au Kazakhstan, a comparé les récits. Presque chacun sert celui qui l’écrit. Les deux premières colonnes viennent de son travail.
 
@@ -629,15 +634,20 @@ Traître à tout le monde ? On peut lire cette liste autrement. Il a changé d�
 
 À l’été 1949, les communistes gagnent la guerre civile chinoise. Au Xinjiang, il reste deux pouvoirs : les nationalistes à Urumqi, les trois districts dans le Nord. Que vont-ils devenir ?
 
-**Moscou a déjà choisi.** En juin, <u>Liu Shaoqi</u>, l’un des chefs communistes chinois, rencontre Staline à Moscou. Celui-ci veut que les communistes prennent la province sans tarder : il craint que les Britanniques ne s’y servent des musulmans contre lui. Les trois districts n’ont donc plus de protecteur.
+**Moscou a déjà choisi.** Le 27 juin, <u>Liu Shaoqi</u>, l’un des chefs communistes chinois, rencontre Staline à Moscou. Le compte rendu de cette rencontre est public. Staline y dit deux choses.
+
+- **Il faut prendre la province sans tarder.** Sinon, les Britanniques pourraient y pousser les musulmans à continuer la guerre contre les communistes. Il rappelle aussi qu’elle a du pétrole et du coton.
+- **Il faut y installer des Chinois.** D’après lui, ils ne sont pas plus de 5 habitants sur 100 ; il conseille d’aller jusqu’à 30, pour développer le pays et garder la frontière.
+
+Les trois districts n’ont donc plus de protecteur.
 
 **Le fil des événements :**
 
-- **17 août.** Un envoyé de Mao, <u>Deng Liqun</u>, arrive à Ghulja. Il invite les chefs des trois districts à Pékin, pour préparer le nouvel État.
-- **Fin août.** Ehmetjan Qasimi et d’autres dirigeants partent en avion par l’URSS. L’avion s’écrase près du lac Baïkal. Il n’y a pas de survivant.
+- **Mi-août.** Un envoyé de Mao, <u>Deng Liqun</u>, arrive à Ghulja. Il invite les chefs des trois districts à Pékin, pour préparer le nouvel État.
+- **Vers le 25 août.** Ehmetjan Qasimi et d’autres dirigeants partent en avion par l’URSS. L’avion s’écrase près du lac Baïkal, le 27 d’après la version officielle. Il n’y a pas de survivant.
 - **2 septembre.** Staline l’annonce à Mao par un télégramme secret. Il propose d’envoyer une autre délégation.
-- **25 septembre.** À Urumqi, le général <u>Tao Zhiyue</u> et le gouverneur <u>Burhan Shahidi</u> passent du côté communiste, sans combat.
-- **12 octobre.** L’armée communiste entre dans la province. Mao a demandé à Staline de 30 à 50 avions de transport pour aller vite, et Staline a accepté.
+- **25 et 26 septembre.** À Urumqi, le général <u>Tao Zhiyue</u>, puis le gouverneur <u>Burhan Shahidi</u>, passent du côté communiste, sans combat.
+- **12 octobre.** L’armée communiste entre dans la province. Le 26 septembre, Mao a demandé à Staline de 30 à 50 avions de transport pour aller vite. Des avions soviétiques amènent les premiers soldats à Urumqi vers le 20 octobre.
 - **Décembre.** La population apprend enfin la mort des chefs de l’Ili.
 
 **Accident ou assassinat ?** C’est l’un des grands soupçons de cette histoire.
@@ -648,7 +658,7 @@ Traître à tout le monde ? On peut lire cette liste autrement. Il a changé d�
 
 **Le silence est établi. Le meurtre ne l’est pas.** Il n’est pas non plus exclu : une partie des archives n’a jamais été ouverte.
 
-**Et ceux qui refusent ?** Des nationalistes ouïghours partent vers l’Inde, puis la Turquie. Parmi eux, <u>Isa Alptekin</u>. Il avait combattu la république de l’Ili, trop soviétique à ses yeux, et travaillé avec le gouvernement nationaliste chinois, en espérant une vraie autonomie. C’est en exil qu’il deviendra la voix du Turkestan oriental.
+**Et ceux qui refusent ?** Des nationalistes ouïghours passent l’Himalaya vers l’Inde, puis gagnent la Turquie. Parmi eux, <u>Isa Alptekin</u>. Il avait combattu la république de l’Ili, trop soviétique à ses yeux, et travaillé avec le gouvernement nationaliste chinois, en espérant une vraie autonomie. C’est en exil qu’il deviendra la voix du Turkestan oriental.
 
 ### Écran 4.8 — Ce qu’il faut retenir de cette partie, et du module
 
