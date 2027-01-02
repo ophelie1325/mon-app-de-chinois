@@ -252,7 +252,7 @@ Une dispute entre États finit souvent par toucher des gens.
 
 La Chine se sent attaquée. Certains de ses diplomates répondent sur un ton que l’on ne leur connaissait pas.
 
-**Le nom vient d’un film.** À l’été 2017, ***Wolf Warrior 2*** (战狼, Zhànláng, « loup guerrier ») bat tous les records en Chine : 5,68 milliards de yuans de recettes. Un ancien soldat y sauve des ouvriers chinois en Afrique, face à des mercenaires menés par un Américain. À la fin, un passeport chinois remplit l’écran. Le message dit en substance : si vous êtes en danger à l’étranger, une patrie forte est derrière vous.
+**Le nom vient d’un film.** À l’été 2017, *Wolf Warrior 2* (战狼, Zhànláng, « loup guerrier ») bat tous les records en Chine : 5,68 milliards de yuans de recettes. Un ancien soldat y sauve des ouvriers chinois en Afrique, face à des mercenaires menés par un Américain. À la fin, un passeport chinois remplit l’écran. Le message dit en substance : si vous êtes en danger à l’étranger, une patrie forte est derrière vous.
 
 **Pourquoi ce film plaît-il tant ?** Il y a des explosions. Mais il y a aussi un sentiment vrai. Des millions de Chinois travaillent ou voyagent maintenant loin de chez eux. L’idée que leur pays viendra les chercher est nouvelle, et elle fait du bien.
 
@@ -485,7 +485,7 @@ Relisez la dernière ligne. C’est ce que les manifestants de 2019 voulaient em
 **Ce qui change en premier, c’est ce que l’on ose faire.** Une loi aux mots flous agit avant tout procès : on efface des messages, on retire des livres, on dissout une association. Puis viennent les affaires.
 
 - **Les candidats.** En juillet 2020, l’opposition organise un vote pour choisir ses candidats. En janvier 2021, la police arrête ceux qui y ont participé. On les appelle « les 47 ». Leur crime ? Ils voulaient gagner la majorité, puis bloquer le budget. Pour les juges, c’est une subversion. En novembre 2024, quarante-cinq d’entre eux sont condamnés, de quatre à dix ans de prison.
-- **Un journal.** ***Apple Daily***, grand quotidien populaire et très critique, ferme en juin 2021 : son argent est bloqué, ses chefs sont arrêtés. Son patron, **Jimmy Lai** (黎智英, Lí Zhìyīng), est né à Canton et arrivé caché dans un bateau, à douze ans. Il a fait fortune dans les vêtements. Il avait demandé à des responsables américains de sanctionner Pékin. En février 2026, à 78 ans, il est condamné à vingt ans de prison. Pour les juges, il a conspiré avec l’étranger. Pour l’ONU, il doit être libéré.
+- **Un journal.** *Apple Daily*, grand quotidien populaire et très critique, ferme en juin 2021 : son argent est bloqué, ses chefs sont arrêtés. Son patron, **Jimmy Lai** (黎智英, Lí Zhìyīng), est né à Canton et arrivé caché dans un bateau, à douze ans. Il a fait fortune dans les vêtements. Il avait demandé à des responsables américains de sanctionner Pékin. En février 2026, à 78 ans, il est condamné à vingt ans de prison. Pour les juges, il a conspiré avec l’étranger. Pour l’ONU, il doit être libéré.
 - **Les élections.** En mars 2021, Pékin change la règle. Tout candidat doit être reconnu « **patriote** » par un comité. Le parlement passe de 70 à 90 sièges, mais les habitants n’en élisent plus directement que 20, au lieu de 35.
 
 [Graphique : la part des électeurs qui votent pour leurs députés : 58 % en 2016, 30 % en 2021, 32 % en 2025]
