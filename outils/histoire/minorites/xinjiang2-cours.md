@@ -65,7 +65,7 @@ L’écran précédent parlait de lois. Mais un pouvoir s’installe aussi avec 
 
 [Photo d’époque : des soldats-paysans du Bingtuan au travail, années 1950, si la fiche établit la source et le droit. Carte : les villes du Bingtuan.]
 
-**Ensuite, d’autres arrivent, et c’est voulu.** Souvenez-vous du premier module : en juin 1949, Staline conseillait aux communistes chinois de faire passer les Chinois de 5 à 30 habitants sur 100. Ses raisons : développer le pays et garder la frontière. Aucune source lue ne prouve que Pékin a suivi ce conseil-là. Mais l’idée était dans l’air, et les départs s’organisent. Viennent d’abord des jeunes gens des grandes villes, envoyés défricher l’Ouest : environ 100 000 pour la seule ville de Shanghai, dans les années 1960. À partir de 1962, le train atteint Urumqi, et le voyage devient plus facile. Plus tard viennent des ouvriers du pétrole, puis des paysans et des commerçants du Sichuan, du Henan et du Gansu, qui cherchent un revenu.
+**Ensuite, d’autres arrivent, et c’est voulu.** Souvenez-vous du premier module : en juin 1949, Staline conseillait aux communistes chinois de faire passer les Chinois de 5 à 30 habitants sur 100. Ses raisons : développer le pays et garder la frontière. Aucune source lue ne prouve que Pékin a suivi ce conseil-là. C’est pourtant bien ce qui se passe : des départs s’organisent. Viennent d’abord des jeunes gens des grandes villes, envoyés défricher l’Ouest : environ 100 000 pour la seule ville de Shanghai, dans les années 1960. À partir de 1962, le train atteint Urumqi, et le voyage devient plus facile. Plus tard viennent des ouvriers du pétrole, puis des paysans et des commerçants du Sichuan, du Henan et du Gansu, qui cherchent un revenu.
 
 **Les recensements montrent l’effet :**
 

@@ -1,6 +1,6 @@
 # Le Xinjiang depuis 1949 — notes d’écriture (1er janvier 2027)
 
-Module `xinjiang2`, ligne 15 de `methode-codage-modules.md`. Texte : `xinjiang2-cours.md` (33 écrans, quatre parties). 99 consultations web, refus et redirections compris. Exercices : pas écrits (ligne 16).
+Module `xinjiang2`, ligne 15 de `methode-codage-modules.md`. Texte : `xinjiang2-cours.md` (33 écrans, quatre parties). 99 consultations web, refus et redirections compris. Exercices : écrits à la ligne 16 (voir section 6).
 
 **Le passage suivant relit le cours sans ces notes, puis les ouvre.**
 
@@ -76,3 +76,59 @@ Beaucoup de pages n’ont pu être lues que par l’outil qui les résume : les 
 Cartes : subdivisions de 1955 ; villes du Bingtuan ; Tarim à trois dates ; passages de 1962 ; Lop Nor et distances ; richesse et peuples en 2000 ; attentats de 2013-2014. Graphiques : population (cinq dates), poursuites (2017-2021), naissances (quatre points). Schéma : du signe à la décision. Photos : soldats-paysans, peupliers du Tarim, page en ouïghour, mosquée Id Kah, extérieur d’un centre. Jamais de détenu identifiable ni de personne vivante (Saifuddin Azizi, Hu Yaobang : morts, portrait possible si libre).
 
 Fiches : noms soulignés du texte. Personnes vivantes (Ilham Tohti, Rahile Dawut, Rebiya Kadeer, Adrian Zenz, Chen Quanguo, Tursunay Ziyawudun…) : fiche sans photo, faits du cours seulement.
+
+## 6. Contrôle du cours et exercices (ligne 16, 2 janvier 2027 au matin)
+
+Environ 96 consultations web (refus et redirections compris). La section 4 ci-dessus est traitée ; ce qui reste ouvert est en fin de section.
+
+**Erreurs corrigées dans le cours**
+
+- 3.4 : taux de natalité de 2021, 6,16 ‰ (donnée officielle) et non 5,6 (Li et Qiu, 2024, seuls à donner ce chiffre). Ouïghours du Xinjiang : 10,0 millions en 2010 (10 001 300) et non 10,2, puis 11,6 (11 624 300) en 2020.
+- 3.5 : la famille de Rahile Dawut n’est pas restée « six ans » sans rien savoir : RFA confirme son emprisonnement en juillet 2021. Appel rejeté ajouté. Religion : « mineur, étudiant ou fonctionnaire » remplacé par ce que disent l’ONU (enfants, paragraphe 82) et un panneau de 2006 (employés de l’État, Parti). Argent de l’ASPI chiffré (Défense australienne 43 %, gouvernement américain 11,6 %, 2023-2024).
+- 4.4 : « aucun tribunal international n’a été saisi » était faux : la Cour pénale internationale l’a été en 2020 et s’est dite sans compétence pour l’essentiel. « Tribunal ouïghour » de Londres ajouté, avec sa nature et qui l’a demandé. Raisons des pays qui refusent le débat : nos suppositions remplacées par deux explications attribuées.
+- 2.5 : Kunming, cinq attaquants sur place dans un groupe de huit, et non huit ; morts des auteurs séparés des victimes à Pékin et Urumqi ; 2 000 morts avancés par le Congrès mondial ouïghour pour Yarkand, non prouvés.
+- 2.4 : douze émeutiers tués par la police, selon l’État ; attaques à la seringue avant les manifestations de septembre.
+- 2.2 : cause de Baren ajoutée (contrôle des naissances étendu aux Ouïghours).
+- 1.5 : 45 essais (23 à l’air libre, 22 sous terre) ; aides aussi à des civils ; relecture d’Arjun Makhijani.
+- 1.1 : Saifuddin, seul Ouïghour secrétaire du Parti (1972-1978). 1.2 : conseil de Staline de 1949 rappelé, sans dire qu’il a été suivi ; 100 000 jeunes de Shanghai. 2.1 : alphabet latin de 1965 à 1982. 2.3 : points au gaokao réduits en 2019.
+- 3.1 : texte du règlement (渲染宗教狂热 : « fanatisme religieux ») ; les 7 629 postes viennent d’une fuite, pas d’un discours publié. 3.2 : le livre blanc ne dit pas « volontaire », ce sont les porte-parole. 3.3 : huit entretiens, huit villages. 3.7 : 97 % est un taux de scolarisation. 3.8 : Ma Xingrui, puis Chen Xiaojiang ; un demi-million de prisonniers, estimation de HRW en 2022.
+- 4.3 : dates d’enfermement, contrôles faits par la BBC, peur d’être violée déjà dite dans le premier entretien. 4.5 : Amnesty (60 personnes) et Conseil d’État (juillet 2016).
+- 4.6 : 维族 se reconnaît, mais ne s’emploie pas : consigne de l’agence Xinhua (2016).
+
+**Sources ouvertes à cette étape (à ajouter aux sources par passage)**
+
+- 1.1 : https://en.wikipedia.org/wiki/Party_Secretary_of_Xinjiang (aussi pour 3.8)
+- 1.2 : https://www.whb.cn/zhuzhan/jiaodian/20151008/38978.html ; conseil de Staline : https://digitalarchive.wilsoncenter.org/document/113380 (ouvert pour `xinjiang1`)
+- 1.5 : https://ieer.org/wp/wp-content/uploads/2022/06/Chinese-testing-at-Lop-Nur-for-ICAN-by-Arjun-Makhijani-June-2022.pdf
+- 2.1 : https://en.wikipedia.org/wiki/Uyghur_New_Script
+- 2.2 : https://en.wikipedia.org/wiki/Barin_uprising
+- 2.3 : https://hongkongfp.com/2019/05/18/china-pushes-inter-ethnic-marriage-xinjiang-assimilation-drive/
+- 2.5 : https://en.wikipedia.org/wiki/2014_Kunming_attack ; https://en.wikipedia.org/wiki/2014_Yarkand_violence
+- 3.1 : https://www.chinalawtranslate.com/xinjiang-uyghur-autonomous-region-regulation-on-de-extremification/ ; https://www.timesofisrael.com/infected-data-shows-how-china-criminalized-muslim-faith/ (AP) ; https://chinadigitaltimes.net/2020/02/leaked-karakax-list-exposes-system-of-targeted-cultural-genocide-in-xinjiang/ ; ONU, note 222 (7 629)
+- 3.2 : https://u.osu.edu/mclc/2022/05/25/secret-police-files-on-chinas-repression-in-xinjiang ; https://www.icij.org/investigations/china-cables/xinjiang-police-files-uyghur-mugshots-detention/ (quatorze médias, 12 %)
+- 3.4 : https://news.ifeng.com/c/8Eqizo814wr (6,16 ‰) ; https://language.chinadaily.com.cn/a/202109/26/WS61501bd8a310cdd39bc6b986_2.html (recensements) et la page 3 (règles de 1992 et 2017)
+- 3.5 : https://www.theartnewspaper.com/2020/11/03/uyghur-civilisation-in-china-continues-to-be-erased-as-part-of-chilling-mission (imam Asim) ; https://www.middleeasteye.net/news/china-demolishes-thousands-mosques-erase-uighur-culture ; https://www.cecc.gov/publications/commission-analysis/xinjiang-government-continues-restrictions-on-mosque-attendance ; https://ad-aspi.s3.ap-southeast-2.amazonaws.com/2025-03/ASPI%20Funding%202023-24.pdf
+- 3.6 : https://globaltimes.cn/page/202106/1225996.shtml
+- 4.3 : https://www.rnz.co.nz/news/world/435753/uighur-camp-detainees-allege-systematic-rape (article de la BBC repris) ; https://www.buzzfeednews.com/article/meghara/china-uighur-xinjiang-kazakhstan (original anglais ; remplace la version japonaise et le blog)
+- 4.4 : https://www.aljazeera.com/news/2020/12/15/icc-rejects-uighur-genocide-complaint-against-china ; https://en.wikipedia.org/wiki/Uyghur_Tribunal
+- 4.5 : https://www.amnesty.org/fr/latest/news/2016/02/france-disproportionate-emergency-measures-leave-hundreds-traumatized/ ; https://conseil-etat.fr/actualites/perquisitions-sur-le-fondement-de-l-etat-d-urgence
+- 4.6 : https://chinadigitaltimes.net/chinese/?p=649598 (consigne de Xinhua)
+
+Confirmés sans changement : chiffres de l’ONU (40 entretiens, 26 anciens détenus, deux tiers, 243 stérilisations pour 100 000, 12 050 noms), HRW (540 826 ; 10,8 % puis 87 %), embauche de 2010 (CECC), Guantánamo (22 hommes, six pays), livre blanc de 2025, vote de l’ONU (19-17-11).
+
+**Pas confirmé dans une source ouverte (à tenter à la ligne 19, sinon attribuer ou retirer)**
+
+- 1.1 : dates de la réforme agraire (le texte n’en donne pas) ; récit du nom de la région, une seule source (tribune chinoise, déjà attribuée).
+- 1.4 : les cinq morts du 29 mai 1962 reposent sur Wikipédia (« selon le récit le plus cité »).
+- 2.1 : la conduite de Hu Yaobang au Xinjiang même ; le lien entre Tian’anmen et la fin de la détente ; article de la China Quarterly sur Wang Enmao non ouvert.
+- 2.2 : Document n° 7 et HRW 2000 : page non rouverte aujourd’hui. 2.5 : bilan du 22 mai vu dans The China Story (43 morts, dont 4 attaquants).
+- 3.1 : fonctionnaires logés chez des familles. 3.8 : moins de barrages ; visites de la diaspora encadrées.
+- 4.4 : article II de la convention de 1948, à relier à son texte ; doutes des juristes américains (Foreign Policy, vérifié en décembre).
+- 4.5 : 130 morts ; chiffres des fouilles (Public Sénat, lu hier ; le bilan de l’Assemblée était en maintenance). 4.6 : origine persane de 馕 ; écart réel de deux heures au soleil (à Urumqi, à peu près).
+- Distances Lop Nor-Korla-Turfan : à calculer avec la carte.
+
+À signaler au module De 2017 à 2021 (autre file) : rien à corriger ; il peut renvoyer ici.
+
+**Exercices** : `xinjiang2-exercices/`, 79 questions (16, 17, 21, 16, et 9 pour la synthèse), et 3 questions gardées dans `xinjiang2-reserve.md`. Structure contrôlée par `exercices.py` sur un module simulé : zéro échec. Aucune question de carte, donc aucun fond à créer. Points à une seule question : partie 1, D3 ; partie 2, D2, E3, G2 ; partie 4, H1. Aucun jeu sur les nombres de morts ni sur les viols. Écrans sans question propre : 1.0, 2.0, 3.0, 4.0 et les conclusions. À la ligne 19 : passer `diagexos.js` et `vuesexos.py`.
+
+**Fiches nouvelles** : Arjun Makhijani, Geoffrey Nice, Ma Xingrui, Chen Xiaojiang (personnes vivantes : pas de photo).
