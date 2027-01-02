@@ -151,9 +151,9 @@ Retour : La bonne décennie suffit. L’année exacte est un plus.
 
 Centre : L’erreur judiciaire | 1995-2016
 
-A : Causes | dans l’enquête
+A : Se tromper | dans l’enquête
 
-B : Causes | dans le contrôle
+B : Laisser passer | dans le contrôle
 
 C : Ce qui change | depuis 2007
 

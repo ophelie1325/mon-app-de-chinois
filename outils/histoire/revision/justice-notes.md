@@ -80,3 +80,28 @@ Anciens → nouveaux écrans : 1.1 → 1.1 et 1.2 ; 1.2 → 1.3 ; 1.3 → 1.4 ; 
 ## 8. Exercices
 
 Contrôlés avec les règles de `exercices.py` sur une copie locale du module : zéro échec. Aucune question CARTE : le module se prête peu à la géographie. Un schéma (1.4 ou 3.1) pourrait servir de document au passage B. À refaire après la lecture d’Ophélie si le texte change.
+
+## 9. Passage B (2 janvier 2027) : contrôle et mise en ligne
+
+Le texte de référence est maintenant `outils/histoire/textes/module-societe-5-justice.md`, et les exercices `outils/histoire/exercices/justice-0.md` à `-5.md`.
+
+**Points de la section 4, rouverts**
+
+1. Réforme de la procédure pénale : confirmée. Le Comité permanent l’a transmise à l’Assemblée le 31 décembre 2026 ; session le 5 mars 2027 (site de la Cour suprême). Articles 75 et 91 lus dans la copie de NPC Observer : 20 jours, 30 jours dans les cas graves. **À revoir après le vote de mars 2027 : écrans 3.1, 3.2 et 3.4.**
+2. Enquête sur la peine de mort : la page de la revue confirme plus de 30 000 réponses, une majorité pour le maintien et « près de 80 % » qui acceptent un remplacement. Le chiffre exact de 68,3 % vient toujours d’un extrait. 46 crimes : pas de confirmation nouvelle.
+3. Erreurs judiciaires : Chen Yongsheng, 2015, réunit près de cent affaires, une seule sans torture ; les neuf interventions du Parti ou de l’administration sont confirmées dans le même article. « Dix-neuf sur vingt » reste lu dans un extrait. Auteurs des vingt-quatre affaires : Chen Yongsheng et Shao Cong.
+4. Ministère de la Justice : supprimé en 1959, rétabli en 1979 (Wikipédia en anglais) ; « une vingtaine d’années » est juste.
+5. Dossiers sensibles et Wang Quanzhang : confirmés par NPR, 28 janvier 2019.
+6. Fengqiao : corrigé d’après Bu Qingping (2020) ; le tournant des années 1990 concerne l’ordre public, la médiation vient surtout au XXIᵉ siècle.
+7. Chen Guangzhong, 23 septembre 2026 : page toujours inaccessible, extrait seulement.
+8. 1983 : confirmé (Cui Min) ; loi du 2 septembre 1983, meurtre, viol, vol, explosion.
+9. Rééducation par le travail : **corrigé**. Aucune durée en 1957 ; un à trois ans, plus un an, à partir de 1979 (Yu Jianrong).
+10. Zhou Guangquan : entretien relu dans The Paper. **Corrigé** : il cite les aveux, les procès séparés et la note des procureurs. L’absence des témoins est une critique à part ; la phrase publiée à ce sujet est ambiguë.
+11. Point langue : 冤枉, 官司 et 说法 au ton neutre, comme dans le Xiandai Hanyu cidian. Relecture par une personne de langue maternelle toujours souhaitable.
+
+Ajouté : la loi sur les avocats de 2026 demande d’étendre la défense à toutes les affaires pénales (3.2). Statistiques de 2025 (source [2]) relues une par une : conformes. Réparation de 495,94 yuans par jour : confirmée, à partir du 18 mai 2026.
+
+**Images.** Trouvées sur Wikimedia Commons : salle d’audience, Cour suprême, tribunal de proximité, avis de recherche de 1970 (nom et visage floutés par nous), cabinets d’avocats, aide juridique et bureau des notaires, médiation, rivière de Cangnan, tribunal d’Internet de Canton, maison de détention, centre de Shayang, commissariat, bête à une corne (deux), portrait de Peng Zhen.
+Manquent : le procès de 1988 et un portrait de Nie Shubin (rien dans les catégories de Commons à leur nom ni à Cangnan ; les photos connues sont des photos de presse ou de famille ; autres collections pas encore cherchées) ; un tribunal vers 1980. La photo du procès de la « bande des Quatre » (1980) existe sur Commons, mais la fiche ne la dit libre qu’aux États-Unis : écartée. Écartés aussi : une décision de rééducation de 2009, qui montre le numéro d’identité d’une personne, et des détenus reconnaissables à Shayang.
+
+**Fiches** : 21. Portrait pour Peng Zhen seulement ; les autres personnes sont vivantes, ou sans image libre.

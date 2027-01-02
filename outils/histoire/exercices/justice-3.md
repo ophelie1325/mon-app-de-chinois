@@ -60,7 +60,7 @@ C : Le tribunal
 - [C] La peine, à la fin. (A1)
 - [A] La convocation de douze heures. (A1)
 
-Retour : Regardez la colonne du milieu : c’est elle qui compte le plus.
+Retour : Regardez la case du parquet : c’est elle qui compte le plus.
 
 ### Q3 · PLUS · Un journal chinois écrit que le suspect est 逮捕 (dàibǔ). Que savez-vous de plus ?
 
@@ -168,7 +168,7 @@ Retour : La règle est devenue une loi. La question de l’avocat reste ouverte.
 - en trop : les juges ne lisent pas le chinois (E1)
 - en trop : la loi interdit d’acquitter (E1)
 
-Retour : La dernière cause est rassurante, les trois autres le sont moins.
+Retour : Le tri fait au parquet est plutôt rassurant. Les trois autres causes le sont moins.
 
 ### Q12 · CLASSER · Peu d’acquittements : quelle lecture ?
 

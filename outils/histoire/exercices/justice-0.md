@@ -36,7 +36,7 @@ Retour : Pour chaque contrôle, demandez : qui regarde le travail de qui ?
 - [ ] Quand l’arbitrage du travail est rendu. (A1) — Il concerne les salaires.
 - [x] Quand le tribunal juge que les preuves ne suffisent pas. (A1)
 
-Retour : Les deux premières occasions sont bien plus fréquentes que la dernière.
+Retour : Une erreur est arrêtée au parquet bien plus souvent qu’au tribunal.
 
 ## Sujet 2
 
