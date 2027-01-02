@@ -457,7 +457,9 @@ Ici, les peuples ont longtemps eu leurs propres États, ou pas d’État du tout
 
 **Puis** quelques autres peuples, en peu de mots.
 
-**Enfin**, une image que l’on colle à tous : « ils chantent et ils dansent ».
+**Ensuite**, une image que l’on colle à tous : « ils chantent et ils dansent ».
+
+**Enfin**, deux questions qui concernent tous les peuples du module : qui les discrimine, et que fait-on pour les aider ?
 
 [Carte : le Sichuan et le Yunnan avec le Liangshan, Dali, Lijiang, Xishuangbanna, les terrasses de Yuanyang, et les voisins : Tibet, Birmanie, Laos, Vietnam. Elle sert à toute la partie.]
 
@@ -597,7 +599,67 @@ Et que font les Dai pendant ce temps ? Dans les villages, des chanteurs professi
 
 > **Et en France ?** Au début du XXᵉ siècle, des cartes postales montraient des Bretonnes en coiffe, pendant que l’école punissait des enfants qui parlaient breton. Là aussi, on aimait le costume plus que la langue. La comparaison a une limite : les époques et les régimes sont différents. Mais elle aide à reconnaître le mécanisme.
 
-### Écran 4.7 — Ce qu’il faut retenir de cette partie
+### Écran 4.7 — Être mal vu, hier et aujourd’hui
+
+Une image joyeuse peut cacher un refus. On applaudit une danseuse le soir, et on ne veut pas de son cousin à l’usine le lendemain. Les deux existent en Chine. Depuis quand, et qu’en sait-on vraiment ?
+
+**Hier : un mépris écrit.** Vous en avez déjà croisé les traces dans ce module.
+
+- Dans les mots : les « Miao crus », que l’on oppose aux « cuits ».
+- Dans l’écriture : des noms de peuples avec la clé du chien. La partie 5 vous les montrera.
+- Dans les choix des gens : des familles zhuang qui se disent han pour avoir la paix.
+
+D’où vient ce mépris ? D’une vieille idée : il y aurait un centre, qui a l’écriture et les rites, et des bords, à qui il faut les apporter. Celui qui adopte les usages du centre est accepté. C’est pourquoi on pouvait devenir han. Mais celui qui ne change pas reste un « barbare ».
+
+**Après 1949 : l’État le reconnaît.** En mars 1953, Mao écrit une directive à l’intérieur du Parti. Il y dit que le **grand chauvinisme han** (大汉族主义, dà Hànzú zhǔyì), c’est-à-dire l’idée que les Han valent mieux que les autres, existe presque partout, y compris chez les cadres communistes. Il demande d’envoyer des enquêteurs et de publier des critiques dans les journaux. À la même époque, on remplace les noms de lieux et de peuples jugés insultants.
+
+Cela n’a pas duré. À partir de 1957, le pouvoir s’attaque surtout à l’accusation inverse, le « nationalisme local ». Puis, pendant la Révolution culturelle, des temples, des livres et des fêtes de minorités sont détruits, comme d’autres traditions dans tout le pays.
+
+**Aujourd’hui : que dit la loi ?** Elle est claire. Depuis 2008, la loi sur l’emploi donne les mêmes droits aux travailleurs de tous les peuples. Elle demande même aux employeurs une attention particulière pour les minorités. Une personne discriminée peut aller au tribunal.
+
+**Et que voit-on dans la pratique ?** Trois enquêtes, faites avec trois méthodes différentes.
+
+1. **Un test avec de faux CV.** En 2011, l’économiste <u>Margaret Maurer-Fazio</u> envoie plus de 21 000 candidatures à des annonces, dans six villes. Toutes les candidates sont de jeunes diplômées. Seul le nom change : han, mongol, ouïghour ou tibétain. Sur 100 candidatures, les femmes au nom han reçoivent environ 8 appels, les Mongoles 6, les Ouïghoures et les Tibétaines environ 4. À diplôme égal, **le nom suffit donc à diviser les chances par deux**.
+2. **Une enquête chez des ouvriers yi.** <u>Bai Shige</u> (白史各, Bái Shǐgè), de l’institut de recherche sur les peuples du Liangshan, interroge 526 travailleurs yi dans les usines du Guangdong. L’étude, publiée en 2015, relève des annonces qui disent « 不要彝族人 » (bú yào Yízú rén), « pas de Yi ». L’une d’elles propose 12 yuans de l’heure aux Han et 10,5 yuans aux Yi.
+3. **Des messages en ligne.** En 2025, une lettre d’information sur le travail publie des réponses du même genre : « on ne prend pas de Yi ». Des candidats précisent alors qu’ils viennent du Yunnan et non du Liangshan, ou ils mettent en avant un prénom chinois.
+
+**Pourquoi des patrons refusent-ils les Yi ?** Ils disent craindre des « ennuis ». En effet, quand un salaire n’est pas payé ou qu’un ouvrier meurt, les membres de son clan viennent ensemble demander justice. C’est aussi par des parents, devenus chefs d’équipe, que beaucoup ont trouvé leur place. Pour les ouvriers, c’est une protection, car la plupart travaillent sans contrat écrit. Pour l’employeur, c’est une menace. **La solidarité du clan, que vous avez vue en 4.1, est donc transformée en défaut.**
+
+**Et ailleurs que dans l’emploi ?** En 2018, un comité de l’ONU relève aussi des contrôles de police répétés visant les Ouïghours. Il remarque surtout un manque : la Chine n’a pas de loi générale contre les discriminations, et elle ne publie pas le taux de chômage par peuple.
+
+**Ce que l’on ne sait pas.** Ces enquêtes montrent que le problème existe. Elles ne disent pas combien de personnes il touche dans tout le pays, ni s’il augmente. Tous les peuples ne sont pas non plus dans le même cas : un Zhuang ou un Mandchou au nom chinois passe souvent inaperçu ; un Ouïghour ou un Tibétain, non.
+
+> **Et en France ?** Le même test existe, avec des résultats comparables. Dans une grande étude publiée en 2021, à CV égal, une personne au nom maghrébin avait environ un tiers de chances en moins d’être rappelée. La loi interdit pourtant la discrimination dans les deux pays. Une loi ne change pas, à elle seule, la main qui trie les CV.
+
+### Écran 4.8 — Aider et préserver : qu’est-ce qui marche ?
+
+L’État connaît ces inégalités, et il dépense beaucoup pour les réduire. Mais aider, c’est une chose ; préserver, c’en est une autre. On peut sortir un village de la pauvreté et voir sa langue s’éteindre dans le même temps. Regardons donc les deux séparément.
+
+**D’abord, aider les gens à mieux vivre.**
+
+- **Contre la pauvreté.** Entre 2016 et 2020, le nombre de pauvres a baissé de 15,6 millions dans les huit provinces et régions où vivent le plus de minorités, selon l’État. Il annonce aussi la fin de l’extrême pauvreté chez les vingt-huit peuples les moins nombreux. Une étude indépendante va dans le même sens, avec une réserve. En 2002, le revenu d’un villageois yi valait environ 59 % de celui d’un villageois han. En 2018, il en valait environ 83 %. **L’écart se réduit, mais il reste.**
+- **Pour les études.** Des candidats des minorités reçoivent des points en plus à l’examen d’entrée à l’université. Mais ces points diminuent depuis quelques années. Le Henan les a supprimés en 2024 ; le Guizhou ne les garde, à partir de 2026, que dans ses districts les plus éloignés. La raison officielle : les écoles seraient devenues plus égales, il faut donc viser les lieux pauvres plutôt que les peuples.
+- **Pour les enfants.** À l’époque de l’enfant unique, les minorités avaient souvent droit à un ou deux enfants de plus.
+
+**Ensuite, préserver une culture.**
+
+- **Les fêtes, les chants et les métiers.** L’État les inscrit sur des listes du patrimoine et aide des maîtres à les transmettre. C’est le cas des grands chants des Dong.
+- **Les langues, par l’enregistrement.** Depuis 2015, un grand programme enregistre les parlers du pays. En quatre ans, 1 712 lieux ont été étudiés, et 123 langues de minorités enregistrées.
+- **Les langues, par l’école.** Des classes bilingues existent depuis les années 1950. Chez les Yi, elles ont bien marché dans les années 1980. Depuis, le mandarin a pris de plus en plus de place, et vous avez vu la loi de 2026.
+
+**Est-ce que cela suffit ?** Pour les langues, non, et les spécialistes le disent. Vingt-cinq langues de Chine ont moins de mille locuteurs. Or enregistrer une langue garde sa trace, mais ne la fait pas vivre. **Une langue vit quand des enfants la parlent**, à la maison, en classe ou pour jouer.
+
+**Trois avis s’opposent.**
+
+1. **Pour l’État**, la route, l’école et le mandarin donnent les mêmes chances à tous. Aider une région pauvre vaut mieux qu’aider un peuple.
+2. **Pour une partie des Han**, les points en plus sont un **privilège** injuste. Leur argument : un enfant han pauvre du même village n’y a pas droit. C’est parfois vrai, et c’est l’une des raisons du changement de règle. Mais ce reproche a un autre effet. Des recruteurs disent se méfier des diplômés des minorités, car ils les croient reçus grâce aux points. L’aide elle-même devient ainsi une raison de refuser.
+3. **Pour des chercheurs et des membres de minorités**, on préserve plus volontiers ce qui se montre, un costume ou une danse, que ce qui demande des droits, comme une langue à l’école. Ils ne refusent pas le mandarin, qui sert à trouver du travail. Ils voudraient ne pas avoir à choisir.
+
+[Schéma : deux colonnes, « aider » et « préserver » : ce qui est fait, ce qui progresse, ce qui recule.]
+
+**Et donc ?** La Chine a beaucoup fait contre la pauvreté de ces peuples, et cela se mesure. Contre la discrimination, elle a une loi, mais peu de chiffres. Pour les langues, elle garde des enregistrements, et la question reste ouverte : **que reste-t-il d’un peuple que l’on a aidé à devenir comme les autres ?** Fei Xiaotong espérait que la prospérité ferait fleurir les différences. Il est trop tôt pour dire s’il avait raison.
+
+### Écran 4.9 — Ce qu’il faut retenir de cette partie
 
 Que devient un monde à part, quand on le relie au reste du pays ?
 
@@ -605,6 +667,7 @@ Que devient un monde à part, quand on le relie au reste du pays ?
 - **Chez les Bai**, le mélange dure depuis des siècles, sans que le peuple disparaisse.
 - **Chez les Dai**, le royaume est supprimé en 1953. Le temple, la langue et les cousins du Laos sont toujours là.
 - **Partout**, une image joyeuse circule mieux que les gens eux-mêmes.
+- **Face à l’injustice**, la loi promet l’égalité, mais des annonces disent encore « pas de Yi ». Les aides ont réduit la pauvreté ; les langues, elles, continuent de reculer.
 
 Être relié apporte donc des droits, des soins et des emplois. Cela met aussi un petit monde en face d’un très grand, qui parle une autre langue et qui tient la caméra.
 

@@ -1,6 +1,6 @@
 # Minorités 1, partie 4 : Vers le Sud-Ouest — exercices
 
-Texte de référence : `minorites1-cours.md`, écrans 4.1 à 4.6. Format : `outils/LISEZMOI.md`, « Exercices d’histoire ».
+Texte de référence : `minorites1-cours.md`, écrans 4.1 à 4.8. Format : `outils/LISEZMOI.md`, « Exercices d’histoire ».
 
 ## Ce qu’il faut avoir compris
 
@@ -26,6 +26,15 @@ Texte de référence : `minorites1-cours.md`, écrans 4.1 à 4.6. Format : `outi
 ### Sujet 6 — « Ils chantent et ils dansent » (écran 4.6, 4 min)
 - F1 [mécanisme] Une image est fabriquée pour la scène, puis préférée à l’original.
 - F2 [mécanisme] On montre ce qui se regarde ; on oublie les métiers, les désaccords et la langue.
+
+### Sujet 7 — Être mal vu (écran 4.7, 5 min)
+- G1 [mécanisme] La loi promet l’égalité ; à diplôme égal, un nom suffit pourtant à réduire les chances, et des annonces excluent les Yi.
+- G2 [mécanisme] La solidarité du clan protège l’ouvrier et inquiète l’employeur, qui en fait un défaut de tout un peuple.
+- G3 [limite] Les enquêtes prouvent que le problème existe, pas son étendue : il manque des chiffres par peuple.
+
+### Sujet 8 — Aider et préserver (écran 4.8, 5 min)
+- H1 [mécanisme] Aider et préserver sont deux choses : la pauvreté recule, les langues reculent aussi.
+- H2 [débat] L’État, une partie des Han et des membres de minorités ne jugent pas les aides de la même façon.
 
 ## Termes
 
@@ -181,9 +190,75 @@ Retour : L’image n’est pas fausse par hasard : elle a été faite pour plair
 
 Retour : Le costume se regarde en trois minutes ; une langue demande des années.
 
+## Sujet 7
+
+### Q13 · CLASSER · Discrimination : la règle, ou la pratique ?
+
+A : Ce que dit la règle
+
+B : Ce que montrent les enquêtes
+
+- [A] Les travailleurs de tous les peuples ont les mêmes droits. (G1)
+- [B] Un nom ouïghour divise à peu près par deux les appels reçus. (G1)
+- [A] Une personne refusée à cause de son peuple peut aller au tribunal. (G1)
+- [B] Une annonce offre 12 yuans aux uns et 10,5 aux autres. (G1)
+- [B] Des candidats cachent qu’ils viennent du Liangshan. (G1)
+
+Retour : Le texte est clair. C’est au moment de trier les CV que tout se joue.
+
+### Q14 · CHAINE · Comment une qualité devient-elle un « défaut » ? Remettez les étapes dans l’ordre.
+
+1. Des ouvriers yi travaillent sans contrat écrit. (G2)
+2. Un salaire n’est pas payé. (G2)
+3. Les membres du clan viennent le réclamer ensemble. (G2)
+4. Des patrons disent craindre des « ennuis ». (G2)
+5. Des annonces écartent tous les Yi. (G1, G2)
+- intrus : Le clan interdit aux jeunes de travailler. (G2) — Ce sont souvent des gens du clan qui trouvent le travail.
+- intrus : Une loi réserve les usines aux Han. (G1) — La loi dit l’inverse : mêmes droits pour tous.
+
+Retour : La même solidarité est une protection pour l’un, une menace pour l’autre.
+
+### Q15 · PLUS · Que peut-on conclure de ces enquêtes ?
+
+- [x] À diplôme égal, le nom change les chances. (G1)
+- [x] On ignore combien de personnes sont touchées dans le pays. (G3)
+- [ ] Le problème touche chaque peuple de la même façon. (G3) — Un Zhuang au nom chinois passe souvent inaperçu.
+- [x] Il manque un taux de chômage par peuple. (G3)
+- [x] L’entraide d’un clan peut faire peur à un patron. (G2)
+- [ ] Le problème a doublé en dix ans. (G3) — Aucune de ces enquêtes ne mesure une évolution.
+
+Retour : Prouver qu’une chose existe et mesurer sa taille sont deux travaux différents.
+
+## Sujet 8
+
+### Q16 · CLASSER · Aider à mieux vivre, ou préserver une culture ?
+
+A : Aider à mieux vivre
+
+B : Préserver une culture
+
+- [A] Des points en plus à l’examen. (H1)
+- [B] Un programme enregistre 123 langues. (H1)
+- [A] Des aides font monter les revenus au village. (H1)
+- [B] Un maître est payé pour transmettre des chants. (H1)
+- [B] On ouvre des classes bilingues. (H1)
+
+Retour : Un village peut gagner sur la première colonne et perdre sur la seconde.
+
+### Q17 · RELIER · Aides : reliez chaque voix à son argument.
+
+- L’État → mieux vaut viser un lieu pauvre qu’un peuple (H2)
+- Des Han mécontents → un enfant pauvre, mais han, n’a pas ces points (H2)
+- Des membres de minorités → on garde la danse plus volontiers que la langue (H1, H2)
+- Des recruteurs méfiants → ce diplôme aurait été obtenu grâce aux points (H2)
+- en trop : les points en plus coûtent trop de papier (H2)
+- en trop : le mandarin devrait être interdit à l’école (H2)
+
+Retour : Chaque argument contient un fait. Il faut donc les entendre tous avant de juger.
+
 ## Synthèse (4 min)
 
-### Q13 · CARTE · Placez chaque lieu d’après son indice.
+### Q18 · CARTE · Placez chaque lieu d’après son indice.
 
 Fond : sud
 
@@ -198,7 +273,7 @@ Retour : Du Sichuan au Laos, on change plusieurs fois de langue, de toit et de d
 
 ## Exercice final (6 min)
 
-### Q14 · MENTALE · Carte mentale : des mondes reliés
+### Q19 · MENTALE · Carte mentale : des mondes reliés
 
 Centre : Être relié | au reste du pays
 
@@ -221,13 +296,13 @@ D : La scène | ce que l’on montre
 
 Retour : Être relié donne des droits et des emplois, et change aussi qui raconte.
 
-### Q15 · TROUS · La fiche de la partie : complétez-la, puis gardez-la.
+### Q20 · TROUS · La fiche de la partie : complétez-la, puis gardez-la.
 
 1. Les Yi. Chez eux, le {clan:A1} protège et venge. Leurs prêtres, les {bimo:A3}, gardent les livres. Dans les années 1990, l’{héroïne:B1} arrive par la ville.
 2. Les Bai et les Dai. L’origine de la {langue:C1} bai divise les savants. Chez les Dai, le {temple:D2} servait d’école, et le royaume a donné son nom à {Xishuangbanna:D1}.
-3. Les autres. Les terrasses des {Hani:E1} dépendent de la forêt. À la télévision, on préfère le {costume:F2} aux métiers.
-- intrus : roi, tusi, soie
+3. Tous. À la télévision, on préfère le {costume:F2} aux métiers. À l’usine, un {nom:G1} peut fermer une porte. La {pauvreté:H1} recule, mais les langues aussi.
+- intrus : roi, tusi, opium
 - intrus : cuisine, marché, Xijiang
-- intrus : Naxi, livre, salaire
+- intrus : diplôme, pluie, soie
 
 Retour : Restent les mots, et la façon d’en parler : c’est la partie 5.

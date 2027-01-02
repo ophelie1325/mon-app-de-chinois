@@ -1,6 +1,6 @@
 # Minorités 1 — notes d’écriture (2 janvier 2027)
 
-Module `minorites1`, ligne 17 de `methode-codage-modules.md`. Texte : `minorites1-cours.md` (31 écrans, cinq parties). Exercices : `minorites1-exercices/`, 73 questions. 99 consultations web, refus et redirections compris.
+Module `minorites1`, ligne 17 de `methode-codage-modules.md`. Texte : `minorites1-cours.md` (33 écrans, cinq parties). Exercices : `minorites1-exercices/`, 78 questions. 99 consultations web, refus et redirections compris.
 
 **Le passage suivant (ligne 20) relit le cours sans ces notes, puis les ouvre.**
 
@@ -70,16 +70,26 @@ Les pages n’ont pu être lues que par l’outil qui les résume : comparer au 
 
 Contradiction entre sources à garder en tête : Ma Rong et Mullaney n’ont pas le même nombre de noms au Yunnan ; l’ancienne note disait Jino 1979, Mullaney ne le dit pas dans l’extrait lu.
 
+## 4 bis. Écrans 4.7 et 4.8, ajoutés à la demande d’Ophélie (2 janvier 2027)
+
+Discriminations d’hier et d’aujourd’hui, aides et préservation : accord donné dans la conversation. Une trentaine de consultations web en plus.
+
+Sources ouvertes :
+- 4.7 : https://www.marxists.org/reference/archive/mao/selected-works/volume-5/mswv5_25.htm (directive du 16 mars 1953) ; https://www.gov.cn/guoqing/2021-10/29/content_5647636.htm (loi sur l’emploi, articles 28 et 62) ; https://izajodm.springeropen.com/track/pdf/10.1186/2193-9039-1-12 (faux CV : 21 592 candidatures, 8,15 %, 6,43 %, 4,45 %, 3,69 %) ; http://m.yizuren.com/yistudy/tygzykc/20340.html (Bai Shige, 526 ouvriers, 99 % d’accords oraux) ; https://feeds.laborinfozh.com/issue60-news/ (18 avril 2025, militant : messages en ligne, usines non nommées) ; https://www.ecoi.net/en/file/local/1452166/1930_1542969072_g1827946.pdf (ONU, 2018, paragraphes 7-8, 40, 47-48) ; https://migrant-integration.ec.europa.eu/system/files/2022-01/Dares%20Analyses_testing_discrimination_embauche.pdf (France).
+- 4.8 : https://www.chinadaily.com.cn/a/202104/06/WS606bf3e4a31024ad0bab3c1d.html (livre blanc de 2021) ; https://www.cambridge.org/core/product/DCC7D279AEB89EE11A21D469C2508720/core-reader (Gustafsson et Zhang : 59 % en 2002, 17 % de moins en 2018, médianes) ; https://www.thepaper.cn/newsDetail_forward_27310690 (points à l’examen, mai 2024) ; https://melbourneasiareview.edu.au/minority-languages-in-china-and-the-national-preservation-project-2/ (langues) ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10906100/ (Hasmath, 2023 : privilège, recruteurs méfiants).
+
+À rouvrir à la ligne 20 : limites du test de CV (femmes diplômées seulement, six villes) ; tons et genre de 白史各 (texte neutre exprès) ; Bai Shige dit aussi que des services locaux ont découragé l’embauche de Yi (grave, une seule source, laissé de côté) ; changement des noms insultants (directive de 1951, pas ouverte) ; campagne contre le « nationalisme local » (voir `xinjiang2`, 1.4) ; enfant unique et minorités ; transmetteurs payés ; classes bilingues depuis les années 1950 ; chercher une voix nommée d’une personne de minorité sur la langue et la danse.
+
 ## 5. Cartes, schémas, photos et fiches demandés
 
 - **Cartes** : 1.1 (régions autonomes, ligne Hu Huanyong, peuples en petits noms) ; 2.1 (Sud vers 220 av. J.-C.) ; 2.2 (Nanzhao entre Tang et Tibet) ; 2.4 (Yunnan et Guizhou vers 1730) ; 2.5 (voyage des Hmong, par étapes) ; 3.0 et 4.0 (cartes des parties 3 et 4) ; 4.4 (Xishuangbanna et le Mékong).
-- **Schémas** : 2.3 (empereur, chef, paysan) ; 4.1 (rangs des Nuosu) ; 5.1 (figure `formes`, trois caractères) ; frise 2.5.
+- **Schémas** : 2.3 (empereur, chef, paysan) ; 4.1 (rangs des Nuosu) ; 4.8 (aider, préserver) ; 5.1 (figure `formes`, trois caractères) ; frise 2.5.
 - **Photos** : Lingqu, Trois Pagodes, Hailongtun, mur près de Fenghuang, Huashan, billet de banque, broderie et coiffe miao, Xijiang, charte yao, maison et tissage tujia, livre de bimo, enseigne yi, Atulie’er, Xizhou, temple dai, pont dong, terrasses de Yuanyang, livre naxi. Portraits : voir E11 des exigences.
 - **Fiches** (noms soulignés). Personnes : Hu Huanyong, Lin Yaohua, Ma Rong, Gu Jiegang, Fei Xiaotong (existe déjà, à compléter), Wang Mingke, Yongzheng, Ortai, Zhang Xiumei, Nong Zhigao, Tian Xintao, Liu Shaohua, Sara Davis, Panhu (personnage de légende). Peuples et États : Han (existe), Yue, Nanzhao, Dali, Mosuo, Hmong, Zhuang, Miao, Yao, Tujia, Yi, Bai, Dai, Dong, Hani, Naxi, Li, Qiang. **Jamais de photo** de Ma Rong, Wang Mingke, Liu Shaohua ni Sara Davis s’ils sont vivants.
 - **Frise** : 1726, 1735, 1795, 1854, 1954, loi de 2026.
 
 ## 6. Exercices
 
-73 questions : 13, 16, 13, 15, 7 (format court) et 9 pour la synthèse. Structure contrôlée par `exercices.py` sur un module simulé : zéro échec. Points à une seule forme : 1 (D3), 2 (A2, D2, E2), 4 (A2), 5 (A2, A3).
+78 questions : 13, 16, 13, 20, 7 (format court) et 9 pour la synthèse. Structure contrôlée par `exercices.py` sur un module simulé : zéro échec. Points à une seule forme : 1 (D3), 2 (A2, D2, E2), 4 (A2, G3, H2), 5 (A2, A3).
 
 À la ligne 20 : créer le fond de carte `sud` dans `FONDS`, avec Lac Erhai, Canton, Bozhou (Zunyi), Lingqu (Xing’an), Chengdu, Kunming, Liangshan, Dali, Xishuangbanna (Jinghong), Yuanyang, Guiyang, Nanning. Lac Erhai et Dali sont au même endroit : ils ne sont pas dans la même question. Aucune question ne porte sur un nombre de morts.
