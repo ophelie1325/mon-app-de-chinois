@@ -57,7 +57,8 @@ Par ordre de risque.
 11. **4.1** : 12,7 millions (titres vus) ; 21,3 % et reprise en 2024, cent candidats par place, Cai Fang : module Travailler. **4.2** : septembre 2020, *Renwu* (vu) ; le détail de la boucle est repris de la mémoire de l’enquête : **à relire dans l’article** ; protection de juillet 2026 : module Droits sociaux. **4.3** : ce que disent des femmes en ligne ; écoles du Nord-Est (ancien texte).
 12. **5.1** : plus de dix ans d’aides, plaques ; 反内卷, fournisseurs payés en retard. **5.2** : puissance installée (module Environnement) ; prix du pétrole en 2026. **5.3** : censure sur 1989 ; données et salaires non compris dans les 5,6 millions ; « moteur de recherche ». **5.5** : Xi Jinping contre l’assistance (texte de 2021) ; terrains − 52 % : module Se loger.
 13. **7.1 et 7.2** : étymologie de 卷 et de 共 (ancien texte, Zdic à rouvrir) ; 阳了, 消费降级, prix du café, 摆烂 « un cran plus loin » : usages à faire relire par une personne de langue maternelle. 未富先老 dans les années 1980.
-14. **8.1** : titres des œuvres ; **8.2** : 30 jours et fin 2028 (titres vus, concordants).
+14. **Ce que « beaucoup » pensent** (1.1, 1.3, 4.1, 6.8) : phrases d’ambiance reprises de l’ancien texte ou déduites, sans enquête d’opinion ; à garder prudentes. Caractères de Sun Chenghao (孙成昊) à vérifier.
+15. **8.1** : titres des œuvres ; **8.2** : 30 jours et fin 2028 (titres vus, concordants).
 
 **Sources fragiles** : China Digital Times (militant) pour les feuilles blanches ; *Asia Times* pour la baisse des prix depuis 2021 (reprend la Banque des règlements internationaux : 145,9 à 114) ; résumés d’un outil pour toutes les pages. Le module Se loger avait refusé de donner une baisse totale ; ici elle est attribuée.
 

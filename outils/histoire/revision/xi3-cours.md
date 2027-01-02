@@ -144,7 +144,7 @@ Vous entendrez des nombres très différents. Il faut donc savoir ce que chacun 
 3. **La dureté finit en colère** : un bus, un incendie, puis des feuilles blanches.
 4. **Le virus, l’argent et la rue** poussent ensemble. L’ordre tombe d’un coup, sans préparation.
 
-**La conséquence :** une confiance est abîmée. En 2021, on disait : « L’État nous protège. » En 2023, beaucoup pensent qu’il vaut mieux compter sur soi.
+**La conséquence :** la fierté de 2021 est abîmée. On ne peut pas la mesurer, faute de sondages. Mais les parties suivantes montreront des familles bien plus prudentes, et qui comptent d’abord sur elles-mêmes.
 
 Un seul homme, pourtant, sort renforcé de cette année 2022. Cinq semaines avant les feuilles blanches, le congrès du Parti lui a tout donné. C’est la partie 2.
 
@@ -221,7 +221,7 @@ Ces trois raisons peuvent être vraies ensemble.
 
 **Deux effets contraires.** D’un côté, l’armée est désorganisée : en 2026, beaucoup de postes restent vides. De l’autre, elle obéit davantage. Les spécialistes ne sont pas d’accord sur ce que cela change pour Taïwan. Pour les uns, une guerre devient moins probable. Pour les autres, il n’y a plus personne pour dire qu’elle serait une folie.
 
-**Et les gens, qu’en disent-ils ?** Presque rien en public. Une affaire de ministre disparaît des listes de tendances en quelques heures. En privé, on plaisante, ou l’on dit que « tous prenaient ».
+**Et les gens, qu’en disent-ils ?** Presque rien en public. Une affaire de ministre disparaît des listes de tendances en quelques heures. On ne peut donc pas savoir ce que la population en pense.
 
 ### Écran 2.4 — Ce qu’il faut retenir de la partie 2
 
@@ -758,7 +758,7 @@ Les deux pays ne font pas la paix. Ils prolongent une trêve, de quelques mois e
 
 **Pourquoi chacun a-t-il besoin de temps ?** La Chine veut finir ses machines. Les États-Unis veulent trouver des métaux ailleurs. **La trêve sert donc aussi à se préparer à se passer de l’autre.**
 
-**Vu de Chine**, qu’en dit-on ? Beaucoup sont soulagés, car le commerce, c’est l’emploi. Beaucoup sont fiers aussi : en 2018, pensent-ils, nous subissions ; en 2026, on traite avec nous d’égal à égal.
+**Vu de Chine**, qu’en dit-on ? Pour **Sun Chenghao** (孙成昊, Sūn Chénghào), chercheur à l’université Tsinghua, à Pékin, ces prolongations sont une étape utile, mais provisoire. Tout dépendra des engagements que chacun tiendra vraiment.
 
 ### Écran 6.4 — La Russie : un ami encombrant
 
