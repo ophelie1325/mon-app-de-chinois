@@ -376,7 +376,7 @@ Il faut maintenant revenir un peu en arrière, jusqu’en 1989, pour comprendre 
 
 ### Écran 3.1 — Rester discret, ou non ?
 
-**Le conseil de Deng.** En 1989, la Chine est seule. Après Tian’anmen, les pays occidentaux la sanctionnent. Et, en Europe de l’Est, puis en Union soviétique, les régimes communistes tombent. Deng Xiaoping donne alors un conseil aux dirigeants, en quelques formules de quatre caractères. La plus célèbre est **韬光养晦** (tāoguāng yǎnghuì).
+**Le conseil de Deng.** En 1989, la Chine est seule. Après Tiananmen, les pays occidentaux la sanctionnent. Et, en Europe de l’Est, puis en Union soviétique, les régimes communistes tombent. Deng Xiaoping donne alors un conseil aux dirigeants, en quelques formules de quatre caractères. La plus célèbre est **韬光养晦** (tāoguāng yǎnghuì).
 
 **Que veut-elle dire ?** 韬 (tāo) est l’étui où l’on range une arme, et 光 (guāng) est l’éclat. On cache donc ce qui brille, et l’on reste dans l’ombre. Mais pourquoi se cacher ? C’est là que les lectures se séparent :
 
