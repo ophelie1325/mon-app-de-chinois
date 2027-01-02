@@ -61,10 +61,10 @@ Les Cent Jours|1898||2|qing 3.5|kang|L’empereur Guangxu veut changer l’État
 Les Boxers|1899|1901|1|qing 3.4|legation|Des villageois attaquent les missionnaires, puis les étrangers. Huit armées prennent Pékin.
 Fin des examens impériaux|1905||3|song 3.1||Depuis treize siècles, on devenait fonctionnaire en passant ces examens. Ils sont supprimés.
 La révolution de 1911|1911||1|republique 1.1||Des soldats se soulèvent à Wuchang. Les provinces quittent l’empire l’une après l’autre.
-Les chefs militaires|1916|1928|2|republique 1.2||L’État central ne commande plus. Chaque chef militaire tient sa région et lève ses impôts.
-Le 4 mai|1919||1|republique 2.1|4-mai-tiananmen|Des étudiants manifestent à Pékin contre le traité de Versailles, qui donne au Japon des droits sur le Shandong.
-Naissance du Parti communiste|1921||2|republique 3.1||Treize hommes se réunissent en secret à Shanghai.
-La Longue Marche|1934|1935|1|republique 3.3||Encerclée, l’Armée rouge s’enfuit à pied. Environ 86 000 personnes partent du Jiangxi, et très peu arrivent.
+Les chefs militaires|1916|1928|2|republique 1.4||L’État central ne commande plus. Chaque chef militaire tient sa région et lève ses impôts.
+Le 4 mai|1919||1|republique 2.2|4-mai-tiananmen|Des étudiants manifestent à Pékin contre le traité de Versailles, qui donne au Japon des droits sur le Shandong.
+Naissance du Parti communiste|1921||2|republique 3.1||Une douzaine d’hommes se réunissent en secret à Shanghai.
+La Longue Marche|1934|1935|1|republique 3.5||Encerclée, l’Armée rouge s’enfuit à pied. Environ 86 000 personnes partent du Jiangxi, et très peu arrivent.
 Le Japon prend la Mandchourie|1931||2|guerre 1.1||Des officiers japonais font sauter leur propre voie ferrée et accusent les Chinois.
 La guerre contre le Japon|1937|1945|1|guerre 1.2||Le Japon attaque toute la Chine. À Nankin, son armée massacre des civils et des prisonniers.
 La guerre civile|1946|1949|1|guerre 2.1||Nationalistes et communistes se battent pour le pouvoir. Les communistes gagnent.

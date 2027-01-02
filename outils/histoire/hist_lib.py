@@ -31,6 +31,8 @@ ENC = {'Un débat chinois.': 'debat', 'Comment le raconter ?': 'debat', 'Des Chi
        'Un cas à part ?': 'retenir', 'Qui est responsable ?': 'debat', 'Le dollar est-il fini ?': 'debat', 'Ce que l’on sait.': 'retenir', 'Ce que l’on ne sait pas.': 'sait', 'Trois réflexes à garder.': 'retenir',
        'Un roi chaman ?': 'debat', 'Religion ou non ?': 'debat', '« Belle philosophie » contre « superstition » ?': 'debat', 'Pourquoi cela nous étonne-t-il ?': 'retenir', 'Selon qui l’on est, tout change.': 'prat',
        'Une comparaison, pour commencer.': 'retenir', 'Les Tang, un âge d’or ?': 'debat', 'Un mot nouveau.': 'juste', 'Comment dire « ma femme » ?': 'juste', 'Des désaccords, en Chine.': 'debat', 'Pour vos conversations.': 'retenir',
+       'Ce que cela montre.': 'retenir', 'Un pouvoir faible, des idées nombreuses.': 'retenir', 'Confucius est-il la cible ?': 'debat', 'Ce que le 4 mai change.': 'retenir', 'Alors, réussite ou échec ?': 'debat', 'Est-ce la misère qui fait la révolution ?': 'debat', 'Quelle distance ?': 'debat',
+       'Une défaite devenue légende.': 'retenir', 'Le classique a-t-il disparu ?': 'retenir', 'Un débat entre historiens.': 'debat', 'Et vu d’Europe ?': 'retenir',
        'La règle.': 'regle', 'La pratique.': 'prat', 'Ce qu’on ne sait pas.': 'sait',
        'Que sait-on de ces massacres ?': 'sait', 'Alors, « unification » ou « conquête » ?': 'debat', 'Attention à deux pièges.': 'retenir', 'Lequel des deux compte le plus ?': 'debat', 'L’opium est-il le seul coupable ?': 'debat',
        'Un héros et un traître ?': 'debat', 'Une guerre de civilisations, ou une guerre d’intérêts ?': 'debat', 'Un débat chinois : patriotes ou foule xénophobe ?': 'debat', 'Alors, pourquoi trente ans d’efforts n’ont-ils pas suffi ?': 'debat',
@@ -129,8 +131,8 @@ class Module:
                     for x in L[1:-1]:
                         if re.match(r'\d\. ', x): ol.append('<li>' + s.ligne(x[3:], num) + '</li>')
                         else: h += '</p><p>' + s.ligne(x, num)
-                    out.append({'k': 'car', 'c': m[1], 'py': m[2], 'sens': m[3] or '', 'h': h, 'auj': s.ligne(re.sub(r'^Aujourd’hui(?: :|,) ', '', L[-1]), num), **({'ol': ''.join(ol)} if ol else {})}); continue
-                out.append({'k': 'car', 'c': m[1], 'py': m[2], 'sens': m[3] or '', 'h': s.ligne(m[4], num), 'auj': s.ligne(re.sub(r'^Aujourd’hui(?: :|,) ', '', L[1]), num) if len(L) > 1 else ''})
+                    out.append({'k': 'car', 'c': m[1], 'py': m[2], 'sens': nbsp(m[3] or ''), 'h': h, 'auj': s.ligne(re.sub(r'^Aujourd’hui(?: :|,) ', '', L[-1]), num), **({'ol': ''.join(ol)} if ol else {})}); continue
+                out.append({'k': 'car', 'c': m[1], 'py': m[2], 'sens': nbsp(m[3] or ''), 'h': s.ligne(m[4], num), 'auj': s.ligne(re.sub(r'^Aujourd’hui(?: :|,) ', '', L[1]), num) if len(L) > 1 else ''})
                 if len(L) > 1 and not L[1].startswith('Aujourd’hui'): out[-1]['h'] += '<br>' + out[-1]['auj']; out[-1]['auj'] = ''
                 continue
             if par.startswith('| '):   # tableau : deux colonnes comparées, ou qui | quand | comment | limite

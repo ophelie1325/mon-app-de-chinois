@@ -3,72 +3,136 @@
  "sous": "De la chute de l’empire à la veille de la guerre totale",
  "parties": [
   {
-   "t": "La fin de l’empire",
-   "min": 4,
+   "t": "La république sans le pouvoir",
+   "min": 16,
    "ecrans": [
+    [
+     "1.0",
+     "Avant de commencer"
+    ],
     [
      "1.1",
      "1911 : l’empire tombe à Wuchang"
     ],
     [
      "1.2",
-     "Le temps des chefs militaires (1916-1928)"
+     "Une république, deux hommes (1911-1912)"
     ],
     [
      "1.3",
+     "Voter, puis perdre le droit de voter (1912-1916)"
+    ],
+    [
+     "1.4",
+     "Le temps des chefs militaires (1916-1928)"
+    ],
+    [
+     "1.5",
      "Au village"
+    ],
+    [
+     "1.6",
+     "Ce qu’il faut retenir de la partie 1"
     ]
    ]
   },
   {
    "t": "Changer les idées, changer la ville",
-   "min": 2,
+   "min": 10,
    "ecrans": [
     [
+     "2.0",
+     "Avant de commencer"
+    ],
+    [
      "2.1",
-     "Le 4 mai 1919"
+     "La « Nouvelle Culture » (1915-1919)"
     ],
     [
      "2.2",
+     "Le 4 mai 1919"
+    ],
+    [
+     "2.3",
      "Shanghai, une ville, trois pouvoirs"
+    ],
+    [
+     "2.4",
+     "Ce qu’il faut retenir de la partie 2"
     ]
    ]
   },
   {
    "t": "Nationalistes et communistes",
-   "min": 4,
+   "min": 16,
    "ecrans": [
     [
+     "3.0",
+     "Avant de commencer"
+    ],
+    [
      "3.1",
-     "Alliés, puis ennemis (1921-1928)"
+     "Deux partis, une alliance (1921-1925)"
     ],
     [
      "3.2",
-     "Une révolution dans les campagnes (1927-1934)"
+     "Vers le nord, puis la rupture (1926-1928)"
     ],
     [
      "3.3",
-     "La Longue Marche (1934-1935)"
+     "Nankin : construire un État (1928-1937)"
+    ],
+    [
+     "3.4",
+     "Une révolution dans les campagnes (1927-1934)"
+    ],
+    [
+     "3.5",
+     "La Longue Marche (1934-1936)"
+    ],
+    [
+     "3.6",
+     "Ce qu’il faut retenir de la partie 3"
     ]
    ]
   },
   {
    "t": "Point langue",
-   "min": 1,
+   "min": 5,
    "ecrans": [
+    [
+     "4.0",
+     "Avant de commencer"
+    ],
     [
      "4.1",
      "Écrire comme on parle"
+    ],
+    [
+     "4.2",
+     "Trois mots de l’époque"
+    ],
+    [
+     "4.3",
+     "Ce qu’il faut retenir de la partie 4"
     ]
    ]
   },
   {
    "t": "Clé de lecture du présent",
-   "min": 1,
+   "min": 4,
    "ecrans": [
+    [
+     "5.0",
+     "Avant de commencer"
+    ],
     [
      "5.1",
      "Être moderne sans se renier"
+    ],
+    [
+     "5.2",
+     "Ce qu’il faut retenir de la partie 5, et du module"
     ]
    ]
   }
