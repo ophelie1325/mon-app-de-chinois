@@ -107,6 +107,7 @@ Retour : Un même classement peut protéger les uns et gêner les autres.
 2. Ce nom ouvre des sièges, des écoles, une région autonome. (C1)
 3. Peu à peu, des gens se reconnaissent dans ce nom. (C1)
 4. ✗ Ce peuple est donc une pure invention de l’État. (C1)
+5. Le nom peut pourtant effacer des différences réelles. (C2)
 - [x] Le nom est fixé par l’État, mais les gens se le sont approprié.
 - [ ] Le nom existait partout, et l’État a seulement pris une photo.
 - [ ] Le nom n’a rien changé, car personne ne s’en est servi.

@@ -47,7 +47,7 @@ Les paysans han, qui cultivent surtout des plaines, se sont donc installés en m
 
 ### Écran 1.2 — 1954 : « Quel est votre peuple ? »
 
-Vous savez combien il y a de peuples sur la liste. Mais personne ne les avait comptés avant les années 1950. Alors, comment arrive-t-on à cinquante-six ?
+Vous savez combien il y a de peuples sur la liste. Or, en 1912, la jeune République ne parlait que de cinq : les Han, les Mandchous, les Mongols, les Tibétains et les musulmans. Alors, comment arrive-t-on à cinquante-six ?
 
 **Pourquoi faire une liste ?** Parce que le nouveau régime a fait une promesse. En 1949, le Parti communiste annonce que tous les peuples seront égaux, et que chacun aura des députés. Or, pour donner des sièges à un peuple, il faut savoir qu’il existe et combien il compte de membres.
 
@@ -593,7 +593,7 @@ Et que font les Dai pendant ce temps ? Dans les villages, des chanteurs professi
 2. **Des désaccords.** Un peuple qui danse n’a pas l’air de se plaindre, ni de ses terres, ni de son école.
 3. **Ce qui se perd.** On montre le costume et la danse, car tout le monde peut les regarder. La langue, qui demande un effort, reste hors de la scène. Or c’est souvent elle qui recule le plus vite, surtout chez les enfants nés en ville.
 
-**Faut-il alors tout refuser ?** Non, et beaucoup d’intéressés ne le font pas. Le spectacle paie des salaires, et il a parfois donné à des jeunes l’envie d’apprendre la vraie danse auprès des anciens. Là encore, la question utile est celle de Xijiang : qui décide de ce que l’on montre ?
+**Faut-il alors tout refuser ?** Non, et beaucoup d’intéressés ne le font pas. Le spectacle paie des salaires, dans des régions où le travail manque. Là encore, la question utile est celle de Xijiang : qui décide de ce que l’on montre ?
 
 > **Et en France ?** Au début du XXᵉ siècle, des cartes postales montraient des Bretonnes en coiffe, pendant que l’école punissait des enfants qui parlaient breton. Là aussi, on aimait le costume plus que la langue. La comparaison a une limite : les époques et les régimes sont différents. Mais elle aide à reconnaître le mécanisme.
 

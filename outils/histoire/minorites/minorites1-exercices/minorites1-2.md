@@ -43,6 +43,7 @@ Texte de référence : `minorites1-cours.md`, écrans 2.1 à 2.6. Format : `outi
 2. En 214 av. J.-C., les armées de Qin conquièrent la région. (A1)
 3. Des soldats et des colons du Nord s’y installent. (A1)
 4. ✗ Les habitants partent, et des gens du Nord les remplacent. (A1)
+5. Loin des plaines, d’autres gardent leurs langues. (A1)
 - [x] Beaucoup d’habitants restent et deviennent han peu à peu.
 - [ ] Beaucoup d’habitants restent et refusent tout mariage mixte.
 - [ ] Les gens du Nord repartent et le Sud redevient indépendant.
