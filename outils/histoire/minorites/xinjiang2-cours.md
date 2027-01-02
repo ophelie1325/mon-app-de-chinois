@@ -12,7 +12,7 @@ Le premier module s’arrêtait à l’automne 1949. Rappelons où en est le Xin
 - **Les trois districts du Nord**, qui se gouvernaient avec l’aide de Moscou, viennent de perdre leurs chefs dans une catastrophe aérienne.
 - **Les habitants** sont surtout des <u>Ouïghours</u>, un peuple musulman de langue turque. Au recensement de 1953, ils sont 75 sur 100. Les <u>Han</u>, le peuple le plus nombreux de Chine, ne sont que 6 sur 100.
 
-Le nouveau pouvoir, lui, est presque entièrement han, et il s’est installé avec une armée. Une question guide donc cette partie : **comment gouverne-t-on une région où l’on n’est presque personne ?**
+Le nouveau pouvoir, lui, est presque entièrement han, et il s’est installé avec une armée. Une question guide donc cette partie : **comment gouverner une région où l’on est si peu nombreux ?**
 
 **D’abord**, nous verrons la réponse politique : une région « autonome ».
 
@@ -41,7 +41,7 @@ Pour les paysans pauvres, le premier point est un gain. Pour la religion, les de
 - des lois adaptées à la région, et l’usage de sa langue ;
 - un chef du gouvernement régional issu du peuple qui donne son nom à la région ;
 - mais aucun droit de partir ;
-- et, à côté du gouvernement, un **secrétaire du Parti**. C’est lui qui décide, et il est nommé par Pékin.
+- et, à côté du gouvernement, un **secrétaire du Parti**. C’est lui qui décide, et il est nommé par Pékin. Un seul Ouïghour a occupé ce poste : Saifuddin lui-même, de 1972 à 1978.
 
 **Le nom lui-même se discute.** D’après un article chinois sur cette période, Mao Zedong aurait préféré « région autonome du Xinjiang ». Saifuddin n’est pas d’accord. Son argument : on ne donne pas l’autonomie à une montagne ou à un désert, on la donne à un peuple. Il faut donc nommer ce peuple. Mao accepte. Le 1er octobre 1955 naît la **région autonome ouïghoure du Xinjiang** (新疆维吾尔自治区, Xīnjiāng Wéiwú’ěr Zìzhìqū).
 
@@ -65,7 +65,7 @@ L’écran précédent parlait de lois. Mais un pouvoir s’installe aussi avec 
 
 [Photo d’époque : des soldats-paysans du Bingtuan au travail, années 1950, si la fiche établit la source et le droit. Carte : les villes du Bingtuan.]
 
-**Ensuite, d’autres arrivent.** Des jeunes gens de Shanghai et d’autres villes, envoyés défricher l’Ouest. À partir de 1962, le train atteint Urumqi, et le voyage devient plus facile. Plus tard viennent des ouvriers du pétrole, puis des paysans et des commerçants du Sichuan, du Henan et du Gansu, qui cherchent un revenu.
+**Ensuite, d’autres arrivent, et c’est voulu.** Souvenez-vous du premier module : en juin 1949, Staline conseillait aux communistes chinois de faire passer les Chinois de 5 à 30 habitants sur 100. Ses raisons : développer le pays et garder la frontière. Aucune source lue ne prouve que Pékin a suivi ce conseil-là. Mais l’idée était dans l’air, et les départs s’organisent. Viennent d’abord des jeunes gens des grandes villes, envoyés défricher l’Ouest : environ 100 000 pour la seule ville de Shanghai, dans les années 1960. À partir de 1962, le train atteint Urumqi, et le voyage devient plus facile. Plus tard viennent des ouvriers du pétrole, puis des paysans et des commerçants du Sichuan, du Henan et du Gansu, qui cherchent un revenu.
 
 **Les recensements montrent l’effet :**
 
@@ -143,15 +143,16 @@ Il manque un fait à ces années, dont on parle peu en France. Le 16 octobre 196
 
 **Pourquoi là ?** Parce que l’endroit est désert et très loin des grandes villes. Presque désert, du moins : des oasis habitées se trouvent à quelques centaines de kilomètres, et le vent ne s’arrête pas à une clôture.
 
-**Combien d’essais ?** Une quarantaine, de 1964 à 1996 ; le nombre varie un peu selon les listes. Les premiers ont eu lieu à l’air libre, les suivants sous terre. Le dernier date de 1996.
+**Combien d’essais ?** Quarante-cinq, de 1964 à 1996 : 23 à l’air libre, jusqu’en octobre 1980, et 22 sous terre.
 
 [Carte : Lop Nor, Korla, Turfan et Hami, avec les distances.]
 
 **Y a-t-il eu des victimes ?** C’est ici qu’il faut séparer ce que l’on sait de ce que l’on estime.
 
-- **Ce qui est établi.** Les explosions ont eu lieu, et des soldats y ont participé. En 2008, l’agence de presse de l’État a parlé d’aides versées à des militaires. Cela reconnaît indirectement un risque.
+- **Ce qui est établi.** Les explosions ont eu lieu, et des soldats y ont participé. En 2008, la Chine a commencé à verser de l’argent à des militaires et à des civils qui avaient pris part aux essais. Cela reconnaît indirectement un risque.
 - **Ce qu’affirme un témoin.** <u>Enver Tohti</u>, un chirurgien ouïghour parti en exil, dit avoir vu beaucoup trop de cancers. Il a montré à des journalistes britanniques des dossiers selon lesquels il y en avait 30 à 35 % de plus que la moyenne du pays.
 - **Ce que calcule un chercheur.** Le physicien japonais <u>Jun Takada</u> estime que 194 000 personnes sont mortes d’irradiation. Mais il n’a pas pu entrer en Chine. Il a mesuré la radioactivité au Kazakhstan, du côté soviétique, et construit un modèle sur ordinateur à partir de là.
+- **Ce que répond un autre spécialiste.** L’ingénieur américain <u>Arjun Makhijani</u>, critique des armes nucléaires, a relu en 2022 les mesures publiées. Loin du site, elles donnent des doses moyennes faibles. Mais les plus exposés, des bergers et leurs enfants, n’ont pas été étudiés, et il n’existe aucune étude officielle sur la santé des habitants.
 
 **Que valent ces chiffres ?** Le total de Takada est un calcul, pas un compte de morts. Personne n’a publié d’enquête médicale libre sur place qui permettrait de le confirmer ou de le rejeter. On peut donc écrire : des habitants ont probablement été exposés ; **combien en sont morts, on ne le sait pas.**
 
@@ -159,7 +160,7 @@ Il manque un fait à ces années, dont on parle peu en France. Le 16 octobre 196
 
 ### Écran 1.6 — Ce qu’il faut retenir de cette partie
 
-Comment gouverne-t-on une région où l’on n’est presque personne ? Le nouveau pouvoir a répondu de trois façons.
+Comment gouverner une région où l’on est si peu nombreux ? Le nouveau pouvoir a répondu de trois façons.
 
 1. **Par un statut.** En 1955, il crée une région autonome ouïghoure : une langue, des postes, un nom. Mais le Parti décide.
 2. **Par des hommes.** Le Bingtuan et les migrants changent la population. Les Han passent de 6 à 33 habitants sur 100 en onze ans.
@@ -191,7 +192,7 @@ Pourtant, trente ans plus tard, on y compte des émeutes et des attentats. **Com
 
 - **Les mosquées.** En 1980 et 1981, les fidèles récupèrent ou rebâtissent plus des deux tiers de celles qui servaient avant 1966.
 - **Le voyage à La Mecque.** Environ 10 000 Ouïghours le font entre 1984 et 1990.
-- **L’écriture.** Depuis les années 1960, l’État imposait aux Ouïghours un alphabet latin. Au début des années 1980, on revient à un alphabet tiré de l’arabe. Il s’emploie encore aujourd’hui. Cela paraît un détail. Mais, avec l’alphabet latin, un enfant ne pouvait plus lire les livres de son grand-père. Il le peut de nouveau.
+- **L’écriture.** Depuis 1965, l’État imposait aux Ouïghours un alphabet latin. En 1982, on revient à un alphabet tiré de l’arabe. Il s’emploie encore aujourd’hui. Cela paraît un détail. Mais, avec l’alphabet latin, un enfant ne pouvait plus lire les livres de son grand-père. Il le peut de nouveau.
 - **Les livres.** Des romans, des poèmes et des livres d’histoire paraissent en ouïghour. Beaucoup racontent le passé du peuple.
 - **Les fêtes.** On se réunit de nouveau pour le *meshrep* : une soirée où l’on joue, où l’on chante et où l’on plaisante, mais où l’on rappelle aussi à l’ordre ceux qui se conduisent mal.
 
@@ -213,7 +214,7 @@ Un livre montre ce basculement. Vous connaissez <u>Turghun Almas</u>, l’écriv
 
 Après l’espoir, la colère. Deux événements ont fixé les positions pour longtemps.
 
-**Avril 1990, Baren.** Dans cette commune du Sud, non loin de Kashgar, des hommes se soulèvent avec des armes contre les autorités. Certains parlent de guerre sainte. L’armée écrase la révolte. Le gouvernement annonce une vingtaine de morts ; des sources ouïghoures, plusieurs centaines. L’ONG américaine Human Rights Watch prévient : un compte fiable n’existera peut-être jamais.
+**Avril 1990, Baren.** Dans cette commune du Sud, non loin de Kashgar, des hommes se soulèvent avec des armes contre les autorités. Certains parlent de guerre sainte. Pourquoi cette colère ? Les récits citent surtout le contrôle des naissances, que l’on venait d’étendre aux Ouïghours ; ils en avaient été dispensés jusque-là. Un chercheur ajoute l’arrivée des Han et les essais nucléaires. L’armée écrase la révolte. Le gouvernement annonce une vingtaine de morts ; des sources ouïghoures, plusieurs centaines. L’ONG américaine Human Rights Watch prévient : un compte fiable n’existera peut-être jamais.
 
 **Ce que l’État en conclut** : le danger vient de la religion. Il écarte donc des centaines d’imams et ferme plus de 200 écoles coraniques sans autorisation.
 
@@ -248,7 +249,7 @@ Pékin a une autre réponse que la police : l’argent. Son raisonnement est sim
 
 Le tableau n’est donc pas partout le même. Mais la loi chinoise interdit de réserver ainsi un emploi à un peuple.
 
-**Les Han avaient-ils aussi des raisons de se plaindre ?** Ils en citaient. Depuis 1992, les familles des minorités avaient droit à un enfant de plus que les familles han. À l’examen d’entrée à l’université, les candidats des minorités recevaient des points en plus. Beaucoup de Han y voyaient un privilège. Chacun pensait ainsi que l’autre était favorisé, et chacun avait un exemple.
+**Les Han avaient-ils aussi des raisons de se plaindre ?** Ils en citaient. Depuis 1992, les familles des minorités avaient droit à un enfant de plus que les familles han. À l’examen d’entrée à l’université, les candidats des minorités recevaient des points en plus. Beaucoup de Han y voyaient un privilège. (Depuis 2019, ces points ont été réduits de plus de moitié au Xinjiang.) Chacun pensait ainsi que l’autre était favorisé, et chacun avait un exemple.
 
 **La langue devient la clé de tout.** Pour un emploi qualifié, il faut le chinois. Jusque-là, un enfant ouïghour pouvait faire toute sa scolarité dans sa langue, avec le chinois comme matière. Cela change vite :
 
@@ -271,7 +272,7 @@ Tout cela éclate en quelques heures, dans la capitale de la région. Et, pour c
 - **Vers 19 heures.** La manifestation tourne à l’émeute. Des groupes attaquent des passants han, brûlent des bus et des magasins.
 - **7 juillet.** Des milliers de Han descendent à leur tour dans la rue, avec des bâtons. Le même jour, 200 à 300 femmes ouïghoures réclament leurs maris et leurs fils arrêtés.
 
-**Combien de morts ?** Selon le bilan officiel, 197. Un mois plus tard, l’État donne le détail pour 156 civils : 134 Han, 11 Hui, 10 Ouïghours et un Mandchou. Le Congrès mondial ouïghour, une organisation d’exilés, parle d’environ 600 morts, dont beaucoup d’Ouïghours tués par la police. Il n’a pas publié de liste qui le prouve. Mais le chiffre officiel de dix Ouïghours n’a pas pu être vérifié non plus.
+**Combien de morts ?** Selon le bilan officiel, 197. Un mois plus tard, l’État donne le détail pour 156 civils : 134 Han, 11 Hui, 10 Ouïghours et un Mandchou. Le Congrès mondial ouïghour, une organisation d’exilés, parle d’environ 600 morts, dont beaucoup d’Ouïghours tués par la police. Il n’a pas publié de liste qui le prouve. De son côté, l’État reconnaît que la police a tué douze émeutiers par balle. Et le chiffre officiel de dix Ouïghours n’a pas pu être vérifié non plus.
 
 **Pourquoi la marche est-elle devenue une émeute ?**
 
@@ -284,7 +285,7 @@ Tout cela éclate en quelques heures, dans la capitale de la région. Et, pour c
 1. L’accès à Internet est coupé ou très limité pendant près de dix mois.
 2. Au moins 26 condamnations à mort sont prononcées.
 3. Des hommes sont emmenés lors de rafles et ne reviennent pas. Human Rights Watch a établi 43 cas, un par un.
-4. En septembre, des Han manifestent contre leurs propres autorités, jugées incapables de les protéger.
+4. En septembre, des habitants disent avoir été piqués dans la rue avec des seringues. La peur revient, et des milliers de Han manifestent contre leurs propres autorités, jugées incapables de les protéger.
 
 **Et donc ?** Ce jour-là, des habitants han ont été tués dans la rue parce qu’ils étaient han. Ensuite, des Ouïghours ont disparu parce qu’ils étaient de jeunes Ouïghours du quartier. Les deux faits sont établis. Beaucoup de gens, en Chine, n’ont entendu parler que du premier. Beaucoup, à l’étranger, ne connaissent que le second.
 
@@ -294,14 +295,14 @@ Après 2009, la violence change de forme. Ce ne sont plus des foules, mais de pe
 
 | Date | Lieu | Ce qui s’est passé | Victimes tuées |
 |---|---|---|---|
-| 28 octobre 2013 | Pékin, place Tian’anmen | Une voiture fonce dans la foule | 2 |
-| 1er mars 2014 | Kunming, dans la gare | Huit personnes armées de couteaux attaquent des voyageurs | 29 dans un premier bilan, puis 31 |
+| 28 octobre 2013 | Pékin, place Tian’anmen | Une voiture fonce dans la foule | 2, en plus des trois occupants |
+| 1er mars 2014 | Kunming, dans la gare | Un groupe armé de couteaux attaque des voyageurs ; la police compte huit membres, dont cinq sur place | 29 dans un premier bilan, puis 31 |
 | 30 avril 2014 | Urumqi, devant la gare | Couteaux et bombes | 1, en plus des deux auteurs |
-| 22 mai 2014 | Urumqi, sur un marché | Deux voitures et des explosifs | 39 |
+| 22 mai 2014 | Urumqi, sur un marché | Deux voitures et des explosifs | 39, en plus de quatre attaquants |
 
 [Carte : Pékin, Kunming, Urumqi, Yarkand, avec les dates.]
 
-**Le 28 juillet 2014**, dans la région de Yarkand, des violences font bien plus de morts : 37 victimes et 59 attaquants tués, selon l’État. Des organisations d’exilés racontent autre chose : des manifestants abattus. Nous ne connaissons aucune enquête indépendante qui permette de trancher.
+**Le 28 juillet 2014**, dans la région de Yarkand, des violences font bien plus de morts : 37 victimes et 59 attaquants tués, selon l’État. Des organisations d’exilés racontent autre chose : des manifestants abattus par la police. Le Congrès mondial ouïghour parle de 2 000 morts, sans pouvoir le prouver. Les journalistes étrangers n’ont pas pu entrer. Nous ne connaissons aucune enquête indépendante qui permette de trancher.
 
 **Est-ce du terrorisme ?** À Kunming et au marché d’Urumqi, oui, sans discussion utile : on a tué au hasard des gens qui achetaient un billet ou des légumes. Pour d’autres événements que l’État range dans la même case, comme des attaques de commissariats, il faut regarder au cas par cas.
 
@@ -358,7 +359,7 @@ Sur ce sujet, vous lirez deux phrases toutes faites : « tout est inventé » et
 - forcer quelqu’un à suivre une pratique religieuse ;
 - refuser la radio, la télévision ou les services publics ;
 - porter un voile qui couvre le visage, ou y obliger quelqu’un ;
-- porter une barbe « anormale », ou donner à un enfant un prénom qui « exalte » la religion ;
+- montrer un « fanatisme religieux » par une barbe « anormale » ou par le choix d’un prénom ;
 - se marier ou divorcer seulement devant un religieux ;
 - retirer ses enfants de l’école ;
 - gêner exprès la politique des naissances.
@@ -369,7 +370,7 @@ Sur ce sujet, vous lirez deux phrases toutes faites : « tout est inventé » et
 
 **Comment cherche-t-on ces signes ?** Avec des moyens énormes.
 
-1. **Des postes de police de quartier** : 7 629 dans la région, selon un discours officiel.
+1. **Des postes de police de quartier** : 7 629 dans la région, selon un discours du ministre de la Sécurité publique, connu par une fuite.
 2. **Des caméras et des données** : visages, empreintes, téléphones, déplacements. Un logiciel les réunit et signale des personnes à vérifier.
 3. **Des visites à la maison** : des fonctionnaires logent chez des familles et notent ce qu’ils voient.
 
@@ -395,13 +396,13 @@ Où vont les personnes signalées ? Dans des lieux dont le nom officiel est **ce
 
 | | L’État chinois | Le rapport de l’ONU |
 |---|---|---|
-| Entrer | On est volontaire, ou aidé à temps | Aucune des personnes interrogées n’avait pu contester la décision ni voir un avocat |
+| Entrer | C’est volontaire, disent ses porte-parole ; son livre blanc parle pourtant de la police et des juges | Aucune des personnes interrogées n’avait pu contester la décision ni voir un avocat |
 | Sortir | On rentre régulièrement à la maison, on peut demander un congé | Une privation de liberté |
 | À l’intérieur | On apprend le chinois, la loi, un métier | Les deux tiers des anciens détenus décrivent des traitements qui relèvent de la torture ou des mauvais traitements |
 | Violences sexuelles | Des mensonges | Des récits crédibles ; mais l’ONU ne peut pas dire si elles étaient répandues |
 | Aujourd’hui | Tout le monde a « obtenu son diplôme » ; fermés depuis la fin de 2019 | Impossible à confirmer sans accès |
 
-**Une autre fuite, en 2022, montre l’intérieur.** Ce sont les **fichiers de police du Xinjiang** : des milliers de documents et de photos de 2017 et 2018, tirés des ordinateurs de la police par un pirate inconnu. On y lit qu’un évadé qui n’obéit pas à un tir d’avertissement peut être abattu. On ne donne pas un tel ordre dans une école. Quatorze médias ont vérifié une partie des fichiers. Ils portent surtout sur un seul district.
+**Une autre fuite, en 2022, montre l’intérieur.** Ce sont les **fichiers de police du Xinjiang** : des milliers de documents et de photos de 2017 et 2018, tirés des ordinateurs de la police par un pirate inconnu. On y lit qu’une personne qui s’enfuit, et qui ne s’arrête pas après un tir d’avertissement, peut être abattue. On ne donne pas un tel ordre dans une école. Quatorze médias ont vérifié une partie des fichiers. Ils portent surtout sur un seul district.
 
 [Photo : vue extérieure d’un centre, avec sa source, sa date et son lieu, si l’image est libre. Aucune photo de détenu identifiable.]
 
@@ -413,7 +414,7 @@ L’État n’a jamais donné de chiffre. Tout ce que vous lirez est donc une es
 
 **« Un million ».** C’est le nombre le plus cité, à partir de 2018. Il repose d’abord sur deux bases fragiles :
 
-- quelques entretiens, dans quelques villages du Sud, dont on a étendu le résultat à toute la région ;
+- huit entretiens, dans huit villages du Sud, dont on a étendu le résultat à toute la région ;
 - un tableau attribué à la police, publié par une chaîne d’exilés en Turquie, et que personne n’a pu confirmer.
 
 On doit l’une des premières estimations à une ONG, l’autre au chercheur allemand <u>Adrian Zenz</u>. Nous reparlerons de lui dans la partie 4.
@@ -442,14 +443,14 @@ Entre « des centaines de milliers » et « un million », l’écart est grand.
 
 ### Écran 3.4 — Les naissances : une chute, deux explications
 
-Pour les centres, l’État ne publie rien. Pour les naissances, c’est le contraire : les chiffres viennent de ses propres annuaires, et personne ne les conteste. C’est leur cause qui divise.
+Pour les centres, l’État ne publie rien. Pour les naissances, c’est le contraire : les chiffres viennent de ses propres statistiques, et les deux camps s’en servent. C’est leur cause qui divise.
 
 **Le fait.** Voici le nombre de naissances pour 1 000 habitants au Xinjiang :
 
 - **2017** : 15,9
 - **2018** : 10,7
 - **2019** : 8,1
-- **2021** : 5,6
+- **2021** : 6,2
 
 En deux ans, il a presque baissé de moitié. Dans l’ensemble de la Chine, les naissances baissaient aussi, mais bien plus lentement. Dans les régions de Kashgar et de Khotan, où vivent surtout des Ouïghours, la chute est plus forte encore.
 
@@ -469,7 +470,7 @@ Des chercheurs chinois ajoutent en 2024 qu’une partie des couples a pu seuleme
 
 **Regardez bien : les deux explications ne s’excluent pas.** Li Xiaoxia parle elle-même de sanctions et d’application stricte. La différence tient à un mot. Elle dit « application de la loi » ; l’ONU dit « contrainte ». Or, quand on risque l’enfermement, accepter un stérilet est-il encore un choix ?
 
-**Une chose à ne pas dire.** « Les Ouïghours disparaissent. » Entre les recensements de 2010 et de 2020, ils passent d’environ 10,2 à 11,6 millions. C’est l’argument préféré de Pékin, et le chiffre est juste. Mais il additionne dix années. Il ne dit rien de ce qui a commencé en 2017.
+**Une chose à ne pas dire.** « Les Ouïghours disparaissent. » Entre les recensements de 2010 et de 2020, ils passent d’environ 10 à 11,6 millions dans la région. C’est l’argument préféré de Pékin, et le chiffre est juste. Mais il additionne dix années. Il ne dit rien de ce qui a commencé en 2017.
 
 ### Écran 3.5 — Prier : ce qui reste, ce qui a disparu
 
@@ -478,15 +479,15 @@ Le règlement de 2017 visait des gestes religieux. Qu’est devenue la religion 
 **Combien de mosquées ?** Deux chiffres circulent, et ils ne mesurent pas la même chose.
 
 - **L’État** dit qu’il y a environ 24 000 mosquées au Xinjiang, plus que dans bien des pays. Il ajoute que l’on rebâtit de vieux bâtiments dangereux.
-- **L’ASPI**, un institut australien, estime en 2020 qu’environ 16 000 mosquées ont été abîmées ou détruites depuis 2017, dont 8 500 rasées. Sa méthode : regarder des images satellites d’un échantillon de lieux, puis calculer pour toute la région. C’est donc une estimation, pas un compte. L’institut reçoit de l’argent du ministère australien de la Défense.
+- **L’ASPI**, un institut australien, estime en 2020 qu’environ 16 000 mosquées ont été abîmées ou détruites depuis 2017, dont 8 500 rasées. Sa méthode : regarder des images satellites d’un échantillon de lieux, puis calculer pour toute la région. C’est donc une estimation, pas un compte. En 2023-2024, plus de 40 % de l’argent de l’institut venait de la Défense australienne, et un peu plus de 10 % du gouvernement américain.
 
 **Que peut-on vérifier ?** Des cas, un par un, en comparant deux images du même lieu. Ainsi, le mausolée de l’imam Asim, dans le désert près de Khotan, où venaient des foules de pèlerins, a été en grande partie démoli. Une enquête de l’agence de presse française AFP a montré des dizaines de cimetières détruits. Sur le total, l’ONU dit qu’elle ne peut pas conclure sans aller voir.
 
 [Images avant et après d’un même mazar, vues du ciel, seulement si leur licence est libre ; sinon, un plan simple avec les deux dates.]
 
-**Une mosquée debout n’est pas toujours une mosquée ouverte.** Le chiffre de l’État compte des bâtiments. Il ne dit pas qui peut y entrer. Au Xinjiang, un mineur, un étudiant ou un fonctionnaire ne peut pas pratiquer librement, et prier souvent peut attirer l’attention.
+**Une mosquée debout n’est pas toujours une mosquée ouverte.** Le chiffre de l’État compte des bâtiments. Il ne dit pas qui peut y entrer. Au Xinjiang, un enfant n’a pas le droit de participer à des activités religieuses. Dès 2006, des panneaux à l’entrée de mosquées en écartaient aussi les employés de l’État et les membres du Parti. Et, depuis 2017, prier souvent peut attirer l’attention.
 
-**Vous vous souvenez de Rahile Dawut ?** <u>Rahile Dawut</u> (热依拉·达吾提, Rèyīlā Dáwútí) est la chercheuse qui a décrit les mazars, dans le premier module. Son travail était financé et publié par l’État. Elle a disparu à la fin de 2017. Pendant six ans, sa famille n’a rien su. En septembre 2023, la fondation américaine Dui Hua, qui suit les prisonniers en Chine, a annoncé qu’elle avait été condamnée à la prison à vie, en décembre 2018, pour « séparatisme ». La fondation cite une source dans l’administration chinoise. Aucun jugement n’a été publié.
+**Vous vous souvenez de Rahile Dawut ?** <u>Rahile Dawut</u> (热依拉·达吾提, Rèyīlā Dáwútí) est la chercheuse qui a décrit les mazars, dans le premier module. Son travail était financé et publié par l’État. Elle a disparu en décembre 2017. Sa famille est restée plus de trois ans sans nouvelles. En juillet 2021, des employés de son université disent à Radio Free Asia, une radio payée par les États-Unis, qu’elle est en prison. En septembre 2023, la fondation américaine Dui Hua, qui suit les prisonniers en Chine, a annoncé qu’elle avait été condamnée à la prison à vie, en décembre 2018, pour « séparatisme », et que son appel avait été rejeté. La fondation cite une source dans l’administration chinoise. Aucun jugement n’a été publié.
 
 **Est-ce pareil pour tous les musulmans de Chine ?** Non, et c’est une confusion fréquente. À Xi’an ou à Lanzhou, on voit des mosquées pleines et des restaurants halal. Ailleurs qu’au Xinjiang, la pression existe aussi : des dômes et des inscriptions en arabe ont été enlevés. Mais nous n’avons trouvé aucune source qui décrive, chez les <u>Hui</u> de ces villes, des enfermements de masse comparables. Si un ami vous dit « j’ai vu des musulmans très tranquilles en Chine », il a sûrement raison. Il ne parle simplement pas de Kashgar.
 
@@ -498,7 +499,7 @@ Pékin répond souvent aux critiques par un mot : l’emploi. Et c’est vrai qu
 
 **Où est le problème ?** Un programme de ce genre existe aussi pour des paysans pauvres han. La question n’est donc pas « aide-t-on les gens à travailler ? ». La question est : **peut-on dire non ?**
 
-- **Des chercheurs de Chongqing** sont allés au sud du Xinjiang en 2021 et ont interrogé des dizaines d’Ouïghours. Leur conclusion : aucun signe de travail forcé dans le coton, des salaires plus élevés qu’ailleurs, et beaucoup de machines. La limite : l’article ne dit pas comment les personnes ont été choisies, ni si elles pouvaient parler sans risque.
+- **Des chercheurs de Chongqing** sont allés au sud du Xinjiang en mars 2021 et ont interrogé des dizaines d’Ouïghours. Leur conclusion : aucun signe de travail forcé dans le coton, des salaires plus élevés qu’ailleurs, et beaucoup de machines. La limite : l’article ne dit pas comment les personnes ont été choisies, ni si elles pouvaient parler sans risque.
 - **Adrian Zenz** n’est pas allé sur place. Il lit des documents officiels. Il y trouve des objectifs chiffrés par village, et des « séances d’éducation » répétées pour les gens qui refusent, notés comme « paresseux ». La limite : ces textes montrent une pression, mais pas ce qu’a vécu chaque travailleur.
 - **L’ONU** conclut que les programmes semblent comporter de la contrainte et de la discrimination. Pour les personnes venues des centres, elle est plus nette : elles ne pouvaient pas refuser.
 
@@ -514,7 +515,7 @@ Une société se transmet par ses enfants. C’est pourquoi l’école est, comm
 
 **La langue.** Vous avez vu le mouvement commencer en 2002. À partir de 2017, il s’achève : presque partout, le chinois standard devient la langue de l’école, dès la maternelle. L’ouïghour, quand il reste, est une matière. En 2026, une loi valable dans tout le pays fait du chinois standard la langue de base de l’enseignement.
 
-**L’argument de l’État** : le chinois donne accès aux études et aux emplois. C’est exact. L’école gratuite dure quinze ans dans le sud du Xinjiang, maternelle et lycée compris, et 97 % des jeunes vont au lycée, selon le livre blanc de 2025.
+**L’argument de l’État** : le chinois donne accès aux études et aux emplois. C’est exact. L’école gratuite dure quinze ans dans le sud du Xinjiang, maternelle et lycée compris, et le taux de scolarisation au lycée dépasse 97 %, selon le livre blanc de 2025.
 
 **L’argument des critiques** : on pourrait apprendre le chinois sans perdre l’ouïghour. Ils craignent que des enfants ne sachent bientôt plus parler avec leurs grands-parents.
 
@@ -535,13 +536,13 @@ Ce que vous venez de lire décrit surtout les années 2017 à 2020. Beaucoup d�
 **Ce qui a diminué ou disparu**
 
 - **Les grands centres.** L’État les dit fermés depuis la fin de 2019. Des journalistes ont vu des sites vides ou transformés. Même des critiques sévères, comme Zenz, écrivent que la grande vague d’enfermement est retombée.
-- **Le contrôle visible.** Fin 2021, un nouveau secrétaire du Parti remplace Chen Quanguo. Il y a moins de barrages dans les rues.
+- **Le contrôle visible.** Chen Quanguo part à la fin de 2021. Deux secrétaires du Parti lui ont succédé : <u>Ma Xingrui</u> (马兴瑞, Mǎ Xīngruì), puis, depuis juillet 2025, <u>Chen Xiaojiang</u> (陈小江, Chén Xiǎojiāng). Il y a moins de barrages dans les rues.
 - **Les poursuites** sont revenues à un niveau bien plus bas.
-- **Les attentats.** L’État n’en signale plus depuis des années.
+- **Les attentats.** L’État dit qu’il n’y en a plus « depuis de nombreuses années ».
 
 **Ce qui continue**
 
-- **Les prisons.** Des centaines de milliers de personnes condamnées en 2017 et 2018 ont reçu de longues peines. Elles y sont donc encore.
+- **Les prisons.** Les peines de 2017 étaient longues, vous l’avez vu. Beaucoup de condamnés y sont donc encore. Human Rights Watch les estimait à environ un demi-million en 2022.
 - **Les détentions courtes**, de quelques jours, d’après un ancien policier de Khotan qui a fui à la fin de 2023. C’est un seul témoin.
 - **Les passeports.** Sortir de Chine reste très difficile. Des Ouïghours de l’étranger ont pu revenir en visite, mais encadrés.
 - **Le silence des familles.** Le 27 février 2025, la Thaïlande a renvoyé en Chine 40 Ouïghours qui y étaient détenus. Un an plus tard, des experts de l’ONU disaient que leurs proches ne savaient pas où ils étaient.
@@ -602,7 +603,7 @@ Voici les sources que vous avez croisées, avec le même traitement pour toutes.
 | L’État chinois | Livres blancs, lois, annuaires, visites guidées | Il a tous les dossiers | Il choisit ce qu’il montre ; il ne laisse pas vérifier |
 | Le Haut-Commissariat de l’ONU, 2022 | 40 entretiens, textes, fuites, satellites | Méthode écrite, incertitudes dites | Aucun accès au terrain |
 | Adrian Zenz | Documents et statistiques chinois, fuites | Chacun peut relire ses sources | Il travaille pour une fondation anticommuniste ; il ne va pas sur place |
-| L’ASPI, institut australien | Images satellites | On voit les bâtiments | On ne voit pas les gens ; argent de la Défense australienne |
+| L’ASPI, institut australien | Images satellites | On voit les bâtiments | On ne voit pas les gens ; argent de la Défense australienne et du gouvernement américain |
 | Des agences et des journaux | Voyages surveillés, entretiens à l’étranger | Comparent plusieurs témoins | Peu de temps, peu d’accès |
 | La Xinjiang Victims Database | Témoignages de familles, un nom par fiche | Des personnes, pas des totaux | Seulement les cas que l’on a osé signaler |
 | Des chercheurs chinois | Enquêtes sur place | Ils peuvent aller voir | Ils ne peuvent pas tout publier |
@@ -645,18 +646,18 @@ On vous dira un jour : « Tout cela est payé par les Américains. » Est-ce vra
 
 Les documents ne disent pas ce que l’on ressent, ni ce qui se passe la nuit. Pour cela, il faut des témoins. Or Pékin souligne que certains ont changé de version. C’est un argument sérieux : prenons le cas le plus connu, sans l’écarter.
 
-**<u>Tursunay Ziyawudun</u>** est une Ouïghoure du nord du Xinjiang, mariée à un Kazakh. Elle a été enfermée en 2018, puis libérée.
+**<u>Tursunay Ziyawudun</u>** est une Ouïghoure du nord du Xinjiang, mariée à un Kazakh. Elle a été enfermée de mars à décembre 2018. Ses papiers de voyage confirment ces dates, et sa description du lieu correspond aux images satellites : la BBC l’a contrôlé.
 
-- **Février 2020.** Elle est au Kazakhstan. Elle dit au site américain BuzzFeed News qu’elle n’a pas été battue ni maltraitée. Le pire, explique-t-elle, était la souffrance morale. Elle raconte que des jeunes femmes étaient emmenées la nuit, puis revenaient sans rien dire.
+- **Février 2020.** Elle est au Kazakhstan. Elle dit au site américain BuzzFeed News qu’elle n’a pas été battue ni maltraitée. Le pire, explique-t-elle, était la souffrance morale. Elle raconte que des jeunes femmes disparaissaient parfois la nuit, puis revenaient sans rien expliquer, et qu’elle dormait mal, de peur d’être violée.
 - **Février 2021.** Elle est aux États-Unis. Elle dit à la BBC qu’elle a été battue, et violée plusieurs fois par des hommes masqués.
 
-**Les deux récits se contredisent. Comment l’expliquer ?** Trois réponses sont possibles.
+**Sur les coups et les viols, les deux récits se contredisent. Comment l’expliquer ?** Trois réponses sont possibles.
 
 1. **Elle a menti la seconde fois.** C’est ce que dit Pékin. L’argument : elle vivait alors aux États-Unis, aidée par une association ouïghoure.
-2. **Elle s’est tue la première fois.** L’argument : au Kazakhstan, elle craignait d’être renvoyée en Chine, et elle le disait déjà dans cet entretien. De plus, beaucoup de victimes de viol mettent longtemps à parler.
+2. **Elle s’est tue la première fois.** L’argument : au Kazakhstan, elle craignait d’être renvoyée en Chine, et elle le disait déjà dans cet entretien. Elle a aussi parlé de sa honte. De plus, beaucoup de victimes de viol mettent longtemps à parler.
 3. **Un mélange** : des souvenirs exacts, et d’autres changés par le temps ou par des questions répétées.
 
-**Peut-on trancher ?** Pas avec son seul témoignage. La BBC elle-même écrivait qu’il était impossible de tout vérifier.
+**Peut-on trancher ?** Pas avec son seul témoignage. La BBC elle-même écrivait qu’il était impossible de tout vérifier, car la Chine limite le travail des journalistes.
 
 **Alors, que fait-on ?** On ne jette pas un récit parce qu’il a changé. On ne le prend pas non plus comme une preuve suffisante. On cherche **ce qui ne dépend pas de lui** :
 
@@ -682,15 +683,18 @@ On peut donc, en droit, parler de génocide sans massacre. Beaucoup de gens l’
 
 - **Les États-Unis**, en janvier 2021, à la veille d’un changement de président. Leur argument principal : les naissances empêchées. D’après la presse américaine, des juristes de leur propre ministère doutaient que les preuves suffisent.
 - **L’Assemblée nationale française**, le 20 janvier 2022, par 169 voix contre 1, avec 5 abstentions. Ce vote n’oblige à rien. Le gouvernement français, lui, a refusé d’employer le mot : ce n’est pas à lui, dit-il, d’en juger.
+- **Le « Tribunal ouïghour » de Londres**, en décembre 2021. Malgré son nom, ce n’est pas un tribunal d’État : c’est un groupe de juristes et d’experts, réuni à la demande du Congrès mondial ouïghour et présidé par l’avocat britannique <u>Geoffrey Nice</u>. Il conclut à un génocide, par les naissances empêchées. Sa décision n’oblige personne. Pékin a refusé d’y participer et parle de « pure fiction ».
 
 **Qui ne l’emploie pas ?**
 
 - **Le rapport de l’ONU** n’utilise pas ce mot. Il dit que les faits « pourraient constituer des crimes internationaux, en particulier des **crimes contre l’humanité** ». C’est aussi l’un des crimes les plus graves qui existent. Mais il ne demande pas de prouver que l’on veut détruire un peuple.
 - **Pékin** rejette les deux mots. Son argument : la population ouïghoure a augmenté.
 
-**Où est la difficulté ?** Dans l’intention. Voulait-on détruire un peuple, ou le rendre obéissant, par la force ? Les textes connus parlent de contrôle et de transformation. Pour certains juristes, empêcher des naissances dans un peuple précis suffit à montrer l’intention. Pour d’autres, non. Aucun tribunal international n’a été saisi, donc aucun juge n’a tranché.
+**Où est la difficulté ?** Dans l’intention. Voulait-on détruire un peuple, ou le rendre obéissant, par la force ? Les textes connus parlent de contrôle et de transformation. Pour certains juristes, empêcher des naissances dans un peuple précis suffit à montrer l’intention. Pour d’autres, non.
 
-**Le vote de 2022.** En octobre, au Conseil des droits de l’homme, on demande seulement d’ouvrir un débat sur le rapport. C’est refusé, par 19 voix contre 17, et 11 abstentions. Parmi ceux qui refusent, il y a des pays musulmans : l’Indonésie, le Pakistan, le Qatar. Pourquoi ? Certains ont des prêts et des chantiers chinois. Certains ne veulent pas que l’on vienne un jour regarder chez eux. Certains trouvent aussi que l’Occident choisit ses victimes.
+**Un juge peut-il trancher ?** Des exilés ouïghours ont essayé. En 2020, ils ont saisi la Cour pénale internationale, à La Haye. En décembre, sa procureure a répondu qu’elle ne pouvait pas enquêter sur la plupart des faits : ils ont eu lieu en Chine, et la Chine n’est pas membre de cette cour. Aucun tribunal international n’a donc jugé l’affaire.
+
+**Le vote de 2022.** En octobre, au Conseil des droits de l’homme, on demande seulement d’ouvrir un débat sur le rapport. C’est refusé, par 19 voix contre 17, et 11 abstentions. Parmi ceux qui refusent, il y a des pays musulmans : l’Indonésie, le Pakistan, le Qatar. Pourquoi ? Les explications s’opposent, elles aussi. Pour Pékin, c’est une victoire des pays en développement contre l’ingérence. Pour des exilés ouïghours, ces pays ont fait passer leurs liens économiques avec la Chine avant les droits de l’homme.
 
 **Un vote ne dit pas ce qui s’est passé. Il dit qui a voulu en parler.**
 
@@ -703,14 +707,14 @@ La France a connu des attentats, elle aussi, et elle a eu peur. Cet écran quitt
 - Plus de 4 300 logements et locaux sont fouillés.
 - À la fin de juin 2017, ces fouilles ont mené à 30 enquêtes antiterroristes.
 
-La plupart de ces fouilles n’ont donc mené à aucune enquête pour terrorisme. Des musulmans ont dit avoir été visés pour leur seule pratique religieuse.
+La plupart de ces fouilles n’ont donc mené à aucune enquête pour terrorisme. Au début de 2016, l’ONG Amnesty International a interrogé 60 personnes touchées par ces mesures. La plupart pensaient avoir été visées parce qu’elles étaient musulmanes.
 
 **Ce qui se ressemble** : une peur réelle après des morts réels ; des décisions prises avant le juge ; des signes religieux pris pour un danger.
 
 **Ce qui diffère :**
 
 - **L’échelle.** Des milliers de fouilles, et non des centaines de milliers de personnes enfermées.
-- **Le recours.** On pouvait saisir un tribunal ensuite, et des décisions ont été annulées.
+- **Le recours.** On pouvait saisir un juge ensuite. En juillet 2016, le Conseil d’État a précisé que l’État devait payer si une fouille était illégale.
 - **Les comptes.** Ces chiffres viennent du Parlement, qui les a publiés pendant que cela se passait. Pour les centres du Xinjiang, on attend toujours un nombre.
 
 **Second cas, plus ancien et moins flatteur : l’Algérie.** De 1957 à 1961, l’armée française y combat des indépendantistes. Pour les couper des villageois, elle vide des villages entiers et déplace plus de deux millions de personnes, un quart du pays, dans des **camps de regroupement**. Officiellement, il s’agit de les protéger et de les moderniser. En 1959, un jeune fonctionnaire, <u>Michel Rocard</u>, futur Premier ministre, écrit un rapport sur la faim et la mort des enfants. L’historien <u>Fabien Sacriste</u> estime le nombre de morts à près de 200 000.
@@ -734,7 +738,7 @@ Vous avez la méthode. Il vous manque les mots, et d’abord ceux du quotidien. 
 **Se déplacer et parler des gens :**
 
 - 巴扎 (bāzhā) : le marché. C’est le mot *bazar*, venu de l’ouïghour ;
-- 维族 (Wéizú) : la forme courte de 维吾尔族, très courante à l’oral ;
+- 维族 (Wéizú) : la forme courte de 维吾尔族 (Wéiwú’ěrzú), que vous entendrez souvent. Reconnaissez-la, mais ne l’employez pas : depuis 2016, l’agence de presse de l’État demande à ses journalistes de dire le nom entier, 维吾尔族 ;
 - 内地 (nèidì) : « l’intérieur », c’est-à-dire le reste de la Chine, vu du Xinjiang ou du Tibet ;
 - 新疆人 (Xīnjiāngrén) : quelqu’un du Xinjiang. Attention, ce peut être un Han comme un Ouïghour.
 
