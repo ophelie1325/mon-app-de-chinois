@@ -100,7 +100,7 @@ La liste dit qu’il y a cinquante-six peuples. Mais alors, qu’est-ce qui fait
 
 **Un jeune homme lui répond.** C’est l’anthropologue <u>Fei Xiaotong</u> (费孝通, Fèi Xiàotōng), que vous avez rencontré dans le module Une république à construire. Son argument : un État n’est pas une langue ni une culture. Des gens différents peuvent donc défendre le même pays, et il ne sert à rien de nier les différences. Le débat s’arrête vite. Bien plus tard, Fei a expliqué pourquoi : il avait compris que Gu parlait en patriote, face au Japon.
 
-**1988 : la réponse de Fei.** Près de cinquante ans plus tard, il a 77 ans et il reprend la question dans une conférence à Hong Kong. Sa formule est devenue célèbre : **多元一体** (duōyuán yītǐ), « plusieurs origines, un seul ensemble ». Elle tient en trois idées.
+**1988 : la réponse de Fei.** Près de cinquante ans plus tard, devenu célèbre, il reprend la question dans une conférence à Hong Kong. Sa formule est devenue célèbre : **多元一体** (duōyuán yìtǐ), « plusieurs origines, un seul ensemble ». Elle tient en trois idées.
 
 1. **L’ensemble est ancien, mais on ne le savait pas.** Pendant des milliers d’années, des peuples ont échangé, se sont battus et se sont mariés. Ils ont formé un ensemble sans le décider. Ils n’en ont pris conscience que depuis un siècle, face aux puissances étrangères.
 2. **Les Han sont eux-mêmes un mélange.** Ils ont grossi, dit Fei, comme une **boule de neige**. Ce n’est pas surtout parce qu’ils faisaient plus d’enfants. C’est parce que des voisins venaient vivre dans les régions agricoles et devenaient han. L’inverse est arrivé aussi : des Han sont devenus bai ou mongols.
@@ -296,3 +296,389 @@ Qui a gouverné les peuples du Sud ? Pas toujours l’empire. Retenez quatre tem
 Et que se passe-t-il quand on remplace les chefs ? Les habitants perdent un seigneur, mais ils gagnent un percepteur, des colons et parfois une guerre. C’est pour cela que des familles sont parties jusqu’au Laos.
 
 Vous connaissez maintenant le cadre. Il est temps de rencontrer les gens. La partie 3 commence par le peuple le plus nombreux de la liste après les Han. C’est aussi l’un des moins connus.
+
+## Partie 3 — Quatre peuples du Sud
+
+### Écran 3.0 — Avant de commencer
+
+Jusqu’ici, nous avons surtout parlé de ceux qui comptent et de ceux qui gouvernent. Nous passons maintenant de l’autre côté : chez les gens.
+
+Il y a cinquante-cinq minorités, et ce cours ne peut pas les raconter toutes. Nous en avons choisi sept, quatre dans cette partie et trois dans la suivante. Pour chacune, nous poserons la même question, car elle traverse tout le module : **qu’est-ce qui fait tenir un peuple ensemble ?** Chaque fois, la réponse sera différente.
+
+**D’abord**, les Zhuang, que presque personne ne remarque.
+
+**Ensuite**, les Miao, qui gardent leur histoire sans l’écrire.
+
+**Puis** les Yao, qui ont fabriqué un document pour être libres.
+
+**Enfin**, les Tujia, dont la langue s’en va.
+
+[Carte : le Sud, du Guangxi au Hunan et au Guizhou : zones où vivent les Zhuang, les Miao, les Yao et les Tujia, avec Nanning, Guiyang, Xijiang et les monts Wuling. Elle sert à toute la partie.]
+
+### Écran 3.1 — Les Zhuang : le plus grand peuple que l’on ne voit pas
+
+Posez la question autour de vous : quel est le plus nombreux des peuples minoritaires de Chine ? On vous répondra souvent les Ouïghours ou les Tibétains. Or ce sont les <u>Zhuang</u> (壮族, Zhuàngzú). Ils sont 19,6 millions, surtout au Guangxi, une province du Sud voisine du Vietnam.
+
+**Pourquoi ne les voit-on pas ?** Parce que l’histoire de la partie 2 les a rendus discrets. Leurs ancêtres sont sans doute, en partie, les Yue du Sud. Ils vivent depuis deux mille ans à côté des Han, dans des plaines et des collines faciles à atteindre. Beaucoup parlent chinois aussi bien que leur propre langue, portent un nom de famille chinois et s’habillent comme tout le monde. Pendant longtemps, des familles ont même affirmé descendre de Han venus du Nord, car être zhuang exposait au mépris.
+
+**Un roi, pourtant.** Au XIᵉ siècle, un chef de la frontière, <u>Nong Zhigao</u> (侬智高, Nóng Zhìgāo), demande un titre aux Song, qui refusent. En 1052, il se proclame donc souverain, prend des villes et assiège Canton pendant 57 jours. Il échoue, et il est battu peu après. Pour les historiens des Song, c’est un rebelle. Mais des chants zhuang l’appellent encore « le roi Nong ».
+
+**En 1952, on les reconnaît.** L’État encourage alors les gens à se déclarer zhuang, et certains hésitent. En 1958, le Guangxi devient une région autonome à leur nom. Un nom que l’on cachait devient ainsi un nom officiel.
+
+**Alors, qu’est-ce qui les tient ensemble ?** D’abord, **la langue**. Eux-mêmes se nomment *Bouxcuengh*. Leur langue n’a pas la même origine que le chinois : elle est cousine du thaï et du lao. On le voit dans deux choses.
+
+- Les mots : « eau » se dit *raemx* en zhuang et *nam* en thaï.
+- L’ordre des mots : la couleur vient après le nom. La rivière que les cartes chinoises appellent « Eau rouge » est, en zhuang, *Raemxhoengz*, « eau-rouge ».
+
+**Ont-ils une écriture ?** Ils en ont même deux.
+
+1. **L’ancienne**, le *sawndip*. Depuis plus de mille ans, des Zhuang notent leurs chants et leurs rituels avec des caractères chinois transformés.
+2. **La nouvelle**, un alphabet latin, créée par l’État en 1957. Vous l’avez peut-être déjà vue sans le savoir : elle est imprimée sur les billets de banque chinois, avec le mongol, le tibétain et l’ouïghour.
+
+Laquelle sert le plus ? Pour les chants et les notes personnelles, l’ancienne reste plus courante. Peu d’écoles enseignent la nouvelle. Un droit peut donc être imprimé sur chaque billet et rester peu utilisé.
+
+[Photo : un billet de banque chinois, au verso, avec les quatre écritures ; légende : laquelle est le zhuang. À vérifier : droit de reproduire un billet.]
+
+**Ensuite, le chant.** Autrefois, les jeunes se rencontraient en se répondant en chansons, d’un groupe à l’autre, et il fallait improviser. La fête du troisième jour du troisième mois lunaire (三月三, Sānyuèsān) garde ce souvenir. C’est un jour de congé au Guangxi.
+
+**Et une trace beaucoup plus ancienne.** Au bord de la rivière Zuo, des falaises portent des centaines de personnages rouges, les bras levés. On les a peints entre le Vᵉ siècle av. J.-C. et le IIᵉ siècle apr. J.-C. Trente-huit sites sont classés au patrimoine mondial. On attribue ces peintures aux Luoyue, l’un des groupes que le Nord rangeait parmi les Yue. Que célèbrent-elles ? Peut-être des cérémonies autour de tambours de bronze. Mais c’est une interprétation, car personne n’a laissé d’explication.
+
+[Photo : les peintures de la falaise de Huashan, au Guangxi.]
+
+### Écran 3.2 — Les Miao : se souvenir sans livre
+
+Les Zhuang ont une langue écrite depuis mille ans. Les <u>Miao</u> (苗族, Miáozú), leurs voisins du nord, n’ont pas laissé de livres anciens dans leurs langues. Pourtant, vous connaissez déjà leur histoire : les trois révoltes, le départ vers le Laos. Comment l’ont-ils gardée, eux ?
+
+**De qui parle-t-on ?** De onze millions de personnes, surtout au Guizhou, au Hunan et au Yunnan. « Miao » est un nom chinois, et il couvre quatre grands groupes : les Hmu, les Xong, les Hmong et les Hmao. Leurs langues ont la même origine, mais on ne se comprend pas de l’une à l’autre, un peu comme un Français et un Italien.
+
+**Le mot « Miao » est-il une insulte ?** Cela dépend de l’endroit, et il faut le savoir avant de l’employer.
+
+- **En Chine**, c’est le nom officiel, et la plupart des intéressés l’emploient. Des chercheurs miao y voient même une ancienne façon chinoise d’écrire leur propre nom.
+- **Hors de Chine**, beaucoup de Hmong le refusent. En Asie du Sud-Est, le mot voisin « Méo » servait à les mépriser.
+
+Dites donc « Miao » en Chine, et « Hmong » en France ou aux États-Unis.
+
+**Alors, comment se souvient-on sans livre ?** De trois façons.
+
+1. **En chantant.** De longs chants racontent l’origine du monde, les ancêtres et les voyages. On les apprend par cœur, et on les dit aux mariages et aux enterrements.
+2. **En brodant.** Des brodeuses expliquent que telle bande est un fleuve traversé, telle autre des champs perdus. Est-ce le sens d’origine ? On ne peut pas le prouver, car les motifs ont pu recevoir leur histoire après coup. Mais, pour celles qui les transmettent, le vêtement est un récit.
+3. **En portant de l’argent.** Au Guizhou, lors des fêtes, les jeunes femmes portent des kilos de bijoux d’argent. C’est une parure, et aussi l’épargne de la famille.
+
+[Photo : une broderie miao du Guizhou, objet de musée daté ; puis une coiffe d’argent. Pas de portrait d’une personne vivante.]
+
+Au XXᵉ siècle, des missionnaires et l’État ont créé des écritures en lettres latines ou en signes nouveaux. Le souvenir passe désormais aussi par le papier.
+
+**Aujourd’hui, que devient une mémoire quand elle se vend ?** Allons à **Xijiang** (西江, Xījiāng), au Guizhou : près de 1 300 maisons de bois sur deux collines. Depuis 2007, le gouvernement local en a fait un grand site touristique. En 2017, environ 7,5 millions de visiteurs y viennent. On y montre chaque jour des danses et des rites qui, autrefois, étaient réservés aux jours de fête.
+
+[Photo : le village de Xijiang, vue d’ensemble.]
+
+Des chercheurs y ont interrogé des habitants en 2017 et 2018. Voici ce qu’ils rapportent.
+
+- **Ce que l’on gagne.** Des routes, du travail sur place, des loyers. Des jeunes n’ont plus besoin de partir à l’usine, à mille kilomètres de là.
+- **Ce qui divise.** Une société publique vend les billets, et environ 10 % de cet argent revient aux habitants. Les familles proches de la rue principale louent leurs maisons et s’enrichissent ; celles d’en haut, beaucoup moins. Des champs ont été pris pour construire des boutiques, contre un seul paiement.
+
+**Et donc ?** La question n’est pas de savoir si une fête jouée chaque jour est encore « vraie ». Les habitants en posent une autre, plus concrète : **qui décide, et qui touche l’argent ?**
+
+### Écran 3.3 — Les Yao : un papier pour traverser les montagnes
+
+Les Miao gardent leur passé dans des chants. Les <u>Yao</u> (瑶族, Yáozú) l’ont mis dans un document, et ce document est une affaire étonnante.
+
+**Qui sont-ils ?** 3,3 millions de personnes, dans les montagnes du Guangxi, du Hunan et du Guangdong. Certains vivent aussi au Vietnam, au Laos et en Thaïlande. Longtemps, beaucoup d’entre eux n’ont pas eu de village fixe. Ils brûlaient un morceau de forêt, cultivaient quelques années dans la cendre, puis repartaient quand la terre était fatiguée.
+
+**Quel problème cela pose-t-il ?** Un État veut savoir où sont les gens, pour leur demander l’impôt et les corvées. Or les Yao changent de montagne. Les fonctionnaires les arrêtent donc au passage, et les paysans des vallées les accusent de prendre leurs terres.
+
+**Leur réponse : un rouleau.** Des familles yao possèdent un long document, décoré de sceaux et d’images d’empereurs. On l’appelle la **charte du roi Ping** (评皇券牒, Píng huáng quàndié), ou plus simplement « le passeport pour franchir les montagnes ». Il raconte une histoire.
+
+1. Un empereur, nommé Ping, a un ennemi qu’il n’arrive pas à vaincre.
+2. <u>Panhu</u> (盘瓠, Pánhù), un chien-dragon de sa cour, tue cet ennemi.
+3. En récompense, Panhu épouse la fille de l’empereur et part vivre dans la montagne. Leurs douze enfants fondent les douze clans des Yao.
+4. L’empereur leur accorde un droit, pour toujours : circuler dans les montagnes et les cultiver, sans impôt, sans corvée et sans saluer les fonctionnaires.
+
+[Photo : un rouleau de la charte yao, conservé dans un musée ou une bibliothèque.]
+
+**Est-ce un vrai document impérial ?** Non. Certains chercheurs l’ont cru, mais des travaux plus récents montrent le contraire. Le texte se dit de 1260. Or la version courante a sans doute été écrite plus tard, probablement sous les Ming, **par des Yao eux-mêmes**. Ils connaissaient très bien la forme des textes officiels, et ils l’ont imitée.
+
+**Un faux, alors ?** Le mot est trop simple. Regardez à quoi il sert. Le rouleau ne dit pas : « nous refusons l’empereur ». Il dit : « l’empereur nous a déjà donné ce droit ». Les Yao prennent donc la langue du pouvoir pour lui fixer une limite. En 1951 encore, des habitants montrent leur charte aux envoyés du nouveau gouvernement. Ils demandent à garder leurs cultures sur brûlis, et à avoir leurs propres écoles et leurs propres bureaux, comme si un ancien accord devait être tenu.
+
+**Et donc, qu’est-ce qui tient les Yao ensemble ?** Pas une langue unique : ils en parlent plusieurs, et certaines sont plus proches de celles des Miao ou des Dong que de celles des autres Yao. **C’est un récit commun**, et l’idée qu’on leur doit la liberté des montagnes.
+
+Un dernier fil mène à un autre module. Au sud du Hunan, près de villages yao, des paysannes ont écrit en *nüshu*, une écriture de femmes. Le module Femmes vous la présente.
+
+### Écran 3.4 — Les Tujia : un peuple sans sa langue ?
+
+Les Yao ont un récit, les Zhuang une langue. Que se passe-t-il quand la langue elle-même disparaît ? Les <u>Tujia</u> (土家族, Tǔjiāzú) vivent cette question.
+
+**Qui sont-ils ?** 9,6 millions de personnes, dans les monts Wuling, là où se touchent le Hunan, le Hubei, le Guizhou et Chongqing. Dans leur langue, ils se nomment *Bizika*. Ils ont longtemps eu des chefs héréditaires puissants, jusqu’à ce que Yongzheng les remplace. Les colons han sont alors entrés librement dans leurs vallées, et le chinois avec eux.
+
+**Un peuple oublié par la liste.** En 1950, une jeune femme de la région, <u>Tian Xintao</u> (田心桃, Tián Xīntáo), est invitée à Pékin pour la fête nationale. Sur les papiers, elle est miao. Or elle explique qu’elle ne l’est pas. Pour le prouver, elle parle sa langue devant les dirigeants et devant des savants.
+
+**Comment la croire ?** On envoie des linguistes, et l’affaire dure six ans.
+
+- **Ceux qui la soutiennent** montrent que cette langue n’est ni du chinois, ni du miao. Elle est parente du tibétain et du birman.
+- **Ceux qui doutent** disent que ces gens vivent comme des Han, et que certains cherchent surtout des avantages.
+
+En octobre 1956, le secrétaire du Parti du Hunan écoute des enregistrements. Il tranche : rien que pour cette langue, les Tujia sont un peuple à part. Le 3 janvier 1957, c’est officiel. Comme au Yunnan, **la langue a donc décidé**. Mais, cette fois, la demande venait d’en bas.
+
+**Le paradoxe.** Cette langue qui a tout décidé, presque plus personne ne la parle. Selon les estimations, il reste quelques dizaines de milliers de personnes au plus, souvent âgées, dans quelques vallées du Hunan. Les autres parlent un chinois du Sud-Ouest.
+
+**Peut-on rester un peuple sans sa langue ?**
+
+- **Beaucoup de Tujia répondent oui.** Ils citent leurs maisons sur pilotis, leurs tissages, et une grande danse collective du Nouvel An, le *sheba* (摆手舞, bǎishǒuwǔ, « la danse où l’on balance les mains »).
+- **Des linguistes répondent : oui, mais en perdant quelque chose.** Avec une langue partent des noms de plantes, des prières, des façons de plaisanter, que la traduction ne garde pas.
+
+[Photo : une maison sur pilotis des Tujia, à Fenghuang, à Yongshun ou dans l’ouest du Hubei ; un tissage tujia de musée.]
+
+**Et donc ?** Comparez avec les Zhuang. Leur langue est bien plus parlée, mais ils se remarquent peu. Les Tujia ont presque perdu la leur, et se sont battus pour leur nom. Une langue aide un peuple à tenir, mais elle ne suffit pas à le faire, et son absence ne suffit pas à le défaire.
+
+### Écran 3.5 — Ce qu’il faut retenir de cette partie
+
+Qu’est-ce qui fait tenir un peuple ensemble ? Quatre peuples, quatre réponses :
+
+- **les Zhuang** : une langue et des chants, même quand le reste ressemble aux Han ;
+- **les Miao** : une mémoire chantée et brodée, sous un nom qui couvre plusieurs langues ;
+- **les Yao** : un récit, écrit pour dire à l’État où il doit s’arrêter ;
+- **les Tujia** : une demande, portée par une langue qui disparaît.
+
+Vous voyez aussi ce que les quatre ont en commun. Ils vivent depuis des siècles avec les Han, et ils ont perdu des terres, des chefs ou des mots. Mais aucun n’a seulement subi : chacun a aussi répondu, en se cachant, en se soulevant, en écrivant ou en demandant.
+
+Plus à l’ouest, l’empire est arrivé plus tard, et les voisins s’appellent aussi Tibet, Laos ou Birmanie. Les réponses seront-elles les mêmes ? C’est la partie 4.
+
+## Partie 4 — Vers le Sud-Ouest
+
+### Écran 4.0 — Avant de commencer
+
+La partie 3 se passait dans des régions que les Han habitent depuis longtemps. Nous montons maintenant dans les hautes montagnes du Sichuan et du Yunnan, puis nous descendrons vers le Laos.
+
+Ici, les peuples ont longtemps eu leurs propres États, ou pas d’État du tout. Notre question change donc un peu : **que devient un monde à part, quand il est relié au reste du pays ?**
+
+**D’abord**, les Yi du Liangshan, restés presque indépendants jusqu’aux années 1950.
+
+**Ensuite**, les Bai et les Dai, héritiers de royaumes.
+
+**Puis** quelques autres peuples, en peu de mots.
+
+**Enfin**, une image que l’on colle à tous : « ils chantent et ils dansent ».
+
+[Carte : le Sichuan et le Yunnan avec le Liangshan, Dali, Lijiang, Xishuangbanna, les terrasses de Yuanyang, et les voisins : Tibet, Birmanie, Laos, Vietnam. Elle sert à toute la partie.]
+
+### Écran 4.1 — Les Yi : des seigneurs, des prêtres et des livres
+
+Les <u>Yi</u> (彝族, Yízú) sont 9,8 millions, au Yunnan, au Sichuan et au Guizhou. Comme « Miao », ce nom officiel couvre plusieurs groupes. Nous parlerons surtout de l’un d’eux, les **Nuosu**, qui vivent dans le Liangshan (凉山, Liángshān), « les montagnes froides », au sud du Sichuan.
+
+**Pourquoi sont-ils restés à part ?** À cause du relief et de leur organisation. Le Liangshan est un bloc de montagnes entouré de gorges. Les Ming et les Qing y ont nommé des chefs héréditaires, mais ceux-ci ont peu à peu perdu la main face à d’autres familles nobles. L’empereur avait donc des chefs sans pouvoir, et des puissants sans titre. Au début du XXᵉ siècle, un étranger, même chinois, n’y entre qu’avec un garant du pays.
+
+**Comment cette société est-elle faite ?** Elle est très inégale. On naît dans un rang, et on y reste :
+
+- les **nzymo**, les anciens chefs ;
+- les **nuoho**, les nobles, qui ne se marient qu’entre eux ;
+- les **quho**, les gens du commun, de loin les plus nombreux, liés à une famille noble ;
+- des **dépendants et des esclaves**. Une partie sont des captifs, souvent des Han pris dans les vallées voisines.
+
+[Schéma : les quatre rangs, sans pyramide décorative ; dire que les quho sont les plus nombreux.]
+
+Comment appeler cela ? Les manuels chinois parlent de « société esclavagiste », car la théorie marxiste range les sociétés par étapes, et l’esclavage est l’une des premières. Des anthropologues répondent que l’étiquette explique mal le reste : ici, c’est surtout **le clan** qui compte, c’est-à-dire la grande famille, qui protège et qui venge. Mais personne ne nie les captures ni l’esclavage.
+
+**Des prêtres qui écrivent.** Les Yi ont une écriture à eux, vieille d’au moins huit cents ans. Ceux qui la gardent s’appellent les **bimo** (毕摩, bìmó). De père en fils, ils copient des livres, récitent les généalogies, soignent et guident l’âme des morts. Le nom de chaque ancêtre compte, car c’est par lui que deux inconnus découvrent qu’ils sont parents.
+
+[Photo : un livre de bimo, pièce de musée.]
+
+**La rupture de 1956.** Le nouvel État annonce la fin de l’esclavage et le partage des terres. Pour les esclaves, c’est la liberté. Mais il faut aussi rendre les armes et casser le pouvoir des clans. Des nobles se soulèvent, et des gens du commun les suivent par fidélité à leur clan. Les combats durent plusieurs années. En même temps, des livres de bimo sont brûlés comme « superstition ».
+
+**Et ensuite ?** L’écriture revient. Vers 1980, des spécialistes choisissent 819 signes dans celle des bimo, un par syllabe, pour créer une écriture simple et commune. Elle entre à l’école, dans le journal et sur les enseignes des magasins. Vous pouvez la voir aujourd’hui au Liangshan, à côté du chinois.
+
+[Photo : une enseigne ou un panneau en écriture yi et en chinois, à Xichang ou à Zhaojue.]
+
+**Et donc ?** Le Liangshan est relié au pays. L’esclavage est fini, l’école est là. Mais ce lien amène aussi autre chose, que personne n’avait prévu.
+
+### Écran 4.2 — Les Yi : partir, revenir, déménager
+
+À partir des années 1980, les Chinois ont de nouveau le droit de circuler. Les jeunes du Liangshan prennent donc le train pour la première fois. Que vont-ils chercher ?
+
+**« Sortir s’amuser ».** L’anthropologue taïwanaise <u>Liu Shaohua</u> (刘绍华, Liú Shàohuá) leur a posé la question. Elle a passé vingt mois dans une vallée du Liangshan, sur une dizaine d’années, et elle en a tiré un livre, *Mes frères du Liangshan*. On s’attend à ce qu’ils parlent d’argent. Or beaucoup lui disent qu’ils voulaient **voir le monde**. Partir loin et revenir avec des histoires était une façon de devenir un homme.
+
+**Comment l’aventure tourne-t-elle mal ?** Étape par étape.
+
+1. En ville, ils parlent mal le mandarin et trouvent peu de travail. Certains vivent de vols.
+2. Dans les années 1990, l’héroïne venue de Birmanie passe par le Yunnan et le Sichuan. Elle se vend dans ces villes.
+3. On la partage entre amis, car chez eux on partage tout. Bientôt, on partage aussi les seringues.
+4. Ils rentrent au village, et le virus du sida rentre avec eux.
+
+**Pourquoi les campagnes de prévention échouent-elles d’abord ?** Parce qu’elles font peur. Les affiches lient le sida à la mort et à la honte. Or, dans la vallée, on parlait de la maladie sans rejeter les malades. Liu montre que ces messages ont parfois **apporté le rejet** qu’ils voulaient combattre. Son livre a une limite : il décrit une vallée, pas tout le Liangshan.
+
+**Plus récemment : le village de la falaise.** À Atulie’er (阿土列尔村, Ātǔliè’ěr Cūn), des enfants descendaient à l’école par des échelles de liane, le long d’une paroi de 800 mètres. En mai 2016, un journal de Pékin publie les photos, et le pays est bouleversé. L’État finance alors un escalier d’acier. Puis, en mai 2020, 84 familles pauvres reçoivent un appartement au chef-lieu du district.
+
+[Photo : la falaise et l’escalier d’acier d’Atulie’er, sans visage reconnaissable.]
+
+**Sont-elles mieux ?** Des journalistes chinois sont retournés les voir.
+
+- **Ce qui est gagné** : l’école à quelques minutes à pied, un logement confortable, des médecins tout près.
+- **Ce qui manque** : un père dit qu’il pense à son village. Dans une autre famille, la mère est remontée là-haut pour tenir un petit restaurant. En effet, les touristes viennent désormais voir la falaise, et le travail est resté en haut.
+
+La lutte contre la pauvreté a changé beaucoup de vies ; le module De 2012 à 2017 en explique la méthode. Mais un logement ne donne pas tout de suite un métier.
+
+**Et donc ?** Être relié au pays apporte une école et une route. Par la même route passent aussi la drogue, les touristes et les départs. **Ce n’est ni un cadeau ni un malheur : tout dépend de ce que l’on trouve au bout.**
+
+### Écran 4.3 — Les Bai : un royaume, une énigme
+
+Les Yi du Liangshan n’avaient pas d’État. Leurs voisins de l’ouest, eux, en ont eu un. Les <u>Bai</u> (白族, Báizú), 2,1 millions, vivent autour du lac Erhai, à Dali : c’est le cœur des royaumes de la partie 2.
+
+**Sont-ils donc les descendants du Nanzhao ?** La question paraît simple, mais elle divise. Les rois du Nanzhao étaient-ils des ancêtres des Bai ou des Yi ? Les deux peuples les réclament. Des chercheurs pensent que la question est mal posée : au VIIIᵉ siècle, ces deux peuples n’existaient pas encore sous cette forme. En revanche, pour le royaume de Dali, le lien avec les Bai est bien plus net.
+
+**Un peuple très mêlé.** À la fin du XIVᵉ siècle, les Ming prennent le Yunnan et y installent des soldats-paysans han. Les Bai passent les examens, lisent les classiques et construisent des maisons à la chinoise. Pourtant, ils gardent leurs fêtes et leurs dieux de village, les **benzhu** (本主, běnzhǔ), « maîtres du lieu ». Chaque village a le sien, et ce peut être un héros, un roi, ou même un général des Tang mort en attaquant le pays.
+
+[Photo : une rue ou une cour de maison bai à Xizhou, près de Dali.]
+
+**L’énigme, c’est leur langue.** Elle compte plus d’un million de locuteurs, et une grande partie de ses mots ressemble au chinois. Pourquoi ? Les linguistes ont trois réponses.
+
+1. **C’est une cousine du chinois.** Elle s’en serait séparée il y a plus de deux mille ans, et ces mots seraient un héritage.
+2. **C’est une langue du groupe tibéto-birman**, comme le yi. Ces mots seraient alors des emprunts, faits en vivant à côté des Chinois.
+3. **C’est une branche à part**, ou proche de la langue des Qiang.
+
+Pourquoi est-ce si difficile à trancher ? Parce que les Bai ont pris des mots au chinois à toutes les époques. Il faut donc enlever les couches une par une pour voir ce qu’il y a dessous, et les savants ne s’arrêtent pas à la même.
+
+**Et donc ?** Les Bai montrent qu’**un peuple peut être très proche des Han sans cesser d’être lui-même**. Ils rappellent aussi la règle de 1954 : on a classé les peuples par la langue, alors que la langue, parfois, ne donne pas de réponse.
+
+### Écran 4.4 — Les Dai : un royaume caché dans un nom
+
+Descendons encore vers le sud. L’air devient chaud, les rizières remplacent les pentes, et le Laos est tout près. C’est le pays des <u>Dai</u> (傣族, Dǎizú), 1,3 million de personnes.
+
+**Leurs cousins sont de l’autre côté de la frontière.** Par la langue, la cuisine et la religion, les Dai sont proches des Thaïs et des Lao. Ils suivent le bouddhisme du Sud, celui de la Thaïlande, et non celui de Pékin ou de Lhassa.
+
+**Un royaume.** Pendant des siècles, un roi a gouverné ici un État appelé *Sipsong Panna*. *Sipsong* veut dire « douze ». Un *panna* est un territoire de rizières qui paie l’impôt ensemble. Dites maintenant ce nom à la chinoise : vous obtenez **Xishuangbanna** (西双版纳, Xīshuāngbǎnnà), la préfecture actuelle. En caractères, ce nom ne veut rien dire, car on a seulement imité les sons.
+
+Ce petit État payait tribut à la Chine et aussi à la Birmanie. Pour lui, ce n’était pas une trahison. C’était la façon de rester tranquille entre deux grands. En 1953, la République populaire y met fin et crée une région autonome dai, devenue ensuite une préfecture.
+
+[Carte : Xishuangbanna entre la Chine, la Birmanie et le Laos, avec le Mékong et la ligne de train Kunming-Vientiane.]
+
+**Le temple, qui était aussi l’école.** Les garçons passaient souvent quelques mois ou quelques années au monastère. Ils y apprenaient à lire l’ancienne écriture dai. Dans les années 1950, l’État a créé une écriture simplifiée, et l’école publique a pris la place du temple. Pendant la Révolution culturelle, les temples ont fermé. Ils ont rouvert ensuite : vers 2000, on en comptait 560 dans la préfecture, avec plus de 7 000 moines et novices.
+
+**Quel problème cela a-t-il créé ?** Il y avait alors deux écritures. Les grands-parents lisaient l’ancienne, leurs petits-enfants la nouvelle. Une famille pouvait donc ne plus lire les mêmes livres. En 2002, des moines ont publié un dictionnaire de l’ancienne écriture, pour qu’elle ne se perde pas.
+
+**Une fête, deux publics.** Vers la mi-avril, c’est le nouvel an. On lave les statues du Bouddha, puis on s’arrose pour se porter chance : c’est la **fête de l’eau** (泼水节, Pōshuǐjié). On la célèbre aux mêmes dates en Thaïlande et au Laos. Pour les touristes, un parc l’organise tous les jours de l’année.
+
+[Photo : un temple dai de Xishuangbanna.]
+
+Depuis décembre 2021, un train relie Kunming à Vientiane, la capitale du Laos, en passant par ici. La frontière qui séparait des cousins se traverse de nouveau, avec un billet et un passeport.
+
+### Écran 4.5 — Et les autres ?
+
+Nous n’avons parlé que de sept peuples. En voici quelques autres, avec une chose à retenir pour chacun. Le jour où l’un de ces noms apparaîtra dans une conversation, il vous dira quelque chose.
+
+- Les <u>Dong</u> (侗族, Dòngzú), 3,5 millions, au Guizhou, chantent à plusieurs voix, sans chef d’orchestre et sans partition. Ils bâtissent aussi des ponts couverts en bois.
+- Les <u>Hani</u> (哈尼族, Hānízú), 1,7 million, au sud du Yunnan, ont taillé des rizières en escalier depuis plus de mille ans. Tout se tient : la forêt d’en haut retient l’eau, des rigoles l’amènent au village, puis aux champs. C’est pourquoi couper la forêt ruinerait les rizières. Des gardiens veillent sur le partage de l’eau.
+- Les <u>Naxi</u> (纳西族, Nàxīzú), 320 000, à Lijiang, ont des livres en petits dessins, que lisent leurs prêtres, les *dongba* (东巴, dōngbā).
+- Les <u>Li</u> (黎族, Lízú), 1,6 million, sur l’île de Hainan, sont connus depuis des siècles pour leur tissage du coton.
+- Les <u>Qiang</u> (羌族, Qiāngzú), 313 000, au Sichuan, vivaient au cœur de la zone détruite par le séisme de 2008. Ils y ont perdu une part énorme des leurs.
+- Les **peuples autochtones de Taïwan** sont là depuis des milliers d’années, bien avant les Chinois. Pékin les réunit sous un seul nom, 高山族 (Gāoshānzú), « peuple des hautes montagnes ». Taipei en reconnaît au moins seize. Voilà encore la question de 1954 : un nom, ou plusieurs ? Le module Taïwan leur donne leur place.
+
+[Photos : un pont couvert dong ; les terrasses de Yuanyang ; une page de livre naxi.]
+
+**Pourquoi cette liste est-elle utile ?** Parce qu’elle corrige une idée fausse. On imagine une Chine han avec quelques exceptions. Or, dans ces montagnes, c’est l’inverse : d’une vallée à l’autre, on change de langue, de toit et de dieux, et les Han sont souvent les derniers arrivés.
+
+### Écran 4.6 — « Ils chantent et ils dansent »
+
+Allumez la télévision chinoise un soir de Nouvel An. Les minorités apparaissent : en costume, souriantes, en train de danser. Une expression les suit partout : 能歌善舞 (néng gē shàn wǔ), « doués pour le chant et la danse ». C’est un compliment. Alors, pourquoi agace-t-il ?
+
+**Parce que l’image a été fabriquée, puis préférée à l’original.** L’anthropologue américaine <u>Sara Davis</u> l’a suivie chez les Dai, vers 2000. Prenez la **danse du paon**, devenue leur symbole.
+
+- **À l’origine**, un homme âgé la danse seul, avec un masque et des ailes. C’est un rituel.
+- **Sur scène**, des équipes de l’État l’ont transformée en danse de groupe, pour des jeunes filles.
+- **Dans les parcs à touristes**, des chansons en chinois l’accompagnent. Beaucoup ont été écrites dans les années 1980 par des auteurs han.
+
+Et que font les Dai pendant ce temps ? Dans les villages, des chanteurs professionnels improvisent en dai, à deux, parfois toute la nuit. Ils sont drôles, parfois grossiers, parfois sacrés. Mais aucun touriste n’y comprend rien. Un habitant résume : il y a deux Xishuangbanna, et les Han voient celle qu’ils veulent voir.
+
+**Qu’est-ce que cette image cache ?** Trois choses.
+
+1. **Des métiers ordinaires.** On est aussi ingénieure, livreur, professeur ou infirmière. Une grande partie des jeunes travaille en ville.
+2. **Des désaccords.** Un peuple qui danse n’a pas l’air de se plaindre, ni de ses terres, ni de son école.
+3. **Ce qui se perd.** On montre le costume et la danse, car tout le monde peut les regarder. La langue, qui demande un effort, reste hors de la scène. Or c’est souvent elle qui recule le plus vite, surtout chez les enfants nés en ville.
+
+**Faut-il alors tout refuser ?** Non, et beaucoup d’intéressés ne le font pas. Le spectacle paie des salaires, et il a parfois donné à des jeunes l’envie d’apprendre la vraie danse auprès des anciens. Là encore, la question utile est celle de Xijiang : qui décide de ce que l’on montre ?
+
+> **Et en France ?** Au début du XXᵉ siècle, des cartes postales montraient des Bretonnes en coiffe, pendant que l’école punissait des enfants qui parlaient breton. Là aussi, on aimait le costume plus que la langue. La comparaison a une limite : les époques et les régimes sont différents. Mais elle aide à reconnaître le mécanisme.
+
+### Écran 4.7 — Ce qu’il faut retenir de cette partie
+
+Que devient un monde à part, quand on le relie au reste du pays ?
+
+- **Chez les Yi**, l’esclavage prend fin, mais par la force. Puis les routes amènent l’école, et aussi la drogue et les départs.
+- **Chez les Bai**, le mélange dure depuis des siècles, sans que le peuple disparaisse.
+- **Chez les Dai**, le royaume est supprimé en 1953. Le temple, la langue et les cousins du Laos sont toujours là.
+- **Partout**, une image joyeuse circule mieux que les gens eux-mêmes.
+
+Être relié apporte donc des droits, des soins et des emplois. Cela met aussi un petit monde en face d’un très grand, qui parle une autre langue et qui tient la caméra.
+
+Il reste à regarder les mots. En effet, dans cette histoire, même un caractère peut être une blessure, ou une réparation.
+
+## Partie 5 — Des mots pour en parler
+
+### Écran 5.1 — Des noms que l’on corrige
+
+Vous avez vu des peuples changer de chefs, de papiers et d’écriture. Leur nom en chinois a changé aussi, et c’est visible à l’œil nu.
+
+**Le problème : une clé.** Dans un caractère chinois, une partie, la clé, donne souvent une idée du sens. Or, pendant des siècles, des lettrés ont écrit le nom de plusieurs peuples avec 犭, **la clé du chien**, celle des bêtes sauvages. L’insulte n’était pas dans le son. Elle était dans le dessin.
+
+**La réparation.** Elle commence à la fin des années 1930, sous la République, et s’achève après 1949.
+
+1. **Zhuang** : d’abord 獞, avec le chien ; puis 僮, avec l’homme 亻 ; enfin 壮 (zhuàng), « fort, robuste », en 1965. Pourquoi une seconde correction ? Parce que 僮 voulait aussi dire « jeune serviteur ».
+2. **Yao** : d’abord 猺, avec le chien ; puis 傜, avec l’homme ; enfin 瑶 (yáo), avec le jade, une pierre précieuse.
+3. **Yi** : on écrivait 夷 (yí), sans chien, mais ce mot voulait dire « barbare ». On l’a remplacé par 彝 (yí), de même prononciation, le nom d’un vase sacré en bronze.
+
+[Schéma : trois lignes, une par peuple, avec les formes successives du caractère (figure « formes »).]
+
+**Une belle histoire, à prendre avec prudence.** On raconte que Mao lui-même a proposé 彝, parce que l’on y voit du riz 米 et de la soie 糸 : de quoi manger et s’habiller. Le récit est très répandu. Mais les versions donnent deux dates, 1949 et 1956, et aucune ne cite de document d’époque. Ce qui est sûr, c’est le changement, pas la scène.
+
+**Est-ce que cela sert à quelque chose ?** Un caractère ne rend pas de terre et ne paie pas de salaire. Mais, chaque fois que l’on signe, on n’écrit plus une injure à côté de son propre nom.
+
+**Deux caractères à connaître :**
+
+**民 (mín), les gens.** Sur les vieux bronzes, on voit un œil et une pointe. Beaucoup y lisent un prisonnier que l’on a rendu aveugle ; d’autres explications existent. Aujourd’hui : 人民 (rénmín), le peuple, celui de la « République populaire ».
+
+**族 (zú), la lignée, le groupe.** Une bannière et une flèche 矢 : des gens qui se rassemblent sous le même drapeau. Aujourd’hui : 民族 (mínzú), un peuple, mot venu du Japon à la fin du XIXᵉ siècle ; 上班族 (shàngbānzú), « la tribu de ceux qui vont au bureau », à l’oral.
+
+**Un proverbe injuste : 夜郎自大** (Yèláng zì dà), « Yelang se croit grand ». On le dit de quelqu’un qui se vante par ignorance. Au IIᵉ siècle av. J.-C., des envoyés des Han arrivent dans le Sud-Ouest. Un roi leur demande : « Lequel est le plus grand, l’empire des Han ou mon pays ? » Le proverbe accuse le roi de Yelang, au Guizhou. Or, dans le texte de l’historien Sima Qian, c’est d’abord le roi de **Dian**, au Yunnan, qui pose la question ; celui de Yelang fait ensuite la même. Et Sima Qian ne se moque pas. Il explique que, faute de routes, chacun ignorait la taille de l’autre. C’est le proverbe qui se moque.
+
+### Écran 5.2 — Clé de lecture : en parler sans blesser
+
+Vous connaissez les mots et leur histoire. Comment s’en servir avec de vrais gens ? Sur ce sujet, une question maladroite peut ressembler à un interrogatoire, et une question simple peut ouvrir une belle conversation.
+
+**Demander, ou pas ?** On peut demander à quelqu’un à quel peuple il appartient, c’est courant et ce n’est pas impoli. La formule de tous les jours est courte :
+
+你是什么族的？ (Nǐ shì shénme zú de?) « Tu es de quel peuple ? »
+
+Mais il est plus chaleureux de commencer par le lieu, puis de parler de la langue :
+
+你们老家那边说什么话？ (Nǐmen lǎojiā nàbiān shuō shénme huà?) « Chez vous, dans ta région, on parle quelle langue ? »
+
+你会说吗？教我一句吧！ (Nǐ huì shuō ma? Jiāo wǒ yí jù ba!) « Tu la parles ? Apprends-moi une phrase ! »
+
+Pourquoi cela marche-t-il mieux ? Parce que vous ne demandez plus à la personne de représenter un peuple. Vous lui demandez quelque chose qu’elle sait, et que vous ne savez pas.
+
+**Les mots que vous entendrez :**
+
+- 少数民族 (shǎoshù mínzú) : les minorités. C’est le mot neutre ;
+- 少民 (shǎomín) : la forme courte, que l’on voit surtout sur Internet. Reconnaissez-la, mais ne l’employez pas : elle sert parfois à se moquer ;
+- 民族风 (mínzúfēng) : « le style ethnique », pour des vêtements ou de la musique ;
+- 汉人 (Hànrén) ou 汉族 (Hànzú) : un Han. « Chinois », 中国人 (Zhōngguórén), veut dire tout le monde. Ne dites donc pas 中国人 pour dire « han » ;
+- 汉语 (Hànyǔ) : le chinois, mot à mot « la langue des Han ». C’est le mot normal pour la langue que vous apprenez ;
+- 普通话 (pǔtōnghuà) : le mandarin, « la langue commune ». C’est le mot que l’on emploie quand on la compare aux langues de la maison.
+
+**Trois pièges à éviter :**
+
+1. **« Vous chantez et vous dansez si bien ! »** Vous savez maintenant pourquoi.
+2. **« Tu n’as pas l’air d’une minorité. »** Vous connaissez les Zhuang et les Tujia : il n’y a pas d’air à avoir.
+3. **« Ils sont opprimés » ou « ils sont privilégiés ».** Les deux phrases existent, à l’étranger et en Chine. Or un Zhuang de Nanning, un Yi du Liangshan et un Tibétain de Lhassa ne vivent pas la même chose. Demandez toujours : qui, où, et quand ?
+
+**Une phrase pour finir.** En 1990, Fei Xiaotong a résumé en quatre petits vers ce qu’il souhaitait. En voici les deux premiers : 各美其美 (gè měi qí měi), « que chacun trouve beau ce qui est beau chez lui » ; 美人之美 (měi rén zhī měi), « et qu’il trouve beau ce qui est beau chez les autres ». Beaucoup de Chinois les connaissent. Les citer au bon moment fait toujours plaisir.
+
+### Écran 5.3 — Ce qu’il faut retenir du module
+
+Nous étions partis d’une ligne sur une carte d’identité. Vous savez maintenant ce qu’il y a derrière.
+
+- **Un nom est une décision.** En 1954, des savants ont transformé plus de 400 noms en une liste. Les gens l’ont ensuite habitée, discutée, parfois réclamée.
+- **Le Sud a sa propre histoire.** Il a eu ses peuples, ses royaumes et ses chefs. Une grande partie de ses habitants sont devenus han ; d’autres sont restés autres.
+- **Remplacer les chefs a coûté cher.** Un impôt, des colons, des révoltes : la chaîne va de Yongzheng aux villages hmong de Guyane.
+- **Un peuple tient par plusieurs fils.** Une langue, un chant, un récit, un nom : quand l’un casse, les autres peuvent tenir.
+- **Regardez qui montre, et qui décide.** C’est vrai d’une danse, d’un billet d’entrée ou d’une loi.
+
+Le second module Minorités vous emmène au nord : chez les Hui, qui parlent chinois et prient vers La Mecque, chez les Mongols, chez les Mandchous, qui ont gouverné la Chine avant de se cacher, et chez les derniers éleveurs de rennes.
