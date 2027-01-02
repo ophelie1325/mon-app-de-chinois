@@ -1,0 +1,156 @@
+{
+ "titre": "La justice",
+ "sous": "Un voisin, un salaire, une arrestation : ce qui se passe après",
+ "parties": [
+  {
+   "t": "Qui juge, et de qui dépend le juge ?",
+   "min": 15,
+   "ecrans": [
+    [
+     "1.0",
+     "Avant de commencer"
+    ],
+    [
+     "1.1",
+     "« Je vais lui faire un procès ! »"
+    ],
+    [
+     "1.2",
+     "Une justice reconstruite depuis 1978"
+    ],
+    [
+     "1.3",
+     "Quatre étages, deux chances"
+    ],
+    [
+     "1.4",
+     "Le Parti et les juges"
+    ],
+    [
+     "1.5",
+     "L’avocat : défendre, parfois à ses risques"
+    ],
+    [
+     "1.6",
+     "Le notaire, et ceux qui n’ont pas d’argent"
+    ],
+    [
+     "1.7",
+     "Ce qu’il faut retenir de la partie 1"
+    ]
+   ]
+  },
+  {
+   "t": "Trois affaires ordinaires",
+   "min": 13,
+   "ecrans": [
+    [
+     "2.0",
+     "Avant de commencer"
+    ],
+    [
+     "2.1",
+     "Première affaire : la fuite du voisin"
+    ],
+    [
+     "2.2",
+     "Deuxième affaire : le salaire impayé"
+    ],
+    [
+     "2.3",
+     "Gagner, et après ?"
+    ],
+    [
+     "2.4",
+     "Troisième affaire : attaquer l’administration"
+    ],
+    [
+     "2.5",
+     "Un tribunal dans le téléphone, des jugements en ligne"
+    ],
+    [
+     "2.6",
+     "Ce qu’il faut retenir de la partie 2"
+    ]
+   ]
+  },
+  {
+   "t": "Une affaire pénale, pas à pas",
+   "min": 13,
+   "ecrans": [
+    [
+     "3.0",
+     "Avant de commencer"
+    ],
+    [
+     "3.1",
+     "Les trente-sept premiers jours"
+    ],
+    [
+     "3.2",
+     "Se défendre"
+    ],
+    [
+     "3.3",
+     "Avouer pour une peine plus légère"
+    ],
+    [
+     "3.4",
+     "Enfermé sans juge : trois mesures à part"
+    ],
+    [
+     "3.5",
+     "294 acquittements"
+    ],
+    [
+     "3.6",
+     "Ce qu’il faut retenir de la partie 3"
+    ]
+   ]
+  },
+  {
+   "t": "Quand la justice se trompe, quand elle punit",
+   "min": 10,
+   "ecrans": [
+    [
+     "4.0",
+     "Avant de commencer"
+    ],
+    [
+     "4.1",
+     "Nie Shubin, vingt et un ans après"
+    ],
+    [
+     "4.2",
+     "Pourquoi ces erreurs, et ce qui a changé"
+    ],
+    [
+     "4.3",
+     "L’échelle des peines"
+    ],
+    [
+     "4.4",
+     "La peine de mort : ce qui est public, ce qui est secret"
+    ],
+    [
+     "4.5",
+     "Ce qu’il faut retenir de la partie 4"
+    ]
+   ]
+  },
+  {
+   "t": "Pour en parler",
+   "min": 4,
+   "ecrans": [
+    [
+     "5.1",
+     "Point langue"
+    ],
+    [
+     "5.2",
+     "Clé de lecture"
+    ]
+   ]
+  }
+ ]
+}

@@ -119,7 +119,7 @@ class Module:
             n = lambda x: re.sub(r'[\s’\-,?!.«»]', '', unicodedata.normalize('NFC', x)).lower()
             if n(py) != n(L[0]): ko(f'{num} : pinyin de {hz} — texte « {py} », lexique « {L[0]} »')
         s.vus.add(hz2)
-        aff = f'<i class="hs-py">{L[0]}</i>' if num[0] in s.montre and py else ''
+        aff = f'<i class="hs-py">{nbsp(L[0])}</i>' if num[0] in s.montre and py else ''
         return f'\x01{hz2}\x02{(" " + aff) if aff else ""}{nbsp(apres)}'
     def ligne(s, t, num):
         if "'" in t: ko(f'{num} : apostrophe droite — {t[:50]}')
@@ -136,7 +136,7 @@ class Module:
             return garde(s.mot(m[1], m[3], (' (' + m[4].lstrip(', ') + ')') if m[4] else '', num)) + (m[2] or '')
         t = re.sub(rf'([{HAN}，]+)(\*\*)? \(([{PY}]+?)(, [^)]*)?\)', a, t)
         t = re.sub(rf'([{HAN}，]+？(?:[{HAN}，]+？)?) \(([{PY}?]+\?)\)', lambda m: garde(s.mot(m[1], m[2], '', num)), t)   # une question entière
-        t = re.sub(rf'([{HAN}，《》]+[？！。]) \(([{PY}«»]+[?!.])\)', lambda m: garde(s.mot(m[1], m[2], '', num)), t)   # une phrase entière : ordre, exclamation, titre d’œuvre
+        t = re.sub(rf'([{HAN}，《》]+[？！。])(\*\*)? \(([{PY}«»]+[?!.])\)', lambda m: garde(s.mot(m[1], m[3], '', num)) + (m[2] or ''), t)   # une phrase entière : ordre, exclamation, titre d’œuvre
         t = re.sub(rf'\(([{HAN}]+·[{HAN}]+), ([{PY}]+)\)', lambda m: '(' + garde(s.mot(m[1], m[2], '', num)) + ')', t)   # nom en deux parties
         # (汉字, pinyin, suite)
         def b(m): return '(' + garde(s.mot(m[1], m[2], m[3] or '', num)) + ')'
@@ -295,13 +295,14 @@ class Module:
             load_phrases_dict({'困难': [['kùn'], ['nan']]})   # 难 au ton neutre dans ce mot : Xiandai Hanyu cidian, kùn·nan
             load_phrases_dict({'精神': [['jīng'], ['shen']], '知道': [['zhī'], ['dao']], '味道': [['wèi'], ['dao']]})   # ton neutre à l’oral : Xiandai Hanyu cidian, jīng·shen (énergie), zhī·dào, wèi·dào
             load_phrases_dict({'嫁妆': [['jià'], ['zhuang']], '铁姑娘': [['tiě'], ['gū'], ['niang']], '好东西': [['hǎo'], ['dōng'], ['xi']], '妻子': [['qī'], ['zi']], '太太': [['tài'], ['tai']], '爱人': [['ài'], ['ren']], '我爱人': [['wǒ'], ['ài'], ['ren']], '老婆': [['lǎo'], ['po']]})   # tons neutres du Xiandai Hanyu cidian
+            load_phrases_dict({'官司': [['guān'], ['si']], '打官司': [['dǎ'], ['guān'], ['si']], '冤枉': [['yuān'], ['wang']], '说法': [['shuō'], ['fa']]})   # ton neutre : Xiandai Hanyu cidian, guān·si, yuān·wang, shuō·fa
             load_phrases_dict({'为人民服务': [['wèi'], ['rén'], ['mín'], ['fú'], ['wù']]})   # erreur de pypinyin (wéi) : 为 « pour » se lit wèi, Xiandai Hanyu cidian
             n = lambda x: re.sub(r'[\s’\-,，?!.«»]', '', x).lower()
             nu = lambda h: re.sub('[，？·！。《》]', '', h)
             for h, (py, *_) in list(s.lex.items()):
                 o = pinyin(nu(h), style=Style.TONE, heteronym=True); q = n(py)
                 # sandhi de 不 et de 一, notés dans le texte ; 家 et 子 au ton plein ou neutre
-                sand = {'不': ['bú'], '一': ['yí', 'yì'], '头': ['tou'], '了': ['le'], '子': ['zǐ'], '系': ['xi'], '来': ['lai'], '过': ['guo'], '么': ['me'], '得': ['de']}   # 关系 : ton neutre courant
+                sand = {'不': ['bú'], '一': ['yí', 'yì'], '头': ['tou'], '了': ['le'], '子': ['zǐ'], '系': ['xi'], '来': ['lai'], '过': ['guo'], '么': ['me'], '得': ['de'], '个': ['ge']}   # 关系 : ton neutre courant
                 o = [x + [y for y in sand.get(c, []) if y not in x] for c, x in zip(nu(h), o)]
                 g = lambda i, r: r == '' if i == len(o) else any(r.startswith(x) and g(i+1, r[len(x):]) for x in o[i])
                 if not g(0, q): ko(f'pinyin à vérifier : {h} — {py}')
