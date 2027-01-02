@@ -6,7 +6,9 @@
 
    On suit chaque POINT du cours, jamais une moyenne. Un point est acquis
    après deux réussites sous deux formes différentes, puis une troisième
-   un autre jour ; une erreur le remet « à revoir ». Seule la première
+   un autre jour ; une erreur le remet « à revoir ». Un point secondaire
+   que les exercices n’interrogent que sous une forme (x.s) est acquis
+   après une réussite, puis une autre un autre jour. Seule la première
    réponse compte : une question qui revient sert à s’entraîner.
 
    S.histex['qing-2'] = {p:{C1:{f:[formes réussies],j:jour,a:jour,ko}},
@@ -35,18 +37,21 @@ function hxE(k){
   const o=v=>v&&typeof v==='object'&&!Array.isArray(v)?v:{};
   if(!S.histex||typeof S.histex!=='object'||Array.isArray(S.histex))S.histex={};
   const e=S.histex[k]=o(S.histex[k]);['p','fait','vu'].forEach(c=>{e[c]=o(e[c]);});
-  for(const c in e.p){const x=e.p[c]=o(e.p[c]);x.f=Array.isArray(x.f)?x.f.map(String):[];x.j=Number(x.j)||0;x.a=Number(x.a)||0;x.ko=x.ko?1:0;}
+  for(const c in e.p){const x=e.p[c]=o(e.p[c]);x.f=Array.isArray(x.f)?x.f.map(String):[];x.j=Number(x.j)||0;x.a=Number(x.a)||0;x.ko=x.ko?1:0;x.s=x.s?1:0;}
   if(e.s&&!(typeof e.s==='object'&&Array.isArray(e.s.L)))delete e.s;
   return e;
 }
-function hxStatut(x){return !x?'vu':x.a?'ok':x.f.length>1?'conf':x.f.length?'une':x.ko?'ko':'vu';}
+function hxStatut(x){return !x?'vu':x.a?'ok':x.f.length>(x.s?0:1)?'conf':x.f.length?'une':x.ko?'ko':'vu';}
+const HX_UNE={};
+function hxUneForme(k,pt){const D=hxD(k);if(!D)return 0;const F=HX_UNE[k]||(HX_UNE[k]={});if(!(pt in F))F[pt]=new Set(D.q.filter(q=>hxPtsQ(q).indexOf(pt)>=0).map(q=>q.f)).size<2?1:0;return F[pt];}
 function hxNote(k,pt,forme,ok){
   const e=hxE(k),x=e.p[pt]||(e.p[pt]={f:[],j:0,a:0,ko:0}),j=hxJour();
   if(!ok){x.f=[];x.j=0;x.a=0;x.ko=1;return;}
   if(x.a)return;
-  if(x.f.length>1){if(j>x.j)x.a=j;return;}
+  x.s=hxUneForme(k,pt);const N=x.s?1:2;
+  if(x.f.length>=N&&x.j){if(j>x.j)x.a=j;return;}
   if(x.f.indexOf(forme)<0)x.f.push(forme);
-  if(x.f.length>1){x.j=j;x.ko=0;}
+  if(x.f.length>=N){x.j=j;x.ko=0;}
 }
 const HX_P={vu:0,ko:.08,une:.4,conf:.75,ok:1};
 /* L : les statuts des points considérés. */

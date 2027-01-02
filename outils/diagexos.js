@@ -101,9 +101,12 @@ function propre(w,ou){
     };
     X.q.forEach(q=>['juste','faux','nsp'].forEach(m=>jouer(q,m)));
     /* Règle d’un point : deux formes, puis un autre jour ; une erreur remet à zéro ; même forme deux fois ne suffit pas. */
-    ev(`S.histex={};const j0=hxJour;window.__j=100;hxJour=()=>window.__j`);const p=pts[0],st=()=>ev(`hxStatut(hxE('${k}').p['${p}'])`),no=(f,o)=>ev(`hxNote('${k}','${p}','${f}',${o})`);
+    ev(`S.histex={};const j0=hxJour;window.__j=100;hxJour=()=>window.__j`);const p=pts.find(c=>!ev(`hxUneForme('${k}','${c}')`)),st=()=>ev(`hxStatut(hxE('${k}').p['${p}'])`),no=(f,o)=>ev(`hxNote('${k}','${p}','${f}',${o})`);
     ok(st()==='vu','point neuf');no('PLUS',true);no('PLUS',true);ok(st()==='une',T+' : même forme');no('CHAINE',true);ok(st()==='conf',T+' : deux formes');no('RELIER',true);ok(st()==='conf',T+' : le même jour ne confirme pas');
     ok(ev(`hxManque('${k}',['${p}']).length`)===0,T+' : à confirmer le même jour');ev('__j=101');ok(ev(`hxManque('${k}',['${p}']).length`)===1,T+' : à confirmer le lendemain');no('PLUS',true);ok(st()==='ok',T+' : acquis');no('PLUS',false);ok(st()==='ko',T+' : erreur');no('PLUS',true);ok(st()==='une',T+' : après erreur');
+    /* Un point qui n’a qu’une forme de question : une réussite, puis une autre un autre jour. */
+    const u=pts.find(c=>ev(`hxUneForme('${k}','${c}')`));if(u){const su=()=>ev(`hxStatut(hxE('${k}').p['${u}'])`),nu=(f,o)=>ev(`hxNote('${k}','${u}','${f}',${o})`);ev('__j=200');nu('PLUS',true);ok(su()==='conf',T+' : une seule forme, à confirmer');nu('PLUS',true);ok(su()==='conf',T+' : une seule forme, même jour');ev('__j=201');nu('PLUS',true);ok(su()==='ok',T+' : une seule forme, acquis');nu('PLUS',false);ok(su()==='ko',T+' : une seule forme, erreur');
+      ev(`hxE('${k}').p['${u}']={f:['PLUS'],j:0,a:0,ko:0}`);nu('PLUS',true);ok(su()==='conf',T+' : une seule forme, ancien état');}
     /* Une vraie séance : première question fausse, elle revient ; reprise ; bilan. */
     ev(`S.histex={};stack=[];view='hxh';ctx={m:'${id}',k:'${k}'};hxLance('${k}','s1')`);const N=X.q.filter(q=>q.g==='s1').length;ok(ev('HXS.L.length')===N,T+' : séance');
     ev('hxVerif(1);hxSuite();back()');ok(propre(w,T+' interrompue').includes('Reprendre')||(ev('HXO=0;render()'),propre(w,T).includes('Reprendre')),T+' : reprise proposée');ev(`hxLance('${k}','s1')`);ok(ev('HXS.i')===1,T+' : reprise à la bonne question');

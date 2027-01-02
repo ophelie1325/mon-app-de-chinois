@@ -36,6 +36,10 @@ FONDS = {
  'module': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [0, 0, 358, 290], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
    'Dzoungarie et Tarim': (73.2, 107.8, 0, 31, 'middle', 16), 'Terres à l’est de l’Oussouri': (321, 67, 30, 31, 'end', 14), 'Nankin': (257.9, 179.4, 9, 4, 'start'), 'Canton': (231.5, 244.1, 4, 18, 'middle'),
    'Taïwan': (279.7, 234.3, 10, 4, 'start'), 'Sichuan': (172, 194.2, 0, 27, 'middle', 13), 'Mongolie du Nord': (172, 77.5, 0, -18, 'middle', 14), 'Shandong': (251.2, 150.5, 15, 4, 'start', 10), 'Guangxi': (203, 241.3, -13, 2, 'end', 10)}},
+ # La République : points de cartes/republique.json (pA).
+ 'republique': {'img': 'img/histoire/qing-etendue.webp', 'im': [0, 0, 358, 290], 'vb': [150, 106, 140, 146], 'cote': _q['A']['land'], 'eau': _q['A']['riv'], 'lieux': {
+   'Canton': (231.5, 244.1, 4, 1, 'start'), 'Nankin': (257.9, 179.4, 0, -5, 'middle'), 'Ruijin': (246.9, 223.7, 4, 1, 'start'), 'Zunyi': (190.7, 214.7, 0, 9, 'middle'), 'Wuqi': (196.2, 150.6, -4, 1, 'end'),
+   'Pékin': (238, 126.8, 0, -5, 'middle'), 'Wuhan': (233.2, 192.6, -4, 1, 'end')}},
  # Le Tibet : Lhassa, Ladakh (Leh) par la projection de cartes/tibet_pays.py et cartes/tibet.py ; les régions sont des cercles posés à peu près, comme les noms de la carte du cours.
  'tibet-pays': {'img': 'img/histoire/tibet-pays.webp', 'im': [0, 0, 720, 494], 'vb': [0, 0, 720, 494], 'cote': ''.join(_tp['pays'].values()), 'eau': '', 'src': 'Limites des trois pays approchées. Relief : Natural Earth ; limites : données ouvertes ECharts.', 'lieux': {
    'Ü-Tsang': (236, 285, 0, 50, 'middle', 15), 'Kham': (556.7, 301.1, 0, -38, 'middle', 15), 'Amdo': (520, 150, 0, 50, 'middle', 15), 'Lhassa': (363.5, 346.8, 0, 38, 'middle'),
@@ -192,7 +196,7 @@ def lire(cle):
         # Moins de questions (Ophélie, 1er janvier 2027) : deux pour un mécanisme, sous deux formes ; une peut suffire pour un point secondaire.
         mn = 2 if P[p][0] == 'm' else 1
         if len(app[p]) < mn or len(set(app[p].values())) < mn: KO.append(f'point {p} : {mn} question(s) et forme(s) au moins — {dict(app[p])}')
-        elif len(set(app[p].values())) < 2: print(f'   À SAVOIR : point {p} sous une seule forme, le moteur ne pourra pas le marquer « Acquis ».')
+        elif len(set(app[p].values())) < 2: print(f'   À SAVOIR : point {p} sous une seule forme : acquis après une réussite, puis une autre un autre jour.')
     if re.search(r"'|\"|…\.|  \S", t): KO.append('apostrophe droite, guillemet droit ou espace double : ' + re.search(r".{0,20}('|\"|…\.|  \S)", t)[0])
     # --- pinyin
     for hz, py in re.findall(r'([\u4e00-\u9fff]+)(?:,| \() ?([a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü’A-ZĀÁǍÀĒÉĚÈ ]+)\)', t):
