@@ -247,7 +247,7 @@ Le départ des chefs n’a donc pas amené la paix. En un siècle et demi, trois
 
 [Photo : le mur du Sud ou une tour de garde près de Fenghuang, au Hunan ; dire dans la légende ce qui est reconstruit.]
 
-**1854-1873 : contre l’impôt.** Les Qing combattent alors les Taiping dans tout le Sud. Ils augmentent les impôts et retirent des soldats du Guizhou. La province, l’une des plus pauvres de Chine, explose. Un paysan miao, <u>Zhang Xiumei</u> (张秀眉, Zhāng Xiùméi), devient l’un des chefs. Mais d’autres peuples et beaucoup de Han pauvres se soulèvent aussi. D’après l’historien américain Robert Jenks, **moins de la moitié des révoltés étaient miao**. Pourquoi a-t-on gardé ce nom ? Parce qu’il est plus commode, pour un pouvoir, d’accuser un peuple que d’expliquer une misère. La répression laisse des districts entiers vides. Le nombre des morts se compte sans doute en millions, mais aucun calcul n’est sûr.
+**1854-1873 : contre l’impôt.** Les Qing combattent alors les Taiping dans tout le Sud. Ils augmentent les impôts et retirent des soldats du Guizhou. La province, l’une des plus pauvres de Chine, explose. Un paysan miao, <u>Zhang Xiumei</u> (张秀眉, Zhāng Xiùméi), devient l’un des chefs. Mais d’autres peuples et beaucoup de Han pauvres se soulèvent aussi. D’après l’historien américain Robert Jenks, **moins de la moitié des révoltés étaient miao**. Pourquoi a-t-on gardé ce nom ? Une explication possible : pour un pouvoir, il est plus commode d’accuser un peuple que d’expliquer une misère. La répression laisse des districts entiers vides. On parle parfois de millions de morts, mais aucun calcul n’est sûr.
 
 **Quel est le lien entre les trois ?** À chaque fois, on trouve les mêmes causes : des terres perdues, des impôts trop lourds, des employés qui volent. Ce ne sont pas des peuples qui se détestent depuis toujours. **Ce sont des paysans à qui l’on a pris quelque chose.**
 
@@ -500,7 +500,7 @@ Comment appeler cela ? Les manuels chinois parlent de « société esclavagiste 
 
 1. En ville, ils parlent mal le mandarin et trouvent peu de travail. Certains vivent de vols.
 2. Dans les années 1990, l’héroïne venue de Birmanie passe par le Yunnan et le Sichuan. Elle se vend dans ces villes.
-3. On la partage entre amis, car chez eux on partage tout. Bientôt, on partage aussi les seringues.
+3. On la partage entre amis, car partager est une preuve d’amitié. Bientôt, on partage aussi les seringues.
 4. Ils rentrent au village, et le virus du sida rentre avec eux.
 
 **Pourquoi les campagnes de prévention échouent-elles d’abord ?** Parce qu’elles font peur. Les affiches lient le sida à la mort et à la honte. Or, dans la vallée, on parlait de la maladie sans rejeter les malades. Liu montre que ces messages ont parfois **apporté le rejet** qu’ils voulaient combattre. Son livre a une limite : il décrit une vallée, pas tout le Liangshan.

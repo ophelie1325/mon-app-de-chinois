@@ -1,6 +1,6 @@
 # Minorités 1 — notes d’écriture (2 janvier 2027)
 
-Module `minorites1`, ligne 17 de `methode-codage-modules.md`. Texte : `minorites1-cours.md` (28 écrans, cinq parties). Exercices : `minorites1-exercices/`, 73 questions. 99 consultations web, refus et redirections compris.
+Module `minorites1`, ligne 17 de `methode-codage-modules.md`. Texte : `minorites1-cours.md` (31 écrans, cinq parties). Exercices : `minorites1-exercices/`, 73 questions. 99 consultations web, refus et redirections compris.
 
 **Le passage suivant (ligne 20) relit le cours sans ces notes, puis les ouvre.**
 
