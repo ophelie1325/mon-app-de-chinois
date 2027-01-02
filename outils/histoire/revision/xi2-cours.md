@@ -234,7 +234,7 @@ Une dispute entre États finit souvent par toucher des gens.
 | La justice | Des audiences publiques, ses avocats | Des procès à huis clos |
 | La fin | Elle signe un accord ; elle admet de fausses déclarations, sans plaider coupable | Spavor est condamné à onze ans en août 2021 |
 
-**Le 24 septembre 2021**, les trois sont libérés, le même jour. Deux avions se croisent au-dessus du Pacifique.
+**Le 24 septembre 2021**, les trois sont libérés, le même jour. Deux avions partent presque en même temps.
 
 **Comment lire cette affaire ?**
 
@@ -315,6 +315,314 @@ L’idée de faire consommer davantage les familles n’est d’ailleurs pas nou
 **La conséquence :** chacun se méfie de l’autre et s’en rend un peu plus indépendant. Chaque geste de prudence de l’un devient une menace pour l’autre.
 
 Cette méfiance pèse aussi à l’intérieur du pays. Quand une ville chinoise se révolte, Pékin y cherche désormais la main de l’étranger. C’est ce qui se passe à Hong Kong, en 2019.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu.
+
+## Partie 3 — Hong Kong
+
+### Écran 3.0 — Avant de commencer
+
+Il faut ici revenir en arrière, car cette histoire commence avant 2017. Le module précédent l’avait laissée de côté, en vous la promettant.
+
+Rappelez-vous : en 1997, le Royaume-Uni rend **Hong Kong** (香港, Xiānggǎng) à la Chine. Une formule règle la suite : « un pays, deux systèmes » (一国两制, yì guó liǎng zhì). Pendant cinquante ans, la ville garde ses lois, ses tribunaux, sa monnaie et ses libertés. Le désaccord était déjà dans la formule. Pour Pékin, le mot important est « un pays ». Pour beaucoup de Hongkongais, c’est « deux systèmes ».
+
+**La question de cette partie : comment une loi sur un meurtre jette-t-elle une ville entière dans la rue, et qu’est-ce que Hong Kong y perd ?**
+
+**D’abord**, deux affaires de 2014 et 2015, qui détruisent la confiance.
+
+**Ensuite**, l’année 2019, du premier défilé au vote de novembre.
+
+**Enfin**, la loi de 2020, et la ville d’aujourd’hui, racontée par trois voix.
+
+### Écran 3.1 — La confiance se perd (2014-2015)
+
+**Une promesse à lire de près.** La Loi fondamentale, la petite constitution de Hong Kong, prévoit qu’un jour le chef du gouvernement local sera élu au suffrage universel : un habitant, une voix. Mais le même article, le 45, ajoute que les candidats seront proposés par un « comité de nomination ». Tout le conflit de 2014 tient dans ces trois mots.
+
+**Ce que décide Pékin.** Le 31 août 2014, le comité permanent de l’Assemblée nationale populaire fixe les règles pour 2017 :
+
+- tous les électeurs pourront voter ;
+- il y aura deux ou trois candidats, pas plus ;
+- chacun doit être accepté par plus de la moitié d’un comité de 1 200 personnes, surtout proches de Pékin ;
+- le chef du gouvernement doit « aimer le pays et aimer Hong Kong ».
+
+**Pourquoi cela divise-t-il ?**
+
+- **Pour Pékin**, c’est un vrai progrès, car jamais les Hongkongais n’avaient élu leur dirigeant. Sous les Britanniques, Londres nommait le gouverneur. Et le comité évite d’élire quelqu’un qui affronterait le reste du pays.
+- **Pour l’opposition**, c’est un faux choix : voter entre des gens que Pékin a déjà triés.
+
+**Les parapluies.** À la fin de septembre, des étudiants et des habitants occupent le centre de la ville. La police tire du gaz lacrymogène, et les gens s’en protègent avec des parapluies. On parle donc du « **mouvement des parapluies** » (雨伞运动, yǔsǎn yùndòng). Il dure 79 jours, puis la police évacue les rues.
+
+[Photo : Hong Kong, automne 2014, des parapluies ouverts dans l’avenue occupée (à chercher)]
+
+**Le résultat ?** Rien, pour personne. En juin 2015, 28 députés sur 70 refusent la réforme, et elle est abandonnée. Le chef du gouvernement reste choisi par 1 200 personnes. Les jeunes en gardent une idée amère : on a été calme, et l’on n’a rien obtenu.
+
+**Puis des libraires disparaissent.** À la fin de 2015, cinq hommes liés à une librairie de Hong Kong disparaissent l’un après l’autre. Elle vendait des livres interdits sur le continent, pleins de rumeurs sur la vie des dirigeants. En juin 2016, l’un d’eux, <u>Lam Wing-kee</u> (林荣基, Lín Róngjī), revient et raconte : on l’a arrêté à la frontière, emmené treize heures en train, les yeux bandés, et gardé cinq mois dans une petite pièce. Il dit avoir récité des aveux devant une caméra. Selon lui, un de ses collègues a été enlevé à Hong Kong même. Ce collègue, Lee Bo, a nié publiquement.
+
+**Et donc ?** Beaucoup de Hongkongais en retiennent une seule chose : la frontière entre les deux justices n’est peut-être plus étanche. C’est avec ce souvenir qu’ils vont lire une loi, quatre ans plus tard.
+
+[Fiche : Lam Wing-kee]
+
+### Écran 3.2 — Une loi pour un meurtre (2019)
+
+**Le point de départ est un fait divers.** En février 2018, à Taïwan, un jeune Hongkongais tue sa compagne. Il rentre chez lui avant que l’on découvre le corps. Or il n’existe pas d’accord entre Hong Kong et Taïwan pour y envoyer un suspect. La famille de la victime demande justice.
+
+**La réponse du gouvernement.** À la tête de la ville se trouve <u>Carrie Lam</u> (林郑月娥, Línzhèng Yuè’é), une haute fonctionnaire de carrière. En février 2019, son gouvernement propose une loi d’**extradition** : elle permettra d’envoyer un suspect, au cas par cas, partout où il n’y a pas d’accord. Taïwan est dans ce cas. **La Chine continentale aussi.**
+
+**Pourquoi cela fait-il si peur ?** Suivez le raisonnement d’un habitant.
+
+1. À Hong Kong, un juge est indépendant, et l’on peut critiquer le pouvoir.
+2. Sur le continent, les tribunaux suivent le Parti, et presque tous les accusés sont condamnés.
+3. Avec cette loi, on pourrait être envoyé de l’un à l’autre.
+4. Or on se souvient des libraires.
+
+**Ce n’est pas seulement la peur des opposants.** Des avocats s’inquiètent, et des hommes d’affaires aussi, car beaucoup ont eu un jour un problème avec un fonctionnaire du continent.
+
+**Ce que répond le gouvernement.** Les crimes politiques sont exclus, et un juge de Hong Kong vérifiera chaque demande. Mais la décision finale reviendrait au chef du gouvernement, que Pékin nomme. C’est donc en lui qu’il faudrait avoir confiance.
+
+**La rue répond.** Le 9 juin, un immense défilé traverse la ville. Trois jours plus tard, des manifestants entourent le parlement et empêchent le débat. La police tire du gaz et des balles en caoutchouc, puis parle d’« **émeute** ». Ce mot compte, car une émeute peut valoir dix ans de prison. Le 15, Carrie Lam suspend son projet. Elle ne le retire pas.
+
+**Le 16 juin, la foule est encore plus grande** : près de deux millions de personnes selon les organisateurs, 338 000 au plus fort selon la police. La ville compte sept millions et demi d’habitants. Même avec le plus petit chiffre, c’est énorme.
+
+[Photo : le 16 juin 2019, l’avenue pleine, vue du ciel (existe)]
+
+[Graphique : une même foule, deux comptes (existe)]
+
+[Fiche : Carrie Lam]
+
+### Écran 3.3 — Six mois dans la rue
+
+Pourquoi la colère continue-t-elle, si le projet est suspendu ? Parce que l’on ne parle déjà plus seulement de la loi.
+
+**Cinq demandes.** Les manifestants répètent une phrase : « cinq demandes, pas une de moins ».
+
+1. Retirer vraiment la loi.
+2. Ne plus appeler le 12 juin une « émeute ».
+3. Libérer les manifestants arrêtés.
+4. Ouvrir une enquête indépendante sur la police.
+5. Élire au suffrage universel le chef du gouvernement et tous les députés.
+
+Regardez la quatrième et la cinquième. L’une est née dans la rue, en juin. L’autre attendait depuis 2014.
+
+**Comment la violence monte-t-elle ?** Par une chaîne, où chaque camp montre ce que l’autre a fait.
+
+- **21 juillet, gare de Yuen Long.** Des hommes en tee-shirt blanc, sans doute liés aux mafias, frappent des manifestants et de simples passagers. La police arrive après leur départ. Beaucoup d’habitants, jusque-là neutres, cessent de lui faire confiance.
+- **4 septembre.** Carrie Lam annonce enfin le retrait de la loi. Trois mois plus tôt, cela aurait peut-être suffi.
+- **1ᵉʳ octobre.** Un policier tire à balle réelle sur un lycéen de 18 ans, qui le frappait avec une barre. Le jeune homme survit.
+- **Début novembre.** Un étudiant de 22 ans, Chow Tsz-lok, meurt après une chute, près d’une manifestation. Les causes restent discutées.
+- **11 novembre.** Un policier tire sur un autre jeune, qui n’a pas d’arme. Le même jour, un manifestant arrose un homme qui le contredit et y met le feu. L’homme survit, gravement brûlé.
+- **Deux jours après**, lors d’un affrontement entre habitants et manifestants, une brique tue <u>Luo Changqing</u> (罗长清, Luó Chángqīng), un agent d’entretien de 70 ans.
+- **17 novembre.** La police encercle une université. Des étudiants y brûlent leurs barricades pour l’empêcher d’entrer.
+
+[Photos : le gaz, le 12 juin ; une université en feu, le 18 novembre ; la gare de Yuen Long ; l’hommage à l’agent d’entretien (existent)]
+
+**Le bilan.** Plus de dix mille personnes sont arrêtées, et des milliers de blessés sont comptés des deux côtés. La police a tiré environ dix mille fois du gaz.
+
+**Pourquoi personne n’arrête-t-il la machine ?** Parce que l’enquête indépendante aurait pu calmer la rue, et que le gouvernement la refuse : il craint de perdre sa police, la seule force qui le tienne encore debout. De leur côté, les manifestants n’ont pas de chef. Personne ne peut donc signer un accord, ni condamner les plus violents au nom de tous.
+
+[Fiche : Luo Changqing]
+
+### Écran 3.4 — Et les habitants, qu’en pensent-ils ?
+
+Une foule, même immense, n’est pas toute une ville. À Hong Kong, on peut faire mieux que deviner : l’avis des gens a été mesuré.
+
+**Par des sondages.** En novembre 2019, l’institut d’opinion de la ville demande qui est responsable de la montée de la violence. Plus d’une réponse est possible.
+
+- **83 %** citent surtout le gouvernement ;
+- **73 %** citent la police ;
+- **40 %** citent les manifestants.
+
+**Ces chiffres se lisent ensemble.** La plupart des gens accusent le pouvoir. Mais quatre sur dix accusent aussi la rue. On peut donc vouloir une enquête sur la police, et ne pas supporter les incendies.
+
+**Par un vote.** Le 24 novembre, on élit les conseillers de quartier. D’habitude, ces élections intéressent peu : on y parle d’arrêts de bus et de poubelles. Cette fois, on fait la queue dès l’aube, et 71 % des électeurs votent, un record.
+
+- **L’opposition** obtient 57 % des voix, et presque tous les conseils.
+- **Le camp favorable à Pékin** obtient 42 % des voix.
+
+[Graphique : les voix de novembre 2019 (existe)]
+
+[Photo : la file devant un bureau de vote, le 24 novembre 2019 (existe)]
+
+**Que montre ce vote ?** Deux choses, et il faut garder les deux. L’opposition est majoritaire, sans aucun doute. Et plus de quatre électeurs sur dix ont choisi l’autre camp. Des familles ne se parlent plus à table. On choisit son café ou son restaurant selon sa couleur : jaune pour les manifestants, bleu pour la police.
+
+**Ce que l’on entend de l’autre côté de la frontière.** Les médias du continent montrent surtout les incendies, le drapeau jeté à la mer, l’homme brûlé. Ils parlent peu des défilés calmes, et pas des sondages. Beaucoup de Chinois du continent voient donc des enfants gâtés qui haïssent leur pays. Beaucoup d’étrangers, eux, ne voient que des étudiants face à la police.
+
+**Et donc ?** Pékin lit ce vote comme une alerte. Si l’opposition gagne les quartiers, elle peut viser le parlement, prévu pour septembre 2020. Il faut agir avant.
+
+### Écran 3.5 — La loi du 30 juin 2020
+
+**Pourquoi une loi, et pourquoi votée à Pékin ?** Depuis 1997, la Loi fondamentale demande à Hong Kong d’écrire elle-même un texte contre la trahison et la sécession. En 2003, le gouvernement local avait essayé. Un défilé géant l’avait fait reculer. En 2020, Pékin en conclut que la ville ne le fera jamais seule.
+
+**Comment est-elle adoptée ?** Très vite. Le 30 juin 2020, au matin, le comité permanent de l’Assemblée nationale populaire la vote à l’unanimité. Elle s’applique le soir même, à 23 heures. C’est aussi l’heure à laquelle les habitants peuvent enfin la lire. Le parlement de Hong Kong n’a pas eu à se prononcer.
+
+**Que punit-elle ?** Quatre crimes :
+
+- **la sécession** : vouloir séparer Hong Kong de la Chine ;
+- **la subversion** : vouloir renverser le pouvoir ;
+- **le terrorisme** ;
+- **l’entente avec des forces étrangères**.
+
+**Et que change-t-elle dans la justice ?**
+
+- La peine peut aller jusqu’à la prison à vie.
+- Le chef du gouvernement choisit la liste des juges qui traitent ces affaires.
+- On attend en général son procès en prison, alors que la règle était la liberté.
+- Dans certains cas, le suspect peut être jugé sur le continent.
+
+Relisez la dernière ligne. C’est ce que les manifestants de 2019 voulaient empêcher.
+
+**Où est le point flou ?** Dans le mot « entente ». Demander à un gouvernement étranger de sanctionner des responsables de Hong Kong, est-ce un crime, ou une opinion ? Avant le 30 juin, des opposants le faisaient publiquement. Après, c’est un crime.
+
+**Les réactions.**
+
+- **Pékin et le gouvernement local** : tous les pays ont une loi sur la sécurité nationale. Celle-ci ne vise que quelques personnes, et le calme est revenu.
+- **Le Royaume-Uni** : la promesse de 1984, « deux systèmes » pendant cinquante ans, est rompue.
+- **Des dizaines de pays** se partagent à l’ONU. À l’été 2020, un groupe critique la loi, un autre, plus nombreux, soutient Pékin.
+
+[Photo : Hong Kong, le 1ᵉʳ juillet 2020, une rue le lendemain de la loi (existe)]
+
+### Écran 3.6 — Ce qui change, ce qui reste
+
+**Ce qui change en premier, c’est ce que l’on ose faire.** Une loi aux mots flous agit avant tout procès : on efface des messages, on retire des livres, on dissout une association. Puis viennent les affaires.
+
+- **Les candidats.** En juillet 2020, l’opposition organise un vote pour choisir ses candidats. En janvier 2021, la police arrête ceux qui y ont participé. On les appelle « les 47 ». Leur crime ? Ils voulaient gagner la majorité, puis bloquer le budget. Pour les juges, c’est une subversion. En novembre 2024, quarante-cinq d’entre eux sont condamnés, de quatre à dix ans de prison.
+- **Un journal.** ***Apple Daily***, grand quotidien populaire et très critique, ferme en juin 2021 : son argent est bloqué, ses chefs sont arrêtés. Son patron, <u>Jimmy Lai</u> (黎智英, Lí Zhìyīng), est né à Canton et arrivé caché dans un bateau, à douze ans. Il a fait fortune dans les vêtements. Il avait demandé à des responsables américains de sanctionner Pékin. En février 2026, à 78 ans, il est condamné à vingt ans de prison. Pour les juges, il a conspiré avec l’étranger. Pour l’ONU, il doit être libéré.
+- **Les élections.** En mars 2021, Pékin change la règle. Tout candidat doit être reconnu « **patriote** » par un comité. Le parlement passe de 70 à 90 sièges, mais les habitants n’en élisent plus directement que 20, au lieu de 35.
+
+[Graphique : la part des électeurs qui votent pour leurs députés : 58 % en 2016, 30 % en 2021, 32 % en 2025]
+
+[Photo : le dernier numéro d’*Apple Daily*, juin 2021 (existe)]
+
+**Et l’opposition ?** En décembre 2025, le Parti démocrate, le plus grand, fondé en 1994, vote sa propre disparition.
+
+**Ce qui reste.** Hong Kong garde sa monnaie, ses impôts, sa douane. Pour un contrat ou un divorce, ses tribunaux suivent toujours le droit anglais. On y parle cantonais, et l’on y écrit les caractères traditionnels. On accède à Google et à WhatsApp, bloqués sur le continent. C’est toujours une des grandes places financières du monde.
+
+**Et donc ?** La ville n’est pas devenue une ville chinoise comme les autres. Mais ce qu’elle a perdu est précis : le droit de s’opposer, en public, avec une chance de gagner.
+
+[Fiche : Jimmy Lai]
+
+### Écran 3.7 — Trois voix, et un ancien maître
+
+Demandez aujourd’hui ce qu’est devenue Hong Kong. Vous aurez trois réponses.
+
+- **Le pouvoir** : « Le calme est revenu. On ne brûle plus le métro. La loi ne touche qu’une petite minorité. »
+- **L’opposition**, en prison ou en exil : « On nous a promis cinquante ans. On en a eu vingt-trois. »
+- **Des habitants**, dont on parle moins. Certains apprécient la tranquillité. D’autres se taisent, et changent de sujet. D’autres sont partis.
+
+**Combien sont partis ?** En 2021, le Royaume-Uni ouvre un visa aux Hongkongais nés avant 1997 et à leurs enfants. En septembre 2026, il en avait accordé plus de 189 000. Tous ne sont pas partis, et tous n’ont pas fui la politique : certains cherchent une école moins dure. Mais ce sont souvent des familles avec de jeunes enfants. Dans la ville, des classes se vident.
+
+**Et l’ancien maître ?** Londres est l’un des pays qui critiquent le plus fort. Que faisait-il quand il gouvernait ? <u>Michael Ng</u>, juriste à l’université de Hong Kong, a fouillé les archives. Pendant presque toute la période coloniale, les Britanniques ont censuré les journaux et les écoles. En 1967, face à des émeutes soutenues par des communistes, ils ont fermé des journaux et enfermé des gens sans procès. Les libertés que l’on connaît sont venues très tard, à l’approche de 1997.
+
+[Photo : Hong Kong, mai 1967, des policiers face à des manifestants (existe)]
+
+**Qu’est-ce que cela prouve ?** Pas que la critique est fausse. Une loi ne devient pas juste parce qu’un autre a fait pareil. Mais cela corrige une légende : la liberté n’était pas un cadeau britannique. Les Hongkongais en avaient profité depuis une génération à peine. C’est peut-être aussi pour cela qu’ils y tenaient autant.
+
+### Écran 3.8 — Ce qu’il faut retenir de la partie 3
+
+**La question était : comment une loi sur un meurtre jette-t-elle une ville entière dans la rue, et qu’est-ce que Hong Kong y perd ?**
+
+1. **La loi touche une peur déjà là** : être jugé de l’autre côté de la frontière. Le vote refusé de 2014 et les libraires de 2015 l’avaient nourrie.
+2. **Le gouvernement cède trop tard**, et refuse l’enquête sur la police. La violence monte des deux côtés.
+3. **Le vote de novembre 2019** montre une ville divisée, mais en majorité favorable à l’opposition.
+4. **Pékin répond par une loi**, en juin 2020, puis par de nouvelles élections où l’on trie les candidats.
+
+**Ce que la ville perd** : le droit de s’opposer. **Ce qu’elle garde** : son argent, son droit des affaires, sa langue.
+
+**La conséquence** dépasse la ville. « Un pays, deux systèmes » devait aussi convaincre Taïwan. Après 2020, presque personne n’y croit plus sur l’île.
+
+Hong Kong s’est passé devant les caméras du monde entier. Au même moment, à trois mille kilomètres de là, une autre région change, sans caméra. C’est le Xinjiang.
+
+Vous pouvez maintenant vérifier ce que vous avez retenu.
+
+## Partie 4 — Le Xinjiang
+
+### Écran 4.0 — Avant de commencer
+
+Cette partie est courte, car un module entier raconte cette région. Elle est pourtant nécessaire ici : c’est entre 2017 et 2019 que tout se joue, et le monde l’apprend pendant qu’il regarde Hong Kong.
+
+Le **Xinjiang** (新疆, Xīnjiāng) couvre un sixième du pays, tout à l’ouest. Les **Ouïghours** (维吾尔族, Wéiwú’ěrzú), un peuple musulman de langue turque, y vivent surtout dans les oasis du Sud. Des Han, des Kazakhs et d’autres peuples y vivent aussi.
+
+[Carte : le Xinjiang, avec Urumqi, Kashgar et Khotan (à faire, ou à reprendre du module sur le Xinjiang)]
+
+**La question de cette partie : comment l’État passe-t-il de la lutte contre des terroristes à l’enfermement de gens qui n’ont commis aucun crime ?**
+
+**D’abord**, la peur, de 2009 à 2014.
+
+**Ensuite**, le système mis en place en 2017.
+
+**Enfin**, ce que l’on sait, et ce que l’on ne sait pas.
+
+### Écran 4.1 — La peur (2009-2014)
+
+**Juillet 2009, Urumqi.** Dans la capitale de la région, une manifestation d’Ouïghours tourne à l’émeute. Des passants han sont tués dans la rue. Le bilan officiel est de 197 morts, en majorité des Han. Dans les semaines qui suivent, de jeunes Ouïghours sont emmenés lors de rafles, et certains ne reviennent pas.
+
+**2013 et 2014 : des attentats.** Une voiture fonce dans la foule, à Pékin, sur la place Tian’anmen. Des hommes armés de couteaux attaquent des voyageurs dans la gare de Kunming, à l’autre bout du pays. Des bombes explosent sur un marché d’Urumqi. On a tué au hasard des gens qui achetaient un billet ou des légumes.
+
+[Carte : Pékin, Kunming, Urumqi, avec les dates (existe)]
+
+**La peur est donc réelle.** Partout en Chine, on demande de la fermeté. L’État lance, en mai 2014, une grande campagne contre le terrorisme.
+
+**Mais qui cherche-t-on ?** C’est le moment où tout bascule. Il y avait deux réponses possibles :
+
+1. chercher **des coupables**, ceux qui préparent des attentats ;
+2. chercher **une cause** dans la population elle-même : sa religion, sa langue, ses habitudes.
+
+**Une voix proposait une troisième voie.** L’économiste ouïghour <u>Ilham Tohti</u> (伊力哈木·土赫提, Yīlìhāmù Tǔhètí) enseignait à Pékin. Il tenait un site en chinois, pour que Han et Ouïghours se parlent. Il ne voulait pas l’indépendance. Il demandait que l’on applique la loi chinoise sur l’autonomie. En septembre 2014, il est condamné à la prison à vie pour séparatisme.
+
+**Et donc ?** Si celui qui parle de la loi est puni comme celui qui pose une bombe, il ne reste plus personne avec qui discuter. L’État va choisir la seconde réponse.
+
+[Fiche : Ilham Tohti (voir le module sur le Xinjiang)]
+
+### Écran 4.2 — Chercher des signes (2017)
+
+**Un homme et un règlement.** En août 2016, un nouveau secrétaire du Parti arrive au Xinjiang : <u>Chen Quanguo</u> (陈全国, Chén Quánguó). Il vient du Tibet, où il a mis en place un contrôle très serré. Au printemps 2017, la région adopte un règlement contre l’extrémisme. Il dresse une liste de signes à surveiller. Forcer quelqu’un à suivre une religion en est un. Porter une barbe « anormale » aussi, ou donner certains prénoms à son enfant.
+
+**Où est le problème ?** Aucun article ne dit ce qu’est une barbe « anormale ». C’est donc l’agent qui décide. Et l’agent doit montrer des résultats. **Il a intérêt à voir des signes partout.**
+
+**Le système, pas à pas.**
+
+1. **On surveille** : des milliers de petits postes de police, des caméras, les téléphones, des visites à la maison.
+2. **On signale** : un logiciel réunit ces données et désigne des personnes.
+3. **On envoie** certaines d’entre elles dans des lieux fermés. Leur nom officiel est « **centres de formation professionnelle** » (职业技能教育培训中心, zhíyè jìnéng jiàoyù péixùn zhōngxīn).
+
+**Est-ce une école ou une prison ?** L’État en a fait la description lui-même, en août 2019. On y envoie des gens dont les actes ne sont « pas assez graves pour être un crime ». Ce n’est pas un juge qui le décide, mais la police. On y apprend le chinois, la loi et un métier. Les anciens détenus le confirment : il y avait bien des cours. Mais ils disent aussi que l’on ne pouvait pas partir, et beaucoup racontent des violences.
+
+Un lieu où l’on apprend, mais d’où l’on ne peut pas sortir, n’est pas une école. **Sur ce point, le texte officiel et les témoins ne se contredisent pas.**
+
+**Et donc ?** Avant 2017, on punissait un acte. Désormais, on enferme un risque. Or on peut prouver que l’on n’a rien fait. On ne peut jamais prouver que l’on ne fera rien.
+
+[Fiche : Chen Quanguo (voir le module sur le Xinjiang)]
+
+### Écran 4.3 — Ce que l’on sait, ce que l’on discute
+
+Les journalistes étrangers ne peuvent pas travailler librement dans la région. Il faut donc être très précis sur ce que l’on affirme.
+
+| | Ce qui est établi | Ce qui est discuté |
+|---|---|---|
+| Les enfermements | De très nombreuses personnes, sans procès | Le nombre : de plusieurs centaines de milliers à plus d’un million |
+| Les naissances | Elles ont presque baissé de moitié entre 2017 et 2019, d’après les chiffres chinois | La cause : la loi appliquée, dit l’État ; la contrainte y a contribué, dit l’ONU |
+| Les centres | Ils ont existé, et l’État le dit | Sont-ils fermés ? L’État dit oui, depuis la fin de 2019 ; personne n’a pu le vérifier librement |
+| Le mot | De graves restrictions des droits | « Génocide » pour Washington ; l’ONU n’emploie pas ce mot |
+
+**Que dit l’ONU, exactement ?** Son Haut-Commissariat aux droits de l’homme publie un rapport le 31 août 2022. Il a lu des textes chinois et interrogé longuement quarante personnes. Il conclut à de graves atteintes aux droits, qui peuvent constituer des crimes contre l’humanité.
+
+**Que répond Pékin ?** Que tout cela est inventé pour affaiblir la Chine. Qu’il n’y a plus eu d’attentat. Que la région s’enrichit. De nombreux pays le soutiennent, dont des pays musulmans. Certains le croient. D’autres ont des routes et des prêts à ne pas perdre, ou n’aiment pas que l’on juge leurs propres prisons.
+
+**Et Washington ?** Il emploie le mot « génocide » le 19 janvier 2021, dernier jour complet de la présidence Trump. La date rappelle que le sujet sert aussi la rivalité de la partie 2. Cela ne rend pas les faits moins vrais.
+
+**Et donc ?** Deux phrases toutes faites vous attendent : « tout est inventé » et « tout est prouvé ». La première est fausse. La seconde va trop loin. Le module sur le Xinjiang reprend chaque preuve, une par une.
+
+### Écran 4.4 — Ce qu’il faut retenir de la partie 4
+
+**La question était : comment l’État passe-t-il de la lutte contre des terroristes à l’enfermement de gens qui n’ont commis aucun crime ?**
+
+1. **La peur est réelle** : des civils ont été tués, à Urumqi, à Pékin, à Kunming.
+2. **L’État cherche la cause dans la population**, et non plus seulement des coupables.
+3. **Des signes flous, des agents qui doivent trouver, un logiciel qui signale** : la machine s’étend toute seule.
+4. **On enferme sans juge**, pour ce que quelqu’un pourrait faire.
+
+**Comparez avec Hong Kong.** Dans les deux cas, Pékin voit une menace contre l’unité du pays, et une main étrangère. Dans les deux cas, un texte aux mots flous lui permet d’agir vite. Mais, à Hong Kong, on connaît le nom de chaque prisonnier. Au Xinjiang, des familles ne savent toujours pas où est leur père.
+
+**La conséquence :** à la fin de 2019, la Chine paraît tenir tout son territoire. C’est alors qu’arrive une menace que ni la police, ni les caméras ne savent voir. C’est la partie 5.
 
 Vous pouvez maintenant vérifier ce que vous avez retenu.
 
