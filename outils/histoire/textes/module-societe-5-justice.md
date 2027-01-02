@@ -174,7 +174,7 @@ Les notaires sont 15 000 [7], et ils ont établi 14 millions d’actes en 2025 [
 **L’aide juridique : un avocat gratuit** (法律援助, fǎlǜ yuánzhù). Elle s’adresse d’abord à ceux qui gagnent peu ; chaque province fixe la limite de revenus. Mais, pour certaines personnes, prouver sa pauvreté serait un obstacle de plus. La loi les aide donc sans leur demander cette preuve [28] :
 
 - **l’ouvrier migrant qui réclame son salaire** ;
-- **la victime de violences dans sa famille.**
+- **la victime de violences dans sa famille**.
 
 En 2025, l’aide juridique a traité 1,58 million de dossiers [27].
 

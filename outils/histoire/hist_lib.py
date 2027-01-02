@@ -94,7 +94,7 @@ class Module:
             liens = [[nbsp(ti), m[3]]]
             def extra(x): liens.append([nbsp(x[1][0].upper() + x[1][1:]), x[2]]); return x[1]
             net = lambda x: insec(nbsp(re.sub(r'\*(.+?)\*', r'\1', re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', extra, x))))
-            s.S.append([nbsp(ti), liens, {'n': int(m[1]), 'zh': zh, 'o': net(m[4]), 'f': len(m[5]), 'r': net(m[7][0].upper() + m[7][1:])}])
+            s.S.append([nbsp(ti), liens, {'n': int(m[1]), 'zh': zh, 'o': net(m[4][0].upper() + m[4][1:]), 'f': len(m[5]), 'r': net(m[7][0].upper() + m[7][1:])}])
     def relier(s, e, bas):
         """Chaque passage reçoit les sources dont il porte le numéro ; l’annonce d’une liste les laisse à la liste."""
         B, report, cites = e['blocs'], [], set()
@@ -212,7 +212,7 @@ class Module:
                 out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(re.sub(r' :$', '', m[1].rstrip('.')).strip()), 'h': ''}); continue
             m = re.match(r'^\*\*(.+?)\*\* (.+)$', par, re.S)
             if m and m[1] in ENC:
-                out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(re.sub(r' :$', '', m[1].rstrip('.')).strip()), 'h': s.ligne(m[2], num)}); continue
+                out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(re.sub(r' :$', '', m[1].rstrip('.')).strip()), 'h': s.ligne(m[2][0].upper() + m[2][1:] if m[1].endswith(' :') else m[2], num)}); continue
             out.append({'k': 'p', 'h': s.ligne(par.replace('\n', ' '), num)})
         return out
 
