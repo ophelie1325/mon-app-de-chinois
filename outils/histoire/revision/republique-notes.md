@@ -107,6 +107,6 @@ Texte de référence : `outils/histoire/textes/module-11A-republique.md`.
 
 **Non rouvert, à revoir si l’occasion se présente** : passage chez les Yi et les Tibétains (3.5, aucun livre de sources affiché) ; arguments des partisans du trône (1.3) ; étoffe du cercueil de Lu Xun (2.3) ; raisons de l’assassinat de Zhang Zuolin au-delà de la source citée (3.2).
 
-**Images** : 24 portraits pour les fiches. Écartés : Wu Peifu (image d’agence), Otto Braun (origine incertaine), Tchang Kaï-chek (1955, licence « attribution »). Non trouvé : un billet de 1936. Liu Bannong : pas de portrait.
+**Images** : 24 portraits pour les fiches. Ajoutés ensuite, à la demande d’Ophélie : Tchang Kaï-chek (1933, Bibliothèque nationale de France), Wu Peifu (vers 1915, Bibliothèque du Congrès), et une photo de Tchang et Zhou Enlai à Huangpu (écran 3.1). Écarté : Otto Braun (origine incertaine). Non trouvé : un billet de 1936. Liu Bannong : pas de portrait.
 
 **Cartes** : dates de 1911 d’après l’article cité dans les sources ; limites des provinces d’aujourd’hui (données ECharts) ; aucune frontière pour les cliques, des cercles ; plan de Shanghai simplifié.
