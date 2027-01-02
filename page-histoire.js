@@ -221,11 +221,14 @@ const HS_LIVRE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-2-1.
 function hsSo(k){const x=hsPlat(hsMod())[ctx.i],un=x.e.blocs.findIndex(b=>b.s)===k;return `<button class="hs-so${un?' mot':''}" aria-label="Sources de ce passage" onclick="hsSources(${k})">${HS_LIVRE}${un?'<span>Sources</span>':''}</button>`;}
 /* Le bouton reste collé au dernier mot : jamais seul au début d’une ligne. */
 function hsColle(h,so){return so?h.replace(/([^\s<>]*)$/,(m)=>`<span class="hs-np">${m}${so}</span>`):h;}
-function hsLiens(L){return `<ul class="hs-src">${L.map(s=>`<li><b>${esc(s[0])}</b>${s[1].map(u=>`<a href="${esc(u[1])}" target="_blank" rel="noopener">${esc(u[0]?u[0]+' — '+hsSite(u[1]):hsSite(u[1]))}</a>`).join('')}</li>`).join('')}</ul>`;}
+/* Modules de Société : sources numérotées, avec leur note de fiabilité (maquette « Institutions »). */
+const HS_FIAB=['','À prendre avec prudence','Correcte','Solide','Très solide'];
+function hsLienN(s){const q=s[2];return `<li class="n"><a href="${esc(s[1][0][1])}" target="_blank" rel="noopener">[${q.n}] ${esc(s[0])}</a>${q.zh?`<span class="z" lang="zh">${esc(q.zh)}</span>`:''}<span class="o">${esc(q.o)}</span><span class="f"><span role="img" aria-label="Fiabilité\u00a0: ${q.f} sur 4">${[1,2,3,4].map(j=>`<i${j<=q.f?' class="p"':''}></i>`).join('')}</span>${HS_FIAB[q.f]}</span><span class="r">${esc(q.r)}</span>${s[1].slice(1).map(u=>`<a class="x" href="${esc(u[1])}" target="_blank" rel="noopener">${esc(u[0])} — ${esc(hsSite(u[1]))}</a>`).join('')}</li>`;}
+function hsLiens(L){return (L[0]&&L[0][2]?'<p class="hs-src-p">La note juge la source pour ce qu’on lui fait dire ici.</p>':'')+`<ul class="hs-src">${L.map(s=>s[2]?hsLienN(s):`<li><b>${esc(s[0])}</b>${s[1].map(u=>`<a href="${esc(u[1])}" target="_blank" rel="noopener">${esc(u[0]?u[0]+' — '+hsSite(u[1]):hsSite(u[1]))}</a>`).join('')}</li>`).join('')}</ul>`;}
 /* k : le rang du passage ; sans rang, toutes les sources du module. */
 function hsSources(k){
   const M=hsMod();if(!M)return;const b=k===undefined?null:hsPlat(M)[ctx.i].e.blocs[k],
-    L=b?b.s.map(([i,n])=>[M.sources[i][0],n.length?n.map(j=>M.sources[i][1][j]):M.sources[i][1]]):M.sources;
+    L=b?b.s.map(([i,n])=>[M.sources[i][0],n.length?n.map(j=>M.sources[i][1][j]):M.sources[i][1],M.sources[i][2]]):M.sources;
   hsFerme();const d=document.createElement('div'),t=b?'Sources de ce passage':'Sources du module';d.className='hs-voile';d.id='hs-voile';d.onclick=e=>{if(e.target===d)hsFerme();};
   d.innerHTML=`<section class="hs-feuille hs-fso" role="dialog" aria-modal="true" aria-label="${t}"><div class="h"><b>${t}</b><button class="hs-rond" aria-label="Fermer" onclick="hsFerme()">${ico('close')}</button></div>${hsLiens(L)}${b?`<button class="hs-tout" onclick="hsSources()">Toutes les sources du module</button>`:''}</section>`;
   const f=HS_FOCUS||document.activeElement;document.body.appendChild(d);HS_FOCUS=f;const c=d.querySelector('.hs-rond');if(c.focus)c.focus({preventScroll:true});
@@ -235,10 +238,10 @@ function hsBloc(b,k){
   if(b.k==='p')return `<p>${hsColle(b.h,so)}</p>`;
   if(b.k==='cit')return `<blockquote class="hs-cit">${b.h}</blockquote>`;
   if(b.k==='ul')return hsListe(b,so);
-  if(b.k==='enc')return `<section class="hs-enc e-${b.e}"><h2>${HS_ICO[b.e]}${esc(b.t)}</h2>${b.h?`<p>${hsColle(b.h,b.li?'':so)}</p>`:''}${b.li?hsListe(b,so):''}</section>`;
+  if(b.k==='enc')return `<section class="hs-enc e-${b.e}"><h2>${HS_ICO[b.e]||''}${esc(b.t)}</h2>${b.h?`<p>${hsColle(b.h,b.li?'':so)}</p>`:''}${b.li?hsListe(b,so):''}</section>`;
   if(b.k==='car')return `<section class="hs-car"><div><button class="hs-car-c" lang="zh" onclick="hsMot('${b.c}')">${b.c}</button><div><b>${pinyin(b.py)}</b><span>${esc(b.sens)}</span></div></div>
     ${b.comp.length?`<div class="hs-comp">${b.comp.map(c=>`<span><b lang="zh">${c[0]}</b><i>${esc(c[2])}</i><small>${esc(c[3])}</small></span>`).join('')}</div>`:''}<p>${b.h}${b.auj?'':so}</p>${b.ol?`<ol class="hs-ul">${b.ol}</ol>`:''}${b.auj?`<p class="hs-auj"><b>Aujourd’hui</b> ${b.auj}${so}</p>`:''}</section>`;
-  if(b.k==='fig')return hsFig(b.f,k);
+  if(b.k==='fig')return hsFig(b.f,k,so);
   return '';
 }
 const hsI=d=>`<svg viewBox="0 0 24 24" class="hs-i" aria-hidden="true">${d}</svg>`;
@@ -248,10 +251,11 @@ const HS_ICO={debat:hsI('<path d="M4 5h11v8H9l-3 3v-3H4zM9 16h6l3 3v-3h2V9h-2"/>
 
 /* ---- Les figures ---- */
 const HS_CARTES=['carte','glisse','tibets'];
-function hsFig(f,k){
+function hsFig(f,k,so){
+  const pied=so?`<p class="hs-sol">${so}</p>`:'';
   const cap=(f.n||f.lien)?`<figcaption>${esc(f.n||'')}${f.lien?` <a href="${f.lien[1]}" target="_blank" rel="noopener">${esc(f.lien[0])}</a>, <a href="${f.lien[3]}" target="_blank" rel="noopener">${esc(f.lien[2])}</a>.`:''}</figcaption>`:'';
-  if(f.nu)return hsFigC(f,k);
-  return `<figure class="hs-fig"><div class="hs-fig-t">${esc(f.t)}${HS_CARTES.includes(f.type)?`<button class="hs-rond hs-loupe" aria-label="Agrandir la carte" onclick="hsZoom(this)">${hsI('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>')}</button>`:''}</div>${hsFigC(f,k)}${cap}</figure>`;
+  if(f.nu)return hsFigC(f,k)+pied;
+  return `<figure class="hs-fig"><div class="hs-fig-t">${esc(f.t)}${HS_CARTES.includes(f.type)?`<button class="hs-rond hs-loupe" aria-label="Agrandir la carte" onclick="hsZoom(this)">${hsI('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>')}</button>`:''}</div>${hsFigC(f,k)}${cap}${pied}</figure>`;
 }
 function hsFigC(f,k){
   if(f.type==='frise')return `<ol class="hs-fr${f.nu?' nu':''}">${f.pts.map((p,j)=>`<li style="--d:${j*90}ms"><b>${esc(p[0])}</b><span>${f.nu?p[1]:esc(p[1])}</span></li>`).join('')}</ol>`;
@@ -270,6 +274,8 @@ function hsFigC(f,k){
   if(f.type==='formes')return `<div class="hs-fm">${f.l.map(x=>`<div><b lang="zh">${x[0]}</b><span>${esc(x[1])}</span></div>`).join('')}</div>`;
   /* Deux colonnes comparées, question par question. */
   if(f.type==='compare')return `<div class="hs-co"><b>${esc(f.c[0])}</b><b>${esc(f.c[1])}</b>${f.l.map(x=>`<i>${esc(x[0])}</i><span>${esc(x[1])}</span><span>${esc(x[2])}</span>`).join('')}</div>`;
+  /* Un tableau du texte (modules de Société) : deux colonnes, ou trois dont la première passe en titre de ligne. */
+  if(f.type==='tableau'){const t3=f.c.length===3;return `<table class="hs-ta${t3?' t3':''}"><thead><tr>${f.c.slice(t3?1:0).map(c=>`<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${f.l.map(x=>t3?`<tr><th scope="rowgroup" colspan="2">${x[0]}</th></tr><tr><td>${x[1]}</td><td>${x[2]}</td></tr>`:`<tr><td>${x[0]}</td><td>${x[1]}</td></tr>`).join('')}</tbody></table>`;}
   /* Un dessin fait pour le cours (plan, ferme…) : svg écrit par le script du module, jamais par une page du web. */
   if(f.type==='dessin')return `<div class="hs-dessin" role="img" aria-label="${esc(f.alt)}">${f.svg}</div>`;
   if(f.type==='tibets')return hsTibets(f);

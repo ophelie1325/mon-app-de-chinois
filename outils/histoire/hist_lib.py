@@ -54,10 +54,13 @@ def nbsp(t):
 def insec(t): return t if t.startswith('http') else re.sub(r'(?<=\d)-(?=\d)', '\u2011', t)   # 770-476 ne se coupe pas
 
 class Module:
-    def __init__(s, id, md, lexique, montre=(), titre=None, sous=None, ordre=False, fiches=None):
+    def __init__(s, id, md, lexique, montre=(), titre=None, sous=None, ordre=False, fiches=None, tableaux=None, enc=None):
+        s.tableaux, s.enc = tableaux or {}, {**ENC, **(enc or {})}   # tableaux : titres, écran par écran ; enc : encadrés propres au module
         s.id, s.lex, s.montre, s.vus = id, lexique, set(montre), set(); s.ordre = ordre; s.fiches = fiches or {}   # fiches : « <u>nom</u> » dans le texte -> clé de la fiche dans data-frise.js
         t = open(os.path.join(RACINE, 'outils/histoire/textes', md), encoding='utf-8').read()
         t, _, s.src = t.partition('\n### Sources principales')
+        t, _, s.num = t.partition('\n## Sources du module')   # modules de Société : sources numérotées [1], avec leur note de fiabilité
+        if s.num: s.numeroter()
         t = t.split('\n---')[0]
         s.titre = re.search(r'^# Module \S+ — (.+?)(?: \((.+?)\))?$', t, re.M).groups()
         if titre: s.titre = (titre, s.titre[1])
@@ -69,7 +72,43 @@ class Module:
             for e in re.split(r'(?m)^### Écran ', corps)[1:]:
                 h, _, b = e.partition('\n'); num, ti = h.replace('*', '').split(' — ', 1)
                 P['ecrans'].append({'id': num, 't': nbsp(ti.strip()), 'mots': len(re.findall(r"[\wÀ-ÿ’\-]+", b)), 'blocs': s.blocs(num, b.strip())})
+                if s.num: s.relier(P['ecrans'][-1], re.findall(r'(?m)^Sources : (.+)$', b))
             s.parties.append(P)
+        if s.num:
+            vus = {x[0] for P in s.parties for e in P['ecrans'] for b in e['blocs'] for x in b.get('s', [])}
+            for i in range(len(s.S)):
+                if i not in vus: ko(f'source [{i + 1}] jamais citée')
+
+    # ---- sources numérotées : « - [3] [Titre (中文)](adresse) — auteur, date. **●●● Solide** : raison. »
+    NOTES = {4: 'Très solide', 3: 'Solide', 2: 'Correcte', 1: 'À prendre avec prudence'}
+    def numeroter(s):
+        s.S = []
+        for l in s.num.strip().split('\n'):
+            if not l.startswith('- ['): continue
+            m = re.match(r'^- \[(\d+)\] \[(.+?)\]\((https?://\S+)\) — (.+?)\. \*\*(●+) (.+?)\*\* : (.+)$', l)
+            if not m: ko('source illisible : ' + l[:90]); continue
+            if int(m[1]) != len(s.S) + 1: ko(f'source [{m[1]}] hors de la suite')
+            if s.NOTES.get(len(m[5])) != m[6]: ko(f'source [{m[1]}] : note « {m[5]} {m[6]} »')
+            if "'" in l.replace(m[3], ''): ko(f'source [{m[1]}] : apostrophe droite')
+            z = re.match(rf'^(.+?) \(([^()]*[{HAN}].*)\)$', m[2]); ti, zh = (z[1], z[2]) if z else (m[2], '')
+            liens = [[nbsp(ti), m[3]]]
+            def extra(x): liens.append([nbsp(x[1][0].upper() + x[1][1:]), x[2]]); return x[1]
+            net = lambda x: insec(nbsp(re.sub(r'\*(.+?)\*', r'\1', re.sub(r'\[([^\]]+)\]\((https?://[^)]+)\)', extra, x))))
+            s.S.append([nbsp(ti), liens, {'n': int(m[1]), 'zh': zh, 'o': net(m[4]), 'f': len(m[5]), 'r': net(m[7][0].upper() + m[7][1:])}])
+    def relier(s, e, bas):
+        """Chaque passage reçoit les sources dont il porte le numéro ; l’annonce d’une liste les laisse à la liste."""
+        B, report, cites = e['blocs'], [], set()
+        for i, b in enumerate(B):
+            q = [b.get('h', ''), b.get('auj', ''), b.get('ol', ''), *b.get('li', [])]
+            if b['k'] == 'fig': q = [x for L in b['f'].get('l', []) + b['f'].get('pts', []) for x in L]
+            n = report + [int(x) for g in re.findall(r'class="hs-ref">(.+?)</span>', ' '.join(q)) for x in re.findall(r'\d+', g)]; report = []
+            for x in n:
+                if not 1 <= x <= len(s.S): ko(f"{e['id']} : source [{x}] inconnue")
+            cites |= set(n)
+            if b['k'] == 'p' and re.sub('<[^>]+>', '', b['h']).endswith(':') and i + 1 < len(B) and (B[i + 1]['k'] == 'ul' or B[i + 1]['k'] == 'fig'): report = n; continue
+            if n: b['s'] = [[x - 1, []] for x in sorted(set(n))]
+        pied = {int(x) for l in bas for x in re.findall(r'\d+', l)}
+        if pied != cites: ko(f"{e['id']} : pied « Sources » {sorted(pied ^ cites)} en trop ou manquant")
 
     # ---- texte en ligne
     def mot(s, hz, py=None, apres='', num=''):
@@ -77,7 +116,7 @@ class Module:
         if hz2 not in s.lex: ko(f'{num} : « {hz} » absent du lexique'); return hz
         L = s.lex[hz2]
         if py:
-            n = lambda x: re.sub(r'[\s’\-,?]', '', unicodedata.normalize('NFC', x)).lower()
+            n = lambda x: re.sub(r'[\s’\-,?!.«»]', '', unicodedata.normalize('NFC', x)).lower()
             if n(py) != n(L[0]): ko(f'{num} : pinyin de {hz} — texte « {py} », lexique « {L[0]} »')
         s.vus.add(hz2)
         aff = f'<i class="hs-py">{L[0]}</i>' if num[0] in s.montre and py else ''
@@ -86,6 +125,7 @@ class Module:
         if "'" in t: ko(f'{num} : apostrophe droite — {t[:50]}')
         t = esc(t); T = []
         def garde(x): T.append(x); return f'\x03{len(T)-1}\x04'
+        if s.num: t = re.sub(r' ((?:\[\d+\] ?)+)(?<! )', lambda m: '\u00a0' + garde('<span class="hs-ref">' + m[1].replace(' ', '\u00a0') + '</span>'), t)
         def fi(m):
             if m[1] not in s.fiches: ko(f'{num} : pas de fiche pour « {m[1]} »'); return m[1]
             return garde(f'<span class="hs-fi" data-f="{s.fiches[m[1]]}">{nbsp(m[1])}</span>')
@@ -96,6 +136,7 @@ class Module:
             return garde(s.mot(m[1], m[3], (' (' + m[4].lstrip(', ') + ')') if m[4] else '', num)) + (m[2] or '')
         t = re.sub(rf'([{HAN}，]+)(\*\*)? \(([{PY}]+?)(, [^)]*)?\)', a, t)
         t = re.sub(rf'([{HAN}，]+？(?:[{HAN}，]+？)?) \(([{PY}?]+\?)\)', lambda m: garde(s.mot(m[1], m[2], '', num)), t)   # une question entière
+        t = re.sub(rf'([{HAN}，《》]+[？！。]) \(([{PY}«»]+[?!.])\)', lambda m: garde(s.mot(m[1], m[2], '', num)), t)   # une phrase entière : ordre, exclamation, titre d’œuvre
         t = re.sub(rf'\(([{HAN}]+·[{HAN}]+), ([{PY}]+)\)', lambda m: '(' + garde(s.mot(m[1], m[2], '', num)) + ')', t)   # nom en deux parties
         # (汉字, pinyin, suite)
         def b(m): return '(' + garde(s.mot(m[1], m[2], m[3] or '', num)) + ')'
@@ -121,8 +162,18 @@ class Module:
 
     def blocs(s, num, b):
         out = []
+        ENC = s.enc
         for par in re.split(r'\n\s*\n', b):
             par = par.strip()
+            if s.num and (par.startswith('Sources : ') or not par): continue
+            m = re.match(r'^> \*\*Et en France \?\*\* (.+)$', par, re.S)
+            if m: out.append({'k': 'enc', 'e': 'france', 't': nbsp('Et en France ?'), 'h': s.ligne(m[1], num)}); continue
+            if s.num and par.startswith('| '):   # tableau de la maquette « Institutions » : deux ou trois colonnes, mots chinois compris
+                T = [[c.strip() for c in x.strip()[1:-1].split('|')] for x in par.split('\n')]; T = [T[0]] + T[2:]
+                if len(T[0]) not in (2, 3) or any(len(x) != len(T[0]) for x in T): ko(f'{num} : tableau illisible')
+                ti = s.tableaux.get(num)
+                if not ti: ko(f'{num} : tableau sans titre')
+                out.append({'k': 'fig', 'f': {'type': 'tableau', 't': nbsp(ti or ''), 'c': [nbsp(x) for x in T[0]], 'l': [[s.ligne(c, num) for c in x] for x in T[1:]]}}); continue
             m = re.match(rf'^\*\*([{HAN}]) \(([{PY}]+)\)(?:, (.+?))?\.\*\* (.+)$', par.split('\n')[0])
             if m:
                 s.mot(m[1], m[2], '', num); L = par.split('\n')
@@ -155,13 +206,13 @@ class Module:
                 out.append({'k': 'ul', 'li': li, **nb}); continue
             m = re.match(r'^\*\*(.+?)\*\*\n- ', par)
             if m and m[1] in ENC:   # titre d’encadré suivi directement d’une liste
-                out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(m[1].rstrip('.').strip()), 'h': '', 'li': [s.ligne(x[2:], num) for x in par.split('\n')[1:]]}); continue
+                out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(re.sub(r' :$', '', m[1].rstrip('.')).strip()), 'h': '', 'li': [s.ligne(x[2:], num) for x in par.split('\n')[1:]]}); continue
             m = re.match(r'^\*\*([^*]+)\*\*$', par)
             if m and m[1] in ENC:   # titre d’encadré seul, liste au paragraphe suivant
-                out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(m[1].rstrip('.').strip()), 'h': ''}); continue
+                out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(re.sub(r' :$', '', m[1].rstrip('.')).strip()), 'h': ''}); continue
             m = re.match(r'^\*\*(.+?)\*\* (.+)$', par, re.S)
             if m and m[1] in ENC:
-                out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(m[1].rstrip('.').strip()), 'h': s.ligne(m[2], num)}); continue
+                out.append({'k': 'enc', 'e': ENC[m[1]], 't': nbsp(re.sub(r' :$', '', m[1].rstrip('.')).strip()), 'h': s.ligne(m[2], num)}); continue
             out.append({'k': 'p', 'h': s.ligne(par.replace('\n', ' '), num)})
         return out
 
@@ -185,6 +236,7 @@ class Module:
         ko(f'écran {num} introuvable')
 
     def sources(s):
+        if s.num: return s.S
         out = []
         for l in s.src.strip().split('\n'):
             if not l.startswith('- '): continue
@@ -244,8 +296,8 @@ class Module:
             load_phrases_dict({'精神': [['jīng'], ['shen']], '知道': [['zhī'], ['dao']], '味道': [['wèi'], ['dao']]})   # ton neutre à l’oral : Xiandai Hanyu cidian, jīng·shen (énergie), zhī·dào, wèi·dào
             load_phrases_dict({'嫁妆': [['jià'], ['zhuang']], '铁姑娘': [['tiě'], ['gū'], ['niang']], '好东西': [['hǎo'], ['dōng'], ['xi']], '妻子': [['qī'], ['zi']], '太太': [['tài'], ['tai']], '爱人': [['ài'], ['ren']], '我爱人': [['wǒ'], ['ài'], ['ren']], '老婆': [['lǎo'], ['po']]})   # tons neutres du Xiandai Hanyu cidian
             load_phrases_dict({'为人民服务': [['wèi'], ['rén'], ['mín'], ['fú'], ['wù']]})   # erreur de pypinyin (wéi) : 为 « pour » se lit wèi, Xiandai Hanyu cidian
-            n = lambda x: re.sub(r'[\s’\-,，?]', '', x).lower()
-            nu = lambda h: re.sub('[，？·]', '', h)
+            n = lambda x: re.sub(r'[\s’\-,，?!.«»]', '', x).lower()
+            nu = lambda h: re.sub('[，？·！。《》]', '', h)
             for h, (py, *_) in list(s.lex.items()):
                 o = pinyin(nu(h), style=Style.TONE, heteronym=True); q = n(py)
                 # sandhi de 不 et de 一, notés dans le texte ; 家 et 子 au ton plein ou neutre

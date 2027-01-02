@@ -48,8 +48,8 @@ const compte=(h,re)=>(h.match(re)||[]).length;
     for(const id of Object.keys(H.prets)){
       ev(lit('histoire/'+id+'.js'));const M=ev(`HISTMODS['${id}']`),L=[].concat(...M.parties.map(P=>P.ecrans));
       ok(JSON.stringify(L.map(e=>[e.id,e.t]))===JSON.stringify([].concat(...H.prets[id].parties.map(p=>p.ecrans))),id+' : catalogue et module différents');
-      for(const hz in M.mots){const p=ev(`pinyinCheck(${JSON.stringify(hz.replace('，',''))},${JSON.stringify(M.mots[hz][3])},true)`);ok(p.ok,id+' pinyin '+hz+' '+M.mots[hz][3]+' : '+p.why);
-        ok(M.mots[hz][3].split(' ').length===[...hz.replace(/[，？·]/g,'')].length,id+' syllabes de '+hz);}
+      for(const hz in M.mots){const p=ev(`pinyinCheck(${JSON.stringify(hz.replace(/[，？！。《》]/g,''))},${JSON.stringify(M.mots[hz][3])},true)`);ok(p.ok,id+' pinyin '+hz+' '+M.mots[hz][3]+' : '+p.why);
+        ok(M.mots[hz][3].split(' ').length===[...hz.replace(/[，？·！。《》]/g,'')].length,id+' syllabes de '+hz);}
       if(!tab){ev(`S.hist={};go('plan',{m:'${id}'})`);M.parties.forEach((P,k)=>{ev(`ctx.o=${k};render()`);const x=propre(w,id+' plan '+k);ok(P.ecrans.every(e=>x.includes(ev(`esc(${JSON.stringify(e.t)})`))),id+' plan : écran absent');});}
       ev(`go('lire',{m:'${id}',i:0})`);
       ok(D.body.classList.contains('exo'),id+' : la lecture doit être plein écran');
@@ -67,7 +67,7 @@ const compte=(h,re)=>(h.match(re)||[]).length;
         /* Sources : un bouton par passage relié, ou un seul en bas de l’écran si le module n’en a pas encore. */
         {const parPassage=L.some(e=>e.blocs.some(b=>b.s)),S=[...D.querySelectorAll('.hs-so')],q=L[i].blocs.filter(b=>b.s);ok(S.length===(parPassage?q.length:1),ou+' : boutons Sources');
           S.forEach((b,j)=>{b.click();const v=D.getElementById('hs-voile'),n=parPassage?q[j].s.reduce((a,[t,x])=>a+(x.length||M.sources[t][1].length),0):M.sources.reduce((a,s)=>a+s[1].length,0);
-            ok(v&&v.querySelectorAll('.hs-src a').length===n&&n>0&&[...v.querySelectorAll('.hs-src a')].every(l=>/^https:/.test(l.href)&&l.textContent.trim().length>3),ou+' : feuille des sources '+j);
+            ok(v&&v.querySelectorAll('.hs-src a').length===n&&n>0&&[...v.querySelectorAll('.hs-src a')].every(l=>(M.sources[0][2]?/^https?:/:/^https:/).test(l.href)&&l.textContent.trim().length>3),ou+' : feuille des sources '+j);
             const t=v&&v.querySelector('.hs-tout');if(t){t.click();ok(D.querySelectorAll('#hs-voile .hs-src li').length===M.sources.length,ou+' : toutes les sources');}ev('hsFerme()');});}
         /* « Les deux Tibet » : trois vues, chaque zone dit son nom. */
         {const t=ev('hsTbFig()');if(t){[1,2,0].forEach(v=>{ev(`hsTb(${v})`);ok(D.querySelector('.hs-tb').dataset.v===String(v)&&D.querySelectorAll('.hs-tb-o [aria-pressed="true"]').length===1&&D.querySelectorAll('.hs-tb .nms text').length>3,ou+' : vue '+v);});
@@ -82,8 +82,8 @@ const compte=(h,re)=>(h.match(re)||[]).length;
       }
       const hors=new Set([].concat(...L.map(e=>[].concat(...e.blocs.filter(b=>b.k==='fig'&&b.f.villes).map(b=>b.f.villes.map(c=>c[6]))))));
       ok(Object.keys(M.mots).every(z=>vus.has(z)||hors.has(z)),id+' : mot du lexique introuvable à l’écran — '+Object.keys(M.mots).filter(z=>!vus.has(z)&&!hors.has(z)));
-      h=propre(w,T+' '+id+' sources');ok(h.includes('Module lu')&&compte(h,/<li>/g)===M.sources.length,id+' : fin et sources');
-      ok(M.sources.every(s=>s[1].length&&s[1].every(u=>/^https:\/\//.test(u[1]))),id+' : lien de source');
+      h=propre(w,T+' '+id+' sources');ok(h.includes('Module lu')&&compte(h,/<li( class="n")?>/g)===M.sources.length,id+' : fin et sources');
+      ok(M.sources.every(s=>s[1].length&&s[1].every(u=>(s[2]?/^https?:\/\//:/^https:\/\//).test(u[1]))),id+' : lien de source');
       ok(ev(`hsEtat('${id}')`)==='lu',id+' : module non marqué lu');
       /* Garder un mot : une seule fois, au format du carnet. */
       const m=Object.keys(M.mots).find(z=>M.mots[z][2]==='m'&&!ev(`!!hsMotVoc(${JSON.stringify(z)})`));
