@@ -86,3 +86,27 @@ Anciens → nouveaux écrans : 1.1 → 1.1 à 1.3 ; 1.2 → 1.4 ; 1.3 → 1.5 ; 
 ## 8. Exercices
 
 Contrôlés avec les règles de `exercices.py` sur une copie locale du module : zéro échec (structure, points, formes, hasard, pinyin, apostrophes). Aucun DOC ne demande une figure : en ajouter au passage B si une figure s’y prête. Une seule question CARTE (`republique-3`, Q15, fond « crises ») ; un fond pour l’Expédition du Nord et la Longue Marche en permettrait d’autres. À refaire après la lecture d’Ophélie si le texte change. Avant la mise en ligne : adapter le moteur, qui exige deux formes pour « Acquis » (voir `outils/LISEZMOI.md`).
+
+## 9. Passage B (2 janvier 2027) : contrôle et mise en ligne
+
+Texte de référence : `outils/histoire/textes/module-11A-republique.md`.
+
+**Corrigé d’après une source ouverte**
+- 1.4 : le nom « Zhili » vient de la province que la clique tient, pas seulement de l’origine de ses chefs (contrairement à l’Anhui). Feng Yuxiang est nommé.
+- 2.1 : Chen Duxiu dirigeait la faculté des lettres, il n’y a pas donné de cours (Bi Tangshu).
+- 3.2 : officiers « de familles de notables, parents ou amis » des propriétaires (Wang Jingwei et Chen Duxiu, cités par Isaacs).
+- 3.3 : débat attribué (Lloyd Eastman, Felix Boecking) ; « police politique » retiré.
+- 3.1 : le Parti passe de 994 membres (janvier 1925) à 10 000 (fin 1925).
+- 4.1 : « des centaines de journaux » devient « de nombreux ».
+
+**Liens ajoutés** : la natte, les assemblées de 1909, les Vingt et une demandes, la raison du gouvernement de Canton en 1917, janvier 1929, le sel.
+
+**Retiré, faute de source** : « plus de huit Chinois sur dix » et la ferme de moins de deux hectares (1.5).
+
+**Confirmé** : impôt de 1947 à Wenjiang, terres (Long Denggao), Shanghai les 21 et 22 mars 1927, rupture du 15 juillet 1927, Ningdu (octobre 1932), discours du 27 décembre 1935, Yan’an le 13 janvier 1937, image du feu dans le *Livre des documents* (dictionnaire de proverbes), dix-sept ans d’avance.
+
+**Non rouvert, à revoir si l’occasion se présente** : passage chez les Yi et les Tibétains (3.5, aucun livre de sources affiché) ; arguments des partisans du trône (1.3) ; étoffe du cercueil de Lu Xun (2.3) ; raisons de l’assassinat de Zhang Zuolin au-delà de la source citée (3.2).
+
+**Images** : 24 portraits pour les fiches. Écartés : Wu Peifu (image d’agence), Otto Braun (origine incertaine), Tchang Kaï-chek (1955, licence « attribution »). Non trouvé : un billet de 1936. Liu Bannong : pas de portrait.
+
+**Cartes** : dates de 1911 d’après l’article cité dans les sources ; limites des provinces d’aujourd’hui (données ECharts) ; aucune frontière pour les cliques, des cercles ; plan de Shanghai simplifié.

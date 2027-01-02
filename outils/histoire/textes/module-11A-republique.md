@@ -42,7 +42,7 @@ La rumeur court alors dans les casernes : tous ceux qui sont sur les listes sero
 
 Les provinces ont quitté les Qing, mais elles n’ont pas encore de gouvernement commun. Deux hommes peuvent en prendre la tête. L’un a les idées, l’autre a l’armée.
 
-**Celui qui a les idées : Sun Yat-sen.** En Chine, on l’appelle surtout 孙中山 (Sūn Zhōngshān). Il est né en 1866 dans un village près de Canton. À treize ans, il rejoint son frère aîné à Hawaï. Il fait ensuite des études de médecine à Hong Kong. Très tôt, il veut renverser les Qing : il organise plusieurs soulèvements dans le Sud, tous manqués. En 1905, au Japon, il réunit plusieurs groupes en une seule ligue révolutionnaire. Son programme tient en trois principes (三民主义, Sānmín zhǔyì) :
+**Celui qui a les idées.** C’est <u>Sun Yat-sen</u>. En Chine, on l’appelle surtout 孙中山 (Sūn Zhōngshān). Il est né en 1866 dans un village près de Canton. À treize ans, il rejoint son frère aîné à Hawaï. Il fait ensuite des études de médecine à Hong Kong. Très tôt, il veut renverser les Qing : il organise plusieurs soulèvements dans le Sud, tous manqués. En 1905, au Japon, il réunit plusieurs groupes en une seule ligue révolutionnaire. Son programme tient en trois principes (三民主义, Sānmín zhǔyì) :
 
 1. **L’indépendance de la nation.** La Chine ne doit être gouvernée ni par les Mandchous, ni par les puissances étrangères.
 2. **Les droits du peuple.** Le peuple choisit ceux qui le gouvernent.
@@ -50,7 +50,7 @@ Les provinces ont quitté les Qing, mais elles n’ont pas encore de gouvernemen
 
 Quand Wuchang se soulève, il est aux États-Unis. Il n’a donc pas dirigé la révolution, même s’il l’a préparée pendant des années. Il rentre, et les délégués des provinces l’élisent président provisoire, à Nankin. La République de Chine est proclamée le 1ᵉʳ janvier 1912.
 
-**Celui qui a l’armée : Yuan Shikai** (袁世凯, Yuán Shìkǎi). C’est un général des Qing. Il tient l’armée du Nord (北洋军, Běiyáng jūn), la mieux équipée du pays. La cour compte sur lui pour écraser la révolution. Mais lui voit qu’il est devenu indispensable aux deux camps, et il négocie avec les deux.
+**Celui qui a l’armée.** C’est Yuan Shikai (袁世凯, Yuán Shìkǎi), un général des Qing. Il tient l’armée du Nord (北洋军, Běiyáng jūn), la mieux équipée du pays. La cour compte sur lui pour écraser la révolution. Mais lui voit qu’il est devenu indispensable aux deux camps, et il négocie avec les deux.
 
 **Pourquoi Sun lui laisse-t-il la place ?** Parce que Sun a un titre, mais presque pas de soldats ni d’argent. Continuer la guerre, c’est risquer de la perdre. Il propose donc un échange : la présidence pour Yuan, si Yuan obtient le départ de l’empereur et accepte la république.
 
@@ -110,7 +110,7 @@ Le Sud, lui, ne reconnaît pas ces maîtres de Pékin. En 1917, Sun Yat-sen form
 
 ### Écran 1.5 — Au village
 
-Suivons maintenant cet impôt jusqu’à ceux qui le paient. Plus de huit Chinois sur dix vivent à la campagne. Une ferme moyenne tient sur moins de deux hectares, en petits morceaux dispersés.
+Suivons maintenant cet impôt jusqu’à ceux qui le paient. L’immense majorité des Chinois vivent à la campagne : c’est donc au village que l’on voit le mieux ce que coûte la guerre des généraux.
 
 **À qui est la terre ?** Cela dépend de la région :
 

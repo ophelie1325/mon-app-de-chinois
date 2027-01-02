@@ -74,6 +74,8 @@ Voir `outils/programme/LISEZMOI.md` : copie du tableau (`programme.json`), relec
 - `histoire/vues.py` — `python3 outils/histoire/vues.py <dossier> <id>…` : photographie chaque écran dans Chrome, téléphone et tablette, et échoue sur un débordement, une image absente, des noms de carte qui se chevauchent ou un bouton illisible. Les planches se regardent une par une.
 - `diaghist.js` — `NODE_PATH=<jsdom> node outils/diaghist.js` : zéro échec exigé.
 
+- **La République réécrite** (2 janvier 2027) : `republique.py` pose ses cartes avec `carte()` (fond « asie » recadré) ; `cartes/republique2.py` et `republique2.json` donnent les provinces qui quittent les Qing en 1911, le bas Yangtze, le Nord-Est, l’inondation de 1931 et le plan de Shanghai. Provinces : paquet npm echarts@4.9.0 (`map/json/china.json`, à donner en argument). `rond(lieu, rayon)` : un cercle pour chaque étape d’une carte qui glisse, quand on n’a pas de frontière sûre. Fond d’exercices `republique`.
+
 ### Grande frise, petite frise et fiches (30 décembre 2026)
 Maquette validée par Ophélie : toile « Histoire et société », page « Frises et fiches » ; règles : section J de `exigences-ophelie-tous-modules.md`.
 - **Données**, une ligne chacune, colonnes décrites en tête de fichier : `histoire/frise/souverains.txt` (231), `evenements.txt` (87), `personnes.txt` (27 fiches de personnes et de peuples). Puis `python3 outils/histoire/frise/frise.py` produit `data-frise.js` et refuse : écran inconnu, pinyin faux, règnes qui se chevauchent dans un même État, apostrophe droite, image absente.

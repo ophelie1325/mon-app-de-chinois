@@ -26,7 +26,7 @@ LEX = {
 '上海': ('Shànghǎi', 'Shanghai.', 'n'), '南京': ('Nánjīng', 'Nankin.', 'n'), '广州': ('Guǎngzhōu', 'Canton.', 'n'), '北京': ('Běijīng', 'Pékin.', 'n'), '四川': ('Sìchuān', 'Le Sichuan.', 'n'),
 '定县': ('Dìngxiàn', 'Dingxian, au Hebei. La ville s’appelle aujourd’hui Dingzhou.', 'n'), '山东': ('Shāndōng', 'Le Shandong, province de l’Est.', 'n'), '苏州': ('Sūzhōu', 'Suzhou.', 'n'), '吴起': ('Wúqǐ', 'Wuqi, au nord du Shaanxi.', 'n'),
 }
-M = Module('republique', 'module-11A-republique.md', LEX, montre='4', titre='Une république à construire', sous='De la chute de l’empire à la veille de la guerre totale', ordre=True, fiches={'Otto Braun': 'Otto Braun'})
+M = Module('republique', 'module-11A-republique.md', LEX, montre='4', titre='Une république à construire', sous='De la chute de l’empire à la veille de la guerre totale', ordre=True, fiches={'Otto Braun': 'Otto Braun', 'Sun Yat-sen': '孙中山'})
 B = lambda t, v, n: [t, v, n]
 # photos : fiches lues, images regardées
 F = lambda n: WM + n.replace(' ', '_').replace("'", '%27').replace('"', '%22').replace('?', '%3F')
@@ -67,7 +67,6 @@ M.poser('1.4', 'Le Sud, lui, ne reconnaît', carte('Douze ans de luttes pour Pé
 M.poser('1.4', 'Comment payer toutes', photo('Des armées très inégales', V('sabres-soldats', 'Photo ancienne : sur un terrain plat, des dizaines de soldats s’exercent, jambes fléchies.', 'Des soldats d’un chef militaire s’entraînent au sabre, dans les années 1920.', 'Chinese warlord soldiers training with swords 1.png'),
   V('mitrailleuse-1927', 'Photo ancienne : deux soldats couchés derrière une grosse mitrailleuse, d’autres derrière eux.', 'Des soldats de l’armée du Nord-Est avec une mitrailleuse, en mars 1927.', 'Fengtian Army Maxim machine gun.jpg')),
   {'type': 'chaine', 't': 'Pourquoi l’impôt monte toujours', 'l': ['Chaque chef craint son voisin.', 'Il lève plus de soldats.', 'Il faut plus d’argent.', 'On prend l’impôt des années suivantes.']})
-M.poser('1.5', 'Suivons maintenant', {'type': 'foule', 't': 'Où vivent les Chinois ?', 'l': [['À la campagne', 'plus de 80 sur 100', 100, 82]], 'n': 'En foncé : ceux qui vivent à la campagne. Ordre de grandeur.'})
 M.poser('1.5', 'On a longtemps répété', {'type': 'barres', 't': 'La terre des propriétaires et paysans riches', 'l': [B('Ce que l’on répétait', '70 à 80 %', 75), B('Recompté, dans le Sud', 'environ 30 %', 30), B('Recompté, dans le Nord', 'environ 20 %', 20)], 'max': 100, 'n': 'Ils sont à peu près un habitant sur dix. Nouveau calcul : Long Denggao.'})
 M.poser('1.5', 'Ainsi, la même récolte', carte('Trop peu d’eau, puis trop', '160 124 128 96', .46, [
   p('hankou', 'Hankou', 0, 9, 'middle', '武汉', 'En 1931, la ville est sous l’eau. Elle fait aujourd’hui partie de Wuhan.'), p('xian', 'Xi’an', 3, 6), p('nankin', 'Nankin', 0, -4, 'middle'), p('shanghai', 'Shanghai', -2, 8, 'middle')],
